@@ -1,6 +1,6 @@
 # Crossword Desktop — Product & Technical Spec (Tauri 2)
 
-**Status:** Draft v0.3 (2026-11-26) · **Platform:** macOS first · **Working name:** Crossword Desktop
+**Status:** Draft v0.4 (2026-11-26) · **Platform:** macOS first · **Working name:** Crossword Desktop
 **Reference repo (read-only):** `/Users/vijay/git/personal/anagram` (branch `main`, clean at research time)
 
 **Legend:** `[verified]` = checked in a file or directory during research. `[INFERENCE]` = not verified; check before relying on it.
@@ -292,7 +292,7 @@ A thesaurus cannot be derived from `words.json`. Its 4–10 length range is also
 
 ### 8.2 WordNet license
 
-The notice in `data/ATTRIBUTION.md` (about lines 17–31) is the Princeton WordNet 3.0 license, a BSD-style permissive license. It was verified against the repo copy only; nothing was fetched online for this spec. As quoted: use, copy, modify, and distribute for any purpose without fee, provided the copyright notice and disclaimer appear on all copies. No warranty. Princeton's name may not be used to promote a distribution. Ship the notice in the About panel and the repo.
+The notice in `data/ATTRIBUTION.md` (about lines 17–31) is the Princeton WordNet 3.0 license, a BSD-style permissive license. It was verified against the repo copy only; nothing was fetched online for this spec. As quoted: use, copy, modify, and distribute for any purpose without fee, provided the copyright notice and disclaimer appear on all copies. No warranty. Princeton's name may not be used to promote a distribution. The project owner describes the WordNet license as very permissive (stated 2026-11-26, not independently fetched online); the only obligations recorded are to keep the copyright notice and disclaimer on copies and not to use Princeton's name to promote a distribution. Ship the notice in the About panel and the repo.
 
 ### 8.3 Alternatives
 
@@ -300,7 +300,7 @@ License table. "Verified?" means checked at the source. Only the WordNet notice 
 
 | Source | Content | License | Verified? | Fit |
 |--------|---------|---------|-----------|-----|
-| Princeton WordNet 3.x | Synsets, synonyms, glosses | BSD-style permissive; notice required (§8.2) | Repo copy of notice only (`data/ATTRIBUTION.md`) | Good; reuses the existing pipeline. Synonyms need a fresh download (§8.4) |
+| Princeton WordNet 3.x | Synsets, synonyms, glosses | Very permissive (BSD-style); notice required | Repo copy of notice (`data/ATTRIBUTION.md`); owner-stated as very permissive 2026-11-26 | Good; reuses the existing pipeline. Synonyms need a fresh download (§8.4) |
 | Open English WordNet | WordNet successor; synonyms, glosses | CC BY 4.0; attribution required `[INFERENCE]` | No | Good; new parser (`[INFERENCE]` LMF XML) |
 | Moby Thesaurus II | Large synonym lists; broad crossword-style coverage | Public domain `[INFERENCE]` | No | Strong breadth; `[INFERENCE]` plain text |
 | SCOWL | Spelling lists by size | Permissive `[INFERENCE]`; cited in `docs/SPEC_SIGNATURE_INDEX.md` §10.4 | No | Spell-only tier; candidate for 3-letter fill `[INFERENCE]` |
@@ -398,7 +398,7 @@ Fixtures: `data/fixtures/puzzles/` (3×3 format fixture; 5×5 and 7×7 test-only
 |----|------|------------|
 | R1 | Generation quality and time | Authored puzzles for v1; generator is stretch with measured budgets |
 | R2 | Fill word list: no 3–15 letter scored list in the repo. `words.json` has no 3-letter words (§8.1). WordNet lemmas lack fill scores and include obscure terms. Fill-oriented lists have unclear licenses (§8.3) | Generator optional; choose one license-cleared list covering 3–15 letters. Candidates SCOWL or ENABLE, after verification. Neither is known to carry fill scores `[INFERENCE]`, so a score source is still needed. No unlicensed lists bundled |
-| R3 | Thesaurus licensing: WordNet BSD-style notice; OEWN CC BY 4.0 attribution; Wiktionary CC BY-SA share-alike may affect the app license; Moby unverified | WordNet 3.x with notice for v1; verify OEWN and Moby first; avoid Wiktionary unless share-alike is accepted; Datamuse excluded (§8.3) |
+| R3 | Thesaurus licensing: WordNet very permissive, notice only; OEWN CC BY 4.0 attribution; Wiktionary CC BY-SA share-alike may affect the app license; Moby unverified | WordNet 3.x with notice for v1; verify OEWN and Moby first; avoid Wiktionary unless share-alike is accepted; Datamuse excluded (§8.3) |
 | R4 | Puzzle validity (numbering, symmetry, unchecked letters) | Validator V1–V8 at load; `make validate-puzzles` |
 | R5 | WordNet sense noise (`happy` has several senses) | Sense ranking and labels; gloss matches off by default |
 | R6 | WordNet pipeline: possible hex word-count bug, `WN_DIR` absent here, version drift 3.0 vs 3.1 | Verify on real files; pin one version in the manifest |
@@ -412,7 +412,7 @@ Fixtures: `data/fixtures/puzzles/` (3×3 format fixture; 5×5 and 7×7 test-only
 
 1. **Grid sizes in v1?** **Resolved (2026-11-26):** the user chose the NYT grid sizes. v1 playable target is 15×15 (NYT weekday standard, 180° rotational symmetry). 5×5 and 7×7 are test fixtures only. 21×21 (NYT Sunday size) is deferred to M7 and is not in v1.
 2. **Puzzle source for v1?** **Resolved (2026-11-26) by the user's acceptance of defaults.** "Puzzle source" means where a puzzle's grid (block pattern and solution letters), answers, and clues come from. Options: (a) authored by hand as JSON files (§4.4); (b) imported from an existing format such as Across Lite `.puz`; (c) generated by the core fill solver (§5). **Decision: v1 = (a) only.** (b) is a later option. (c) is the optional M5 stretch goal.
-3. **Thesaurus source?** Default: WordNet 3.x synsets via a new export (§8.4). Open English WordNet is the license-clarity alternative. Moby only after license verification.
+3. **Thesaurus source?** Default: WordNet 3.x synsets via a new export (§8.4). Open English WordNet is the license-clarity alternative. Moby only after license verification. WordNet license is very permissive per owner, so OEWN is no longer needed for licensing reasons; it remains an optional synonym-quality alternative.
 4. **Rebus in v1?** Default: no. Schema reserves `rebus`; v2.
 5. **Daily puzzle mode?** Default: no in v1. Later: offline, date-indexed pick from the bundled pack.
 6. **Reuse anagram's data pipeline directly or copy?** Default: copy and extend the parsers; no cross-repo dependency.

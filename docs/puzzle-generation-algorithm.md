@@ -2,6 +2,14 @@
 
 This guide explains, in order, how a crossword puzzle is built. It is written for a developer who has not built one before. It describes what exists in the repo today and what is planned. The full rules are in [docs/SPEC.md](SPEC.md). This guide does not repeat them.
 
+## The big picture
+
+Here is how the planned generator builds a puzzle.
+
+![How the generator builds a puzzle](puzzle-generation-flow.svg)
+
+The diagram covers the planned generator (M5). Authored puzzles skip it.
+
 ## Vocabulary
 
 A **grid** is the rectangle of cells. A **block** is a black cell that no letter goes in. An **open** cell holds one letter of the answer.
@@ -45,13 +53,29 @@ In the 3 by 3 example, cell 1 (row 0, column 0) starts both an across and a down
 
 Today the app only plays authored puzzles. An author writes a JSON file with the grid, the letters, and the clues. The loader checks the file against the validation rules (V1 to V8) and derives the numbers. A puzzle that fails a required rule is rejected.
 
-Nothing in the repo generates a grid yet. Authored puzzles are the only puzzle source for v1 (SPEC §5 and Q2).
+Nothing in the repo generates a grid yet, and no grid templates are in the repo yet. Authored puzzles are the only puzzle source for v1 (SPEC §5 and Q2).
 
 ## What is planned: the generator (M5)
 
 The generator is a planned stretch goal, scheduled as milestone M5. It is not built. Its job is to take a template and produce a fill. The steps below describe the plan, not working code.
 
-The first step is the template. Templates are block patterns that pass V1 to V5. The spec says 15 by 15 templates are hand-curated. Smaller test sizes can be enumerated or searched at random.
+The first step is the template. A template is a block pattern with no letters. It must meet the template rules in SPEC §5 (V1 to V5).
+
+15 by 15 templates are drawn in-house by hand. They are not taken from a third party. The target is 10 to 20 grids, each with 180-degree rotational symmetry. The templates are stored in a plain text file, one grid per block. `#` is a black square and `.` is a white square. An illustrative 5 by 5 example (not a shipped template) looks like this:
+
+```
+#....
+.....
+.....
+.....
+....#
+```
+
+A small project validator checks each grid for 180-degree symmetry, entry length of 3 or more, and connectivity. It has no third-party dependency and is separate from the puzzle validator (V1 to V8).
+
+Smaller test sizes can be enumerated or searched at random. Gecode `examples/crossword.cpp` grids may be used as test fixtures only. They are not shipped until their provenance is confirmed (SPEC §14, Q16).
+
+`texjer/xword` (MIT) may serve as a candidate generator for 15 by 15 grids. Its output is generated, not hand-curated, so it never replaces the hand-drawn set. Generated grids must pass the template validator.
 
 ## Why the fill step is hard
 
@@ -125,7 +149,7 @@ The validation rules from SPEC §4.3 run at different points. Some run when a te
 
 | Rule | What it checks | Where it runs |
 |------|----------------|---------------|
-| V1 | Rectangular grid, correct size, only `#` and `A`–`Z` | Loading a file, or reading a template |
+| V1 | Rectangular grid, correct size, only `#` and `A`–`Z` | Loading a puzzle file |
 | V2 | Every open cell is in an across and a down entry | Slot extraction, before fill |
 | V3 | Every entry is at least 3 long | Slot extraction, before fill |
 | V4 | 180-degree symmetry | Template choice; an error for generated puzzles, a warning for authored ones |
@@ -138,4 +162,4 @@ The early rules (V1 to V5) are cheap and catch broken templates before the searc
 
 ## Where to read next
 
-The full rules, numbering details, validation list, and risks are in [docs/SPEC.md](SPEC.md). Start with §4 for the grid and validation, §5 for the generator plan, and §13 for risks.
+The full rules, numbering details, validation list, and risks are in [docs/SPEC.md](SPEC.md). Start with §4 for the grid and validation, §5 for the generator plan, §8.6 for template sources, and §13 for risks.

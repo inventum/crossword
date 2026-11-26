@@ -1,6 +1,6 @@
 # Crossword Desktop — Product & Technical Spec (Tauri 2)
 
-**Status:** Draft v0.4 (2026-11-26) · **Platform:** macOS first · **Working name:** Crossword Desktop
+**Status:** Draft v0.6 (2026-11-26) · **Platform:** macOS first · **Working name:** Crossword Desktop
 **Reference repo (read-only):** `/Users/vijay/git/personal/anagram` (branch `main`, clean at research time)
 
 **Legend:** `[verified]` = checked in a file or directory during research. `[INFERENCE]` = not verified; check before relying on it.
@@ -95,7 +95,7 @@ Derived numbering: `1` starts Across and Down; `2`, `3` start Down; `4`, `5` sta
 ## 5. Grid Generation
 
 - **v1 ships authored JSON puzzles only** (Q2). Import from `.puz` is a later option. The generator is M5, stretch (Q2).
-- **Templates:** block patterns satisfying V1–V5, with 180° symmetry by default (odd sizes may have an open center). 15×15 templates are hand-curated; 5×5 and 7×7 are enumerated or random-searched.
+- **Templates:** block patterns satisfying V1–V5, with 180° symmetry by default (odd sizes may have an open center). 15×15 templates are hand-curated: drawn in-house as text, with source and rules in §8.6. 5×5 and 7×7 are enumerated or random-searched.
 - **Fill:** extract slots; index the fill word list (§5 Word list) by `(length, position, letter)` with candidates sorted by score; backtrack, choosing the slot with the fewest compatible candidates (MRV); forward-check so every crossing slot keeps ≥1 candidate; no duplicate answers. Seeded tie-breaks, a node budget per attempt with restarts, and an overall time budget (about 10 s for 15×15 as a starting point `[INFERENCE]`).
 - **Failure:** return the best partial fill with a reason (`Timeout`, `Exhausted`, `NoTemplate`).
 - **Quality score:** mean word score, penalties for low-score words and excess 3-letter entries, and a hard floor on minimum word score.
@@ -316,7 +316,7 @@ License table. "Verified?" means checked at the source. The WordNet notice was c
 | Wiktionary / Kaikki | Rich glosses, synonyms | CC BY-SA 4.0 (share-alike; per §10.4) | No | Share-alike may affect the app license. Avoid unless accepted |
 | Datamuse API | Synonyms and word patterns; network only | Terms of service and rate limits not checked | No | Excluded from v1 (offline design, §2). Revisit only with Q14 |
 
-Nothing has been bundled yet. Every `[INFERENCE]` license claim and every "No" in the table must be checked at its source before bundling.
+Nothing has been bundled yet. Every `[INFERENCE]` license claim and every "No" in the table must be checked at its source before bundling. Grid template sources are not in this table; see §8.6.
 
 ### 8.4 Thesaurus build (proposed)
 
@@ -339,6 +339,47 @@ Chosen by the user as the fill list for §5. Facts from the research pass of 202
 | Fill filter | Keep only `A`–`Z`, length 3–15. Drop entries with digits or spaces. Use the score as a ranking input | Spec decision |
 
 Scores are the list's own values. They are not measured by this project. Fill quality is unmeasured (R2).
+
+### 8.6 Grid templates (15×15)
+
+Accepted source, decided 2026-11-26. License terms below are as recorded in that decision. They were not re-checked at source for this section.
+
+| Item | Decision |
+|------|----------|
+| Source | In-house. Drawn by hand, not taken from a third party |
+| Format | Plain text file, one grid per block. `#` = black square, `.` = white square |
+| Target | 10 to 20 grids at 15×15, 180° rotational symmetry |
+| Validator | Small project script with no third-party dependency. Checks each grid for 180° symmetry, every across and down entry of length ≥ 3, and connectivity (all white cells reachable). Separate from the puzzle validator (§4.3) |
+| Generated grids | `texjer/xword` (MIT) may be a candidate generator for M5 (§12). Its output is generated, not hand-curated, so it never replaces the hand-drawn set |
+| Gecode grids | Gecode `examples/crossword.cpp` (Van Beek grids) may be used as test fixtures only. Its MIT license covers the code, not the grid data. Do not ship its grid data until its provenance is confirmed (§14, Q16) |
+
+Rejected options:
+
+| Source | Reason |
+|--------|--------|
+| `rrgeorge-pdcontributions/Crosswords-Patterns` | GPL-3.0. Not used unless the app is made GPL-3.0-compatible |
+| Crossword Compiler built-in grids | Proprietary; no redistribution |
+| NYT grids | Copyrighted |
+| `dado3212/crossword-grid-builder` | No license; contains NYT data |
+| ClueGrid | Rejected; reason not recorded |
+| CrosswordGrids.com | Rejected; reason not recorded |
+| Puzzle Digest | No redistribution grant |
+| Words Up grid library | Terms unclear; ask before shipping |
+| Wikimedia `British crossword.svg` | British style, not 15×15 American |
+
+Copyright note `[INFERENCE]`, not legal advice: a bare black-square pattern is probably not copyrightable. The full puzzle (clues, fill, arrangement) can be.
+
+#### Future enhancement: LLM template generator
+
+Status: **deferred**. Not part of v1 or M5. Revisit only if the trigger below is met.
+
+- **Idea:** a Haiku-class LLM proposes 15×15 grids in the text format above. The §8.6 validator checks each one, and its coordinate-level errors go back to the model in a loop. The output is a top-half text grid.
+- **Current plan (unchanged):** in-house hand-drawn grids, with `texjer/xword` (MIT) as the M5 candidate generator.
+- **Reason deferred:** validity rate and grid quality are unmeasured. [UNVERIFIED] 1,000,000 random symmetric grids checked by the validator gave zero valid results, so an LLM loop would need measurement first.
+- **Cost:** [INFERENCE] under $7 for 20 grids even at 0.5% validity. Based on pricing read from Anthropic's pricing page on 2026-11-26 [UNVERIFIED]; not confirmed in this repo.
+- **Trigger to revisit:** `texjer/xword` plus the hand-drawn set cannot supply enough valid grids, or fill quality needs more variety.
+- **Spike, if revisited:** 20 target grids, up to 200 attempts each, $10 cap, 2-hour cap. Pass: 20 valid grids within 400 attempts. Fail: otherwise, stopping at either cap [INFERENCE].
+- **Output rule:** any generated grid must pass the §8.6 template validator and be committed as text. The app never calls an LLM at runtime.
 
 ## 9. Keyboard and Accessibility
 
@@ -388,6 +429,7 @@ Grid keys are disabled while the search field has focus. `keyToAction` is pure a
 |-------|------|-------------------|
 | Numbering | Golden grids (3×3, 5×5, 7×7, one 15×15 v1-size grid): numbers, starts, entry lists | `cargo test -p xword-core --locked` |
 | Validation | One invalid fixture per rule V1–V8 | same |
+| Templates | Template validator checks (§8.6) on the in-house set; one failing grid per check | TBD (command not set) |
 | Pattern and thesaurus | `parse`, `matches`; length, pattern, exclude, limit, and ranking on `data/fixtures/thesaurus_mini.json` (about 30 headwords) | same |
 | Reducer | Every §7.5 action by phase; navigation edges; auto-advance; check and reveal marks; completion | same |
 | Fill (M5) | Seeded 5×5 and 7×7 solve; timeouts return partial fills | same |
@@ -397,7 +439,7 @@ Grid keys are disabled while the search field has focus. `keyToAction` is pure a
 | Typecheck, build | | `npm --prefix ui-web run typecheck` and `run build` |
 | GUI | Launch, type, check, reveal, resume, thesaurus pick | **TODO**: manual, not run here |
 
-Fixtures: `data/fixtures/puzzles/` (3×3 format fixture; 5×5 and 7×7 test-only fixtures with blocks; one 15×15 v1-size fixture), `data/fixtures/invalid/` (one per rule), `data/fixtures/thesaurus_mini.json`. The playable 15×15 puzzles live in `data/puzzles/` (§7.2).
+Fixtures: `data/fixtures/puzzles/` (3×3 format fixture; 5×5 and 7×7 test-only fixtures with blocks; one 15×15 v1-size fixture, source per §8.6), `data/fixtures/invalid/` (one per rule), `data/fixtures/thesaurus_mini.json`. The playable 15×15 puzzles live in `data/puzzles/` (§7.2).
 
 ## 12. Milestones
 
@@ -408,7 +450,7 @@ Fixtures: `data/fixtures/puzzles/` (3×3 format fixture; 5×5 and 7×7 test-only
 | M2 | Navigation and input | §9 keys covered by reducer and keymap tests; IPC leak sweep passes |
 | M3 | Check, reveal, completion, persistence | Marks tested per scope; completion per fixture; save and resume round trip; `helped` set on reveal |
 | M4 | Thesaurus | `build_thesaurus.py` output plus manifest; filter and ranking tests on mini index; pick fits or rejects; index size recorded |
-| M5 | Generator (optional) | Seeded 5×5 and 7×7 fills within budget; 15×15 timing recorded |
+| M5 | Generator (optional); may use `texjer/xword` for candidate 15×15 grids (§8.6). LLM template generator is deferred, not in M5 (§8.6 future enhancement) | Seeded 5×5 and 7×7 fills within budget; 15×15 timing recorded; generated grids pass the template validator (§8.6) |
 | M6 | Packaging | `cargo tauri build --bundles app` produces `.app` (GUI check TODO); About shows WordNet and Crossword Nexus MIT notices |
 | M7 | Deferred, post-v1: 21×21 grids (NYT Sunday size) | Not in v1. 21×21 template, validation, fixture, and playable support; scheduled after M6 |
 
@@ -427,6 +469,7 @@ Fixtures: `data/fixtures/puzzles/` (3×3 format fixture; 5×5 and 7×7 test-only
 | R9 | Repo nesting. `/Users/vijay/git/personal` is a git repo with 184 status entries, 153 of them tracked files deleted in the working tree `[verified]`. Parent-level commands could sweep in `crossword/` | `git init` inside `crossword/` (Q7) before any commit; never commit or stage through the parent repo; stage paths explicitly |
 | R10 | Binary size: anagram embeds about 15 MB twice | Embed once in `core/`; measure; move the thesaurus to a resource if needed |
 | R11 | Clue quality and answer leaks. WordNet glosses often contain the answer and read poorly as clues (§4.3 V8; `ipc_leak.rs`) | Authors write clues (Q13). Gloss suggestions are tooling only, with answer-substring filtering (§5); V8 checks final clues |
+| R12 | Template provenance: a grid set used without clear rights (for example Gecode grid data, or a rejected source in §8.6) | In-house templates only (§8.6). Gecode grid data stays test-only and unshipped until Q16 is answered |
 
 ## 14. Open Questions
 
@@ -445,6 +488,7 @@ Fixtures: `data/fixtures/puzzles/` (3×3 format fixture; 5×5 and 7×7 test-only
 13. **Clue source for authored puzzles?** Default: author-written. Gloss suggestions are tooling only, with answer-substring filtering (§5) and the V8 check on the final clue.
 14. **Network lookups allowed?** Default: offline only. Datamuse and similar APIs are excluded from v1 (§8.3). This matches the non-goal in §2.
 15. **Puzzle generation per session or pre-generated bundle?** Default: pre-generated and bundled with the app (§5). Per-session generation depends on M5 and measured fill quality of the Crossword Nexus list (§8.5, R2).
+16. **Gecode grid provenance?** Open. Gecode `examples/crossword.cpp` grid data may be used as test fixtures only (§8.6). Default: not shipped until its provenance is confirmed.
 
 ---
 

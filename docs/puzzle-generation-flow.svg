@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="900" height="1200" font-family="sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#333333"/>
+    </marker>
+  </defs>
+
+  <!-- Main column (x=330) -->
+  <rect x="210" y="20" width="240" height="56" rx="28" fill="#eef4ff" stroke="#333333" stroke-width="1.5"/>
+  <text x="330" y="43" font-size="14" fill="#111111" text-anchor="middle">Start: pick a hand-curated</text>
+  <text x="330" y="61" font-size="14" fill="#111111" text-anchor="middle">15x15 template</text>
+
+  <rect x="210" y="112" width="240" height="56" rx="8" fill="#ffffff" stroke="#333333" stroke-width="1.5"/>
+  <text x="330" y="135" font-size="14" fill="#111111" text-anchor="middle">Check template rules</text>
+  <text x="330" y="153" font-size="14" fill="#111111" text-anchor="middle">V1 to V5</text>
+
+  <polygon points="330,204 450,244 330,284 210,244" fill="#fff4d6" stroke="#333333" stroke-width="1.5"/>
+  <text x="330" y="249" font-size="14" fill="#111111" text-anchor="middle">Template valid?</text>
+
+  <rect x="210" y="320" width="240" height="76" rx="8" fill="#ffffff" stroke="#333333" stroke-width="1.5"/>
+  <text x="330" y="344" font-size="14" fill="#111111" text-anchor="middle">Extract slots and index the</text>
+  <text x="330" y="362" font-size="14" fill="#111111" text-anchor="middle">word list by length,</text>
+  <text x="330" y="380" font-size="14" fill="#111111" text-anchor="middle">position, letter</text>
+
+  <rect x="210" y="432" width="240" height="56" rx="8" fill="#ffffff" stroke="#333333" stroke-width="1.5"/>
+  <text x="330" y="455" font-size="14" fill="#111111" text-anchor="middle">Pick the open slot with</text>
+  <text x="330" y="473" font-size="14" fill="#111111" text-anchor="middle">fewest candidates (MRV)</text>
+
+  <rect x="210" y="524" width="240" height="56" rx="8" fill="#ffffff" stroke="#333333" stroke-width="1.5"/>
+  <text x="330" y="547" font-size="14" fill="#111111" text-anchor="middle">Try the best-scoring</text>
+  <text x="330" y="565" font-size="14" fill="#111111" text-anchor="middle">candidate for that slot</text>
+
+  <polygon points="330,616 450,656 330,696 210,656" fill="#fff4d6" stroke="#333333" stroke-width="1.5"/>
+  <text x="330" y="651" font-size="14" fill="#111111" text-anchor="middle">Dead end? A slot</text>
+  <text x="330" y="669" font-size="14" fill="#111111" text-anchor="middle">has no candidate</text>
+
+  <polygon points="330,732 450,772 330,812 210,772" fill="#fff4d6" stroke="#333333" stroke-width="1.5"/>
+  <text x="330" y="777" font-size="14" fill="#111111" text-anchor="middle">All slots filled?</text>
+
+  <rect x="210" y="848" width="240" height="56" rx="8" fill="#ffffff" stroke="#333333" stroke-width="1.5"/>
+  <text x="330" y="871" font-size="14" fill="#111111" text-anchor="middle">Check no duplicate</text>
+  <text x="330" y="889" font-size="14" fill="#111111" text-anchor="middle">answers (V6)</text>
+
+  <rect x="210" y="940" width="240" height="56" rx="8" fill="#ffffff" stroke="#333333" stroke-width="1.5"/>
+  <text x="330" y="963" font-size="14" fill="#111111" text-anchor="middle">Score the fill (mean word</text>
+  <text x="330" y="981" font-size="14" fill="#111111" text-anchor="middle">score, penalties, floor)</text>
+
+  <rect x="210" y="1032" width="240" height="56" rx="8" fill="#ffffff" stroke="#333333" stroke-width="1.5"/>
+  <text x="330" y="1055" font-size="14" fill="#111111" text-anchor="middle">Authors write clues;</text>
+  <text x="330" y="1073" font-size="14" fill="#111111" text-anchor="middle">check V7 and V8</text>
+
+  <rect x="210" y="1124" width="240" height="56" rx="28" fill="#eef4ff" stroke="#333333" stroke-width="1.5"/>
+  <text x="330" y="1157" font-size="14" fill="#111111" text-anchor="middle">Puzzle ready</text>
+
+  <!-- Right column (x=700) -->
+  <rect x="580" y="216" width="240" height="56" rx="8" fill="#ffffff" stroke="#333333" stroke-width="1.5"/>
+  <text x="700" y="249" font-size="14" fill="#111111" text-anchor="middle">Stop: report NoTemplate</text>
+
+  <rect x="580" y="628" width="240" height="56" rx="8" fill="#ffffff" stroke="#333333" stroke-width="1.5"/>
+  <text x="700" y="661" font-size="14" fill="#111111" text-anchor="middle">Undo last choice</text>
+
+  <rect x="560" y="980" width="300" height="136" rx="8" fill="#ffffff" stroke="#333333" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="710" y="1006" font-size="14" fill="#111111" text-anchor="middle">Budgets: a node limit per</text>
+  <text x="710" y="1024" font-size="14" fill="#111111" text-anchor="middle">attempt triggers a restart with</text>
+  <text x="710" y="1042" font-size="14" fill="#111111" text-anchor="middle">a new seed. The overall time</text>
+  <text x="710" y="1060" font-size="14" fill="#111111" text-anchor="middle">limit stops the run and returns</text>
+  <text x="710" y="1078" font-size="14" fill="#111111" text-anchor="middle">the best partial fill with reason</text>
+  <text x="710" y="1096" font-size="14" fill="#111111" text-anchor="middle">Timeout.</text>
+
+  <!-- Main path arrows -->
+  <path d="M330,76 V112" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M330,168 V204" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M330,284 V320" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M330,396 V432" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M330,488 V524" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M330,580 V616" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M330,696 V732" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M330,812 V848" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M330,904 V940" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M330,996 V1032" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M330,1088 V1124" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- Side branches -->
+  <path d="M450,244 H580" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M450,656 H580" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M700,628 V552 H450" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M210,772 H150 V460 H210" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- Edge labels -->
+  <text x="515" y="236" font-size="12" fill="#111111" text-anchor="middle">no</text>
+  <text x="515" y="650" font-size="12" fill="#111111" text-anchor="middle">yes</text>
+  <text x="340" y="718" font-size="12" fill="#111111" text-anchor="start">no</text>
+  <text x="340" y="834" font-size="12" fill="#111111" text-anchor="start">yes</text>
+  <text x="180" y="764" font-size="12" fill="#111111" text-anchor="middle">no</text>
+</svg>

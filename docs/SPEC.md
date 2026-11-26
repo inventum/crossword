@@ -101,7 +101,7 @@ Derived numbering: `1` starts Across and Down; `2`, `3` start Down; `4`, `5` sta
 - **Quality score:** mean word score, penalties for low-score words and excess 3-letter entries, and a hard floor on minimum word score.
 - **Output** is a fill only. Clues come from authors.
 - **Clue suggestions (tooling only):** gloss-derived clue text may be offered to an author as a starting point. It is never final on its own. Any suggestion that contains its answer as a case-insensitive substring is dropped before display. This is stricter than V8, which checks whole words and applies to the final clue. WordNet glosses often contain the answer and read poorly as clues (R11).
-- **Word list:** fill needs one list covering lengths 3–15 with scores, kept separate from the thesaurus data. The reference repo has no such list. `data/words.json` covers only lengths 4–10 and has no 3-letter words, so 3-letter slots need a different, license-cleared source (§8.3). The thesaurus data cannot stand in for it because it has no fill scores (§8.1, R2).
+- **Word list:** fill uses one list covering lengths 3–15, kept separate from the thesaurus data. Source: Crossword Nexus collaborative word list, file `xwordlist.dict` (MIT; §8.5). Keep only `A`–`Z` entries of length 3–15; drop entries containing digits or spaces. Use the list's score as a ranking input. Scores (0–100) are provided by the list and are not measured by this project. Fill quality is still unmeasured (R2). `data/words.json` is not a fill source (§8.1). WordNet is the thesaurus source only (§8.2, §8.4).
 
 ## 6. Thesaurus Interface
 
@@ -208,7 +208,7 @@ crossword/
     src/main.rs, dto.rs, session.rs; tests/ipc_leak.rs
     tauri.conf.json, build.rs, capabilities/default.json
   ui-web/             Vite + TS: src/main.ts, ipc.ts, a11y.ts, render/, thesaurus/, input/keymap.ts
-  data/               puzzles/ (authored JSON), thesaurus.json (generated), fill word list (3–15 letters, license-cleared, §8.3), fixtures/, ATTRIBUTION.md
+  data/               puzzles/ (authored JSON), thesaurus.json (generated), fill word list (Crossword Nexus `xwordlist.dict`, filtered to 3–15 letters, §8.5), fixtures/, ATTRIBUTION.md
   scripts/build_thesaurus.py
   docs/SPEC.md
 ```
@@ -292,33 +292,53 @@ A thesaurus cannot be derived from `words.json`. Its 4–10 length range is also
 
 ### 8.2 WordNet license
 
-The notice in `data/ATTRIBUTION.md` (about lines 17–31) is the Princeton WordNet 3.0 license, a BSD-style permissive license. It was verified against the repo copy only; nothing was fetched online for this spec. As quoted: use, copy, modify, and distribute for any purpose without fee, provided the copyright notice and disclaimer appear on all copies. No warranty. Princeton's name may not be used to promote a distribution. The project owner describes the WordNet license as very permissive (stated 2026-11-26, not independently fetched online); the only obligations recorded are to keep the copyright notice and disclaimer on copies and not to use Princeton's name to promote a distribution. Ship the notice in the About panel and the repo.
+The notice in `data/ATTRIBUTION.md` (about lines 17–31) is the Princeton WordNet 3.0 license, a BSD-style permissive license. It was verified against the repo copy only; nothing was fetched online for this spec. As quoted: use, copy, modify, and distribute for any purpose without fee, provided the copyright notice and disclaimer appear on all copies. No warranty. Princeton's name may not be used to promote a distribution. The project owner describes the WordNet license as very permissive (stated 2026-11-26, not independently fetched online); the only obligations recorded are to keep the copyright notice and disclaimer on copies and not to use Princeton's name to promote a distribution. Ship the notice in the About panel and the repo. WordNet is the thesaurus source only; it is not the fill list (§8.5).
 
 ### 8.3 Alternatives
 
-License table. "Verified?" means checked at the source. Only the WordNet notice was checked, and only against the repo copy.
+License table. "Verified?" means checked at the source. The WordNet notice was checked against the repo copy only. The Crossword Nexus MIT license and the rejected-source terms were checked in the research pass of 2026-11-26.
 
 | Source | Content | License | Verified? | Fit |
 |--------|---------|---------|-----------|-----|
-| Princeton WordNet 3.x | Synsets, synonyms, glosses | Very permissive (BSD-style); notice required | Repo copy of notice (`data/ATTRIBUTION.md`); owner-stated as very permissive 2026-11-26 | Good; reuses the existing pipeline. Synonyms need a fresh download (§8.4) |
+| Crossword Nexus collaborative word list (`xwordlist.dict`) | Scored fill word list, `WORD;score` | MIT, Copyright (c) 2021 Crossword-Nexus; notice must ship | Yes (research 2026-11-26); entry count and provenance `[UNVERIFIED]` | **Chosen fill list** (§8.5) |
+| Chris Jones crossword-wordlist | Crossword word list | No license; sources include NYT and WSJ/WaPo | Yes (research 2026-11-26) | Rejected for bundling |
+| Peter Broda word lists | Crossword word lists | No published terms; author asks that lists not be sold | Yes (research 2026-11-26) | Rejected for bundling |
+| Matt Abate word lists | Crossword word lists | CC BY-NC-SA 4.0 | Yes (research 2026-11-26) | Rejected for bundling: conflicts with MIT |
+| Princeton WordNet 3.x | Synsets, synonyms, glosses | Very permissive (BSD-style); notice required | Repo copy of notice (`data/ATTRIBUTION.md`); owner-stated as very permissive 2026-11-26 | Good; thesaurus only (not fill). Reuses the existing pipeline. Synonyms need a fresh download (§8.4) |
 | Open English WordNet | WordNet successor; synonyms, glosses | CC BY 4.0; attribution required `[INFERENCE]` | No | Good; new parser (`[INFERENCE]` LMF XML) |
 | Moby Thesaurus II | Large synonym lists; broad crossword-style coverage | Public domain `[INFERENCE]` | No | Strong breadth; `[INFERENCE]` plain text |
 | SCOWL | Spelling lists by size | Permissive `[INFERENCE]`; cited in `docs/SPEC_SIGNATURE_INDEX.md` §10.4 | No | Spell-only tier; candidate for 3-letter fill `[INFERENCE]` |
 | dwyl/english-words | Spelling list | MIT per `docs/SPEC_SIGNATURE_INDEX.md` §10.4 | No (not re-verified) | Spell-only tier |
 | ENABLE | Fill word list; no definitions | Public domain-ish `[INFERENCE]`; `docs/SPEC_SIGNATURE_INDEX.md` §10.4 advises against it | No | Possible fill tier only after verification. Not bundled until then |
 | Collins/SOWPODS-derived, crossword-scored lists | Fill-oriented, scored | Unclear or restrictive `[INFERENCE]`; §10.4 advises against YAWL/Scrabble lists | No | Do not bundle without written permission |
-| Spread the Word | Crossword word list | Unclear or restrictive | No | Verify before bundling |
-| XWord Info lists | Crossword word lists | Unclear or restrictive | No | Verify before bundling |
+| Spread the Word | Crossword word list | CC BY-NC-SA 4.0 (secondary sources only) | No | Rejected for bundling |
+| XWord Info lists | Crossword word lists | Terms prohibit distribution | Yes (research 2026-11-26) | Rejected for bundling |
 | Wiktionary / Kaikki | Rich glosses, synonyms | CC BY-SA 4.0 (share-alike; per §10.4) | No | Share-alike may affect the app license. Avoid unless accepted |
 | Datamuse API | Synonyms and word patterns; network only | Terms of service and rate limits not checked | No | Excluded from v1 (offline design, §2). Revisit only with Q14 |
 
-Nothing was downloaded. Every `[INFERENCE]` license claim and every "No" in the table must be checked at its source before bundling.
+Nothing has been bundled yet. Every `[INFERENCE]` license claim and every "No" in the table must be checked at its source before bundling.
 
 ### 8.4 Thesaurus build (proposed)
 
 `scripts/build_thesaurus.py` parses synsets for all four POS. It exports `headword → [{rank, label, lemmas, gloss}]`, using single-token lowercase `a`–`z` lemmas, with sense rank from WordNet's `index.*` order. Output goes to `data/thesaurus.json` with a manifest (counts, sha256, source name, WordNet version), following `words.manifest.json`. Verify the hex word-count parsing on real files first. Size is unknown `[INFERENCE]`.
 
 The repo cannot regenerate the thesaurus. It holds WordNet glosses (first clause only) but no synonym relations, and the WordNet dict files are absent (`WN_DIR`). The build must download WordNet again, and the synset export is the only source of synonyms.
+
+### 8.5 Fill word list (Crossword Nexus)
+
+Chosen by the user as the fill list for §5. Facts from the research pass of 2026-11-26:
+
+| Fact | Detail | Status |
+|------|--------|--------|
+| Source | `github.com/Crossword-Nexus/collaborative-word-list`, file `xwordlist.dict` | Verified (research) |
+| License | MIT, Copyright (c) 2021 Crossword-Nexus. The MIT notice ships with the bundled list in `data/ATTRIBUTION.md` and the About panel (M6) | Verified (research) |
+| Format | `WORD;score` per line; no header; uppercase; digits allowed (for example `0AD;25`, `100;5`). Every visible line is scored; scores are visible 0–100 | Verified (research) |
+| Size | 8,301,868 bytes | Verified (research) |
+| Entry count | README CI says more than 425,000; a secondary source says about 568k | `[UNVERIFIED]` |
+| Provenance | Not stated upstream; entries are crowdsourced by pull request | `[UNVERIFIED]` |
+| Fill filter | Keep only `A`–`Z`, length 3–15. Drop entries with digits or spaces. Use the score as a ranking input | Spec decision |
+
+Scores are the list's own values. They are not measured by this project. Fill quality is unmeasured (R2).
 
 ## 9. Keyboard and Accessibility
 
@@ -389,7 +409,7 @@ Fixtures: `data/fixtures/puzzles/` (3×3 format fixture; 5×5 and 7×7 test-only
 | M3 | Check, reveal, completion, persistence | Marks tested per scope; completion per fixture; save and resume round trip; `helped` set on reveal |
 | M4 | Thesaurus | `build_thesaurus.py` output plus manifest; filter and ranking tests on mini index; pick fits or rejects; index size recorded |
 | M5 | Generator (optional) | Seeded 5×5 and 7×7 fills within budget; 15×15 timing recorded |
-| M6 | Packaging | `cargo tauri build --bundles app` produces `.app` (GUI check TODO); About shows WordNet notice |
+| M6 | Packaging | `cargo tauri build --bundles app` produces `.app` (GUI check TODO); About shows WordNet and Crossword Nexus MIT notices |
 | M7 | Deferred, post-v1: 21×21 grids (NYT Sunday size) | Not in v1. 21×21 template, validation, fixture, and playable support; scheduled after M6 |
 
 ## 13. Risks
@@ -397,7 +417,7 @@ Fixtures: `data/fixtures/puzzles/` (3×3 format fixture; 5×5 and 7×7 test-only
 | ID | Risk | Mitigation |
 |----|------|------------|
 | R1 | Generation quality and time | Authored puzzles for v1; generator is stretch with measured budgets |
-| R2 | Fill word list: no 3–15 letter scored list in the repo. `words.json` has no 3-letter words (§8.1). WordNet lemmas lack fill scores and include obscure terms. Fill-oriented lists have unclear licenses (§8.3) | Generator optional; choose one license-cleared list covering 3–15 letters. Candidates SCOWL or ENABLE, after verification. Neither is known to carry fill scores `[INFERENCE]`, so a score source is still needed. No unlicensed lists bundled |
+| R2 | Fill word list (Crossword Nexus, §8.5): entries are crowdsourced by pull request, provenance is not stated, entry count is unverified, and scores are the list's own and not measured here | Filter to `A`–`Z`, length 3–15, no digits or spaces (§5). Measure word quality and fill success on 5×5, 7×7, and 15×15 before M5 is accepted. Ship the MIT notice. No unlicensed lists bundled |
 | R3 | Thesaurus licensing: WordNet very permissive, notice only; OEWN CC BY 4.0 attribution; Wiktionary CC BY-SA share-alike may affect the app license; Moby unverified | WordNet 3.x with notice for v1; verify OEWN and Moby first; avoid Wiktionary unless share-alike is accepted; Datamuse excluded (§8.3) |
 | R4 | Puzzle validity (numbering, symmetry, unchecked letters) | Validator V1–V8 at load; `make validate-puzzles` |
 | R5 | WordNet sense noise (`happy` has several senses) | Sense ranking and labels; gloss matches off by default |
@@ -424,7 +444,7 @@ Fixtures: `data/fixtures/puzzles/` (3×3 format fixture; 5×5 and 7×7 test-only
 12. **Check and reveal shortcuts?** Default: ⌘L / ⌘⇧L / ⌘⌥L check; ⌘E / ⌘⇧E reveal letter or word; reveal puzzle via menu with confirm.
 13. **Clue source for authored puzzles?** Default: author-written. Gloss suggestions are tooling only, with answer-substring filtering (§5) and the V8 check on the final clue.
 14. **Network lookups allowed?** Default: offline only. Datamuse and similar APIs are excluded from v1 (§8.3). This matches the non-goal in §2.
-15. **Puzzle generation per session or pre-generated bundle?** Default: pre-generated and bundled with the app (§5). Per-session generation depends on M5 and a license-cleared fill list.
+15. **Puzzle generation per session or pre-generated bundle?** Default: pre-generated and bundled with the app (§5). Per-session generation depends on M5 and measured fill quality of the Crossword Nexus list (§8.5, R2).
 
 ---
 

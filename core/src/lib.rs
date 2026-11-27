@@ -5,7 +5,7 @@ pub mod template;
 pub mod template_gen;
 pub mod wordlist;
 
-pub use fill::{fill, fill_text, Entry, FillParams, FillResult, Status};
+pub use fill::{fill, fill_text, Attempt, AttemptStop, Entry, FillParams, FillResult, Status};
 pub use template::{Dir, Slot, Template, TemplateError};
 pub use template_gen::{generate_template, GenError, GenParams, Generated};
 pub use wordlist::{Word, WordList};

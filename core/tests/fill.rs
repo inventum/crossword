@@ -1,7 +1,9 @@
 use std::collections::HashSet;
 use std::time::Duration;
 
-use xword_core::{fill, fill_text, Dir, FillParams, FillResult, Status, Template, WordList};
+use xword_core::{
+    fill, fill_text, AttemptStop, Dir, FillParams, FillResult, Status, Template, WordList,
+};
 
 fn fixture(name: &str) -> String {
     let path = format!("{}/../data/fixtures/fill_poc/{}", env!("CARGO_MANIFEST_DIR"), name);
@@ -59,6 +61,9 @@ fn no_candidates_for_a_slot_is_exhausted_not_a_panic() {
     let r = fill(&tpl, &wl, &params(1, Duration::from_secs(10)));
     assert_eq!(r.status, Status::Exhausted);
     assert_eq!(r.grid.len(), tpl.rows);
+    assert!(r.dead_ends > 0, "a slot with no candidate is a dead end");
+    assert_eq!(r.attempts_log.len(), 1);
+    assert_eq!(r.attempts_log[0].stop, AttemptStop::Exhausted);
 }
 
 #[test]

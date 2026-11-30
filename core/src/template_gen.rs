@@ -46,7 +46,8 @@ impl GenParams {
     ///
     /// Black windows: 5x5 is 2..=10, which keeps 13 of the 15 valid 5x5 patterns (drops 0 and 16 black).
     /// 7x7 is 6..=20, which keeps 303 of the 397 valid 7x7 patterns (drops the 21 sparsest and 73 densest).
-    /// 15x15 is 36..=40 (agreed design). Other sizes use 8%..=40% of the cells `[INFERENCE]`.
+    /// 10x10 is 20..=40 with a 3-letter cap of 10. 15x15 is 36..=40 (agreed design).
+    /// Other sizes use 8%..=40% of the cells `[INFERENCE]`.
     /// 3-letter caps: 8 for 5x5 (keeps all 15 valid), 6 for 7x7 (keeps 330 of 397),
     /// 10 for 15x15 and other sizes `[INFERENCE]`, with no enumeration behind it.
     pub fn for_size(rows: usize, cols: usize) -> GenParams {
@@ -54,6 +55,7 @@ impl GenParams {
             (5, 5) => (2, 10, 8),
             (7, 7) => (6, 20, 6),
             (15, 15) => (36, 40, 10),
+            (10, 10) => (20, 40, 10),
             _ => {
                 let cells = rows * cols;
                 (cells * 8 / 100, (cells * 40 + 99) / 100, 10)

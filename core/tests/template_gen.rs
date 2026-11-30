@@ -113,6 +113,16 @@ fn black_count_is_within_window_for_output() {
 }
 
 #[test]
+fn ten_by_ten_seeds_have_exactly_twenty_black_squares() {
+    let params = GenParams::for_size(10, 10);
+    for seed in 1..=5 {
+        let t = generate_with(10, 10, &params, seed);
+        let black = t.white.iter().filter(|&&w| !w).count();
+        assert_eq!(black, 20, "10x10 seed {seed}");
+    }
+}
+
+#[test]
 fn three_letter_count_is_within_cap_at_15x15() {
     for cap in [10, 16, 20] {
         let params = GenParams { max_three_letter: cap, ..GenParams::for_size(15, 15) };

@@ -12,10 +12,7 @@ import {
 } from '../input/keymap';
 import type { ActionDto, Cell, Clue, Direction, Mark, UiState } from '../types';
 import { elapsedSince, formatElapsed } from './clock';
-// Default import so the stylesheet is part of the module graph. Vite injects it.
-import css from '../styles.css';
-
-void css;
+import '../styles.css';
 
 type Pending = 'newPuzzle' | 'revealPuzzle';
 

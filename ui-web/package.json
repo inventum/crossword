@@ -10,7 +10,7 @@
     "test": "vitest run --passWithNoTests"
   },
   "dependencies": {
-    "@tauri-apps/api": "^2.12.5"
+    "@tauri-apps/api": "2.12.5"
   },
   "devDependencies": {
     "happy-dom": "^20.0.0",

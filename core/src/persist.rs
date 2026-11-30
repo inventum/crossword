@@ -1,6 +1,9 @@
 //! Progress files. The clock stays in the desktop session.
 
-use std::path::Path;
+use std::fs::{self, File};
+use std::io::Write;
+use std::path::{Path, PathBuf};
+use std::sync::atomic::{AtomicU64, Ordering};
 
 use serde::{Deserialize, Serialize};
 
@@ -68,25 +71,87 @@ impl std::fmt::Display for PersistError {
 
 impl std::error::Error for PersistError {}
 
-pub fn load(_path: &Path, _expected_sha256: &str) -> Result<ProgressFile, PersistError> {
-    Err(PersistError::NotFound)
+const SCHEMA_VERSION: u32 = 1;
+
+static TEMP_SEQ: AtomicU64 = AtomicU64::new(0);
+
+/// Loads `path` when `puzzleSha256` equals `expected_sha256`.
+///
+/// The digest is the caller's string. This does not open a puzzle file.
+pub fn load(path: &Path, expected_sha256: &str) -> Result<ProgressFile, PersistError> {
+    let bytes = fs::read(path).map_err(|_| PersistError::NotFound)?;
+    let file: ProgressFile = serde_json::from_slice(&bytes).map_err(|_| PersistError::NotFound)?;
+    if file.puzzle_sha256 != expected_sha256 {
+        return Err(PersistError::HashMismatch);
+    }
+    checked(file)
 }
 
-pub fn store(_path: &Path, _file: &ProgressFile) -> Result<(), PersistError> {
-    Ok(())
+/// Writes `file` by creating a temp file in the same directory, then renaming it.
+///
+/// `elapsed_ms` is stored as given. This function does not read a clock.
+pub fn store(path: &Path, file: &ProgressFile) -> Result<(), PersistError> {
+    let bytes = serde_json::to_vec(file).map_err(|_| PersistError::NotFound)?;
+    write_atomic(path, &bytes)
 }
 
-pub fn load_current(_dir: &Path) -> Result<u64, PersistError> {
-    Err(PersistError::NotFound)
+/// Reads `dir/current.json` and returns its seed.
+pub fn load_current(dir: &Path) -> Result<u64, PersistError> {
+    let bytes = fs::read(dir.join("current.json")).map_err(|_| PersistError::NotFound)?;
+    let file: CurrentFile = serde_json::from_slice(&bytes).map_err(|_| PersistError::NotFound)?;
+    if file.schema_version != SCHEMA_VERSION {
+        return Err(PersistError::NotFound);
+    }
+    Ok(file.seed)
 }
 
+/// Writes `dir/current.json` with `schemaVersion` 1 and `seed`.
 pub fn store_current(dir: &Path, seed: u64) -> Result<(), PersistError> {
-    let _ = (
-        dir,
-        CurrentFile {
-            schema_version: 1,
-            seed,
-        },
-    );
-    Ok(())
+    let file = CurrentFile {
+        schema_version: SCHEMA_VERSION,
+        seed,
+    };
+    let bytes = serde_json::to_vec(&file).map_err(|_| PersistError::NotFound)?;
+    write_atomic(&dir.join("current.json"), &bytes)
+}
+
+fn checked(file: ProgressFile) -> Result<ProgressFile, PersistError> {
+    if file.schema_version != SCHEMA_VERSION || file.letters.len() != file.marks.len() {
+        return Err(PersistError::NotFound);
+    }
+    for letter in &file.letters {
+        if let Some(text) = letter {
+            if text.chars().count() != 1 {
+                return Err(PersistError::NotFound);
+            }
+        }
+    }
+    Ok(file)
+}
+
+fn write_atomic(path: &Path, bytes: &[u8]) -> Result<(), PersistError> {
+    let tmp = temp_path(path)?;
+    let write_result = (|| -> std::io::Result<()> {
+        let mut file = File::create(&tmp)?;
+        file.write_all(bytes)?;
+        file.sync_all()?;
+        fs::rename(&tmp, path)?;
+        Ok(())
+    })();
+    if write_result.is_err() {
+        let _ = fs::remove_file(&tmp);
+    }
+    write_result.map_err(|_| PersistError::NotFound)
+}
+
+fn temp_path(path: &Path) -> Result<PathBuf, PersistError> {
+    let parent = path
+        .parent()
+        .filter(|parent| !parent.as_os_str().is_empty())
+        .unwrap_or_else(|| Path::new("."));
+    let file_name = path.file_name().ok_or(PersistError::NotFound)?;
+    let seq = TEMP_SEQ.fetch_add(1, Ordering::Relaxed);
+    let mut name = file_name.to_os_string();
+    name.push(format!(".{}.{seq}.tmp", std::process::id()));
+    Ok(parent.join(name))
 }

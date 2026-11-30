@@ -8,7 +8,7 @@ Here is how the planned generator builds a puzzle.
 
 ![How the generator builds a puzzle](puzzle-generation-flow.svg)
 
-The diagram covers the planned generator (M5). Authored puzzles skip it.
+The diagram covers on-demand generation (M5). v1 has no authored grid.
 
 ## Vocabulary
 
@@ -20,7 +20,7 @@ A **template** is a block pattern with no letters yet. **Fill** means putting le
 
 ## The grid and its rules
 
-The v1 playable size is 15 by 15. The grid must have 180-degree rotational symmetry, so a block at row `r`, column `c` has a matching block at the opposite corner. Every open cell must belong to one across entry and one down entry. Each entry must be at least 3 letters long. Those rules and the others are listed in SPEC §4.3 (V1 to V8).
+v1 play is a 10 by 10 grid (SPEC §5.1). A 15 by 15 is a pattern the generator can build, and the size used in the fill probe. It is not a shipped puzzle. The grid must have 180-degree rotational symmetry, so a block at row `r`, column `c` has a matching block at the opposite corner. Every open cell must belong to one across entry and one down entry. Each entry must be at least 3 letters long. Those rules and the others are listed in SPEC §4.3 (V1 to V8).
 
 These checks matter because a letter that sits in only one entry is not checked by any crossing word. Nothing else confirms it, so a wrong letter there can go unnoticed.
 
@@ -47,21 +47,21 @@ To see why crossings matter, change one letter in the example. Put `Z` at row 0,
 
 Numbering is a fixed rule, not a choice. A cell starts an across entry if the cell to its left is a block or the edge, and the cell to its right is open. Down works the same way with up and down. Numbers go in reading order, and one number can start both an across and a down entry.
 
-In the 3 by 3 example, cell 1 (row 0, column 0) starts both an across and a down entry. Cells 2 and 3 start down entries. Cells 4 and 5 start across entries. The core derives these numbers, so authors do not type them. Authored clue numbers must still match the derived ones, or the file fails validation.
+In the 3 by 3 example, cell 1 (row 0, column 0) starts both an across and a down entry. Cells 2 and 3 start down entries. Cells 4 and 5 start across entries. The core derives these numbers. Clue numbers in a puzzle file must match the derived ones, or the file fails validation.
 
 ## What exists today
 
-Today the app only plays authored puzzles. An author writes a JSON file with the grid, the letters, and the clues. The loader checks the file against the validation rules (V1 to V8) and derives the numbers. A puzzle that fails a required rule is rejected.
+v1 does not ship an authored grid. Play is an on-demand fill (SPEC §5.1). The JSON file is the fixture format and the saved form of a generated puzzle. The loader checks a file against V1 to V8 and derives the numbers. A puzzle that fails a required rule is rejected.
 
-Nothing in the repo generates a grid yet, and no grid templates are in the repo yet. Authored puzzles are the only puzzle source for v1 (SPEC §5 and Q2).
+The template backtracker and the fill search are in `core/` on branch `poc`. The desktop app does not call them yet.
 
 ## What is planned: the generator (M5)
 
-The generator is a planned stretch goal, scheduled as milestone M5. It is not built. Its job is to take a template and produce a fill. The steps below describe the plan, not working code.
+Milestone M5 is the desktop app calling that search. The search takes a template and produces a fill.
 
-The first step is the template. A template is a block pattern with no letters. It must meet the template rules in SPEC §5 (V1 to V5).
+The first step is the template. A template is a block pattern with no letters. It must meet the template rules in SPEC §5 (V1 to V5). `core/src/template_gen.rs` builds it. There is no hand-drawn set.
 
-15 by 15 templates are drawn in-house by hand. They are not taken from a third party. The target is 10 to 20 grids, each with 180-degree rotational symmetry. The templates are stored in a plain text file, one grid per block. `#` is a black square and `.` is a white square. An illustrative 5 by 5 example (not a shipped template) looks like this:
+`#` is a black square and `.` is a white square. An illustrative 5 by 5 pattern looks like this:
 
 ```
 #....
@@ -71,11 +71,11 @@ The first step is the template. A template is a block pattern with no letters. I
 ....#
 ```
 
-A small project validator checks each grid for 180-degree symmetry, entry length of 3 or more, and connectivity. It has no third-party dependency and is separate from the puzzle validator (V1 to V8).
+The generator checks 180-degree symmetry, entry length of 3 or more, and connectivity. Those checks are V1 to V5. Loading a finished puzzle file is a separate step.
 
 Smaller test sizes can be enumerated or searched at random. Gecode `examples/crossword.cpp` grids may be used as test fixtures only. They are not shipped until their provenance is confirmed (SPEC §14, Q16).
 
-`texjer/xword` (MIT) may serve as a candidate generator for 15 by 15 grids. Its output is generated, not hand-curated, so it never replaces the hand-drawn set. Generated grids must pass the template validator.
+`texjer/xword` is not a template source. Patterns come from `template_gen.rs` and must pass the template checks (SPEC §8.6).
 
 ## Why the fill step is hard
 
@@ -137,11 +137,11 @@ The fill list is the Crossword Nexus collaborative word list, file `xwordlist.di
 
 Each entry has a score from 0 to 100, given by the list itself. This project does not measure those scores. The entry count is `[UNVERIFIED]`, and the list's provenance is not stated upstream. The fill quality is also unmeasured, so it needs testing before M5 is accepted (R2).
 
-## Clues come from people
+## Clues
 
-The generator's output is only a fill. Clues are not generated. Authors write them.
+The generator attaches a clue to each placed word. The clue is the CloudBytes definition (SPEC §5.1). A noun plural with no row of its own uses the stem's definition prefixed with `Plural. `. A string with no clue is not placed. There is no author-written clue.
 
-WordNet glosses can be offered to an author as a starting point. A gloss is a short definition. Any suggestion that contains its own answer as a case-insensitive substring is removed before display. Glosses often contain the answer and read poorly as clues (R11), so this filter is strict. The final clue check (V8) is looser: it only rejects a clue that contains its answer as a whole word.
+V8 warns when a clue contains its answer as a whole word. The generator does not delete the answer out of a gloss.
 
 ## Where each validation rule is checked
 
@@ -152,13 +152,13 @@ The validation rules from SPEC §4.3 run at different points. Some run when a te
 | V1 | Rectangular grid, correct size, only `#` and `A`–`Z` | Loading a puzzle file |
 | V2 | Every open cell is in an across and a down entry | Slot extraction, before fill |
 | V3 | Every entry is at least 3 long | Slot extraction, before fill |
-| V4 | 180-degree symmetry | Template choice; an error for generated puzzles, a warning for authored ones |
+| V4 | 180-degree symmetry | Template choice; an error |
 | V5 | All open cells form one connected region | Template choice, before fill |
 | V6 | No duplicate answers, ignoring case | During fill, on each placement |
-| V7 | Each entry has a clue, and authored numbers match derived numbers | Loading a file; clue pass after fill |
+| V7 | Each entry has a clue, and file numbers match derived numbers | Loading a file; clue pass after fill |
 | V8 | A final clue does not contain its own answer as a whole word | Final clue check; a warning, not an error |
 
-The early rules (V1 to V5) are cheap and catch broken templates before the search starts. V6 is checked during the search, because it depends on which words have already been placed. V7 and V8 depend on clues, which come from authors, so they run after the fill is accepted.
+The early rules (V1 to V5) are cheap and catch broken templates before the search starts. V6 is checked during the search, because it depends on which words have already been placed. V7 and V8 depend on clues. A generated clue is the dictionary line from SPEC §5.1, so those checks run after the fill is accepted.
 
 ## Where to read next
 

@@ -76,12 +76,12 @@ A depth-first backtracker over the 113 independent cells, in row-major order, wi
 
 ## 6. Open decisions
 
-1. Backtracker (this proposal) or hand-curated 15x15 templates (SPEC section 8.6)?
+1. Backtracker (this proposal) or hand-curated 15x15 templates? **Resolved:** the backtracker. SPEC §8.6 does not keep a hand-drawn set.
 2. `MAX_THREE_LETTER` for 15x15: 10 (current default) or 16-20 (external benchmark)?
 
 ## 7. Alternatives considered
 
-- **Hand-curated templates** (SPEC section 8.6): no search needed; limited variety; already the v1 plan.
+- **Hand-curated templates:** no search needed; limited variety. Not the v1 plan. SPEC §8.6 generates patterns in-house.
 - **MCMC over valid templates:** needs a valid seed; acceptance rate about 2-5% [UNVERIFIED]; slower mixing.
 - **Leaf-only backtracking:** reported to time out in the external prototype [UNVERIFIED].
 

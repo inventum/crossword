@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "invalid-v6",
+  "title": "Repeated answer",
+  "author": "fixture",
+  "rows": 3,
+  "cols": 3,
+  "grid": ["ABC", "ABC", "DEF"],
+  "rebus": {},
+  "clues": {
+    "across": [
+      { "number": 1, "text": "Fill" },
+      { "number": 4, "text": "Fill" },
+      { "number": 5, "text": "Fill" }
+    ],
+    "down": [
+      { "number": 1, "text": "Fill" },
+      { "number": 2, "text": "Fill" },
+      { "number": 3, "text": "Fill" }
+    ]
+  }
+}

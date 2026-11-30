@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "invalid-v7",
+  "title": "Missing clue",
+  "author": "fixture",
+  "rows": 3,
+  "cols": 3,
+  "grid": ["ABC", "DEF", "GHI"],
+  "rebus": {},
+  "clues": {
+    "across": [
+      { "number": 1, "text": "Fill" },
+      { "number": 4, "text": "Fill" }
+    ],
+    "down": [
+      { "number": 1, "text": "Fill" },
+      { "number": 2, "text": "Fill" },
+      { "number": 3, "text": "Fill" }
+    ]
+  }
+}

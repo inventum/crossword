@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "invalid-v4",
+  "title": "Asymmetric block",
+  "author": "fixture",
+  "rows": 5,
+  "cols": 5,
+  "grid": ["#ABCD", "EFGHI", "JKLMN", "OPQRS", "TUVWX"],
+  "rebus": {},
+  "clues": {
+    "across": [
+      { "number": 1, "text": "Fill" },
+      { "number": 5, "text": "Fill" },
+      { "number": 6, "text": "Fill" },
+      { "number": 7, "text": "Fill" },
+      { "number": 8, "text": "Fill" }
+    ],
+    "down": [
+      { "number": 1, "text": "Fill" },
+      { "number": 2, "text": "Fill" },
+      { "number": 3, "text": "Fill" },
+      { "number": 4, "text": "Fill" },
+      { "number": 5, "text": "Fill" }
+    ]
+  }
+}

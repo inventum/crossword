@@ -1,6 +1,6 @@
 # Crossword Desktop — Product & Technical Spec (Tauri 2)
 
-**Status:** Draft v0.11 (2026-11-29) · **Platform:** macOS first · **Working name:** Crossword Desktop
+**Status:** Draft v0.12 (2026-11-29) · **Platform:** macOS first · **Working name:** Crossword Desktop
 **Reference repo (read-only):** `/Users/vijay/git/personal/anagram` (branch `main`, clean at research time)
 
 **Legend:** `[verified]` = checked in a file or directory during research. `[INFERENCE]` = not verified; check before relying on it.
@@ -172,18 +172,18 @@ At most 50 candidates (`limit`), each with `word`, optional `senseLabel`, and `s
 | Pattern matches entry letters | on | Blank cells are wildcards |
 | Exclude words already in other filled entries | on | Avoids duplicate answers (V6); the active entry is not excluded |
 | Alphabetic `a`–`z` only | always | Multi-word and hyphenated headwords dropped |
-| Include loose gloss matches | off | Matches query tokens in glosses; ranked lowest |
+| Include loose gloss matches | on | v1 has no synonym file. Matches query tokens in glosses; ranked lowest. The chip stays hidden (runbook D-22) |
 
 ### 6.4 Ranking (deterministic)
 
 1. Synonyms of an exact headword match on the query.
-2. WordNet sense rank (sense 1 beats later senses), with the sense label shown.
+2. Sense rank in file order (the first synset for that headword is rank 1), with the part-of-speech label shown. WordNet `index.*` order is not available in v1.
 3. Word-list score, if present (descending).
 4. Alphabetical.
 
 ### 6.5 Data source
 
-Built at install into `<app_data_dir>/lexicon/thesaurus.json` (§8.4, §8.7). Loaded once at startup from that file, read-only, with no lock, like anagram's `Engine` (`src-tauri/src/session.rs`). Source choice: Q3. Tests use `data/fixtures/thesaurus_mini.json` (§11). `thesaurus.json` is not committed.
+`lexicon::load` writes `<app_data_dir>/lexicon/thesaurus.json` from `dictionary.jsonl.gz` (runbook D-22). Open English WordNet rows that share `synset_id` are one sense, and the lemmas are the synonyms. Loaded once at startup from that file, read-only. `scripts/build_thesaurus.py` is not on this path (§8.4). Tests use `data/fixtures/thesaurus_mini.json` (§11). `thesaurus.json` is not committed.
 
 ### 6.6 Pick
 
@@ -278,13 +278,15 @@ ThesaurusPanel { open: bool, query: String, results: Option<SearchResult>, statu
 
 ### 7.4 IPC and visibility
 
-Two commands, as in anagram §5: `get_state() -> UiState` (read-only, once at startup) and `dispatch(action: ActionDto) -> Result<UiState, String>` (sole mutation entry; locks the session, `reduce`, returns `UiState`). Thesaurus query and pick are dispatched actions, so results live in state and the reducer stays the only mutator. Cost: one dispatch per debounced keystroke.
+Two commands, as in anagram §5: `get_state() -> UiState` (read-only) and `dispatch(action: ActionDto) -> Result<UiState, String>` (sole mutation entry; locks the session, `reduce`, returns `UiState`). While the phase is `installing`, the page calls `get_state` every 500 ms (runbook D-23). That poll does not run during play. Thesaurus query and pick are dispatched actions, so results live in state and the reducer stays the only mutator. Cost: one dispatch per debounced keystroke.
 
 | Field | Sent when | Notes |
 |-------|-----------|-------|
-| `cells[].letter` | Always | A letter the user typed or picked, or a revealed solution letter. Never an unrevealed solution letter. |
+| `cells[].letter` | `playing` or `solved` | A letter the user typed or picked, or a revealed solution letter. Never an unrevealed solution letter. Phase `installing` sends `cells` and `clues` empty |
 | `cells[].mark` | Always | `none`, `wrong`, `correct`, `revealed` |
-| `clues[].text` | Always | Clues are not answers |
+| `clues[].text` | `playing` or `solved` | Clues are not answers. Empty during `installing` |
+| `seed`, `rows`, `cols`, `elapsedMs` | Always | Toolbar (§9.1). `elapsedMs` is the play clock |
+| `thesaurus.entryLabel`, `thesaurus.length`, `thesaurus.pattern` | Always | Active entry, its length, and the pattern from filled letters. The core builds the pattern (§6.1) |
 | Any answer string | Never | No `solution`, `answer`, or `word` key in any DTO |
 | `thesaurus.results` | Panel open | May include a puzzle answer (Q8) |
 
@@ -355,8 +357,8 @@ License table. "Verified?" means checked at the source. The WordNet notice was c
 | Peter Broda word lists | Crossword word lists | No published terms; author asks that lists not be sold | Yes (research 2026-11-26) | Rejected for bundling |
 | Matt Abate word lists | Crossword word lists | CC BY-NC-SA 4.0 | Yes (research 2026-11-26) | Rejected for bundling: conflicts with MIT |
 | Princeton WordNet 3.x | Synsets, synonyms, glosses | Very permissive (BSD-style); notice required | Repo copy of notice (`data/ATTRIBUTION.md`); owner-stated as very permissive 2026-11-26 | Good; thesaurus only (not fill). Reuses the existing pipeline. Synonyms need a fresh download (§8.4) |
-| CloudBytes English Dictionary v2 (`dictionary.jsonl.gz`) | Definitions used as generated clues. 388,587 rows: 212,659 `oewn`, 175,928 `webster1913`. 224,946 distinct `word` strings. SHA-256 `688939ede847d453bdfa3579f77f359923723b6b76f18af4bb6ddafbe7759554` | Code MIT. `webster1913` rows are Webster's 1913 via Project Gutenberg and OPTED: public domain in the US, with OPTED's conditions (below). `oewn` rows are Open English WordNet 2025+, CC BY 4.0, plus the WordNet notice in `v2/LICENSE-DATA.md` | Yes, `v2/LICENSE-DATA.md` fetched 2026-11-27 | **Chosen definition source** for generated clues (§5.1, §8.5). Not the synonym index |
-| Open English WordNet | Synonyms and glosses. The clue file above already contains its definitions | CC BY 4.0; the notice in `v2/LICENSE-DATA.md` must ship on copies | Yes, via that file (2026-11-27) | Definitions: used. Synonym export for the thesaurus panel is still §8.4 |
+| CloudBytes English Dictionary v2 (`dictionary.jsonl.gz`) | Definitions used as generated clues. 388,587 rows: 212,659 `oewn`, 175,928 `webster1913`. 224,946 distinct `word` strings. SHA-256 `688939ede847d453bdfa3579f77f359923723b6b76f18af4bb6ddafbe7759554` | Code MIT. `webster1913` rows are Webster's 1913 via Project Gutenberg and OPTED: public domain in the US, with OPTED's conditions (below). `oewn` rows are Open English WordNet 2025+, CC BY 4.0, plus the WordNet notice in `v2/LICENSE-DATA.md` | Yes, `v2/LICENSE-DATA.md` fetched 2026-11-27 | **Chosen definition source** for generated clues (§5.1, §8.5). `synset_id` is the v1 synonym link (runbook D-22) |
+| Open English WordNet | Synonyms and glosses. The clue file above already contains its definitions | CC BY 4.0; the notice in `v2/LICENSE-DATA.md` must ship on copies | Yes, via that file (2026-11-27) | Definitions: used. Synonyms: rows that share `synset_id` (runbook D-22). §8.4 is not the v1 install path |
 | Moby Thesaurus II | Large synonym lists; broad crossword-style coverage | Public domain `[INFERENCE]` | No | Strong breadth; `[INFERENCE]` plain text |
 | SCOWL | Spelling lists by size | Permissive `[INFERENCE]`; cited in `docs/SPEC_SIGNATURE_INDEX.md` §10.4 | No | Spell-only tier; candidate for 3-letter fill `[INFERENCE]` |
 | dwyl/english-words | Spelling list | MIT per `docs/SPEC_SIGNATURE_INDEX.md` §10.4 | No (not re-verified) | Spell-only tier |
@@ -373,7 +375,7 @@ OPTED's conditions on the Webster's 1913 rows, as quoted in CloudBytes `v2/LICEN
 
 ### 8.4 Thesaurus build (proposed)
 
-`scripts/build_thesaurus.py` parses synsets for all four POS. It exports `headword → [{rank, label, lemmas, gloss}]`, using single-token lowercase `a`–`z` lemmas, with sense rank from WordNet's `index.*` order. Output goes to `<app_data_dir>/lexicon/thesaurus.json` with a manifest (counts, sha256, source name, WordNet version), following `words.manifest.json`. The script runs at install. Its output is not committed. Verify the hex word-count parsing on real files first. Size is unknown `[INFERENCE]`.
+`scripts/build_thesaurus.py` parses synsets for all four POS. It exports `headword → [{rank, label, lemmas, gloss}]`, using single-token lowercase `a`–`z` lemmas, with sense rank from WordNet's `index.*` order. Output goes to `<app_data_dir>/lexicon/thesaurus.json` with a manifest (counts, sha256, source name, WordNet version), following `words.manifest.json`. The script is not the v1 install path (runbook D-22). Its output is not committed. Verify the hex word-count parsing on real files first. Size is unknown `[INFERENCE]`.
 
 The repo cannot regenerate the thesaurus. It holds WordNet glosses (first clause only) but no synonym relations, and the WordNet dict files are absent (`WN_DIR`). The build must download WordNet again, and the synset export is the only source of synonyms.
 
@@ -447,7 +449,7 @@ Decided 2026-11-29. The git repo and the app binary do not contain a dictionary 
 | `dictionary.jsonl.gz` | `https://raw.githubusercontent.com/CloudBytes-Academy/English-Dictionary-Open-Source/main/v2/dictionary.jsonl.gz` | SHA-256 `688939ede847d453bdfa3579f77f359923723b6b76f18af4bb6ddafbe7759554` |
 | `LICENSE-DATA.md` | `https://raw.githubusercontent.com/CloudBytes-Academy/English-Dictionary-Open-Source/main/v2/LICENSE-DATA.md` | Stored beside the JSON Lines file. No hash pinned yet |
 | Crossword Nexus MIT notice | `https://raw.githubusercontent.com/Crossword-Nexus/collaborative-word-list/main/LICENSE` | Stored beside `xwordlist.dict`. HTTP 200 on 2026-11-29. No hash pinned yet |
-| WordNet dict files | The pinned WordNet release named in the thesaurus manifest (§8.4) | `build_thesaurus.py` writes `thesaurus.json` into this directory |
+| WordNet dict files | Not downloaded. No URL is pinned (runbook D-9) | `lexicon::load` writes `thesaurus.json` from `dictionary.jsonl.gz` (runbook D-22). `build_thesaurus.py` is not run at install |
 
 The fill list of 201,520 entries is derived on disk from those downloads (§5.1). It is a cache, not a second upstream file. Webster rows stay in `dictionary.jsonl.gz`.
 
@@ -455,14 +457,25 @@ The fill list of 201,520 entries is derived on disk from those downloads (§5.1)
 
 ### 9.1 Window
 
-Wireframe: `docs/wireframe.html`. The window is 1240×720, which fits a 13-inch laptop at 1440×900 with the menu bar and the Dock visible.
+Decided 2026-11-29. The play window uses the regions in `docs/wireframe.html`. This section wins where that sample differs. The sample draws a 15×15 with 36 black squares, a weekday name, and placeholder clues and thesaurus rows. v1 play is the on-demand 10×10 (§5.1). Nothing in the repo renders this window yet.
 
-- Top left: the grid, kept square. The sample is a 15×15 with 36 black squares, the `GenParams::for_size(15, 15)` floor.
-- Right column: a thesaurus search for the active entry, then the Across clues. The sample query is `happy`. The pattern comes from the entry's filled letters.
-- Bottom: the Down clues.
-- Thesaurus results, Across, and Down each scroll inside their pane.
+The window is 1240×720, which fits a 13-inch laptop at 1440×900 with the menu bar and the Dock visible. The OS window title is `Crossword`. The page does not draw a title bar or traffic lights.
 
-Clues and thesaurus rows in the wireframe are placeholders. Nothing in the repo renders this window yet.
+Toolbar, full width:
+
+- The seed (`seed-1`), the grid size (`10×10` for the on-demand puzzle), and the elapsed time. These come from `UiState` (§7.4).
+- Check, Reveal, and New puzzle. Check offers letter, word, and puzzle. Reveal offers letter and word. Reveal puzzle stays the confirmed menu action (§9.2). New puzzle confirms when any cell has a letter.
+
+Main row, under the toolbar:
+
+- Left: the grid, kept square and sized to the puzzle on screen.
+- Right: the thesaurus, then the Across clues as a vertical scrolling list.
+
+Thesaurus, top of the right column. The heading names the active entry (`18 Across` in the sample). Under it: the search box, a pattern line (length and the pattern from §7.4), and the chips Length, Pattern, and Hide used. Those are the three filters that default on (§6.3). Gloss matching is on and has no chip (runbook D-22). Only the result list scrolls. The sample query is `happy`.
+
+Across fills the rest of the right column. Down is a full-width band under both columns, and its clues wrap in rows. Down is not a second vertical list.
+
+The sample's pane sizes stay in the picture only: a 516px grid pane, 32px cells, a 258px thesaurus block, and a 156px Down band. The play window does not lock those numbers.
 
 ### 9.2 Key bindings
 
@@ -531,9 +544,9 @@ Fixtures: `data/fixtures/puzzles/` (3×3 format fixture; 5×5 and 7×7 test-only
 | M1 | Load and render | Fixtures load, including one generated 15×15 pattern; numbering golden tests pass; V1–V8 fixtures fail or warn as expected; grid and clues render from `UiState` |
 | M2 | Navigation and input | §9 keys covered by reducer and keymap tests; IPC leak sweep passes |
 | M3 | Check, reveal, completion, persistence | Marks tested per scope; completion per fixture; save and resume round trip; `helped` set on reveal |
-| M4 | Thesaurus | `build_thesaurus.py` output plus manifest; filter and ranking tests on mini index; pick fits or rejects; index size recorded |
+| M4 | Thesaurus | Gloss index written by `lexicon::load` (runbook D-22); filter and ranking tests on the mini index; pick fits or rejects. `build_thesaurus.py --help` exits 0 and the script is not run at install |
 | M5 | On-demand 10×10 generator (§5.1). No hand-drawn 15×15 set (§8.6). The §5.2 probe is not part of this milestone. The LLM template generator is deferred (§8.6) | 10×10, 20 black squares, the 201,520-word list, every entry has a clue under §5.1; seeded 5×5 and 7×7 fills; generated grids pass V1–V8 |
-| M6 | Packaging | `cargo tauri build --bundles app` produces `.app` (GUI check TODO). The `.app` contains no lexicon. Install downloads and hash-checks §8.7. About shows the Crossword Nexus MIT notice and the CloudBytes `LICENSE-DATA.md` notices (OEWN / WordNet and Webster's 1913 / OPTED / Project Gutenberg) |
+| M6 | Packaging | Runbook WP-15: `cargo tauri build --bundles app` produces `Crossword.app` (GUI check TODO). The `.app` contains no lexicon. First launch shows an install notice, downloads and hash-checks §8.7, then opens a generated puzzle. About shows the Crossword Nexus MIT notice and the CloudBytes `LICENSE-DATA.md` notices (OEWN / WordNet and Webster's 1913 / OPTED / Project Gutenberg) |
 | M7 | Deferred, post-v1: 21×21 grids (NYT Sunday size) | Not in v1. 21×21 template, validation, fixture, and playable support; scheduled after M6 |
 
 ## 13. Risks
@@ -544,7 +557,7 @@ Fixtures: `data/fixtures/puzzles/` (3×3 format fixture; 5×5 and 7×7 test-only
 | R2 | Fill word list (Crossword Nexus, §8.5): entries are crowdsourced by pull request, provenance is not stated, and scores are the list's own. The `A`–`Z` length 3–15 count is 509,173 | Download the pinned file (§8.7). Derive the 201,520-entry cache locally. Store the MIT notice beside it. No unlicensed list is downloaded |
 | R3 | Clue and thesaurus licensing. WordNet notice required. CloudBytes `oewn` rows are CC BY 4.0 and need the WordNet notice. Webster's 1913 rows stay in the download as plain JSONL. OPTED asks for a credit to OPTED, Project Gutenberg, and the 1913 Webster, and asks a commercial product to contact Project Gutenberg first (§8.3). Wiktionary is CC BY-SA. Moby is unverified | This product is not commercial, so no contact. Download `LICENSE-DATA.md` and the Nexus MIT notice (§8.7). About panel shows them. Avoid Wiktionary unless share-alike is accepted. Datamuse excluded (§8.3) |
 | R4 | Puzzle validity (numbering, symmetry, unchecked letters) | Validator V1–V8 at load; `make validate-puzzles` |
-| R5 | WordNet sense noise (`happy` has several senses) | Sense ranking and labels; gloss matches off by default |
+| R5 | One headword has several `synset_id` groups (`happy`) | File order is the sense rank. The label is the part of speech. Gloss matches stay on (runbook D-22) |
 | R6 | WordNet pipeline: possible hex word-count bug, `WN_DIR` absent here, version drift 3.0 vs 3.1 | Verify on real files; pin one version in the manifest |
 | R7 | Tauri version and CLI edits. `cargo tauri` can rewrite `src-tauri/Cargo.toml` (anagram AGENTS §6); desktop MSRV 1.90 | Pin `Cargo.lock`; `--locked`; review diffs after any `cargo tauri` run |
 | R8 | Scope creep (editor, rebus, daily, 21×21) | Non-goals (§2); open questions (§14). The 10×10 generator is in scope (§5.1) |
@@ -555,9 +568,9 @@ Fixtures: `data/fixtures/puzzles/` (3×3 format fixture; 5×5 and 7×7 test-only
 
 ## 14. Open Questions
 
-1. **Grid sizes in v1?** **Resolved (2026-11-26):** the user chose the NYT grid sizes. 21×21 (NYT Sunday size) is deferred to M7 and is not in v1. 5×5 and 7×7 are test fixtures only. **Update (2026-11-27):** the on-demand generator uses 10×10 with 20 black squares (§5.1). **Update (2026-11-29):** `GenParams::for_size(15, 15)` is 36..=40 black squares. A fill probe at a 45-square floor is §5.2. That probe does not change the on-demand size. The window layout for a 13-inch screen is §9.1. The authored 15×15 requirement is removed. v1 play is the on-demand 10×10. A 15×15 pattern is generated only for a numbering fixture or the §5.2 probe.
+1. **Grid sizes in v1?** **Resolved (2026-11-26):** the user chose the NYT grid sizes. 21×21 (NYT Sunday size) is deferred to M7 and is not in v1. 5×5 and 7×7 are test fixtures only. **Update (2026-11-27):** the on-demand generator uses 10×10 with 20 black squares (§5.1). **Update (2026-11-29):** `GenParams::for_size(15, 15)` is 36..=40 black squares. A fill probe at a 45-square floor is §5.2. That probe does not change the on-demand size. The play window is §9.1 (2026-11-29): the wireframe's regions, a toolbar, a wrapping Down band, and a grid sized to the 10×10. The authored 15×15 requirement is removed. v1 play is the on-demand 10×10. A 15×15 pattern is generated only for a numbering fixture or the §5.2 probe.
 2. **Puzzle source for v1?** "Puzzle source" means where a puzzle's grid (block pattern and solution letters), answers, and clues come from. Options: (a) authored by hand as JSON files (§4.4); (b) imported from an existing format such as Across Lite `.puz`; (c) generated by the core fill solver (§5). **Update (2026-11-29):** (a) is not a v1 path. There is no bundled authored puzzle. (b) is still later. (c) is the only v1 source: on-demand 10×10 (§5.1), 20 black squares, the 201,520-word clued list, dictionary clues, seed scan. The desktop app does not call the solver yet.
-3. **Thesaurus source?** Default: WordNet 3.x synsets via a new export (§8.4). Open English WordNet is the license-clarity alternative. Moby only after license verification. WordNet license is very permissive per owner, so OEWN is no longer needed for licensing reasons; it remains an optional synonym-quality alternative.
+3. **Thesaurus source?** **Resolved for v1 (2026-11-30):** the CloudBytes download in §8.7. `oewn` rows that share `synset_id` are synonyms. Glosses from the same rows match a typed meaning. `lexicon::load` writes `thesaurus.json`. WordNet 3.x remains the optional later export (`scripts/build_thesaurus.py`) and is not downloaded, because no URL or hash is pinned. Moby stays unverified.
 4. **Rebus in v1?** Default: no. Schema reserves `rebus`; v2.
 5. **Daily puzzle mode?** Default: no in v1. Later would be an offline date-indexed seed, not a bundled authored pack.
 6. **Reuse anagram's data pipeline directly or copy?** Default: copy and extend the parsers; no cross-repo dependency.
@@ -574,4 +587,4 @@ Fixtures: `data/fixtures/puzzles/` (3×3 format fixture; 5×5 and 7×7 test-only
 
 ---
 
-*Unverified items are marked `[INFERENCE]`. The fill and template-generator POC on branch `poc` has been run (§5.1, §5.2). `GenParams::for_size(10, 10)` still uses 8..=40 black squares; the decided floor is 20. `GenParams::for_size(15, 15)` is 36..=40. v1 does not require an authored grid (§8.6). The lexicon is downloaded at install and is not in the binary (§8.7). The desktop app has not been built. The window wireframe is `docs/wireframe.html`.*
+*Unverified items are marked `[INFERENCE]`. The fill and template-generator POC on branch `poc` has been run (§5.1, §5.2). `GenParams::for_size(10, 10)` still uses 8..=40 black squares; the decided floor is 20. `GenParams::for_size(15, 15)` is 36..=40. v1 does not require an authored grid (§8.6). The lexicon is downloaded at install and is not in the binary (§8.7). The desktop app has not been built. The play window is §9.1. `docs/wireframe.html` is the region picture.*

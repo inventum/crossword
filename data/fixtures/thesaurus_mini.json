@@ -1,0 +1,24 @@
+{
+  "senses": [
+    {"rank": 4, "label": "adjective", "lemmas": ["glad", "happy", "joyful"], "gloss": "feeling or showing pleasure"},
+    {"rank": 1, "label": "adjective", "lemmas": ["happy", "willing"], "gloss": "eagerly disposed to act or to do"},
+    {"rank": 8, "label": "adjective", "lemmas": ["cheerful", "glad", "happy"], "gloss": "being full of cheerful spirits"},
+    {"rank": 2, "label": "noun", "lemmas": ["bliss", "joy"], "gloss": "a feeling of great pleasure"},
+    {"rank": 3, "label": "adjective", "lemmas": ["sad", "unhappy"], "gloss": "experiencing or showing sorrow"},
+    {"rank": 5, "label": "adjective", "lemmas": ["gloomy", "melancholy", "sad"], "gloss": "characterized by hopelessness"},
+    {"rank": 6, "label": "noun", "lemmas": ["grief", "sorrow"], "gloss": "intense sadness from a loss"},
+    {"rank": 7, "label": "adjective", "lemmas": ["big", "large"], "gloss": "above average in size"},
+    {"rank": 9, "label": "adjective", "lemmas": ["enormous", "huge", "large"], "gloss": "extraordinarily large in size or extent"},
+    {"rank": 10, "label": "adjective", "lemmas": ["little", "small", "tiny"], "gloss": "limited or below average in size"},
+    {"rank": 11, "label": "adjective", "lemmas": ["fast", "quick", "rapid"], "gloss": "moving or capable of moving at high speed"},
+    {"rank": 12, "label": "adjective", "lemmas": ["swift"], "gloss": "moving very fast"},
+    {"rank": 13, "label": "noun", "lemmas": ["anger"], "gloss": "a strong feeling of displeasure"},
+    {"rank": 14, "label": "noun", "lemmas": ["fear"], "gloss": "an emotion of dread or anxiety"},
+    {"rank": 15, "label": "adjective", "lemmas": ["calm", "peaceful"], "gloss": "free from disturbance or agitation"},
+    {"rank": 16, "label": "adjective", "lemmas": ["bright"], "gloss": "giving off or reflecting much light"},
+    {"rank": 17, "label": "adjective", "lemmas": ["dark"], "gloss": "having little or no light"},
+    {"rank": 18, "label": "adjective", "lemmas": ["hot"], "gloss": "having a high temperature"},
+    {"rank": 19, "label": "adjective", "lemmas": ["cold"], "gloss": "having a low temperature"},
+    {"rank": 20, "label": "noun", "lemmas": ["pleasure"], "gloss": "a feeling of happy satisfaction"}
+  ]
+}

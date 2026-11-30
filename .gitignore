@@ -1,1 +1,4 @@
 target/
+ui-web/node_modules/
+ui-web/dist/
+src-tauri/gen/

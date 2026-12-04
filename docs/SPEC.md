@@ -474,7 +474,7 @@ Main row, under the toolbar:
 
 Thesaurus, top of the right column. The heading names the active entry (`18 Across` in the sample). Under it: the search box, a pattern line (length and the pattern from §7.4), and the chips Length, Pattern, and Hide used. Those are the three filters that default on (§6.3). Gloss matching is on and has no chip (runbook D-22). Only the result list scrolls. The sample query is `happy`.
 
-Across fills the rest of the right column. Down is a full-width band under both columns, and its clues wrap in rows. Down is not a second vertical list. Choosing a clue moves the grid cursor and keeps the list's scroll position. Each clue has a Copy button that selects that entry, puts its text in the thesaurus search, and opens the panel.
+Across fills the rest of the right column as a vertical list. Its heading stays put while that list scrolls. Down is a full-width band under both columns. Each Down clue is one row, and its text runs left to right across the band instead of down a narrow column. Odd rows carry a light stripe across the full width of the band, including the Copy button. The current clue replaces that stripe with the entry highlight, still across the full width. The band scrolls vertically through those rows. Choosing a clue moves the grid cursor and keeps the list's scroll position. Each clue has a Copy button that selects that entry, puts its text in the thesaurus search, and opens the panel.
 
 The sample's pane sizes stay in the picture only: a 516px grid pane, 32px cells, a 258px thesaurus block, and a 156px Down band. The play window does not lock those numbers.
 

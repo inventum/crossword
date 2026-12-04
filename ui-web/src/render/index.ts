@@ -439,24 +439,35 @@ function restoreFocus(previous: Element | null, slot: HTMLElement | null): void 
   appEl?.querySelector<HTMLElement>('[role="gridcell"][tabindex="0"]')?.focus({ preventScroll: true });
 }
 
-function clueScroll(): { across: number; down: number } {
+function clueScroll(): { across: number; downX: number; downY: number } {
+  const down = appEl?.querySelector<HTMLElement>('.down .clues');
   return {
     across: appEl?.querySelector<HTMLElement>('.across')?.scrollTop ?? 0,
-    down: appEl?.querySelector<HTMLElement>('.down')?.scrollTop ?? 0,
+    downX: down?.scrollLeft ?? 0,
+    downY: down?.scrollTop ?? 0,
   };
 }
 
-function applyClueScroll(saved: { across: number; down: number }): void {
+function applyClueScroll(saved: { across: number; downX: number; downY: number }): void {
   const across = appEl?.querySelector<HTMLElement>('.across');
-  const down = appEl?.querySelector<HTMLElement>('.down');
+  const down = appEl?.querySelector<HTMLElement>('.down .clues');
   if (across !== null && across !== undefined) across.scrollTop = saved.across;
-  if (down !== null && down !== undefined) down.scrollTop = saved.down;
+  if (down !== null && down !== undefined) {
+    down.scrollLeft = saved.downX;
+    down.scrollTop = saved.downY;
+  }
   const current = appEl?.querySelector<HTMLElement>('.clue[aria-current="true"]');
-  const scroller = current?.closest('.across, .down');
-  if (!(current instanceof HTMLElement) || !(scroller instanceof HTMLElement)) return;
-  const clueBox = current.getBoundingClientRect();
+  if (!(current instanceof HTMLElement)) return;
+  const scroller = current.closest('.across, .down .clues');
+  if (!(scroller instanceof HTMLElement)) return;
+  const item = current.closest('li') ?? current;
+  const clueBox = item.getBoundingClientRect();
   const scrollBox = scroller.getBoundingClientRect();
-  const onScreen = clueBox.top >= scrollBox.top && clueBox.bottom <= scrollBox.bottom;
+  const onScreen =
+    clueBox.bottom > scrollBox.top &&
+    clueBox.top < scrollBox.bottom &&
+    clueBox.right > scrollBox.left &&
+    clueBox.left < scrollBox.right;
   if (!onScreen) current.scrollIntoView({ block: 'nearest', inline: 'nearest' });
 }
 

@@ -370,14 +370,16 @@ describe('mountRender', () => {
 
   it('keeps the clue list scrolled when the grid cursor changes', () => {
     const across = document.querySelector<HTMLElement>('.across');
-    const down = document.querySelector<HTMLElement>('.down');
+    const down = document.querySelector<HTMLElement>('.down .clues');
     expect(across).not.toBeNull();
     expect(down).not.toBeNull();
     across!.scrollTop = 140;
-    down!.scrollTop = 36;
+    down!.scrollLeft = 36;
+    down!.scrollTop = 18;
     publish(state({ cursor: { row: 0, col: 3 } }));
     expect(document.querySelector<HTMLElement>('.across')?.scrollTop).toBe(140);
-    expect(document.querySelector<HTMLElement>('.down')?.scrollTop).toBe(36);
+    expect(document.querySelector<HTMLElement>('.down .clues')?.scrollLeft).toBe(36);
+    expect(document.querySelector<HTMLElement>('.down .clues')?.scrollTop).toBe(18);
   });
 
   it('copies a clue into the thesaurus search', () => {

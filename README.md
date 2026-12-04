@@ -1,0 +1,94 @@
+# Crossword
+
+A desktop crossword player built with Tauri 2: a pure Rust core, a TypeScript UI, and a Rust shell that connects them.
+
+Each puzzle is a generated 10×10 grid in which every entry has a clue. A thesaurus panel suggests words that fit the active entry's length and filled letters.
+
+> **Status:** in development. macOS first. The product and technical spec is in [docs/SPEC.md](docs/SPEC.md).
+
+## Features
+
+- Play generated 10×10 puzzles. No authored puzzle pack is bundled.
+- Arrow-key and Tab navigation, with auto-advance to the next open entry.
+- Check and reveal at letter, word, and puzzle scope.
+- Completion detection, with progress saved and resumed on launch.
+- Thesaurus panel constrained by the active entry, for example `_A_E`.
+- Offline after first launch. The word list is downloaded once at install.
+
+## Getting started
+
+### Prerequisites
+
+- Rust 1.90 or newer (the `src-tauri` crate; `core` targets 1.75)
+- Node.js with npm
+- Tauri 2 prerequisites for macOS, plus the Tauri CLI: `cargo install tauri-cli --version "^2"`
+- Python 3, only for the thesaurus build script
+
+### Install UI dependencies
+
+```sh
+npm --prefix ui-web install
+```
+
+### Run in development
+
+```sh
+cargo tauri dev
+```
+
+The UI is served by Vite on `http://localhost:1420`.
+
+### Build the macOS app
+
+```sh
+cargo tauri build
+```
+
+Bundles are written under `target/release/bundle/`.
+
+### First launch
+
+On first launch the app downloads its word list and dictionary, then checks them against pinned hashes:
+
+- `xwordlist.dict` from [Crossword-Nexus/collaborative-word-list](https://github.com/Crossword-Nexus/collaborative-word-list)
+- `dictionary.jsonl.gz` and `LICENSE-DATA.md` from [CloudBytes-Academy/English-Dictionary-Open-Source](https://github.com/CloudBytes-Academy/English-Dictionary-Open-Source)
+
+Later launches run offline.
+
+## Development
+
+### Make targets
+
+| Target | What it runs |
+|--------|--------------|
+| `make test` | `cargo test --workspace --locked` |
+| `make validate-puzzles` | Puzzle and grid tests in `core` |
+| `make data-thesaurus WN_DIR=... LEXICON_DIR=...` | Builds `thesaurus.json` from a local WordNet dictionary directory |
+| `make fill-check LEXICON_DIR=...` | Runs the fill-search proof of concept on a 10×10 grid with a time budget |
+
+Targets that need variables print a skip message when those variables are unset.
+
+### Frontend checks
+
+```sh
+cd ui-web
+npm run typecheck
+npm test
+```
+
+### Repository layout
+
+```
+core/           Puzzle model, validation, numbering, fill search, thesaurus, persistence
+src-tauri/      Tauri 2 shell: session, IPC DTOs, menu, first-launch lexicon install
+ui-web/         TypeScript UI (Vite, Vitest): grid and clue rendering, thesaurus, keymap
+scripts/        build_thesaurus.py, which builds thesaurus.json from WordNet
+data/fixtures/  Test puzzles, invalid puzzle files, and a mini thesaurus
+docs/           SPEC.md (product and technical spec) and RUNBOOK.md (implementation plan)
+```
+
+### Design rules
+
+- The Rust core has no Tauri dependency and holds the puzzle rules.
+- The frontend renders state it receives. It does not hold game logic.
+- Only the DTOs in `src-tauri/src/dto.rs` cross the IPC boundary.

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "invalid-v8",
+  "title": "Clue repeats the answer",
+  "author": "fixture",
+  "rows": 3,
+  "cols": 3,
+  "grid": ["ABC", "DEF", "GHI"],
+  "rebus": {},
+  "clues": {
+    "across": [
+      { "number": 1, "text": "say abc please" },
+      { "number": 4, "text": "Fill" },
+      { "number": 5, "text": "Fill" }
+    ],
+    "down": [
+      { "number": 1, "text": "Fill" },
+      { "number": 2, "text": "Fill" },
+      { "number": 3, "text": "Fill" }
+    ]
+  }
+}

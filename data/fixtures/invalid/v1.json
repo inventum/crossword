@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "invalid-v1",
+  "title": "Ragged row",
+  "author": "fixture",
+  "rows": 3,
+  "cols": 3,
+  "grid": ["ABC", "DEF", "GH"],
+  "rebus": {},
+  "clues": { "across": [], "down": [] }
+}

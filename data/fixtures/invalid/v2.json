@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "invalid-v2",
+  "title": "Unchecked letter",
+  "author": "fixture",
+  "rows": 5,
+  "cols": 5,
+  "grid": ["ABCDE", "FGHIJ", "K#L#M", "NOPQR", "STUVW"],
+  "rebus": {},
+  "clues": {
+    "across": [
+      { "number": 1, "text": "Fill" },
+      { "number": 4, "text": "Fill" },
+      { "number": 5, "text": "Fill" },
+      { "number": 6, "text": "Fill" }
+    ],
+    "down": [
+      { "number": 1, "text": "Fill" },
+      { "number": 2, "text": "Fill" },
+      { "number": 3, "text": "Fill" }
+    ]
+  }
+}

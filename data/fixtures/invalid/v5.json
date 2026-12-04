@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "invalid-v5",
+  "title": "Two components",
+  "author": "fixture",
+  "rows": 7,
+  "cols": 7,
+  "grid": ["ABC####", "DEF####", "GHI####", "#######", "####JKL", "####MNO", "####PQR"],
+  "rebus": {},
+  "clues": {
+    "across": [
+      { "number": 1, "text": "Fill" },
+      { "number": 4, "text": "Fill" },
+      { "number": 5, "text": "Fill" },
+      { "number": 6, "text": "Fill" },
+      { "number": 9, "text": "Fill" },
+      { "number": 10, "text": "Fill" }
+    ],
+    "down": [
+      { "number": 1, "text": "Fill" },
+      { "number": 2, "text": "Fill" },
+      { "number": 3, "text": "Fill" },
+      { "number": 6, "text": "Fill" },
+      { "number": 7, "text": "Fill" },
+      { "number": 8, "text": "Fill" }
+    ]
+  }
+}

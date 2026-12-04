@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "invalid-v3",
+  "title": "Two-letter entry",
+  "author": "fixture",
+  "rows": 5,
+  "cols": 5,
+  "grid": ["ABCDE", "FG#HI", "JKLMN", "OP#QR", "STUVW"],
+  "rebus": {},
+  "clues": {
+    "across": [
+      { "number": 1, "text": "Fill" },
+      { "number": 5, "text": "Fill" },
+      { "number": 6, "text": "Fill" }
+    ],
+    "down": [
+      { "number": 1, "text": "Fill" },
+      { "number": 2, "text": "Fill" },
+      { "number": 3, "text": "Fill" },
+      { "number": 4, "text": "Fill" }
+    ]
+  }
+}

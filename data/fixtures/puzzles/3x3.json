@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "fixture-3x3-001",
+  "title": "Word square (fixture)",
+  "author": "fixture",
+  "rows": 3,
+  "cols": 3,
+  "grid": ["BAD", "ARE", "DEN"],
+  "rebus": {},
+  "clues": {
+    "across": [
+      { "number": 1, "text": "Not good" },
+      { "number": 4, "text": "Unit of area, in metric" },
+      { "number": 5, "text": "Animal's lair" }
+    ],
+    "down": [
+      { "number": 1, "text": "Not nice" },
+      { "number": 2, "text": "Measure of land" },
+      { "number": 3, "text": "Hollow place" }
+    ]
+  }
+}

@@ -6,7 +6,8 @@ import type { Candidate, Thesaurus, UiState } from '../types';
 import { ensureThesaurusStyles } from './style';
 
 const QUERY_DEBOUNCE_MS = 80;
-const QUERY_MAX = 60;
+/** Long enough for a clue. The search box and Copy both stop here. */
+export const QUERY_MAX = 400;
 
 type FilterName = 'length' | 'pattern' | 'excludeFilled';
 
@@ -127,6 +128,8 @@ function paint(root: HTMLElement, state: UiState): void {
   pattern.hidden = thesaurus.pattern === '';
   status.textContent = thesaurus.status ?? '';
   syncFilters(panel);
+  const externalQuery =
+    pendingQuery === null && search.value !== thesaurus.query && thesaurus.query !== '';
   syncSearch(search, thesaurus.query, created);
   fillResults(results, thesaurus);
   const opened = thesaurus.open && !wasOpen;
@@ -140,6 +143,9 @@ function paint(root: HTMLElement, state: UiState): void {
     return;
   }
   settleFocus(search, results, opened);
+  if (thesaurus.open && externalQuery) {
+    search.focus({ preventScroll: true });
+  }
 }
 
 function patternSummary(thesaurus: Thesaurus): string {
@@ -200,9 +206,12 @@ function fillResults(results: HTMLElement, thesaurus: Thesaurus): void {
   highlight = candidates.length === 0 ? 0 : kept >= 0 ? kept : 0;
   list.replaceChildren(...candidates.map((candidate, index) => resultButton(candidate, index)));
   applyHighlight(results);
-  note.textContent = thesaurus.results.truncated
-    ? `Showing ${candidates.length} of ${thesaurus.results.totalBeforeLimit}`
-    : '';
+  note.textContent =
+    candidates.length === 0
+      ? 'No matches'
+      : thesaurus.results.truncated
+        ? `Showing ${candidates.length} of ${thesaurus.results.totalBeforeLimit}`
+        : '';
 }
 
 function resultButton(candidate: Candidate, index: number): HTMLButtonElement {
@@ -322,6 +331,7 @@ function buildPanel(): HTMLElement {
   results.append(list, note);
 
   panel.append(heading, label, pattern, chips, status, results);
+  search.addEventListener('focus', onSearchFocus);
   search.addEventListener('input', onSearchInput);
   chips.addEventListener('click', onChipClick);
   results.addEventListener('keydown', onResultsKeydown);
@@ -337,6 +347,12 @@ function chip(name: FilterName, text: string): HTMLButtonElement {
   button.textContent = text;
   button.setAttribute('aria-pressed', 'true');
   return button;
+}
+
+function onSearchFocus(): void {
+  if (latest !== null && !latest.thesaurus.open) {
+    void dispatch({ type: 'thesaurusOpen' });
+  }
 }
 
 function onSearchInput(event: Event): void {

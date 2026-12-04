@@ -113,7 +113,7 @@ The generator hands the user a filled grid by scanning seeds. A string CloudByte
 | Normalization | Uppercase, then delete every character that is not `A`–`Z`. `Li Po` matches `LIPO`. `Tex.` matches `TEX`. |
 | Eligible answer | A Nexus `A`–`Z` entry of length 3–15 whose normalized string is a CloudBytes headword, or a plural of a noun CloudBytes defines. Plural test, first hit wins: length ≥ 5 and suffix `IES` → replace with `Y`; else length ≥ 5 and suffix `ES` → drop `ES`; else length ≥ 4, suffix `S`, not `SS` → drop `S`. That stem must be a headword tagged `noun`, including a stem that is also a verb (`FILMS` from `FILM`, `ANSWERS` from `ANSWER`). 150,310 strings match a headword (102,302 exact `word` values, 48,008 only after normalization). 51,210 noun plurals are added. The fill list is 201,520. |
 | Clue text | A headword uses the first `oewn` definition, otherwise the first remaining definition. A plural with no row of its own uses the stem's clue prefixed with `Plural. ` (the space is part of the prefix). The dictionary line is not otherwise rewritten. A cross-reference still counts (`PYE` → "See 2d Pie (b)."). The first sense can be the unfamiliar one: `BACON` is Roger Bacon, `TENOR` is an instrument range, `FOREGO` is "be earlier in time", `APRICOT` is the tree, `LED` is the diode. Headwords that are already plural (`BABIES`, `BOXES`) use their own definition and do not get the prefix. |
-| Not eligible | A concatenation CloudBytes does not define (`LARGEPRINTCLUES`, `CRAFTVODKA`). Glosses of the pieces are not joined into a clue. A verb-only or adjective-only inflection (`ABDUCTS`, `AAHS`, `SLYS`, `ABLES`, `LINEARISES`). An inflection whose stem has no part-of-speech tag. Of 57,475 inflections with no row, part of speech was tagged on 57,335: 43,750 noun, 7,470 noun and verb, 5,087 verb only, 915 adjective only, 113 other. `RNAS` is kept because `RNA` is a noun. |
+| Not eligible | A concatenation CloudBytes does not define (`LARGEPRINTCLUES`, `CRAFTVODKA`). Glosses of the pieces are not joined into a clue. A verb-only or adjective-only inflection (`ABDUCTS`, `AAHS`, `SLYS`, `ABLES`, `LINEARISES`). An inflection whose stem has no part-of-speech tag. Of 57,475 inflections with no row, part of speech was tagged on 57,335: 43,750 noun, 7,470 noun and verb, 5,087 verb only, 915 adjective only, 113 other. `RNAS` is kept because `RNA` is a noun. The two `ery` rows are removed when `dictionary.jsonl.gz` is read. They are Webster's `fry` with the leading F missing ("A dish of anything fried."). The pinned file is not rewritten. `ERY` is not a headword, so it is not a fill answer and not a thesaurus lemma. Words that only begin with those letters (`ERYNGO`, `ERYTHEMA`) stay. |
 | Identity | One seed names the puzzle. The same seed, word list, and solver rebuild the same template and the same fill. |
 | Cursor | Store the seed of the grid now shown (§10). |
 | Next puzzle | From that seed, try the following seeds in order and present the first fill that returns solved. |
@@ -157,7 +157,8 @@ Published density, read 2026-11-29, not re-measured on our grids. A weekday New 
 
 ### 6.1 Input and context
 
-- Free text, 1–60 characters: letters, spaces, hyphens, apostrophes. Trimmed and lowercased; internal spaces join with `_` for headword lookup. Debounce about 80 ms `[INFERENCE]`.
+- Free text, up to 400 characters: letters, spaces, hyphens, apostrophes. Trimmed and lowercased; internal spaces join with `_` for headword lookup. Debounce about 80 ms `[INFERENCE]`. A clue copied from the list uses the same limit.
+- A query opens the panel. Focusing the search box does too. Results stay off the wire until the panel is open.
 - Context is the active entry. The **pattern** is built in the core from `PlayState.letters`: one character per cell, a letter if filled, `_` if blank. The frontend never builds it.
 
 ### 6.2 Output
@@ -183,7 +184,7 @@ At most 50 candidates (`limit`), each with `word`, optional `senseLabel`, and `s
 
 ### 6.5 Data source
 
-`lexicon::load` writes `<app_data_dir>/lexicon/thesaurus.json` from `dictionary.jsonl.gz` (runbook D-22). Open English WordNet rows that share `synset_id` are one sense, and the lemmas are the synonyms. Loaded once at startup from that file, read-only. `scripts/build_thesaurus.py` is not on this path (§8.4). Tests use `data/fixtures/thesaurus_mini.json` (§11). `thesaurus.json` is not committed.
+`lexicon::load` writes `<app_data_dir>/lexicon/thesaurus.json` from `dictionary.jsonl.gz` (runbook D-22). Open English WordNet rows that share `synset_id` are one sense, and the lemmas are the synonyms. A noun plural with no dictionary row is added as a lemma on the sense whose gloss is the stem clue. If no sense has that gloss, `load` appends one, containing the stem and the plural. A query that begins with `Plural.` ignores that prefix when matching gloss tokens, so a copied plural clue still hits the stem gloss. Loaded once at startup from that file, read-only. `scripts/build_thesaurus.py` is not on this path (§8.4). Tests use `data/fixtures/thesaurus_mini.json` (§11). `thesaurus.json` is not committed.
 
 ### 6.6 Pick
 
@@ -392,7 +393,7 @@ Chosen by the user as the fill list for §5. Facts from the research pass of 202
 | Entry count | 509,173 lines that are `A`–`Z` and length 3–15. SHA-256 `a945a839a5f1e6f48caf9c8de446e5cd85f3567d7f62afcf54c6b738e8906ff4` | Counted 2026-11-27 |
 | Provenance | Not stated upstream; entries are crowdsourced by pull request | `[UNVERIFIED]` |
 | Definitions | CloudBytes v2 `dictionary.jsonl.gz`, SHA-256 `688939ede847d453bdfa3579f77f359923723b6b76f18af4bb6ddafbe7759554`. 388,587 rows (212,659 `oewn`, 175,928 `webster1913`), 224,946 distinct `word` strings | Counted 2026-11-27. License in §8.3 |
-| Fill filter | Keep an `A`–`Z` entry of length 3–15 when the normalized string is a CloudBytes headword, or when it is a noun plural under §5.1. Score stays the Nexus score. 150,310 headword matches plus 51,210 plurals = 201,520 | Counted 2026-11-27 |
+| Fill filter | Keep an `A`–`Z` entry of length 3–15 when the normalized string is a CloudBytes headword, or when it is a noun plural under §5.1. Score stays the Nexus score. 150,310 headword matches plus 51,210 plurals = 201,520, counted 2026-11-27, before the `ery` rows were removed on read (§5.1). | Counted 2026-11-27 |
 
 Scores are the list's own values. They are not remeasured here. Fill success for the 201,520-word list is the 10×10 measurement in §5.1 and the 15×15 probe in §5.2. A concatenation with no row of its own is not given a clue by defining its pieces. `CRAFTVODKA` is not "craft" plus "vodka".
 
@@ -473,7 +474,7 @@ Main row, under the toolbar:
 
 Thesaurus, top of the right column. The heading names the active entry (`18 Across` in the sample). Under it: the search box, a pattern line (length and the pattern from §7.4), and the chips Length, Pattern, and Hide used. Those are the three filters that default on (§6.3). Gloss matching is on and has no chip (runbook D-22). Only the result list scrolls. The sample query is `happy`.
 
-Across fills the rest of the right column. Down is a full-width band under both columns, and its clues wrap in rows. Down is not a second vertical list.
+Across fills the rest of the right column. Down is a full-width band under both columns, and its clues wrap in rows. Down is not a second vertical list. Choosing a clue moves the grid cursor and keeps the list's scroll position. Each clue has a Copy button that selects that entry, puts its text in the thesaurus search, and opens the panel.
 
 The sample's pane sizes stay in the picture only: a 516px grid pane, 32px cells, a 258px thesaurus block, and a 156px Down band. The play window does not lock those numbers.
 
@@ -487,7 +488,7 @@ The sample's pane sizes stay in the picture only: a 516px grid pane, 32px cells,
 | A–Z | Type; advance within entry | Auto-advance per US-3 |
 | Backspace | Clear cell if filled; else step back and clear | |
 | Delete | Clear current cell, no move | |
-| Enter (grid) | Open thesaurus; focus search | |
+| Enter (grid) | Open thesaurus; focus search | A query or focusing the search box also opens it |
 | Enter, ↑, ↓ (thesaurus list) | Pick highlighted candidate; move highlight | |
 | Esc | Close thesaurus or cancel a pending confirm. Never quits. | Same rule as `ui-web/src/input/keymap.ts` `escapeAction` |
 | ⌘L / ⌘⇧L / ⌘⌥L | Check letter / word / puzzle | Proposed (Q12) |

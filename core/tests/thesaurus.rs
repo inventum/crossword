@@ -108,6 +108,29 @@ fn gloss_matches_need_every_token_and_the_flag() {
 }
 
 #[test]
+fn leading_plural_prefix_is_not_a_gloss_token() {
+    let json = r#"{"senses":[{"rank":1,"label":"noun","lemmas":["gam","gams"],"gloss":"a herd of whales"}]}"#;
+    let index = ThesaurusIndex::from_json_str(json).unwrap();
+    let mut four = filter(true);
+    four.length = Some(4);
+    assert_eq!(
+        words(&index.search("Plural. a herd of whales", &four, 50)),
+        ["gams"]
+    );
+    assert_eq!(words(&index.search("a herd of whales", &four, 50)), ["gams"]);
+    let mut three = filter(true);
+    three.length = Some(3);
+    assert_eq!(
+        words(&index.search("Plural. a herd of whales", &three, 50)),
+        ["gam"]
+    );
+    assert!(index
+        .search("plural.", &filter(true), 50)
+        .candidates
+        .is_empty());
+}
+
+#[test]
 fn search_caps_results_at_50() {
     let mut lemmas = vec!["\"anchor\"".to_string()];
     for index in 0..60 {

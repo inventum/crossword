@@ -143,7 +143,7 @@ impl ThesaurusIndex {
 
     pub fn search(&self, query: &str, filter: &CandidateFilter, limit: usize) -> SearchResult {
         let query_normalized = normalize_query(query);
-        let tokens = gloss_tokens(query);
+        let tokens = gloss_tokens(gloss_query_text(query));
         let mut best: HashMap<String, Scored> = HashMap::new();
 
         if let Some(refs) = self.by_lemma.get(&query_normalized) {
@@ -345,6 +345,20 @@ fn normalize_query(query: &str) -> String {
         }
     }
     out
+}
+
+/// Clue text for a plural with no row of its own starts with `Plural. `.
+/// That prefix is not part of the stem gloss, so it is not a required token.
+fn gloss_query_text(query: &str) -> &str {
+    let trimmed = query.trim();
+    let bytes = trimmed.as_bytes();
+    if bytes.len() >= 7 && bytes[..7].eq_ignore_ascii_case(b"plural.") {
+        let rest = trimmed[7..].trim_start();
+        if !rest.is_empty() {
+            return rest;
+        }
+    }
+    trimmed
 }
 
 /// Lowercase `[a-z]` runs of length at least 2, in order, without duplicates.

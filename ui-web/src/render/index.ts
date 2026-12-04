@@ -10,6 +10,7 @@ import {
   type KeyLike,
   type KeymapCtx,
 } from '../input/keymap';
+import { QUERY_MAX } from '../thesaurus';
 import type { ActionDto, Cell, Clue, Direction, Mark, UiState } from '../types';
 import { elapsedSince, formatElapsed } from './clock';
 import '../styles.css';
@@ -323,7 +324,15 @@ function buildClueSection(state: UiState, direction: Direction): HTMLElement {
       button.addEventListener('click', () => {
         void chooseClue(clue);
       });
-      return el('li', {}, [button]);
+      const copy = el(
+        'button',
+        { type: 'button', class: 'clue__copy', 'aria-label': 'Copy clue into thesaurus' },
+        ['Copy'],
+      );
+      copy.addEventListener('click', () => {
+        copyClue(clue);
+      });
+      return el('li', {}, [el('div', { class: 'clue-row' }, [button, copy])]);
     });
   const title = direction === 'across' ? 'Across' : 'Down';
   return el('section', { class: sectionClass, 'aria-labelledby': headingId }, [
@@ -340,10 +349,14 @@ function buildMain(state: UiState, slot: HTMLElement | null): HTMLElement {
   return el('div', { class: 'main' }, [pane, side]);
 }
 
-function buildNotices(state: UiState): HTMLElement {
-  const items = state.notices.map((notice) =>
-    el('p', { class: 'notice', 'data-notice': notice.name }, [notice.text]),
-  );
+/** License bodies stay in About. A play-window row sized to them collapses the grid. */
+const ABOUT_ONLY_NOTICES = new Set(['LICENSE', 'LICENSE-DATA.md']);
+
+function buildNotices(state: UiState): HTMLElement | null {
+  const items = state.notices
+    .filter((notice) => !ABOUT_ONLY_NOTICES.has(notice.name))
+    .map((notice) => el('p', { class: 'notice', 'data-notice': notice.name }, [notice.text]));
+  if (items.length === 0) return null;
   return el('div', { class: 'notices' }, items);
 }
 
@@ -420,10 +433,31 @@ function restoreFocus(previous: Element | null, slot: HTMLElement | null): void 
     slot.contains(previous) &&
     previous.isConnected
   ) {
-    previous.focus();
+    previous.focus({ preventScroll: true });
     return;
   }
-  appEl?.querySelector<HTMLElement>('[role="gridcell"][tabindex="0"]')?.focus();
+  appEl?.querySelector<HTMLElement>('[role="gridcell"][tabindex="0"]')?.focus({ preventScroll: true });
+}
+
+function clueScroll(): { across: number; down: number } {
+  return {
+    across: appEl?.querySelector<HTMLElement>('.across')?.scrollTop ?? 0,
+    down: appEl?.querySelector<HTMLElement>('.down')?.scrollTop ?? 0,
+  };
+}
+
+function applyClueScroll(saved: { across: number; down: number }): void {
+  const across = appEl?.querySelector<HTMLElement>('.across');
+  const down = appEl?.querySelector<HTMLElement>('.down');
+  if (across !== null && across !== undefined) across.scrollTop = saved.across;
+  if (down !== null && down !== undefined) down.scrollTop = saved.down;
+  const current = appEl?.querySelector<HTMLElement>('.clue[aria-current="true"]');
+  const scroller = current?.closest('.across, .down');
+  if (!(current instanceof HTMLElement) || !(scroller instanceof HTMLElement)) return;
+  const clueBox = current.getBoundingClientRect();
+  const scrollBox = scroller.getBoundingClientRect();
+  const onScreen = clueBox.top >= scrollBox.top && clueBox.bottom <= scrollBox.bottom;
+  if (!onScreen) current.scrollIntoView({ block: 'nearest', inline: 'nearest' });
 }
 
 function paint(): void {
@@ -432,6 +466,7 @@ function paint(): void {
   if (app === null || state === null) return;
 
   const previous = document.activeElement;
+  const savedScroll = clueScroll();
   const slot = state.phase === 'installing' ? null : document.getElementById('thesaurus-root');
   slot?.remove();
   releaseTrap?.();
@@ -444,8 +479,9 @@ function paint(): void {
       buildToolbar(state),
       buildMain(state, slot),
       buildClueSection(state, 'down'),
-      buildNotices(state),
     ]);
+    const notices = buildNotices(state);
+    if (notices !== null) play.append(notices);
     app.replaceChildren(play);
   }
   app.dataset.phase = state.phase;
@@ -455,7 +491,9 @@ function paint(): void {
     return;
   }
   if (state.phase === 'playing' || state.phase === 'solved') {
+    applyClueScroll(savedScroll);
     restoreFocus(previous, document.getElementById('thesaurus-root'));
+    applyClueScroll(savedScroll);
   }
 }
 
@@ -499,6 +537,13 @@ function chooseClue(clue: Clue): void {
   // Queue both before either result repaints. dispatch runs them in order.
   void send({ type: 'setCursor', row: start.row, col: start.col });
   if (flip) void send({ type: 'toggleDirection' });
+}
+
+function copyClue(clue: Clue): void {
+  chooseClue(clue);
+  const query = clue.text.trim().slice(0, QUERY_MAX);
+  if (query.length === 0) return;
+  void send({ type: 'thesaurusQuery', query });
 }
 
 function keymapFocus(): KeymapCtx['focus'] {

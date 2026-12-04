@@ -13,6 +13,11 @@ use crate::wordlist::WordList;
 const XWORDLIST_SHA256: &str = "a945a839a5f1e6f48caf9c8de446e5cd85f3567d7f62afcf54c6b738e8906ff4";
 const DICTIONARY_SHA256: &str = "688939ede847d453bdfa3579f77f359923723b6b76f18af4bb6ddafbe7759554";
 
+/// Headwords removed while reading `dictionary.jsonl.gz`.
+/// `ERY` is Webster's `fry` with the leading F missing. The file on disk stays
+/// the pinned download; these rows are not ingested.
+const DROPPED_HEADWORDS: &[&str] = &["ERY"];
+
 /// Expected digests for the two pinned lexicon files.
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct Pinned {
@@ -88,9 +93,10 @@ pub fn check_hashes(dir: &Path, pins: &Pinned) -> Result<(), LexiconError> {
 /// and returns the clue cache plus the fill word list.
 pub fn load(dir: &Path) -> Result<Lexicon, LexiconError> {
     let dictionary = read_gzip(&dir.join("dictionary.jsonl.gz"))?;
-    let (heads, thesaurus) = ingest_dictionary(&dictionary)?;
+    let (heads, mut thesaurus) = ingest_dictionary(&dictionary)?;
     let list_text = read_text(&dir.join("xwordlist.dict"))?;
-    let (cache, clues) = build_fill(&list_text, &heads);
+    let (cache, clues, plurals) = build_fill(&list_text, &heads);
+    attach_plurals(&mut thesaurus.senses, plurals);
     write_bytes(&dir.join("fill-cache.txt"), cache.as_bytes())?;
     write_json(&dir.join("thesaurus.json"), &thesaurus)?;
     Ok(Lexicon {
@@ -122,6 +128,13 @@ struct HeadAcc {
 struct Headword {
     clue: String,
     noun: bool,
+}
+
+/// A fill-list plural with no dictionary row. `gloss` is the stem clue, without the `Plural. ` prefix.
+struct PluralLemma {
+    plural: String,
+    stem: String,
+    gloss: String,
 }
 
 impl HeadAcc {
@@ -160,6 +173,9 @@ fn ingest_dictionary(
         let row: RawRow = serde_json::from_str(line)
             .map_err(|_| LexiconError::message("invalid dictionary row"))?;
         row_number += 1;
+        if dropped_headword(&row.word) {
+            continue;
+        }
         observe_head(&mut accs, &row);
         observe_sense(&mut senses, &mut groups, row_number, &row);
     }
@@ -230,9 +246,13 @@ fn observe_sense(
     });
 }
 
-fn build_fill(text: &str, heads: &HashMap<String, Headword>) -> (String, HashMap<String, String>) {
+fn build_fill(
+    text: &str,
+    heads: &HashMap<String, Headword>,
+) -> (String, HashMap<String, String>, Vec<PluralLemma>) {
     let mut cache = String::new();
     let mut clues = HashMap::new();
+    let mut plurals = Vec::new();
     let mut seen = HashSet::new();
     for line in text.lines() {
         let Some((word, score)) = parse_list_line(line) else {
@@ -243,8 +263,15 @@ fn build_fill(text: &str, heads: &HashMap<String, Headword>) -> (String, HashMap
         }
         let clue = if let Some(head) = heads.get(&word) {
             head.clue.clone()
-        } else if let Some(clue) = plural_clue(&word, heads) {
-            clue
+        } else if let Some((stem, head)) = noun_stem(&word, heads) {
+            if !head.clue.is_empty() {
+                plurals.push(PluralLemma {
+                    plural: normalize_lower(&word),
+                    stem: normalize_lower(&stem),
+                    gloss: head.clue.clone(),
+                });
+            }
+            format!("Plural. {}", head.clue)
         } else {
             continue;
         };
@@ -254,7 +281,61 @@ fn build_fill(text: &str, heads: &HashMap<String, Headword>) -> (String, HashMap
         cache.push('\n');
         clues.insert(word, clue);
     }
-    (cache, clues)
+    (cache, clues, plurals)
+}
+
+/// Puts each plural on the sense that supplied the stem clue. The length filter
+/// can then keep `gams` when the gloss is indexed only on `gam`.
+fn attach_plurals(senses: &mut Vec<SenseOut>, plurals: Vec<PluralLemma>) {
+    if plurals.is_empty() {
+        return;
+    }
+    let mut by_stem: HashMap<String, Vec<usize>> = HashMap::new();
+    for (index, sense) in senses.iter().enumerate() {
+        for lemma in &sense.lemmas {
+            by_stem.entry(lemma.clone()).or_default().push(index);
+        }
+    }
+    let mut extra: HashMap<(String, String), (u64, BTreeSet<String>)> = HashMap::new();
+    for plural in plurals {
+        if plural.plural.is_empty() || plural.stem.is_empty() || plural.gloss.is_empty() {
+            continue;
+        }
+        let mut attached = false;
+        if let Some(ids) = by_stem.get(&plural.stem) {
+            for &id in ids {
+                if senses[id].gloss == plural.gloss {
+                    senses[id].lemmas.insert(plural.plural.clone());
+                    attached = true;
+                }
+            }
+        }
+        if attached {
+            continue;
+        }
+        let rank = by_stem
+            .get(&plural.stem)
+            .and_then(|ids| ids.iter().map(|&id| senses[id].rank).min())
+            .unwrap_or(u64::MAX);
+        let slot = extra
+            .entry((plural.stem.clone(), plural.gloss.clone()))
+            .or_insert_with(|| {
+                let mut lemmas = BTreeSet::new();
+                lemmas.insert(plural.stem.clone());
+                (rank, lemmas)
+            });
+        slot.1.insert(plural.plural);
+    }
+    let mut extra: Vec<_> = extra.into_iter().collect();
+    extra.sort_by(|left, right| left.0.cmp(&right.0));
+    for ((_, gloss), (rank, lemmas)) in extra {
+        senses.push(SenseOut {
+            rank,
+            label: "noun".to_string(),
+            lemmas,
+            gloss,
+        });
+    }
 }
 
 /// `A`–`Z` token and score. Digits, spaces, and other non-letters are dropped.
@@ -268,27 +349,28 @@ fn parse_list_line(line: &str) -> Option<(String, u32)> {
     Some((word, score))
 }
 
-fn plural_clue(word: &str, heads: &HashMap<String, Headword>) -> Option<String> {
-    let stem = noun_stem(word, heads)?;
-    Some(format!("Plural. {}", stem.clue))
-}
-
 /// First noun stem among the D-1 gates. A miss, or a non-noun, tries the next gate.
-fn noun_stem<'a>(word: &str, heads: &'a HashMap<String, Headword>) -> Option<&'a Headword> {
+fn noun_stem<'a>(
+    word: &str,
+    heads: &'a HashMap<String, Headword>,
+) -> Option<(String, &'a Headword)> {
     let len = word.len();
     if len >= 5 && word.ends_with("IES") {
-        if let Some(head) = noun_head(heads, &format!("{}Y", &word[..len - 3])) {
-            return Some(head);
+        let stem = format!("{}Y", &word[..len - 3]);
+        if let Some(head) = noun_head(heads, &stem) {
+            return Some((stem, head));
         }
     }
     if len >= 5 && word.ends_with("ES") {
-        if let Some(head) = noun_head(heads, &word[..len - 2]) {
-            return Some(head);
+        let stem = word[..len - 2].to_string();
+        if let Some(head) = noun_head(heads, &stem) {
+            return Some((stem, head));
         }
     }
     if len >= 4 && word.ends_with('S') && !word.ends_with("SS") {
-        if let Some(head) = noun_head(heads, &word[..len - 1]) {
-            return Some(head);
+        let stem = word[..len - 1].to_string();
+        if let Some(head) = noun_head(heads, &stem) {
+            return Some((stem, head));
         }
     }
     None
@@ -296,6 +378,11 @@ fn noun_stem<'a>(word: &str, heads: &'a HashMap<String, Headword>) -> Option<&'a
 
 fn noun_head<'a>(heads: &'a HashMap<String, Headword>, stem: &str) -> Option<&'a Headword> {
     heads.get(stem).filter(|head| head.noun)
+}
+
+fn dropped_headword(word: &str) -> bool {
+    let key = normalize_upper(word);
+    DROPPED_HEADWORDS.contains(&key.as_str())
 }
 
 /// Uppercase, then delete every character that is not `A`–`Z`.

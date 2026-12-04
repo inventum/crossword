@@ -1,9 +1,11 @@
 //! Lexicon fixtures are bytes in this file. No download and no machine-wide dictionary.
 
+use std::collections::HashSet;
 use std::path::{Path, PathBuf};
 use std::sync::atomic::{AtomicU64, Ordering};
 
 use xword_core::lexicon::{check_hashes, load, production_pins, Lexicon, Pinned};
+use xword_core::thesaurus::{CandidateFilter, ThesaurusIndex};
 
 static TEMP_SEQ: AtomicU64 = AtomicU64::new(0);
 
@@ -174,6 +176,29 @@ fn load_keeps_both_sources_and_prefers_oewn_clue() {
 }
 
 #[test]
+fn ery_rows_are_removed_when_the_dictionary_is_read() {
+    let dict = r#"{"word":"ery","pos":"noun","definition":"A dish of anything fried.","source":"webster1913","synset_id":null}
+{"word":"ery","pos":"noun","definition":"A state of excitement; as, to be in a fry.","source":"webster1913","synset_id":null}
+{"word":"fry","pos":"noun","definition":"The young of any fish.","source":"oewn","synset_id":"fry"}
+{"word":"eryngo","pos":"noun","definition":"a plant","source":"oewn","synset_id":"eryngo"}
+"#;
+    let (dir, lex) = load_fixture("ERY;30\nFRY;80\nERYNGO;40\nERYS;10\n", dict);
+    assert!(lex.clue("ERY").is_none());
+    assert!(lex.clue("ERYS").is_none());
+    assert_words(
+        &lex,
+        &[
+            ("FRY", 80, "The young of any fish."),
+            ("ERYNGO", 40, "a plant"),
+        ],
+    );
+    let thesaurus = std::fs::read_to_string(dir.path().join("thesaurus.json")).unwrap();
+    assert!(!thesaurus.contains("\"ery\""));
+    assert!(thesaurus.contains("\"fry\""));
+    assert!(thesaurus.contains("\"eryngo\""));
+}
+
+#[test]
 fn noun_plural_uses_stem_clue_with_prefix() {
     let dict = r#"{"word":"film","pos":"noun","definition":"a movie","source":"oewn","synset_id":"fn"}
 {"word":"film","pos":"verb","definition":"to record","source":"oewn","synset_id":"fv"}
@@ -215,6 +240,16 @@ fn noun_plural_uses_stem_clue_with_prefix() {
         std::fs::read_to_string(dir.path().join("fill-cache.txt")).unwrap(),
         cache_text(&expected)
     );
+    let thesaurus = std::fs::read_to_string(dir.path().join("thesaurus.json")).unwrap();
+    for sense in [
+        r#"{"rank":1,"label":"noun","lemmas":["film","films"],"gloss":"a movie"}"#,
+        r#"{"rank":3,"label":"noun","lemmas":["ponies","pony"],"gloss":"a small horse"}"#,
+        r#"{"rank":4,"label":"noun","lemmas":["fox","foxes"],"gloss":"a canine"}"#,
+        r#"{"rank":8,"label":"noun","lemmas":["alli","allies"],"gloss":"a stem"}"#,
+        r#"{"rank":11,"label":"verb","lemmas":["cat","cats"],"gloss":"to yowl"}"#,
+    ] {
+        assert!(thesaurus.contains(sense), "{sense}");
+    }
     for absent in [
         "ABDUCTS",
         "GLASS",
@@ -224,6 +259,49 @@ fn noun_plural_uses_stem_clue_with_prefix() {
         "ABCDEFGHIJKLMNOP",
     ] {
         assert!(lex.clue(absent).is_none(), "{absent}");
+    }
+}
+
+#[test]
+fn plural_gloss_search_finds_the_entry_length() {
+    let dict = r#"{"word":"gam","pos":"noun","definition":"a herd of whales","source":"oewn","synset_id":"gam"}
+{"word":"school","pos":"noun","definition":"a group of pupils","source":"oewn","synset_id":"pod"}
+{"word":"pod","pos":"noun","definition":"a herd of whales","source":"oewn","synset_id":"pod"}
+"#;
+    let (dir, lex) = load_fixture(
+        "GAM;40\nGAMS;40\nPOD;90\nPODS;80\nSCHOOL;10\n",
+        dict,
+    );
+    assert_eq!(lex.clue("GAMS"), Some("Plural. a herd of whales"));
+    assert_eq!(lex.clue("POD"), Some("a herd of whales"));
+    assert_eq!(lex.clue("PODS"), Some("Plural. a herd of whales"));
+    let index = ThesaurusIndex::from_path(&dir.path().join("thesaurus.json")).unwrap();
+    assert_eq!(
+        search_words(&index, "a herd of whales", 4),
+        ["gams", "pods"]
+    );
+    assert_eq!(
+        search_words(&index, "Plural. a herd of whales", 4),
+        ["gams", "pods"]
+    );
+    assert_eq!(search_words(&index, "a herd of whales", 3), ["gam", "pod"]);
+}
+
+fn search_words(index: &ThesaurusIndex, query: &str, length: u8) -> Vec<String> {
+    index
+        .search(query, &length_filter(length), 50)
+        .candidates
+        .into_iter()
+        .map(|candidate| candidate.word)
+        .collect()
+}
+
+fn length_filter(length: u8) -> CandidateFilter {
+    CandidateFilter {
+        length: Some(length),
+        pattern: None,
+        exclude: HashSet::new(),
+        include_gloss_matches: true,
     }
 }
 

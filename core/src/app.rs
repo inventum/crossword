@@ -419,6 +419,8 @@ fn clue_list(puzzle: &Puzzle, dir: Dir, lexicon: &Lexicon) -> Result<Vec<Clue>, 
 }
 
 fn thesaurus_query(session: &mut Session, ctx: &Ctx<'_>, text: String) {
+    // The search box is on screen before Enter. A query is what opens the list.
+    session.panel.open = true;
     session.panel.query = text;
     session.panel.status = None;
     refresh_thesaurus(session, ctx);

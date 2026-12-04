@@ -167,6 +167,18 @@ describe('mountThesaurus', () => {
     expect(document.getElementById('cell')?.textContent).toBe('_');
   });
 
+  it('opens the panel when the search box is focused', () => {
+    publish(ui({}, { open: false }));
+    search().focus();
+    expect(dispatchMock).toHaveBeenCalledWith({ type: 'thesaurusOpen' });
+  });
+
+  it('says when an open query has no matches', () => {
+    publish(ui({}, { open: true, query: 'a state of high honor', results: resultsOf([]) }));
+    expect(root().querySelector('.th-results')?.hasAttribute('hidden')).toBe(false);
+    expect(root().querySelector('.th-truncated')?.textContent).toBe('No matches');
+  });
+
   it('hides candidate words while the panel is closed', () => {
     publish(
       ui({}, {
@@ -268,15 +280,15 @@ describe('mountThesaurus', () => {
     expect(dispatchMock).toHaveBeenCalledWith({ type: 'thesaurusQuery', query: 'happy' });
   });
 
-  it('limits a query to 60 characters', async () => {
+  it('limits a query to 400 characters', async () => {
     vi.useFakeTimers();
     publish(ui());
     const box = search();
-    box.value = 'c'.repeat(61);
+    box.value = 'c'.repeat(401);
     box.dispatchEvent(new Event('input', { bubbles: true }));
-    expect(box.value).toHaveLength(60);
+    expect(box.value).toHaveLength(400);
     await vi.advanceTimersByTimeAsync(80);
-    expect(dispatchMock).toHaveBeenCalledWith({ type: 'thesaurusQuery', query: 'c'.repeat(60) });
+    expect(dispatchMock).toHaveBeenCalledWith({ type: 'thesaurusQuery', query: 'c'.repeat(400) });
   });
 
   it('does not replace typed text when a publish arrives during the debounce', async () => {

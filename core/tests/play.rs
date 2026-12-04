@@ -552,6 +552,22 @@ fn gloss_query_returns_the_headword() {
 }
 
 #[test]
+fn query_opens_the_panel() {
+    let bench = Bench::senses();
+    let mut session = fresh();
+    assert!(!session.panel.open);
+    act(
+        &mut session,
+        &bench,
+        Action::ThesaurusQuery("good".to_string()),
+        true,
+    );
+    assert!(session.panel.open);
+    let results = session.panel.results.expect("query results");
+    assert!(results.candidates.iter().any(|candidate| candidate.word == "bad"));
+}
+
+#[test]
 fn thesaurus_filters_pick_and_keeps_the_answer() {
     let bench = Bench::senses();
     let mut session = fresh();

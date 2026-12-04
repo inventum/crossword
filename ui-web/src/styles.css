@@ -48,7 +48,8 @@ textarea {
   height: 100%;
   min-height: 0;
   display: grid;
-  grid-template-rows: auto minmax(0, 1fr) minmax(4.5rem, 22%) auto;
+  grid-template-rows: auto minmax(0, 1fr) minmax(4.5rem, 22%) minmax(0, auto);
+  overflow: hidden;
 }
 
 .toolbar {
@@ -278,10 +279,19 @@ textarea {
   width: 100%;
 }
 
+.clue-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 4px;
+  width: 100%;
+}
+
 .clue {
   display: flex;
   gap: 8px;
-  width: 100%;
+  width: auto;
+  flex: 1 1 auto;
+  min-width: 0;
   text-align: left;
   background: transparent;
   border: 0;
@@ -289,7 +299,18 @@ textarea {
   padding: 4px 6px;
 }
 
-.down .clue {
+.clue__copy {
+  flex: 0 0 auto;
+  margin-top: 3px;
+  padding: 2px 6px;
+  font: inherit;
+  font-size: 0.75rem;
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+}
+
+.down .clue-row {
   width: 18rem;
   max-width: 100%;
 }
@@ -306,6 +327,8 @@ textarea {
 }
 
 .notices {
+  max-height: 3.5rem;
+  overflow: auto;
   padding: 0 12px 8px;
 }
 

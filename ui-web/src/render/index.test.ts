@@ -124,6 +124,27 @@ describe('mountRender', () => {
     expect(listen).not.toHaveBeenCalled();
   });
 
+  it('keeps license text out of the play window', () => {
+    publish(
+      state({
+        notices: [
+          { name: 'LICENSE', text: 'MIT License Copyright (c) 2021 Crossword-Nexus' },
+          { name: 'LICENSE-DATA.md', text: 'Data license for v2' },
+          { name: 'progress', text: 'saved progress did not match this puzzle' },
+        ],
+      }),
+    );
+    const app = document.getElementById('app');
+    expect(app?.textContent).not.toContain('Crossword-Nexus');
+    expect(app?.textContent).not.toContain('Data license');
+    expect(document.querySelector('.notice')?.getAttribute('data-notice')).toBe('progress');
+    expect(document.querySelector('.notice')?.textContent).toBe(
+      'saved progress did not match this puzzle',
+    );
+    expect(document.querySelector('[role="grid"]')).not.toBeNull();
+    expect(document.querySelector('.play > .down')).not.toBeNull();
+  });
+
   it('builds the play window from UiState', () => {
     const app = document.getElementById('app');
     expect(document.querySelector('.toolbar__seed')?.textContent).toBe('seed-1');
@@ -345,6 +366,47 @@ describe('mountRender', () => {
       { type: 'setCursor', row: 0, col: 0 },
       { type: 'toggleDirection' },
     ]);
+  });
+
+  it('keeps the clue list scrolled when the grid cursor changes', () => {
+    const across = document.querySelector<HTMLElement>('.across');
+    const down = document.querySelector<HTMLElement>('.down');
+    expect(across).not.toBeNull();
+    expect(down).not.toBeNull();
+    across!.scrollTop = 140;
+    down!.scrollTop = 36;
+    publish(state({ cursor: { row: 0, col: 3 } }));
+    expect(document.querySelector<HTMLElement>('.across')?.scrollTop).toBe(140);
+    expect(document.querySelector<HTMLElement>('.down')?.scrollTop).toBe(36);
+  });
+
+  it('copies a clue into the thesaurus search', () => {
+    document.querySelector<HTMLButtonElement>('.across .clue__copy')?.click();
+    expect(dispatchSpy.mock.calls.map((call) => call[0])).toEqual([
+      { type: 'setCursor', row: 0, col: 0 },
+      { type: 'thesaurusQuery', query: 'First across' },
+    ]);
+
+    dispatchSpy.mockClear();
+    document.querySelector<HTMLButtonElement>('.down .clue__copy')?.click();
+    expect(dispatchSpy.mock.calls.map((call) => call[0])).toEqual([
+      { type: 'setCursor', row: 0, col: 0 },
+      { type: 'toggleDirection' },
+      { type: 'thesaurusQuery', query: 'First down' },
+    ]);
+
+    dispatchSpy.mockClear();
+    const long = 'a'.repeat(450);
+    publish(
+      state({
+        clues: [
+          { direction: 'across', number: 1, text: long },
+          { direction: 'down', number: 1, text: 'First down' },
+        ],
+      }),
+    );
+    document.querySelector<HTMLButtonElement>('.across .clue__copy')?.click();
+    expect(dispatchSpy).toHaveBeenCalledWith({ type: 'thesaurusQuery', query: 'a'.repeat(400) });
   });
 
   it('leaves grid keys alone while a clue button is focused', () => {

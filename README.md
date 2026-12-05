@@ -61,6 +61,7 @@ Later launches run offline.
 
 | Target | What it runs |
 |--------|--------------|
+| `make build` | `cargo tauri build --bundles app` (UI build runs via `beforeBuildCommand`) |
 | `make test` | `cargo test --workspace --locked` |
 | `make validate-puzzles` | Puzzle and grid tests in `core` |
 | `make data-thesaurus WN_DIR=... LEXICON_DIR=...` | Builds `thesaurus.json` from a local WordNet dictionary directory |

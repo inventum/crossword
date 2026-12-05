@@ -1,7 +1,10 @@
-.PHONY: test validate-puzzles data-thesaurus fill-check
+.PHONY: test build validate-puzzles data-thesaurus fill-check
 
 test:
 	cargo test --workspace --locked
+
+build:
+	cargo tauri build --bundles app
 
 validate-puzzles:
 	@if [ -f core/tests/puzzle.rs ] && [ -f core/tests/grid.rs ]; then \

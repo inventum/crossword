@@ -1,10 +1,16 @@
-.PHONY: test build validate-puzzles data-thesaurus fill-check
+.PHONY: test build dmg validate-puzzles data-thesaurus fill-check
 
 test:
 	cargo test --workspace --locked
 
-build:
+build: ui-web/node_modules/.bin/tsc
 	cargo tauri build --bundles app
+
+dmg: ui-web/node_modules/.bin/tsc
+	cargo tauri build --bundles dmg
+
+ui-web/node_modules/.bin/tsc: ui-web/package.json ui-web/package-lock.json
+	npm --prefix ui-web ci
 
 validate-puzzles:
 	@if [ -f core/tests/puzzle.rs ] && [ -f core/tests/grid.rs ]; then \

@@ -61,7 +61,8 @@ Later launches run offline.
 
 | Target | What it runs |
 |--------|--------------|
-| `make build` | `cargo tauri build --bundles app` (UI build runs via `beforeBuildCommand`) |
+| `make build` | `npm --prefix ui-web ci` when `tsc` is missing, then `cargo tauri build --bundles app` |
+| `make dmg` | Same UI install, then `cargo tauri build --bundles dmg`. The disk image is under `target/release/bundle/dmg/` |
 | `make test` | `cargo test --workspace --locked` |
 | `make validate-puzzles` | Puzzle and grid tests in `core` |
 | `make data-thesaurus WN_DIR=... LEXICON_DIR=...` | Builds `thesaurus.json` from a local WordNet dictionary directory |

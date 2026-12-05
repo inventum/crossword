@@ -94,3 +94,9 @@ docs/           SPEC.md (product and technical spec) and RUNBOOK.md (implementat
 - The Rust core has no Tauri dependency and holds the puzzle rules.
 - The frontend renders state it receives. It does not hold game logic.
 - Only the DTOs in `src-tauri/src/dto.rs` cross the IPC boundary.
+
+## License
+
+The source code is [MIT](LICENSE), copyright (c) 2026 Vijay Shastry.
+
+The word list and dictionary are downloaded on first launch and are not covered by that license. Their notices are in [ATTRIBUTION.md](ATTRIBUTION.md).

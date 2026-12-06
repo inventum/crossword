@@ -86,7 +86,7 @@ src-tauri/      Tauri 2 shell: session, IPC DTOs, menu, first-launch lexicon ins
 ui-web/         TypeScript UI (Vite, Vitest): grid and clue rendering, thesaurus, keymap
 scripts/        build_thesaurus.py, which builds thesaurus.json from WordNet
 data/fixtures/  Test puzzles, invalid puzzle files, and a mini thesaurus
-docs/           SPEC.md (product and technical spec) and RUNBOOK.md (implementation plan)
+docs/           SPEC.md (product and technical spec), RUNBOOK.md (desktop plan), browser-daily.md (static daily demo)
 ```
 
 ### Design rules

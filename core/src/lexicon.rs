@@ -1,11 +1,18 @@
 //! Lexicon pins, clue cache, and thesaurus export. No network.
 
-use std::collections::{BTreeSet, HashMap, HashSet};
+use std::collections::HashMap;
+#[cfg(feature = "native-io")]
+use std::collections::{BTreeSet, HashSet};
+#[cfg(feature = "native-io")]
 use std::io::Read;
+#[cfg(feature = "native-io")]
 use std::path::Path;
 
+#[cfg(feature = "native-io")]
 use flate2::read::GzDecoder;
+#[cfg(feature = "native-io")]
 use serde::{Deserialize, Serialize};
+#[cfg(feature = "native-io")]
 use sha2::{Digest, Sha256};
 
 use crate::wordlist::WordList;
@@ -16,6 +23,7 @@ const DICTIONARY_SHA256: &str = "688939ede847d453bdfa3579f77f359923723b6b76f18af
 /// Headwords removed while reading `dictionary.jsonl.gz`.
 /// `ERY` is Webster's `fry` with the leading F missing. The file on disk stays
 /// the pinned download; these rows are not ingested.
+#[cfg(feature = "native-io")]
 const DROPPED_HEADWORDS: &[&str] = &["ERY"];
 
 /// Expected digests for the two pinned lexicon files.
@@ -31,6 +39,7 @@ pub struct LexiconError {
 }
 
 impl LexiconError {
+    #[cfg(feature = "native-io")]
     fn message(text: impl Into<String>) -> Self {
         Self {
             message: text.into(),
@@ -80,6 +89,7 @@ pub fn production_pins() -> Pinned {
 /// Compares `xwordlist.dict` and `dictionary.jsonl.gz` to `pins`.
 ///
 /// License files have no pinned digest. A missing license is not a mismatch.
+#[cfg(feature = "native-io")]
 pub fn check_hashes(dir: &Path, pins: &Pinned) -> Result<(), LexiconError> {
     let xwordlist = hash_file(&dir.join("xwordlist.dict"))?;
     let dictionary = hash_file(&dir.join("dictionary.jsonl.gz"))?;
@@ -91,6 +101,7 @@ pub fn check_hashes(dir: &Path, pins: &Pinned) -> Result<(), LexiconError> {
 
 /// Gunzips `dictionary.jsonl.gz`, writes `fill-cache.txt` and `thesaurus.json`,
 /// and returns the clue cache plus the fill word list.
+#[cfg(feature = "native-io")]
 pub fn load(dir: &Path) -> Result<Lexicon, LexiconError> {
     let dictionary = read_gzip(&dir.join("dictionary.jsonl.gz"))?;
     let (heads, mut thesaurus) = ingest_dictionary(&dictionary)?;
@@ -105,6 +116,7 @@ pub fn load(dir: &Path) -> Result<Lexicon, LexiconError> {
     })
 }
 
+#[cfg(feature = "native-io")]
 #[derive(Deserialize)]
 struct RawRow {
     word: String,
@@ -118,6 +130,7 @@ struct RawRow {
     synset_id: Option<String>,
 }
 
+#[cfg(feature = "native-io")]
 #[derive(Default)]
 struct HeadAcc {
     first_any: Option<String>,
@@ -125,18 +138,21 @@ struct HeadAcc {
     noun: bool,
 }
 
+#[cfg(feature = "native-io")]
 struct Headword {
     clue: String,
     noun: bool,
 }
 
 /// A fill-list plural with no dictionary row. `gloss` is the stem clue, without the `Plural. ` prefix.
+#[cfg(feature = "native-io")]
 struct PluralLemma {
     plural: String,
     stem: String,
     gloss: String,
 }
 
+#[cfg(feature = "native-io")]
 impl HeadAcc {
     fn into_head(self) -> Headword {
         Headword {
@@ -146,6 +162,7 @@ impl HeadAcc {
     }
 }
 
+#[cfg(feature = "native-io")]
 #[derive(Serialize)]
 struct SenseOut {
     rank: u64,
@@ -154,11 +171,13 @@ struct SenseOut {
     gloss: String,
 }
 
+#[cfg(feature = "native-io")]
 #[derive(Serialize)]
 struct ThesaurusFile {
     senses: Vec<SenseOut>,
 }
 
+#[cfg(feature = "native-io")]
 fn ingest_dictionary(
     text: &str,
 ) -> Result<(HashMap<String, Headword>, ThesaurusFile), LexiconError> {
@@ -186,6 +205,7 @@ fn ingest_dictionary(
     Ok((heads, ThesaurusFile { senses }))
 }
 
+#[cfg(feature = "native-io")]
 fn observe_head(accs: &mut HashMap<String, HeadAcc>, row: &RawRow) {
     let key = normalize_upper(&row.word);
     if key.is_empty() {
@@ -204,6 +224,7 @@ fn observe_head(accs: &mut HashMap<String, HeadAcc>, row: &RawRow) {
     }
 }
 
+#[cfg(feature = "native-io")]
 fn observe_sense(
     senses: &mut Vec<SenseOut>,
     groups: &mut HashMap<String, usize>,
@@ -246,6 +267,7 @@ fn observe_sense(
     });
 }
 
+#[cfg(feature = "native-io")]
 fn build_fill(
     text: &str,
     heads: &HashMap<String, Headword>,
@@ -286,6 +308,7 @@ fn build_fill(
 
 /// Puts each plural on the sense that supplied the stem clue. The length filter
 /// can then keep `gams` when the gloss is indexed only on `gam`.
+#[cfg(feature = "native-io")]
 fn attach_plurals(senses: &mut Vec<SenseOut>, plurals: Vec<PluralLemma>) {
     if plurals.is_empty() {
         return;
@@ -339,6 +362,7 @@ fn attach_plurals(senses: &mut Vec<SenseOut>, plurals: Vec<PluralLemma>) {
 }
 
 /// `A`–`Z` token and score. Digits, spaces, and other non-letters are dropped.
+#[cfg(feature = "native-io")]
 fn parse_list_line(line: &str) -> Option<(String, u32)> {
     let (word, score) = line.split_once(';')?;
     let word = word.trim().to_ascii_uppercase();
@@ -350,6 +374,7 @@ fn parse_list_line(line: &str) -> Option<(String, u32)> {
 }
 
 /// First noun stem among the D-1 gates. A miss, or a non-noun, tries the next gate.
+#[cfg(feature = "native-io")]
 fn noun_stem<'a>(
     word: &str,
     heads: &'a HashMap<String, Headword>,
@@ -376,10 +401,12 @@ fn noun_stem<'a>(
     None
 }
 
+#[cfg(feature = "native-io")]
 fn noun_head<'a>(heads: &'a HashMap<String, Headword>, stem: &str) -> Option<&'a Headword> {
     heads.get(stem).filter(|head| head.noun)
 }
 
+#[cfg(feature = "native-io")]
 fn dropped_headword(word: &str) -> bool {
     let key = normalize_upper(word);
     DROPPED_HEADWORDS.contains(&key.as_str())
@@ -396,6 +423,7 @@ fn normalize_upper(text: &str) -> String {
     out
 }
 
+#[cfg(feature = "native-io")]
 fn normalize_lower(text: &str) -> String {
     let mut out = String::with_capacity(text.len());
     for ch in text.chars() {
@@ -406,6 +434,7 @@ fn normalize_lower(text: &str) -> String {
     out
 }
 
+#[cfg(feature = "native-io")]
 fn single_token_lemma(word: &str) -> Option<String> {
     if word.contains(' ') || word.contains('-') {
         return None;
@@ -413,6 +442,7 @@ fn single_token_lemma(word: &str) -> Option<String> {
     headword_lemma(word)
 }
 
+#[cfg(feature = "native-io")]
 fn headword_lemma(word: &str) -> Option<String> {
     let lemma = normalize_lower(word);
     if lemma.is_empty() {
@@ -422,10 +452,12 @@ fn headword_lemma(word: &str) -> Option<String> {
     }
 }
 
+#[cfg(feature = "native-io")]
 fn read_text(path: &Path) -> Result<String, LexiconError> {
     std::fs::read_to_string(path).map_err(|_| LexiconError::message("missing lexicon file"))
 }
 
+#[cfg(feature = "native-io")]
 fn read_gzip(path: &Path) -> Result<String, LexiconError> {
     let file =
         std::fs::File::open(path).map_err(|_| LexiconError::message("missing lexicon file"))?;
@@ -437,10 +469,12 @@ fn read_gzip(path: &Path) -> Result<String, LexiconError> {
     Ok(text)
 }
 
+#[cfg(feature = "native-io")]
 fn write_bytes(path: &Path, bytes: &[u8]) -> Result<(), LexiconError> {
     std::fs::write(path, bytes).map_err(|_| LexiconError::message("could not write lexicon cache"))
 }
 
+#[cfg(feature = "native-io")]
 fn write_json(path: &Path, thesaurus: &ThesaurusFile) -> Result<(), LexiconError> {
     let file = std::fs::File::create(path)
         .map_err(|_| LexiconError::message("could not write lexicon cache"))?;
@@ -448,11 +482,13 @@ fn write_json(path: &Path, thesaurus: &ThesaurusFile) -> Result<(), LexiconError
         .map_err(|_| LexiconError::message("could not write lexicon cache"))
 }
 
+#[cfg(feature = "native-io")]
 fn hash_file(path: &Path) -> Result<String, LexiconError> {
     let bytes = std::fs::read(path).map_err(|_| LexiconError::message("missing lexicon file"))?;
     Ok(sha256_hex(&bytes))
 }
 
+#[cfg(feature = "native-io")]
 fn sha256_hex(bytes: &[u8]) -> String {
     let digest = Sha256::digest(bytes);
     let mut hex = String::with_capacity(digest.len() * 2);
@@ -463,6 +499,7 @@ fn sha256_hex(bytes: &[u8]) -> String {
     hex
 }
 
+#[cfg(feature = "native-io")]
 fn hex_digit(nibble: u8) -> char {
     char::from(b"0123456789abcdef"[nibble as usize])
 }

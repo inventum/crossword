@@ -1,4 +1,5 @@
 import { invoke } from '@tauri-apps/api/core';
+import { bootDaily, dailyActive, dailyDispatch } from './daily';
 import type { ActionDto, UiState } from './types';
 
 type Listener = (state: UiState) => void;
@@ -88,10 +89,16 @@ export function dispatch(action: ActionDto): Promise<UiState> {
   const slot: { state: UiState | null } = { state: null };
   const run = enqueue(async () => {
     if (!tauriInternals()) {
-      if (latest === null) {
-        throw new Error('not running in Tauri');
+      if (!dailyActive()) {
+        if (latest !== null) {
+          slot.state = latest;
+          return;
+        }
+        await bootDaily();
       }
-      slot.state = latest;
+      const state = await dailyDispatch(action);
+      deliver(state);
+      slot.state = state;
       return;
     }
     const state = await invoke<UiState>('dispatch', { action });

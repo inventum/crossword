@@ -1,6 +1,7 @@
 //! Thesaurus index. No `from_embedded`. No `anyhow`.
 
 use std::collections::{HashMap, HashSet};
+#[cfg(feature = "native-io")]
 use std::path::Path;
 
 use serde::Deserialize;
@@ -72,6 +73,7 @@ impl ThesaurusIndex {
         Self::default()
     }
 
+    #[cfg(feature = "native-io")]
     pub fn from_path(path: &Path) -> Result<Self, ThesaurusError> {
         let json = std::fs::read_to_string(path)
             .map_err(|err| ThesaurusError::new(format!("could not read thesaurus file: {err}")))?;

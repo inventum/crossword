@@ -1,8 +1,12 @@
 //! Progress files. The clock stays in the desktop session.
 
+#[cfg(feature = "native-io")]
 use std::fs::{self, File};
+#[cfg(feature = "native-io")]
 use std::io::Write;
+#[cfg(feature = "native-io")]
 use std::path::{Path, PathBuf};
+#[cfg(feature = "native-io")]
 use std::sync::atomic::{AtomicU64, Ordering};
 
 use serde::{Deserialize, Serialize};
@@ -73,11 +77,13 @@ impl std::error::Error for PersistError {}
 
 const SCHEMA_VERSION: u32 = 1;
 
+#[cfg(feature = "native-io")]
 static TEMP_SEQ: AtomicU64 = AtomicU64::new(0);
 
 /// Loads `path` when `puzzleSha256` equals `expected_sha256`.
 ///
 /// The digest is the caller's string. This does not open a puzzle file.
+#[cfg(feature = "native-io")]
 pub fn load(path: &Path, expected_sha256: &str) -> Result<ProgressFile, PersistError> {
     let bytes = fs::read(path).map_err(|_| PersistError::NotFound)?;
     let file: ProgressFile = serde_json::from_slice(&bytes).map_err(|_| PersistError::NotFound)?;
@@ -90,12 +96,14 @@ pub fn load(path: &Path, expected_sha256: &str) -> Result<ProgressFile, PersistE
 /// Writes `file` by creating a temp file in the same directory, then renaming it.
 ///
 /// `elapsed_ms` is stored as given. This function does not read a clock.
+#[cfg(feature = "native-io")]
 pub fn store(path: &Path, file: &ProgressFile) -> Result<(), PersistError> {
     let bytes = serde_json::to_vec(file).map_err(|_| PersistError::NotFound)?;
     write_atomic(path, &bytes)
 }
 
 /// Reads `dir/current.json` and returns its seed.
+#[cfg(feature = "native-io")]
 pub fn load_current(dir: &Path) -> Result<u64, PersistError> {
     let bytes = fs::read(dir.join("current.json")).map_err(|_| PersistError::NotFound)?;
     let file: CurrentFile = serde_json::from_slice(&bytes).map_err(|_| PersistError::NotFound)?;
@@ -106,6 +114,7 @@ pub fn load_current(dir: &Path) -> Result<u64, PersistError> {
 }
 
 /// Writes `dir/current.json` with `schemaVersion` 1 and `seed`.
+#[cfg(feature = "native-io")]
 pub fn store_current(dir: &Path, seed: u64) -> Result<(), PersistError> {
     let file = CurrentFile {
         schema_version: SCHEMA_VERSION,
@@ -115,7 +124,7 @@ pub fn store_current(dir: &Path, seed: u64) -> Result<(), PersistError> {
     write_atomic(&dir.join("current.json"), &bytes)
 }
 
-fn checked(file: ProgressFile) -> Result<ProgressFile, PersistError> {
+pub(crate) fn checked(file: ProgressFile) -> Result<ProgressFile, PersistError> {
     if file.schema_version != SCHEMA_VERSION || file.letters.len() != file.marks.len() {
         return Err(PersistError::NotFound);
     }
@@ -129,6 +138,7 @@ fn checked(file: ProgressFile) -> Result<ProgressFile, PersistError> {
     Ok(file)
 }
 
+#[cfg(feature = "native-io")]
 fn write_atomic(path: &Path, bytes: &[u8]) -> Result<(), PersistError> {
     let tmp = temp_path(path)?;
     let write_result = (|| -> std::io::Result<()> {
@@ -144,6 +154,7 @@ fn write_atomic(path: &Path, bytes: &[u8]) -> Result<(), PersistError> {
     write_result.map_err(|_| PersistError::NotFound)
 }
 
+#[cfg(feature = "native-io")]
 fn temp_path(path: &Path) -> Result<PathBuf, PersistError> {
     let parent = path
         .parent()

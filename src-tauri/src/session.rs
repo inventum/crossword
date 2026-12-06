@@ -10,10 +10,9 @@ use std::time::{Instant, SystemTime, UNIX_EPOCH};
 
 use xword_core::app::{self, Action, GenStop, PuzzleSource};
 use xword_core::lexicon::{self, Lexicon, Pinned};
-use xword_core::persist::{self, DirectionName, MarkName, ProgressCursor, ProgressFile};
-use xword_core::play::{Mark, Phase};
+use xword_core::persist::{self, ProgressFile};
+use xword_core::play::Phase;
 use xword_core::puzzle::Puzzle;
-use xword_core::template::Dir;
 use xword_core::thesaurus::ThesaurusIndex;
 
 use crate::dto::{self, ActionDto, PhaseDto, UiState};
@@ -117,9 +116,7 @@ pub fn reduce_dto(
     action: ActionDto,
     ctx: &app::Ctx<'_>,
 ) -> Result<UiState, String> {
-    let action = action.into_actions().map_err(|err| err.to_string())?;
-    app::reduce(session, action, ctx).map_err(|err| err.to_string())?;
-    Ok(dto::ui_state(session))
+    dto::reduce_dto(session, action, ctx)
 }
 
 pub fn get_state(state: &AppState) -> Result<UiState, String> {
@@ -380,44 +377,7 @@ fn progress_from(session: &app::Session, elapsed_ms: u64) -> ProgressFile {
     } else {
         None
     };
-    ProgressFile {
-        schema_version: 1,
-        puzzle_id: session.state.puzzle_id.clone(),
-        puzzle_sha256: app::puzzle_sha256(&session.puzzle),
-        seed: session.state.seed,
-        letters: session
-            .state
-            .letters
-            .iter()
-            .copied()
-            .map(|letter| letter.map(|ch| ch.to_string()))
-            .collect(),
-        marks: session.state.marks.iter().copied().map(mark_name).collect(),
-        cursor: ProgressCursor {
-            row: session.state.cursor.0,
-            col: session.state.cursor.1,
-        },
-        direction: direction_name(session.state.direction),
-        helped: session.state.helped,
-        elapsed_ms,
-        completed_at,
-    }
-}
-
-fn mark_name(mark: Mark) -> MarkName {
-    match mark {
-        Mark::None => MarkName::None,
-        Mark::Wrong => MarkName::Wrong,
-        Mark::Correct => MarkName::Correct,
-        Mark::Revealed => MarkName::Revealed,
-    }
-}
-
-fn direction_name(dir: Dir) -> DirectionName {
-    match dir {
-        Dir::Across => DirectionName::Across,
-        Dir::Down => DirectionName::Down,
-    }
+    app::progress_file(session, elapsed_ms, completed_at)
 }
 
 fn progress_dir(state: &AppState) -> PathBuf {

@@ -1,0 +1,62 @@
+name: pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32-unknown-unknown
+      - name: Build the wasm package
+        run: make wasm
+      - name: Build the page
+        working-directory: ui-web
+        env:
+          VITE_BASE: /crossword/
+          VITE_WASM_URL: wasm/crossword_wasm.js
+        run: |
+          set -euo pipefail
+          npm ci
+          npm run build
+          mkdir -p dist/wasm
+          cp src/daily/pkg/crossword_wasm.js src/daily/pkg/crossword_wasm_bg.wasm dist/wasm/
+          touch dist/.nojekyll
+      - name: Publish gh-pages
+        run: |
+          set -euo pipefail
+          site="${RUNNER_TEMP}/site"
+          rm -rf "$site"
+          cp -a ui-web/dist "$site"
+          git fetch origin gh-pages || true
+          if git show-ref --verify --quiet refs/remotes/origin/gh-pages; then
+            git checkout -B gh-pages origin/gh-pages
+          else
+            git checkout --orphan gh-pages
+            git rm -rf . >/dev/null 2>&1 || true
+          fi
+          rm -rf assets wasm index.html .nojekyll
+          cp -a "$site/." .
+          git add -A -- index.html assets wasm .nojekyll
+          if git diff --cached --quiet; then
+            echo "site unchanged"
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' \
+            -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit -m "Publish the browser daily"
+          git push origin gh-pages

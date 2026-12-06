@@ -489,7 +489,7 @@ Fixtures live in `data/fixtures/puzzles/`, `data/fixtures/invalid/`, and `data/f
 | R6 | The WordNet script may misread a hex count, the dictionary files are absent, and 3.0 and 3.1 have been mixed up | Check real files and pin one version |
 | R7 | `cargo tauri` can rewrite `src-tauri/Cargo.toml`. The desktop crate needs Rust 1.90 | Keep `Cargo.lock`, build with `--locked`, and read the diff after a Tauri command |
 | R8 | An editor, rebus, a daily puzzle, or 21×21 slips into v1 | Non-goals (§2) and the open questions (§14). The 10×10 generator is in scope (§5.1) |
-| R9 | The parent directory `/Users/vijay/git/personal` is its own git repo. Commands run there can sweep this project in | This project is its own repo. Do not stage or commit through the parent |
+| R9 | The folder that contains this repository is its own git repo. A command run there can include this project | This project is its own repo. Do not stage or commit through the parent |
 | R10 | Anagram embedded about 15 MB of word list twice | This lexicon is not in the binary (§8.7). Measure the download instead |
 | R11 | The first dictionary sense can be the unfamiliar one (`BACON`, `TENOR`, `FOREGO`, `LED`) or a cross-reference (`PYE`). A gloss can contain its answer (V8) | Do not place a string that has no clue. Mark noun plurals with `Plural. `. Warn on V8. Do not delete the answer out of a gloss. That leaves a broken sentence |
 | R12 | A grid set used without clear rights, including Gecode's sample grids | Generate patterns here (§8.6). Gecode's grid data stays in tests until Q16 is answered |

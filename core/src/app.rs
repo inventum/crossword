@@ -1,6 +1,7 @@
 //! Reducer session. `Puzzle` and `PlayState` do not derive serde.
 
 use std::collections::HashSet;
+#[cfg(feature = "native-io")]
 use std::path::Path;
 use std::time::Duration;
 
@@ -259,12 +260,51 @@ pub fn puzzle_sha256(puzzle: &Puzzle) -> String {
     hex_encode(Sha256::digest(bytes).as_slice())
 }
 
-/// Loads `path` with that digest and copies the file into the session only on `Ok`.
+/// Saved progress for `elapsed_ms`. `completed_at` is stored as given.
 ///
-/// `elapsed_ms` becomes the file's `elapsedMs`. This does not read a clock.
-pub fn resume(session: &mut Session, path: &Path) -> Result<(), PersistError> {
+/// This does not read a clock. The desktop shell passes the live elapsed time
+/// and sets `completed_at` only when the phase is solved.
+pub fn progress_file(
+    session: &Session,
+    elapsed_ms: u64,
+    completed_at: Option<String>,
+) -> ProgressFile {
+    ProgressFile {
+        schema_version: 1,
+        puzzle_id: session.state.puzzle_id.clone(),
+        puzzle_sha256: puzzle_sha256(&session.puzzle),
+        seed: session.state.seed,
+        letters: session
+            .state
+            .letters
+            .iter()
+            .copied()
+            .map(|letter| letter.map(|ch| ch.to_string()))
+            .collect(),
+        marks: session.state.marks.iter().copied().map(mark_name).collect(),
+        cursor: crate::persist::ProgressCursor {
+            row: session.state.cursor.0,
+            col: session.state.cursor.1,
+        },
+        direction: match session.state.direction {
+            Dir::Across => DirectionName::Across,
+            Dir::Down => DirectionName::Down,
+        },
+        helped: session.state.helped,
+        elapsed_ms,
+        completed_at,
+    }
+}
+
+/// Checks the digest, schema, lengths, and cursor, then copies `file` into the session.
+///
+/// A mismatch leaves the session unchanged.
+pub fn apply_saved(session: &mut Session, file: ProgressFile) -> Result<(), PersistError> {
     let digest = puzzle_sha256(&session.puzzle);
-    let file = persist::load(path, &digest)?;
+    if file.puzzle_sha256 != digest {
+        return Err(PersistError::HashMismatch);
+    }
+    let file = persist::checked(file)?;
     if file.letters.len() != session.puzzle.solution.len()
         || file.marks.len() != session.puzzle.solution.len()
         || file.cursor.row >= session.puzzle.rows
@@ -274,6 +314,25 @@ pub fn resume(session: &mut Session, path: &Path) -> Result<(), PersistError> {
     }
     apply_progress(session, &file);
     Ok(())
+}
+
+/// Loads `path` with that digest and copies the file into the session only on `Ok`.
+///
+/// `elapsed_ms` becomes the file's `elapsedMs`. This does not read a clock.
+#[cfg(feature = "native-io")]
+pub fn resume(session: &mut Session, path: &Path) -> Result<(), PersistError> {
+    let digest = puzzle_sha256(&session.puzzle);
+    let file = persist::load(path, &digest)?;
+    apply_saved(session, file)
+}
+
+fn mark_name(mark: Mark) -> MarkName {
+    match mark {
+        Mark::None => MarkName::None,
+        Mark::Wrong => MarkName::Wrong,
+        Mark::Correct => MarkName::Correct,
+        Mark::Revealed => MarkName::Revealed,
+    }
 }
 
 /// Only `NewPuzzle` can return `Err`, and then the session is unchanged.

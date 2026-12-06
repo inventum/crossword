@@ -1,0 +1,64 @@
+name: daily
+
+on:
+  schedule:
+    - cron: '5 0 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: daily
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Download the pinned lexicon
+        run: |
+          set -euo pipefail
+          dir="${RUNNER_TEMP}/lexicon"
+          mkdir -p "$dir"
+          curl -fsSL -o "$dir/xwordlist.dict" \
+            https://raw.githubusercontent.com/Crossword-Nexus/collaborative-word-list/main/xwordlist.dict
+          curl -fsSL -o "$dir/dictionary.jsonl.gz" \
+            https://raw.githubusercontent.com/CloudBytes-Academy/English-Dictionary-Open-Source/main/v2/dictionary.jsonl.gz
+          curl -fsSL -o "$dir/LICENSE-DATA.md" \
+            https://raw.githubusercontent.com/CloudBytes-Academy/English-Dictionary-Open-Source/main/v2/LICENSE-DATA.md
+          curl -fsSL -o "$dir/LICENSE" \
+            https://raw.githubusercontent.com/Crossword-Nexus/collaborative-word-list/main/LICENSE
+      - name: Generate the UTC window
+        run: |
+          cargo run -p xword-core --locked --bin daily -- \
+            --lexicon "${RUNNER_TEMP}/lexicon" \
+            --out "${RUNNER_TEMP}/daily-out" \
+            --days 14
+      - name: Publish gh-pages
+        run: |
+          set -euo pipefail
+          out="${RUNNER_TEMP}/daily-out"
+          git fetch origin gh-pages || true
+          if git show-ref --verify --quiet refs/remotes/origin/gh-pages; then
+            git checkout -B gh-pages origin/gh-pages
+          else
+            git checkout --orphan gh-pages
+            git rm -rf . >/dev/null 2>&1 || true
+          fi
+          rm -rf daily
+          mkdir -p daily
+          cp -a "$out/." daily/
+          git add daily
+          if git diff --cached --quiet; then
+            echo "daily files unchanged"
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' \
+            -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit -m "Publish the daily puzzles"
+          git push origin gh-pages

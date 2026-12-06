@@ -79,3 +79,5 @@ On startup, fetch `daily/YYYY-MM-DD.json` for today's UTC date, relative to the 
 Save under `localStorage` key `daily:YYYY-MM-DD`. The value is the `ProgressFile` JSON, with the live `elapsedMs` from §4. On load, build the session from the puzzle file, then apply the saved progress. The apply rejects a digest that is not `app::puzzle_sha256` of that puzzle.
 
 The New control and ⌘N send `{ type: 'newPuzzle' }` (`requestNewPuzzle` in `ui-web/src/render/index.ts`). On this page that loads another day's file. It does not dispatch `Action::NewPuzzle`.
+
+The Pages build sets Vite `base` to `/crossword/` and `VITE_WASM_URL` to `wasm/crossword_wasm.js`, then copies the wasm-bindgen package to `wasm/` on `gh-pages`. The desktop build sets neither, so its asset paths stay at `/` and it does not fetch that package. The pages job replaces the site files and leaves `daily/` in place. The daily job replaces `daily/` and leaves the site in place.

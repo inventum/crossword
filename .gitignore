@@ -1,4 +1,6 @@
 target/
 ui-web/node_modules/
 ui-web/dist/
+ui-web/src/daily/pkg/
+daily-out/
 src-tauri/gen/

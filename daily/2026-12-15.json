@@ -1,0 +1,1223 @@
+{
+  "date": "2026-12-15",
+  "seed": 20261219,
+  "puzzle": {
+    "schemaVersion": 1,
+    "id": "seed-20261219",
+    "title": "",
+    "author": "",
+    "rows": 10,
+    "cols": 10,
+    "grid": [
+      "SPARABLES#",
+      "LIFEBUOYS#",
+      "AEROLITES#",
+      "TRIPEL####",
+      "#ICE#TOMB#",
+      "#SANK#NEA#",
+      "####UNIATE",
+      "#GLADIOLAS",
+      "#MANZANITA",
+      "#TROUSSEAU"
+    ],
+    "rebus": {},
+    "clues": {
+      "across": [
+        {
+          "number": 1,
+          "text": "Plural. A kind of small nail used by shoemakers."
+        },
+        {
+          "number": 10,
+          "text": "Plural. a life preserver in the form of a ring of buoyant material"
+        },
+        {
+          "number": 11,
+          "text": "Plural. a stony meteorite consisting of silicate minerals"
+        },
+        {
+          "number": 12,
+          "text": "Same as Tripoli."
+        },
+        {
+          "number": 13,
+          "text": "a heat engine in which combustion occurs inside the engine rather than in a separate furnace; heat expands a gas that either moves a piston or turns a gas turbine"
+        },
+        {
+          "number": 14,
+          "text": "a place for the burial of a corpse (especially beneath the ground and marked by a tombstone)"
+        },
+        {
+          "number": 18,
+          "text": "imp. of Sink."
+        },
+        {
+          "number": 20,
+          "text": "of Calcaneum"
+        },
+        {
+          "number": 21,
+          "text": "of or relating to former Eastern Christian or Orthodox churches that have been received under the jurisdiction of the Church of Rome but retain their own rituals and practices and canon law"
+        },
+        {
+          "number": 24,
+          "text": "Plural. any of numerous plants of the genus Gladiolus native chiefly to tropical and South Africa having sword-shaped leaves and one-sided spikes of brightly colored funnel-shaped flowers; widely cultivated"
+        },
+        {
+          "number": 27,
+          "text": "chiefly evergreen shrubs of warm dry areas of western North America"
+        },
+        {
+          "number": 28,
+          "text": "the personal outfit of a bride; clothes and accessories and linens"
+        }
+      ],
+      "down": [
+        {
+          "number": 1,
+          "text": "a thin strip (wood or metal)"
+        },
+        {
+          "number": 2,
+          "text": "decorative evergreen shrubs of woody vines"
+        },
+        {
+          "number": 3,
+          "text": "the second largest continent; located to the south of Europe and bordered to the west by the South Atlantic and to the east by the Indian Ocean"
+        },
+        {
+          "number": 4,
+          "text": "open again or anew"
+        },
+        {
+          "number": 5,
+          "text": "(usually followed by ‘to’) having the necessary means or skill or know-how or authority to do something"
+        },
+        {
+          "number": 6,
+          "text": "(used of soaps or cleaning agents) having a substance (an abrasive or filler) added to increase effectiveness"
+        },
+        {
+          "number": 7,
+          "text": "(Old Testament) nephew of Abraham; God destroyed Sodom and Gomorrah but chose to spare Lot and his family who were told to flee without looking back at the destruction"
+        },
+        {
+          "number": 8,
+          "text": "the organ of sight"
+        },
+        {
+          "number": 9,
+          "text": "an independent federal agency that administers compulsory military service"
+        },
+        {
+          "number": 15,
+          "text": "Plural. the bulb of an onion plant"
+        },
+        {
+          "number": 16,
+          "text": "an ear of corn"
+        },
+        {
+          "number": 17,
+          "text": "An aboriginal American name for the sweet potato (Ipomaea batatas)."
+        },
+        {
+          "number": 19,
+          "text": "fast-growing vine from eastern Asia having tuberous starchy roots and hairy trifoliate leaves and racemes of purple flowers followed by long hairy pods containing many seeds; grown for fodder and forage and root starch; widespread in the southern United States"
+        },
+        {
+          "number": 22,
+          "text": "A young hawk; an eyas; hence, an unsophisticated person."
+        },
+        {
+          "number": 23,
+          "text": "(Old Testament) the eldest son of Isaac who would have inherited the covenant that God made with Abraham and that Abraham passed on to Isaac; he traded his birthright to his twin brother Jacob for a mess of pottage"
+        },
+        {
+          "number": 24,
+          "text": "the local time at the 0 meridian passing through Greenwich, England; it is the same everywhere"
+        },
+        {
+          "number": 25,
+          "text": "A tutelary deity; a deceased ancestor regarded as a protector of the family. The domestic Lares were the tutelar deities of a house; household gods. Hence, Eng.: Hearth or dwelling house."
+        },
+        {
+          "number": 26,
+          "text": "a Palestinian international terrorist organization that split from the PLO in 1974; has conducted terrorist attacks in 20 countries"
+        }
+      ]
+    }
+  },
+  "thesaurus": {
+    "senses": [
+      {
+        "gloss": "An adjective suffix now usually in a passive sense; able to be; fit to be; expressing capacity or worthiness in a passive sense; as, movable, able to be moved; amendable, able to be amended; blamable, fit to be blamed; salable.",
+        "label": "",
+        "lemmas": [
+          "able"
+        ],
+        "rank": 20
+      },
+      {
+        "gloss": "of Calcaneum",
+        "label": "noun",
+        "lemmas": [
+          "nea",
+          "neas"
+        ],
+        "rank": 153
+      },
+      {
+        "gloss": "Fit; adapted; suitable.",
+        "label": "adjective",
+        "lemmas": [
+          "able"
+        ],
+        "rank": 1344
+      },
+      {
+        "gloss": "Having sufficient power, strength, force, skill, means, or resources of any kind to accomplish the object; possessed of qualifications rendering competent for some end; competent; qualified; capable; as, an able workman, soldier, seaman, a man able to work; a mind able to reason; a person able to be generous; able to endure pain; able to play on a piano.",
+        "label": "adjective",
+        "lemmas": [
+          "able"
+        ],
+        "rank": 1345
+      },
+      {
+        "gloss": "Specially: Having intellectual qualifications, or strong mental powers; showing ability or skill; talented; clever; powerful; as, the ablest man in the senate; an able speech.",
+        "label": "adjective",
+        "lemmas": [
+          "able"
+        ],
+        "rank": 1346
+      },
+      {
+        "gloss": "Legally qualified; possessed of legal competence; as, able to inherit or devise property.",
+        "label": "adjective",
+        "lemmas": [
+          "able"
+        ],
+        "rank": 1347
+      },
+      {
+        "gloss": "To make able; to enable; to strengthen.",
+        "label": "adjective",
+        "lemmas": [
+          "able"
+        ],
+        "rank": 1348
+      },
+      {
+        "gloss": "To vouch for.",
+        "label": "adjective",
+        "lemmas": [
+          "able"
+        ],
+        "rank": 1349
+      },
+      {
+        "gloss": "(usually followed by ‘to’) having the necessary means or skill or know-how or authority to do something",
+        "label": "adjective",
+        "lemmas": [
+          "able"
+        ],
+        "rank": 1350
+      },
+      {
+        "gloss": "have the skills and qualifications to do things well",
+        "label": "adjective",
+        "lemmas": [
+          "able",
+          "capable"
+        ],
+        "rank": 1351
+      },
+      {
+        "gloss": "having inherent physical or mental ability or capacity",
+        "label": "adjective",
+        "lemmas": [
+          "able"
+        ],
+        "rank": 1352
+      },
+      {
+        "gloss": "having a strong healthy body",
+        "label": "adjective",
+        "lemmas": [
+          "able"
+        ],
+        "rank": 1353
+      },
+      {
+        "gloss": "a Palestinian international terrorist organization that split from the PLO in 1974; has conducted terrorist attacks in 20 countries",
+        "label": "noun",
+        "lemmas": [
+          "ano",
+          "anos"
+        ],
+        "rank": 2165
+      },
+      {
+        "gloss": "administer or bestow, as in small portions",
+        "label": "verb",
+        "lemmas": [
+          "administer",
+          "allot",
+          "deal",
+          "dispense",
+          "dispenses",
+          "distribute",
+          "lot"
+        ],
+        "rank": 5385
+      },
+      {
+        "gloss": "a stony meteorite consisting of silicate minerals",
+        "label": "noun",
+        "lemmas": [
+          "aerolite",
+          "aerolites"
+        ],
+        "rank": 6404
+      },
+      {
+        "gloss": "the second largest continent; located to the south of Europe and bordered to the west by the South Atlantic and to the east by the Indian Ocean",
+        "label": "noun",
+        "lemmas": [
+          "africa",
+          "africas"
+        ],
+        "rank": 7027
+      },
+      {
+        "gloss": "A black bird of tropical America, the West Indies and Florida (Crotophaga ani), allied to the cuckoos, and remarkable for communistic nesting.",
+        "label": "noun",
+        "lemmas": [
+          "ano"
+        ],
+        "rank": 14798
+      },
+      {
+        "gloss": "evergreen tree of the Pacific coast of North America having glossy leathery leaves and orange-red edible berries; wood used for furniture and bark for tanning",
+        "label": "noun",
+        "lemmas": [
+          "madrona",
+          "madronas",
+          "madrono",
+          "madronos",
+          "manzanita"
+        ],
+        "rank": 18513
+      },
+      {
+        "gloss": "an unofficial association of people or groups",
+        "label": "noun",
+        "lemmas": [
+          "band",
+          "bandes",
+          "bands",
+          "circle",
+          "lot",
+          "set"
+        ],
+        "rank": 27781
+      },
+      {
+        "gloss": "An aboriginal American name for the sweet potato (Ipomaea batatas).",
+        "label": "noun",
+        "lemmas": [
+          "batata"
+        ],
+        "rank": 29840
+      },
+      {
+        "gloss": "(often followed by ‘of’) a large number or amount or extent",
+        "label": "noun",
+        "lemmas": [
+          "batch",
+          "deal",
+          "flock",
+          "hatful",
+          "hatfuls",
+          "heap",
+          "lot",
+          "mass",
+          "mess",
+          "mickle",
+          "mickles",
+          "mint",
+          "mountain",
+          "muckle",
+          "muckles",
+          "passel",
+          "passels",
+          "peck",
+          "pecks",
+          "pile",
+          "plenty",
+          "pot",
+          "raft",
+          "sight",
+          "slew",
+          "spate",
+          "stack",
+          "wad"
+        ],
+        "rank": 29847
+      },
+      {
+        "gloss": "of Build",
+        "label": "verb",
+        "lemmas": [
+          "built"
+        ],
+        "rank": 46258
+      },
+      {
+        "gloss": "Shape; build; form of structure; as, the built of a ship.",
+        "label": "noun",
+        "lemmas": [
+          "built"
+        ],
+        "rank": 46259
+      },
+      {
+        "gloss": "Formed; shaped; constructed; made; -- often used in composition and preceded by the word denoting the form; as, frigate-built, clipper-built, etc.",
+        "label": "adjective",
+        "lemmas": [
+          "built"
+        ],
+        "rank": 46260
+      },
+      {
+        "gloss": "(used of soaps or cleaning agents) having a substance (an abrasive or filler) added to increase effectiveness",
+        "label": "adjective",
+        "lemmas": [
+          "built",
+          "reinforced"
+        ],
+        "rank": 46261
+      },
+      {
+        "gloss": "any collection in its entirety",
+        "label": "noun",
+        "lemmas": [
+          "bunch",
+          "caboodle",
+          "caboodles",
+          "lot"
+        ],
+        "rank": 46731
+      },
+      {
+        "gloss": "an area that is approximately central within some larger region",
+        "label": "noun",
+        "lemmas": [
+          "center",
+          "centre",
+          "eye",
+          "heart",
+          "middle"
+        ],
+        "rank": 56447
+      },
+      {
+        "gloss": "an amphetamine derivative (trade name Methedrine) used in the form of a crystalline hydrochloride; used as a stimulant to the nervous system and as an appetite suppressant",
+        "label": "noun",
+        "lemmas": [
+          "chalk",
+          "crank",
+          "deoxyephedrine",
+          "glass",
+          "ice",
+          "meth",
+          "methamphetamine",
+          "methedrine",
+          "methedrines",
+          "meths",
+          "shabu",
+          "trash"
+        ],
+        "rank": 57753
+      },
+      {
+        "gloss": "your overall circumstances or condition in life (including everything that happens to you)",
+        "label": "noun",
+        "lemmas": [
+          "circumstances",
+          "destiny",
+          "fate",
+          "fortune",
+          "lot",
+          "luck",
+          "lucks",
+          "portion"
+        ],
+        "rank": 63198
+      },
+      {
+        "gloss": "anything (straws or pebbles etc.) taken or chosen at random",
+        "label": "noun",
+        "lemmas": [
+          "draw",
+          "lot"
+        ],
+        "rank": 104388
+      },
+      {
+        "gloss": "(Old Testament) the eldest son of Isaac who would have inherited the covenant that God made with Abraham and that Abraham passed on to Isaac; he traded his birthright to his twin brother Jacob for a mess of pottage",
+        "label": "noun",
+        "lemmas": [
+          "esau",
+          "esaus"
+        ],
+        "rank": 116964
+      },
+      {
+        "gloss": "A brood; as, an eye of pheasants.",
+        "label": "noun",
+        "lemmas": [
+          "eye"
+        ],
+        "rank": 122144
+      },
+      {
+        "gloss": "The organ of sight or vision. In man, and the vertebrates generally, it is properly the movable ball or globe in the orbit, but the term often includes the adjacent parts. In most invertebrates the years are immovable ocelli, or compound eyes made up of numerous ocelli. See Ocellus.",
+        "label": "noun",
+        "lemmas": [
+          "eye"
+        ],
+        "rank": 122145
+      },
+      {
+        "gloss": "The faculty of seeing; power or range of vision; hence, judgment or taste in the use of the eye, and in judging of objects; as, to have the eye of sailor; an eye for the beautiful or picturesque.",
+        "label": "noun",
+        "lemmas": [
+          "eye"
+        ],
+        "rank": 122146
+      },
+      {
+        "gloss": "The action of the organ of sight; sight, look; view; ocular knowledge; judgment; opinion.",
+        "label": "noun",
+        "lemmas": [
+          "eye"
+        ],
+        "rank": 122147
+      },
+      {
+        "gloss": "The space commanded by the organ of sight; scope of vision; hence, face; front; the presence of an object which is directly opposed or confronted; immediate presence.",
+        "label": "noun",
+        "lemmas": [
+          "eye"
+        ],
+        "rank": 122148
+      },
+      {
+        "gloss": "Observation; oversight; watch; inspection; notice; attention; regard.",
+        "label": "noun",
+        "lemmas": [
+          "eye"
+        ],
+        "rank": 122149
+      },
+      {
+        "gloss": "That which resembles the organ of sight, in form, position, or appearance",
+        "label": "noun",
+        "lemmas": [
+          "eye"
+        ],
+        "rank": 122150
+      },
+      {
+        "gloss": "The spots on a feather, as of peacock.",
+        "label": "noun",
+        "lemmas": [
+          "eye"
+        ],
+        "rank": 122151
+      },
+      {
+        "gloss": "The scar to which the adductor muscle is attached in oysters and other bivalve shells; also, the adductor muscle itself, esp. when used as food, as in the scallop.",
+        "label": "noun",
+        "lemmas": [
+          "eye"
+        ],
+        "rank": 122152
+      },
+      {
+        "gloss": "The bud or sprout of a plant or tuber; as the eye of a potato.",
+        "label": "noun",
+        "lemmas": [
+          "eye"
+        ],
+        "rank": 122153
+      },
+      {
+        "gloss": "The center of a target; the bull's-eye.",
+        "label": "noun",
+        "lemmas": [
+          "eye"
+        ],
+        "rank": 122154
+      },
+      {
+        "gloss": "A small loop to receive a hook; as hooks and eyes on a dress.",
+        "label": "noun",
+        "lemmas": [
+          "eye"
+        ],
+        "rank": 122155
+      },
+      {
+        "gloss": "The hole through the head of a needle.",
+        "label": "noun",
+        "lemmas": [
+          "eye"
+        ],
+        "rank": 122156
+      },
+      {
+        "gloss": "A loop forming part of anything, or a hole through anything, to receive a rope, hook, pin, shaft, etc.; as an eye at the end of a tie bar in a bridge truss; as an eye through a crank; an eye at the end of rope.",
+        "label": "noun",
+        "lemmas": [
+          "eye"
+        ],
+        "rank": 122157
+      },
+      {
+        "gloss": "The hole through the upper millstone.",
+        "label": "noun",
+        "lemmas": [
+          "eye"
+        ],
+        "rank": 122158
+      },
+      {
+        "gloss": "That which resembles the eye in relative importance or beauty.",
+        "label": "noun",
+        "lemmas": [
+          "eye"
+        ],
+        "rank": 122159
+      },
+      {
+        "gloss": "Tinge; shade of color.",
+        "label": "noun",
+        "lemmas": [
+          "eye"
+        ],
+        "rank": 122160
+      },
+      {
+        "gloss": "To fix the eye on; to look on; to view; to observe; particularly, to observe or watch narrowly, or with fixed attention; to hold in view.",
+        "label": "verb",
+        "lemmas": [
+          "eye"
+        ],
+        "rank": 122161
+      },
+      {
+        "gloss": "To appear; to look.",
+        "label": "verb",
+        "lemmas": [
+          "eye"
+        ],
+        "rank": 122162
+      },
+      {
+        "gloss": "the organ of sight",
+        "label": "noun",
+        "lemmas": [
+          "eye",
+          "eyees",
+          "oculus",
+          "optic"
+        ],
+        "rank": 122163
+      },
+      {
+        "gloss": "good discernment (either visually or as if visually)",
+        "label": "noun",
+        "lemmas": [
+          "eye"
+        ],
+        "rank": 122164
+      },
+      {
+        "gloss": "attention to what is seen",
+        "label": "noun",
+        "lemmas": [
+          "eye"
+        ],
+        "rank": 122165
+      },
+      {
+        "gloss": "a small hole or loop (as in a needle)",
+        "label": "noun",
+        "lemmas": [
+          "eye"
+        ],
+        "rank": 122167
+      },
+      {
+        "gloss": "look at",
+        "label": "verb",
+        "lemmas": [
+          "eye",
+          "eyeball"
+        ],
+        "rank": 122168
+      },
+      {
+        "gloss": "a frozen dessert with fruit flavoring (especially one containing no milk)",
+        "label": "noun",
+        "lemmas": [
+          "frappe",
+          "ice"
+        ],
+        "rank": 136782
+      },
+      {
+        "gloss": "decorate with frosting",
+        "label": "verb",
+        "lemmas": [
+          "frost",
+          "ice"
+        ],
+        "rank": 138280
+      },
+      {
+        "gloss": "a flavored sugar topping used to coat and decorate cakes",
+        "label": "noun",
+        "lemmas": [
+          "frosting",
+          "frostings",
+          "ice",
+          "icing"
+        ],
+        "rank": 138317
+      },
+      {
+        "gloss": "decorative evergreen shrubs of woody vines",
+        "label": "noun",
+        "lemmas": [
+          "pieris"
+        ],
+        "rank": 145720
+      },
+      {
+        "gloss": "type genus of the Pieridae",
+        "label": "noun",
+        "lemmas": [
+          "pieris"
+        ],
+        "rank": 145721
+      },
+      {
+        "gloss": "any of numerous plants of the genus Gladiolus native chiefly to tropical and South Africa having sword-shaped leaves and one-sided spikes of brightly colored funnel-shaped flowers; widely cultivated",
+        "label": "noun",
+        "lemmas": [
+          "glad",
+          "gladiola",
+          "gladiolas",
+          "gladiolus"
+        ],
+        "rank": 148664
+      },
+      {
+        "gloss": "the local time at the 0 meridian passing through Greenwich, England; it is the same everywhere",
+        "label": "noun",
+        "lemmas": [
+          "gmt",
+          "ut"
+        ],
+        "rank": 149897
+      },
+      {
+        "gloss": "a place for the burial of a corpse (especially beneath the ground and marked by a tombstone)",
+        "label": "noun",
+        "lemmas": [
+          "grave",
+          "tomb",
+          "tombs"
+        ],
+        "rank": 152767
+      },
+      {
+        "gloss": "Water or other fluid frozen or reduced to the solid state by cold; frozen water. It is a white or transparent colorless substance, crystalline, brittle, and viscoidal. Its specific gravity (0.92, that of water at 4° C. being 1.0) being less than that of water, ice floats.",
+        "label": "noun",
+        "lemmas": [
+          "ice"
+        ],
+        "rank": 170754
+      },
+      {
+        "gloss": "Concreted sugar.",
+        "label": "noun",
+        "lemmas": [
+          "ice"
+        ],
+        "rank": 170755
+      },
+      {
+        "gloss": "Water, cream, custard, etc., sweetened, flavored, and artificially frozen.",
+        "label": "noun",
+        "lemmas": [
+          "ice"
+        ],
+        "rank": 170756
+      },
+      {
+        "gloss": "Any substance having the appearance of ice; as, camphor ice.",
+        "label": "noun",
+        "lemmas": [
+          "ice"
+        ],
+        "rank": 170757
+      },
+      {
+        "gloss": "To cover with ice; to convert into ice, or into something resembling ice.",
+        "label": "verb",
+        "lemmas": [
+          "ice"
+        ],
+        "rank": 170758
+      },
+      {
+        "gloss": "To cover with icing, or frosting made of sugar and milk or white of egg; to frost, as cakes, tarts, etc.",
+        "label": "verb",
+        "lemmas": [
+          "ice"
+        ],
+        "rank": 170759
+      },
+      {
+        "gloss": "To chill or cool, as with ice; to freeze.",
+        "label": "verb",
+        "lemmas": [
+          "ice"
+        ],
+        "rank": 170760
+      },
+      {
+        "gloss": "a heat engine in which combustion occurs inside the engine rather than in a separate furnace; heat expands a gas that either moves a piston or turns a gas turbine",
+        "label": "noun",
+        "lemmas": [
+          "ice",
+          "icees",
+          "ices"
+        ],
+        "rank": 170761
+      },
+      {
+        "gloss": "water frozen in the solid state",
+        "label": "noun",
+        "lemmas": [
+          "ice"
+        ],
+        "rank": 170762
+      },
+      {
+        "gloss": "the frozen part of a body of water",
+        "label": "noun",
+        "lemmas": [
+          "ice"
+        ],
+        "rank": 170763
+      },
+      {
+        "gloss": "diamonds",
+        "label": "noun",
+        "lemmas": [
+          "ice",
+          "sparkler",
+          "sparklers"
+        ],
+        "rank": 170764
+      },
+      {
+        "gloss": "a rink with a floor of ice for ice hockey or ice skating",
+        "label": "noun",
+        "lemmas": [
+          "ice"
+        ],
+        "rank": 170768
+      },
+      {
+        "gloss": "cause to become ice or icy",
+        "label": "verb",
+        "lemmas": [
+          "ice"
+        ],
+        "rank": 170770
+      },
+      {
+        "gloss": "put ice on or put on ice",
+        "label": "verb",
+        "lemmas": [
+          "ice"
+        ],
+        "rank": 170771
+      },
+      {
+        "gloss": "fast-growing vine from eastern Asia having tuberous starchy roots and hairy trifoliate leaves and racemes of purple flowers followed by long hairy pods containing many seeds; grown for fodder and forage and root starch; widespread in the southern United States",
+        "label": "noun",
+        "lemmas": [
+          "kudzu",
+          "kudzus"
+        ],
+        "rank": 192109
+      },
+      {
+        "gloss": "A tutelary deity; a deceased ancestor regarded as a protector of the family. The domestic Lares were the tutelar deities of a house; household gods. Hence, Eng.: Hearth or dwelling house.",
+        "label": "noun",
+        "lemmas": [
+          "lar"
+        ],
+        "rank": 194436
+      },
+      {
+        "gloss": "A species of gibbon (Hylobates lar), found in Burmah. Called also white-handed gibbon.",
+        "label": "noun",
+        "lemmas": [
+          "lar"
+        ],
+        "rank": 194437
+      },
+      {
+        "gloss": "That which happens without human design or forethought; chance; accident; hazard; fortune; fate.",
+        "label": "noun",
+        "lemmas": [
+          "lot"
+        ],
+        "rank": 203862
+      },
+      {
+        "gloss": "Anything (as a die, pebble, ball, or slip of paper) used in determining a question by chance, or without man's choice or will; as, to cast or draw lots.",
+        "label": "noun",
+        "lemmas": [
+          "lot"
+        ],
+        "rank": 203863
+      },
+      {
+        "gloss": "The part, or fate, which falls to one, as it were, by chance, or without his planning.",
+        "label": "noun",
+        "lemmas": [
+          "lot"
+        ],
+        "rank": 203864
+      },
+      {
+        "gloss": "A separate portion; a number of things taken collectively; as, a lot of stationery; -- colloquially, sometimes of people; as, a sorry lot; a bad lot.",
+        "label": "noun",
+        "lemmas": [
+          "lot"
+        ],
+        "rank": 203865
+      },
+      {
+        "gloss": "A distinct portion or plot of land, usually smaller than a field; as, a building lot in a city.",
+        "label": "noun",
+        "lemmas": [
+          "lot"
+        ],
+        "rank": 203866
+      },
+      {
+        "gloss": "A large quantity or number; a great deal; as, to spend a lot of money; lots of people think so.",
+        "label": "noun",
+        "lemmas": [
+          "lot"
+        ],
+        "rank": 203867
+      },
+      {
+        "gloss": "A prize in a lottery.",
+        "label": "noun",
+        "lemmas": [
+          "lot"
+        ],
+        "rank": 203868
+      },
+      {
+        "gloss": "To allot; to sort; to portion.",
+        "label": "verb",
+        "lemmas": [
+          "lot"
+        ],
+        "rank": 203869
+      },
+      {
+        "gloss": "(Old Testament) nephew of Abraham; God destroyed Sodom and Gomorrah but chose to spare Lot and his family who were told to flee without looking back at the destruction",
+        "label": "noun",
+        "lemmas": [
+          "lot",
+          "lotes"
+        ],
+        "rank": 203870
+      },
+      {
+        "gloss": "a parcel of land having fixed boundaries",
+        "label": "noun",
+        "lemmas": [
+          "lot"
+        ],
+        "rank": 203872
+      },
+      {
+        "gloss": "divide into lots, as of land, for example",
+        "label": "verb",
+        "lemmas": [
+          "lot"
+        ],
+        "rank": 203877
+      },
+      {
+        "gloss": "A name given to several species of Arctostaphylos, but mostly to A. glauca and A. pungens, shrubs of California, Oregon, etc., with reddish smooth bark, ovate or oval coriaceous evergreen leaves, and bearing clusters of red berries, which are said to be a favorite food of the grizzly bear.",
+        "label": "noun",
+        "lemmas": [
+          "manzanita"
+        ],
+        "rank": 209556
+      },
+      {
+        "gloss": "chiefly evergreen shrubs of warm dry areas of western North America",
+        "label": "noun",
+        "lemmas": [
+          "manzanita",
+          "manzanitas"
+        ],
+        "rank": 209557
+      },
+      {
+        "gloss": "an ear of corn",
+        "label": "noun",
+        "lemmas": [
+          "mealie"
+        ],
+        "rank": 212445
+      },
+      {
+        "gloss": "A young hawk; an eyas; hence, an unsophisticated person.",
+        "label": "noun",
+        "lemmas": [
+          "nias"
+        ],
+        "rank": 229647
+      },
+      {
+        "gloss": "the bulb of an onion plant",
+        "label": "noun",
+        "lemmas": [
+          "onion",
+          "onions"
+        ],
+        "rank": 237066
+      },
+      {
+        "gloss": "To open again.",
+        "label": "verb",
+        "lemmas": [
+          "reopen"
+        ],
+        "rank": 285774
+      },
+      {
+        "gloss": "open again or anew",
+        "label": "verb",
+        "lemmas": [
+          "reopen"
+        ],
+        "rank": 285775
+      },
+      {
+        "gloss": "imp. of Sink.",
+        "label": "verb",
+        "lemmas": [
+          "sank"
+        ],
+        "rank": 298479
+      },
+      {
+        "gloss": "of Sink",
+        "label": "",
+        "lemmas": [
+          "sank"
+        ],
+        "rank": 298480
+      },
+      {
+        "gloss": "an independent federal agency that administers compulsory military service",
+        "label": "noun",
+        "lemmas": [
+          "sss"
+        ],
+        "rank": 305166
+      },
+      {
+        "gloss": "A thin, narrow strip or bar of wood or metal; as, the slats of a window blind.",
+        "label": "noun",
+        "lemmas": [
+          "slat"
+        ],
+        "rank": 316162
+      },
+      {
+        "gloss": "To slap; to strike; to beat; to throw down violently.",
+        "label": "verb",
+        "lemmas": [
+          "slat"
+        ],
+        "rank": 316163
+      },
+      {
+        "gloss": "To split; to crack.",
+        "label": "verb",
+        "lemmas": [
+          "slat"
+        ],
+        "rank": 316164
+      },
+      {
+        "gloss": "To set on; to incite. See 3d Slate.",
+        "label": "verb",
+        "lemmas": [
+          "slat"
+        ],
+        "rank": 316165
+      },
+      {
+        "gloss": "a thin strip (wood or metal)",
+        "label": "noun",
+        "lemmas": [
+          "slat",
+          "slates",
+          "slats",
+          "spline"
+        ],
+        "rank": 316166
+      },
+      {
+        "gloss": "equip or bar with slats",
+        "label": "verb",
+        "lemmas": [
+          "slat"
+        ],
+        "rank": 316167
+      },
+      {
+        "gloss": "close the slats of (windows)",
+        "label": "verb",
+        "lemmas": [
+          "slat"
+        ],
+        "rank": 316168
+      },
+      {
+        "gloss": "A kind of small nail used by shoemakers.",
+        "label": "noun",
+        "lemmas": [
+          "sparable",
+          "sparables"
+        ],
+        "rank": 322706
+      },
+      {
+        "gloss": "A pit in which the dead body of a human being is deposited; a grave; a sepulcher.",
+        "label": "noun",
+        "lemmas": [
+          "tomb"
+        ],
+        "rank": 352730
+      },
+      {
+        "gloss": "A house or vault, formed wholly or partly in the earth, with walls and a roof, for the reception of the dead.",
+        "label": "noun",
+        "lemmas": [
+          "tomb"
+        ],
+        "rank": 352731
+      },
+      {
+        "gloss": "A monument erected to inclose the body and preserve the name and memory of the dead.",
+        "label": "noun",
+        "lemmas": [
+          "tomb"
+        ],
+        "rank": 352732
+      },
+      {
+        "gloss": "To place in a tomb; to bury; to inter; to entomb.",
+        "label": "verb",
+        "lemmas": [
+          "tomb"
+        ],
+        "rank": 352733
+      },
+      {
+        "gloss": "Same as Tripoli.",
+        "label": "noun",
+        "lemmas": [
+          "tripel",
+          "tripels"
+        ],
+        "rank": 358049
+      },
+      {
+        "gloss": "The collective lighter equipments or outfit of a bride, including clothes, jewelry, and the like; especially, that which is provided for her by her family.",
+        "label": "noun",
+        "lemmas": [
+          "trousseau"
+        ],
+        "rank": 358814
+      },
+      {
+        "gloss": "the personal outfit of a bride; clothes and accessories and linens",
+        "label": "noun",
+        "lemmas": [
+          "trousseau",
+          "trousseaus"
+        ],
+        "rank": 358815
+      },
+      {
+        "gloss": "a member of the Uniat Church",
+        "label": "noun",
+        "lemmas": [
+          "uniat",
+          "uniate",
+          "uniates",
+          "uniats"
+        ],
+        "rank": 365450
+      },
+      {
+        "gloss": "A member of the Greek Church, who nevertheless acknowledges the supremacy of the Pope of Rome; one of the United Greeks. Also used adjectively.",
+        "label": "noun",
+        "lemmas": [
+          "uniate"
+        ],
+        "rank": 365452
+      },
+      {
+        "gloss": "of or relating to former Eastern Christian or Orthodox churches that have been received under the jurisdiction of the Church of Rome but retain their own rituals and practices and canon law",
+        "label": "adjective",
+        "lemmas": [
+          "uniate"
+        ],
+        "rank": 365453
+      },
+      {
+        "gloss": "a life preserver in the form of a ring of buoyant material",
+        "label": "noun",
+        "lemmas": [
+          "lifebuoy",
+          "lifebuoys"
+        ],
+        "rank": 18446744073709551615
+      }
+    ]
+  }
+}

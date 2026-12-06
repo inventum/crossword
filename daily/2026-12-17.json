@@ -1,0 +1,1821 @@
+{
+  "date": "2026-12-17",
+  "seed": 20261221,
+  "puzzle": {
+    "schemaVersion": 1,
+    "id": "seed-20261221",
+    "title": "",
+    "author": "",
+    "rows": 10,
+    "cols": 10,
+    "grid": [
+      "CHILI#SPAR",
+      "FACET#LURE",
+      "OTOES#URDS",
+      "SENSE#NEO#",
+      "####LAGER#",
+      "#RUFFS####",
+      "#ANI#STUDY",
+      "RIMS#EAGLE",
+      "UTAH#RULES",
+      "MANY#TRYST"
+    ],
+    "rebus": {},
+    "clues": {
+      "across": [
+        {
+          "number": 1,
+          "text": "ground beef and chili peppers or chili powder often with tomatoes and kidney beans"
+        },
+        {
+          "number": 6,
+          "text": "any of various nonmetallic minerals (calcite or feldspar) that are light in color and transparent or translucent and cleavable"
+        },
+        {
+          "number": 10,
+          "text": "a distinct feature or element in a problem"
+        },
+        {
+          "number": 11,
+          "text": "qualities that attract by seeming to promise some kind of reward"
+        },
+        {
+          "number": 12,
+          "text": "Plural. a member of the Siouan people inhabiting the valleys of the Platte and Missouri rivers in Nebraska"
+        },
+        {
+          "number": 13,
+          "text": "Plural. goddess of fate: a giantess who personified the past"
+        },
+        {
+          "number": 14,
+          "text": "a general conscious awareness"
+        },
+        {
+          "number": 15,
+          "text": "(used as a combining form) recent or new"
+        },
+        {
+          "number": 16,
+          "text": "a camp defended by a circular formation of wagons"
+        },
+        {
+          "number": 18,
+          "text": "Plural. an external body part consisting of feathers or hair about the neck of a bird or other animal"
+        },
+        {
+          "number": 21,
+          "text": "black tropical American cuckoo"
+        },
+        {
+          "number": 22,
+          "text": "a detailed critical inspection"
+        },
+        {
+          "number": 27,
+          "text": "Plural. the shape of a raised edge of a more or less circular object"
+        },
+        {
+          "number": 28,
+          "text": "any of various large keen-sighted diurnal birds of prey noted for their broad wings and strong soaring flight"
+        },
+        {
+          "number": 29,
+          "text": "a state in the western United States; settled in 1847 by Mormons led by Brigham Young"
+        },
+        {
+          "number": 30,
+          "text": "Plural. a principle or condition that customarily governs behavior"
+        },
+        {
+          "number": 31,
+          "text": "a quantifier that can be used with count nouns and is often preceded by ‘as’ or ‘too’ or ‘so’ or ‘that’; amounting to a large but indefinite number; quantifier, plural pronoun; quantifier, plural"
+        },
+        {
+          "number": 32,
+          "text": "a date; usually with a member of the opposite sex"
+        }
+      ],
+      "down": [
+        {
+          "number": 1,
+          "text": "Plural. the corporate executive having financial authority to make appropriations and authorize expenditures for a firm"
+        },
+        {
+          "number": 2,
+          "text": "the emotion of intense dislike; a feeling of dislike so strong that it demands action"
+        },
+        {
+          "number": 3,
+          "text": "(computer science) a graphic symbol (usually a simple picture) that denotes a program or a command or a data file or a concept in a graphical user interface"
+        },
+        {
+          "number": 4,
+          "text": "the sediment from fermentation of an alcoholic beverage"
+        },
+        {
+          "number": 5,
+          "text": "The neuter reciprocal pronoun of It; as, the thing is good in itself; it stands by itself."
+        },
+        {
+          "number": 6,
+          "text": "of Sling"
+        },
+        {
+          "number": 7,
+          "text": "food prepared by cooking and straining or processed in a blender"
+        },
+        {
+          "number": 8,
+          "text": "a feeling of strong eagerness (usually in favor of a person or cause)"
+        },
+        {
+          "number": 9,
+          "text": "a widely distributed system consisting of all the cells able to ingest bacteria or colloidal particles etc., except for certain white blood cells"
+        },
+        {
+          "number": 17,
+          "text": "state categorically"
+        },
+        {
+          "number": 18,
+          "text": "an Indian side dish of yogurt and chopped cucumbers and spices"
+        },
+        {
+          "number": 19,
+          "text": "cause to lose one's nerve"
+        },
+        {
+          "number": 20,
+          "text": "of or relating to or resembling fish"
+        },
+        {
+          "number": 23,
+          "text": "The constellation Taurus."
+        },
+        {
+          "number": 24,
+          "text": "displeasing to the senses"
+        },
+        {
+          "number": 25,
+          "text": "Plural. a chronic skin disease occurring primarily in women between the ages of 20 and 40; characterized by an eruption of red lesions over the cheeks and bridge of the nose"
+        },
+        {
+          "number": 26,
+          "text": "See Yeast."
+        },
+        {
+          "number": 27,
+          "text": "beyond or deviating from the usual or expected"
+        }
+      ]
+    }
+  },
+  "thesaurus": {
+    "senses": [
+      {
+        "gloss": "to declare or affirm solemnly and formally as true",
+        "label": "verb",
+        "lemmas": [
+          "affirm",
+          "assert",
+          "aver",
+          "avow",
+          "avows",
+          "swan",
+          "swear",
+          "verify"
+        ],
+        "rank": 6744
+      },
+      {
+        "gloss": "consider in detail and subject to an analysis in order to discover essential features or meaning",
+        "label": "verb",
+        "lemmas": [
+          "analyse",
+          "analyze",
+          "canvass",
+          "examine",
+          "study"
+        ],
+        "rank": 13027
+      },
+      {
+        "gloss": "Alt. of Ano",
+        "label": "noun",
+        "lemmas": [
+          "ani"
+        ],
+        "rank": 14219
+      },
+      {
+        "gloss": "black tropical American cuckoo",
+        "label": "noun",
+        "lemmas": [
+          "ani",
+          "anis"
+        ],
+        "rank": 14220
+      },
+      {
+        "gloss": "Heat, in a literal sense; as, the ardor of the sun's rays.",
+        "label": "noun",
+        "lemmas": [
+          "ardor"
+        ],
+        "rank": 18973
+      },
+      {
+        "gloss": "Warmth or heat of passion or affection; eagerness; zeal; as, he pursues study with ardor; the fought with ardor; martial ardor.",
+        "label": "noun",
+        "lemmas": [
+          "ardor"
+        ],
+        "rank": 18974
+      },
+      {
+        "gloss": "Bright and effulgent spirits; seraphim.",
+        "label": "noun",
+        "lemmas": [
+          "ardor"
+        ],
+        "rank": 18975
+      },
+      {
+        "gloss": "a feeling of strong eagerness (usually in favor of a person or cause)",
+        "label": "noun",
+        "lemmas": [
+          "ardor",
+          "ardors",
+          "ardour",
+          "ardours",
+          "elan",
+          "elans",
+          "zeal",
+          "zeals"
+        ],
+        "rank": 18976
+      },
+      {
+        "gloss": "intense feeling of love",
+        "label": "noun",
+        "lemmas": [
+          "ardor",
+          "ardour"
+        ],
+        "rank": 18977
+      },
+      {
+        "gloss": "feelings of great warmth and intensity",
+        "label": "noun",
+        "lemmas": [
+          "ardor",
+          "ardour",
+          "fervencies",
+          "fervency",
+          "fervidness",
+          "fervidnesses",
+          "fervor",
+          "fervors",
+          "fervour",
+          "fire"
+        ],
+        "rank": 18978
+      },
+      {
+        "gloss": "a distinct feature or element in a problem",
+        "label": "noun",
+        "lemmas": [
+          "aspect",
+          "aspects",
+          "facet",
+          "facets"
+        ],
+        "rank": 21385
+      },
+      {
+        "gloss": "To affirm; to declare with assurance, or plainly and strongly; to state positively; to aver; to asseverate.",
+        "label": "verb",
+        "lemmas": [
+          "assert"
+        ],
+        "rank": 21752
+      },
+      {
+        "gloss": "To maintain; to defend.",
+        "label": "verb",
+        "lemmas": [
+          "assert"
+        ],
+        "rank": 21753
+      },
+      {
+        "gloss": "To maintain or defend, as a cause or a claim, by words or measures; to vindicate a claim or title to; as, to assert our rights and liberties.",
+        "label": "verb",
+        "lemmas": [
+          "assert"
+        ],
+        "rank": 21754
+      },
+      {
+        "gloss": "state categorically",
+        "label": "verb",
+        "lemmas": [
+          "assert",
+          "asseverate",
+          "maintain"
+        ],
+        "rank": 21755
+      },
+      {
+        "gloss": "insist on having one's opinions and rights recognized",
+        "label": "verb",
+        "lemmas": [
+          "assert"
+        ],
+        "rank": 21757
+      },
+      {
+        "gloss": "postulate positively and assertively",
+        "label": "verb",
+        "lemmas": [
+          "assert",
+          "insist"
+        ],
+        "rank": 21758
+      },
+      {
+        "gloss": "a secret rendezvous (especially between lovers)",
+        "label": "noun",
+        "lemmas": [
+          "assignation",
+          "assignations",
+          "tryst"
+        ],
+        "rank": 21870
+      },
+      {
+        "gloss": "provoking horror",
+        "label": "adjective",
+        "lemmas": [
+          "atrocious",
+          "frightful",
+          "horrible",
+          "horrifying",
+          "ugly"
+        ],
+        "rank": 23312
+      },
+      {
+        "gloss": "a branch of knowledge",
+        "label": "noun",
+        "lemmas": [
+          "bailiwick",
+          "discipline",
+          "disciplines",
+          "field",
+          "study",
+          "subject"
+        ],
+        "rank": 27010
+      },
+      {
+        "gloss": "anything that serves as an enticement",
+        "label": "noun",
+        "lemmas": [
+          "bait",
+          "baits",
+          "hook",
+          "lure",
+          "sweetener"
+        ],
+        "rank": 27043
+      },
+      {
+        "gloss": "something used to lure fish or other animals into danger so they can be trapped or killed",
+        "label": "noun",
+        "lemmas": [
+          "bait",
+          "decoy",
+          "lure"
+        ],
+        "rank": 27044
+      },
+      {
+        "gloss": "a state in the western United States; settled in 1847 by Mormons led by Brigham Young",
+        "label": "noun",
+        "lemmas": [
+          "ut",
+          "utah",
+          "utahs"
+        ],
+        "rank": 31745
+      },
+      {
+        "gloss": "any of various large keen-sighted diurnal birds of prey noted for their broad wings and strong soaring flight",
+        "label": "noun",
+        "lemmas": [
+          "eagle",
+          "eagles"
+        ],
+        "rank": 35772
+      },
+      {
+        "gloss": "the corporate executive having financial authority to make appropriations and authorize expenditures for a firm",
+        "label": "noun",
+        "lemmas": [
+          "cfo",
+          "cfos"
+        ],
+        "rank": 57403
+      },
+      {
+        "gloss": "very hot and finely tapering pepper of special pungency",
+        "label": "noun",
+        "lemmas": [
+          "chile",
+          "chili",
+          "chilli",
+          "chillis",
+          "chilly"
+        ],
+        "rank": 60413
+      },
+      {
+        "gloss": "A kind of red pepper. See Capsicum",
+        "label": "noun",
+        "lemmas": [
+          "chili"
+        ],
+        "rank": 60432
+      },
+      {
+        "gloss": "ground beef and chili peppers or chili powder often with tomatoes and kidney beans",
+        "label": "noun",
+        "lemmas": [
+          "chili",
+          "chilies",
+          "chilis"
+        ],
+        "rank": 60433
+      },
+      {
+        "gloss": "attentive consideration and meditation",
+        "label": "noun",
+        "lemmas": [
+          "cogitation",
+          "study"
+        ],
+        "rank": 67582
+      },
+      {
+        "gloss": "qualities that attract by seeming to promise some kind of reward",
+        "label": "noun",
+        "lemmas": [
+          "enticement",
+          "lure",
+          "lures"
+        ],
+        "rank": 69340
+      },
+      {
+        "gloss": "sound practical judgment",
+        "label": "noun",
+        "lemmas": [
+          "gumption",
+          "gumptions",
+          "sense"
+        ],
+        "rank": 70166
+      },
+      {
+        "gloss": "give careful consideration to",
+        "label": "verb",
+        "lemmas": [
+          "consider",
+          "study"
+        ],
+        "rank": 74047
+      },
+      {
+        "gloss": "think intently and at length, as for spiritual purposes",
+        "label": "verb",
+        "lemmas": [
+          "contemplate",
+          "meditate",
+          "study"
+        ],
+        "rank": 74853
+      },
+      {
+        "gloss": "beyond or deviating from the usual or expected",
+        "label": "adjective",
+        "lemmas": [
+          "curious",
+          "funny",
+          "odd",
+          "peculiar",
+          "peculiars",
+          "queer",
+          "queers",
+          "rum",
+          "rummy",
+          "rums",
+          "singular"
+        ],
+        "rank": 84400
+      },
+      {
+        "gloss": "morally reprehensible",
+        "label": "adjective",
+        "lemmas": [
+          "despicable",
+          "slimy",
+          "ugly",
+          "unworthy",
+          "vile",
+          "worthless",
+          "wretched"
+        ],
+        "rank": 93535
+      },
+      {
+        "gloss": "dislike intensely; feel antipathy or aversion towards",
+        "label": "verb",
+        "lemmas": [
+          "detest",
+          "hate"
+        ],
+        "rank": 94020
+      },
+      {
+        "gloss": "a chronic skin disease occurring primarily in women between the ages of 20 and 40; characterized by an eruption of red lesions over the cheeks and bridge of the nose",
+        "label": "noun",
+        "lemmas": [
+          "dle",
+          "dles"
+        ],
+        "rank": 97942
+      },
+      {
+        "gloss": "shoot two strokes under par",
+        "label": "verb",
+        "lemmas": [
+          "eagle"
+        ],
+        "rank": 103143
+      },
+      {
+        "gloss": "Any large, rapacious bird of the Falcon family, esp. of the genera Aquila and Haliaeetus. The eagle is remarkable for strength, size, graceful figure, keenness of vision, and extraordinary flight. The most noted species are the golden eagle (Aquila chrysaetus); the imperial eagle of Europe (A. mogilnik / imperialis); the American bald eagle (Haliaeetus leucocephalus); the European sea eagle (H. albicilla); and the great harpy eagle (Thrasaetus harpyia). The figure of the eagle, as the king of birds, is commonly used as an heraldic emblem, and also for standards and emblematic devices. See Bald eagle, Harpy, and Golden eagle.",
+        "label": "noun",
+        "lemmas": [
+          "eagle"
+        ],
+        "rank": 107469
+      },
+      {
+        "gloss": "A gold coin of the United States, of the value of ten dollars.",
+        "label": "noun",
+        "lemmas": [
+          "eagle"
+        ],
+        "rank": 107470
+      },
+      {
+        "gloss": "A northern constellation, containing Altair, a star of the first magnitude. See Aquila.",
+        "label": "noun",
+        "lemmas": [
+          "eagle"
+        ],
+        "rank": 107471
+      },
+      {
+        "gloss": "The figure of an eagle borne as an emblem on the standard of the ancient Romans, or so used upon the seal or standard of any people.",
+        "label": "noun",
+        "lemmas": [
+          "eagle"
+        ],
+        "rank": 107472
+      },
+      {
+        "gloss": "(golf) a score of two strokes under par on a hole",
+        "label": "noun",
+        "lemmas": [
+          "eagle"
+        ],
+        "rank": 107474
+      },
+      {
+        "gloss": "a former gold coin in the United States worth 10 dollars",
+        "label": "noun",
+        "lemmas": [
+          "eagle"
+        ],
+        "rank": 107475
+      },
+      {
+        "gloss": "an emblem representing power",
+        "label": "noun",
+        "lemmas": [
+          "eagle"
+        ],
+        "rank": 107476
+      },
+      {
+        "gloss": "shoot in two strokes under par",
+        "label": "verb",
+        "lemmas": [
+          "eagle"
+        ],
+        "rank": 107478
+      },
+      {
+        "gloss": "provoke someone to do something through (often false or exaggerated) promises or persuasion",
+        "label": "verb",
+        "lemmas": [
+          "entice",
+          "lure",
+          "tempt"
+        ],
+        "rank": 114650
+      },
+      {
+        "gloss": "A little face; a small, plane surface; as, the facets of a diamond.",
+        "label": "noun",
+        "lemmas": [
+          "facet"
+        ],
+        "rank": 122541
+      },
+      {
+        "gloss": "A smooth circumscribed surface; as, the articular facet of a bone.",
+        "label": "noun",
+        "lemmas": [
+          "facet"
+        ],
+        "rank": 122542
+      },
+      {
+        "gloss": "The narrow plane surface between flutings of a column.",
+        "label": "noun",
+        "lemmas": [
+          "facet"
+        ],
+        "rank": 122543
+      },
+      {
+        "gloss": "One of the numerous small eyes which make up the compound eyes of insects and crustaceans.",
+        "label": "noun",
+        "lemmas": [
+          "facet"
+        ],
+        "rank": 122544
+      },
+      {
+        "gloss": "To cut facets or small faces upon; as, to facet a diamond.",
+        "label": "verb",
+        "lemmas": [
+          "facet"
+        ],
+        "rank": 122545
+      },
+      {
+        "gloss": "a smooth surface (as of a bone or cut gemstone)",
+        "label": "noun",
+        "lemmas": [
+          "facet"
+        ],
+        "rank": 122547
+      },
+      {
+        "gloss": "perceive by a physical sensation, e.g., coming from the skin or muscles",
+        "label": "verb",
+        "lemmas": [
+          "feel",
+          "sense"
+        ],
+        "rank": 126769
+      },
+      {
+        "gloss": "Consisting of fish; fishlike; having the qualities or taste of fish; abounding in fish.",
+        "label": "adjective",
+        "lemmas": [
+          "fishy"
+        ],
+        "rank": 130199
+      },
+      {
+        "gloss": "Extravagant, like some stories about catching fish; improbable; also, rank or foul.",
+        "label": "adjective",
+        "lemmas": [
+          "fishy"
+        ],
+        "rank": 130200
+      },
+      {
+        "gloss": "of or relating to or resembling fish",
+        "label": "adjective",
+        "lemmas": [
+          "fishy"
+        ],
+        "rank": 130201
+      },
+      {
+        "gloss": "not as expected",
+        "label": "adjective",
+        "lemmas": [
+          "fishy",
+          "funny",
+          "shady",
+          "suspect",
+          "suspectes",
+          "suspects",
+          "suspicious"
+        ],
+        "rank": 130202
+      },
+      {
+        "gloss": "an external body part consisting of feathers or hair about the neck of a bird or other animal",
+        "label": "noun",
+        "lemmas": [
+          "frill",
+          "ruff",
+          "ruffes",
+          "ruffs"
+        ],
+        "rank": 137854
+      },
+      {
+        "gloss": "To have a great aversion to, with a strong desire that evil should befall the person toward whom the feeling is directed; to dislike intensely; to detest; as, to hate one's enemies; to hate hypocrisy.",
+        "label": "noun",
+        "lemmas": [
+          "hate"
+        ],
+        "rank": 159343
+      },
+      {
+        "gloss": "To be very unwilling; followed by an infinitive, or a substantive clause with that; as, to hate to get into debt; to hate that anything should be wasted.",
+        "label": "noun",
+        "lemmas": [
+          "hate"
+        ],
+        "rank": 159344
+      },
+      {
+        "gloss": "To love less, relatively.",
+        "label": "noun",
+        "lemmas": [
+          "hate"
+        ],
+        "rank": 159345
+      },
+      {
+        "gloss": "Strong aversion coupled with desire that evil should befall the person toward whom the feeling is directed; as exercised toward things, intense dislike; hatred; detestation; -- opposed to love.",
+        "label": "verb",
+        "lemmas": [
+          "hate"
+        ],
+        "rank": 159346
+      },
+      {
+        "gloss": "the emotion of intense dislike; a feeling of dislike so strong that it demands action",
+        "label": "noun",
+        "lemmas": [
+          "hate",
+          "hatred",
+          "hatreds"
+        ],
+        "rank": 159347
+      },
+      {
+        "gloss": "to have and express negative sentiments about a person",
+        "label": "verb",
+        "lemmas": [
+          "hate"
+        ],
+        "rank": 159349
+      },
+      {
+        "gloss": "learn by reading books",
+        "label": "verb",
+        "lemmas": [
+          "study"
+        ],
+        "rank": 164529
+      },
+      {
+        "gloss": "An image or representation; a portrait or pretended portrait.",
+        "label": "noun",
+        "lemmas": [
+          "icon"
+        ],
+        "rank": 170980
+      },
+      {
+        "gloss": "(computer science) a graphic symbol (usually a simple picture) that denotes a program or a command or a data file or a concept in a graphical user interface",
+        "label": "noun",
+        "lemmas": [
+          "icon",
+          "icones",
+          "icons"
+        ],
+        "rank": 170981
+      },
+      {
+        "gloss": "a visual representation (of an object or scene or person or abstraction) produced on a surface",
+        "label": "noun",
+        "lemmas": [
+          "icon",
+          "ikon",
+          "ikons",
+          "image",
+          "picture",
+          "picturees",
+          "pictures"
+        ],
+        "rank": 170982
+      },
+      {
+        "gloss": "a conventional religious painting in oil on a small wooden panel; venerated in the Eastern Church",
+        "label": "noun",
+        "lemmas": [
+          "icon",
+          "ikon"
+        ],
+        "rank": 170983
+      },
+      {
+        "gloss": "The neuter reciprocal pronoun of It; as, the thing is good in itself; it stands by itself.",
+        "label": "pronoun",
+        "lemmas": [
+          "itself"
+        ],
+        "rank": 184938
+      },
+      {
+        "gloss": "a camp defended by a circular formation of wagons",
+        "label": "noun",
+        "lemmas": [
+          "laager",
+          "laagers",
+          "lager",
+          "lagers"
+        ],
+        "rank": 192350
+      },
+      {
+        "gloss": "Lager beer.",
+        "label": "noun",
+        "lemmas": [
+          "lager"
+        ],
+        "rank": 193212
+      },
+      {
+        "gloss": "a general term for beer made with bottom fermenting yeast (usually by decoction mashing); originally it was brewed in March or April and matured until September",
+        "label": "noun",
+        "lemmas": [
+          "lager"
+        ],
+        "rank": 193214
+      },
+      {
+        "gloss": "be a student of a certain subject",
+        "label": "verb",
+        "lemmas": [
+          "learn",
+          "read",
+          "study",
+          "take"
+        ],
+        "rank": 196354
+      },
+      {
+        "gloss": "of Lee",
+        "label": "noun",
+        "lemmas": [
+          "lees"
+        ],
+        "rank": 196755
+      },
+      {
+        "gloss": "Dregs. See 2d Lee.",
+        "label": "noun",
+        "lemmas": [
+          "lees"
+        ],
+        "rank": 196756
+      },
+      {
+        "gloss": "A leash.",
+        "label": "noun",
+        "lemmas": [
+          "lees"
+        ],
+        "rank": 196757
+      },
+      {
+        "gloss": "the sediment from fermentation of an alcoholic beverage",
+        "label": "noun",
+        "lemmas": [
+          "lees"
+        ],
+        "rank": 196758
+      },
+      {
+        "gloss": "A contrivance somewhat resembling a bird, and often baited with raw meat; -- used by falconers in recalling hawks.",
+        "label": "noun",
+        "lemmas": [
+          "lure"
+        ],
+        "rank": 205283
+      },
+      {
+        "gloss": "Any enticement; that which invites by the prospect of advantage or pleasure; a decoy.",
+        "label": "noun",
+        "lemmas": [
+          "lure"
+        ],
+        "rank": 205284
+      },
+      {
+        "gloss": "A velvet smoothing brush.",
+        "label": "noun",
+        "lemmas": [
+          "lure"
+        ],
+        "rank": 205285
+      },
+      {
+        "gloss": "To draw to the lure; hence, to allure or invite by means of anything that promises pleasure or advantage; to entice; to attract.",
+        "label": "noun",
+        "lemmas": [
+          "lure"
+        ],
+        "rank": 205286
+      },
+      {
+        "gloss": "To recall a hawk or other animal.",
+        "label": "verb",
+        "lemmas": [
+          "lure"
+        ],
+        "rank": 205287
+      },
+      {
+        "gloss": "A retinue of servants; a household.",
+        "label": "noun",
+        "lemmas": [
+          "many"
+        ],
+        "rank": 209536
+      },
+      {
+        "gloss": "Consisting of a great number; numerous; not few.",
+        "label": "adjective",
+        "lemmas": [
+          "many"
+        ],
+        "rank": 209537
+      },
+      {
+        "gloss": "The populace; the common people; the majority of people, or of a community.",
+        "label": "adjective",
+        "lemmas": [
+          "many"
+        ],
+        "rank": 209538
+      },
+      {
+        "gloss": "A large or considerable number.",
+        "label": "adjective",
+        "lemmas": [
+          "many"
+        ],
+        "rank": 209539
+      },
+      {
+        "gloss": "a quantifier that can be used with count nouns and is often preceded by ‘as’ or ‘too’ or ‘so’ or ‘that’; amounting to a large but indefinite number; quantifier, plural pronoun; quantifier, plural",
+        "label": "adjective",
+        "lemmas": [
+          "many",
+          "manys"
+        ],
+        "rank": 209540
+      },
+      {
+        "gloss": "(used as a combining form) recent or new",
+        "label": "adjective",
+        "lemmas": [
+          "neo"
+        ],
+        "rank": 228350
+      },
+      {
+        "gloss": "A prefix meaning new, recent, late; and in chemistry designating specifically that variety of metameric hydrocarbons which, when the name was applied, had been recently classified, and in which at least one carbon atom in connected directly with four other carbon atoms; -- contrasted with normal and iso-; as, neopentane; the neoparaffins. Also used adjectively.",
+        "label": "",
+        "lemmas": [
+          "neo"
+        ],
+        "rank": 228352
+      },
+      {
+        "gloss": "a member of the Siouan people inhabiting the valleys of the Platte and Missouri rivers in Nebraska",
+        "label": "noun",
+        "lemmas": [
+          "oto",
+          "otoe",
+          "otoes",
+          "otos"
+        ],
+        "rank": 240451
+      },
+      {
+        "gloss": "A dish made by boiling any article of food to a pulp and rubbing it through a sieve; as, a puree of fish, or of potatoes; especially, a soup the thickening of which is so treated.",
+        "label": "noun",
+        "lemmas": [
+          "puree"
+        ],
+        "rank": 273820
+      },
+      {
+        "gloss": "food prepared by cooking and straining or processed in a blender",
+        "label": "noun",
+        "lemmas": [
+          "puree",
+          "purees"
+        ],
+        "rank": 273821
+      },
+      {
+        "gloss": "rub through a strainer or process in an electric blender",
+        "label": "verb",
+        "lemmas": [
+          "puree",
+          "strain"
+        ],
+        "rank": 273822
+      },
+      {
+        "gloss": "an Indian side dish of yogurt and chopped cucumbers and spices",
+        "label": "noun",
+        "lemmas": [
+          "raita"
+        ],
+        "rank": 278362
+      },
+      {
+        "gloss": "a principle or condition that customarily governs behavior",
+        "label": "noun",
+        "lemmas": [
+          "regulation",
+          "rule",
+          "rules"
+        ],
+        "rank": 284118
+      },
+      {
+        "gloss": "a date; usually with a member of the opposite sex",
+        "label": "noun",
+        "lemmas": [
+          "rendezvous",
+          "tryst",
+          "trystes",
+          "trysts"
+        ],
+        "rank": 285562
+      },
+      {
+        "gloss": "a written document describing the findings of some individual or group",
+        "label": "noun",
+        "lemmas": [
+          "report",
+          "reports",
+          "study"
+        ],
+        "rank": 286193
+      },
+      {
+        "gloss": "of Res",
+        "label": "noun",
+        "lemmas": [
+          "res"
+        ],
+        "rank": 286886
+      },
+      {
+        "gloss": "A thing; the particular thing; a matter; a point.",
+        "label": "noun",
+        "lemmas": [
+          "res"
+        ],
+        "rank": 286887
+      },
+      {
+        "gloss": "a widely distributed system consisting of all the cells able to ingest bacteria or colloidal particles etc., except for certain white blood cells",
+        "label": "noun",
+        "lemmas": [
+          "res",
+          "reses"
+        ],
+        "rank": 286888
+      },
+      {
+        "gloss": "the shape of a raised edge of a more or less circular object",
+        "label": "noun",
+        "lemmas": [
+          "rim",
+          "rimes",
+          "rims"
+        ],
+        "rank": 290981
+      },
+      {
+        "gloss": "A kind of intoxicating liquor distilled from cane juice, or from the scummings of the boiled juice, or from treacle or molasses, or from the lees of former distillations. Also, sometimes used colloquially as a generic or a collective name for intoxicating liquor.",
+        "label": "noun",
+        "lemmas": [
+          "rum"
+        ],
+        "rank": 295067
+      },
+      {
+        "gloss": "Old-fashioned; queer; odd; as, a rum idea; a rum fellow.",
+        "label": "adjective",
+        "lemmas": [
+          "rum"
+        ],
+        "rank": 295068
+      },
+      {
+        "gloss": "A queer or odd person or thing; a country parson.",
+        "label": "noun",
+        "lemmas": [
+          "rum"
+        ],
+        "rank": 295069
+      },
+      {
+        "gloss": "liquor distilled from fermented molasses",
+        "label": "noun",
+        "lemmas": [
+          "rum"
+        ],
+        "rank": 295071
+      },
+      {
+        "gloss": "a card game based on collecting sets and sequences; the winner is the first to meld all their cards",
+        "label": "noun",
+        "lemmas": [
+          "rum",
+          "rummy"
+        ],
+        "rank": 295072
+      },
+      {
+        "gloss": "the faculty through which the external world is apprehended",
+        "label": "noun",
+        "lemmas": [
+          "sensation",
+          "sense",
+          "sentience",
+          "sentiency"
+        ],
+        "rank": 306446
+      },
+      {
+        "gloss": "A faculty, possessed by animals, of perceiving external objects by means of impressions made upon certain organs (sensory or sense organs) of the body, or of perceiving changes in the condition of the body; as, the senses of sight, smell, hearing, taste, and touch. See Muscular sense, under Muscular, and Temperature sense, under Temperature.",
+        "label": "verb",
+        "lemmas": [
+          "sense"
+        ],
+        "rank": 306464
+      },
+      {
+        "gloss": "Perception by the sensory organs of the body; sensation; sensibility; feeling.",
+        "label": "verb",
+        "lemmas": [
+          "sense"
+        ],
+        "rank": 306465
+      },
+      {
+        "gloss": "Perception through the intellect; apprehension; recognition; understanding; discernment; appreciation.",
+        "label": "verb",
+        "lemmas": [
+          "sense"
+        ],
+        "rank": 306466
+      },
+      {
+        "gloss": "Sound perception and reasoning; correct judgment; good mental capacity; understanding; also, that which is sound, true, or reasonable; rational meaning.",
+        "label": "verb",
+        "lemmas": [
+          "sense"
+        ],
+        "rank": 306467
+      },
+      {
+        "gloss": "That which is felt or is held as a sentiment, view, or opinion; judgment; notion; opinion.",
+        "label": "verb",
+        "lemmas": [
+          "sense"
+        ],
+        "rank": 306468
+      },
+      {
+        "gloss": "Meaning; import; signification; as, the true sense of words or phrases; the sense of a remark.",
+        "label": "verb",
+        "lemmas": [
+          "sense"
+        ],
+        "rank": 306469
+      },
+      {
+        "gloss": "Moral perception or appreciation.",
+        "label": "verb",
+        "lemmas": [
+          "sense"
+        ],
+        "rank": 306470
+      },
+      {
+        "gloss": "One of two opposite directions in which a line, surface, or volume, may be supposed to be described by the motion of a point, line, or surface.",
+        "label": "verb",
+        "lemmas": [
+          "sense"
+        ],
+        "rank": 306471
+      },
+      {
+        "gloss": "To perceive by the senses; to recognize.",
+        "label": "verb",
+        "lemmas": [
+          "sense"
+        ],
+        "rank": 306472
+      },
+      {
+        "gloss": "a general conscious awareness",
+        "label": "noun",
+        "lemmas": [
+          "sense"
+        ],
+        "rank": 306473
+      },
+      {
+        "gloss": "the meaning of a word or expression; the way in which a word or expression or situation can be interpreted",
+        "label": "noun",
+        "lemmas": [
+          "sense",
+          "signified",
+          "signifieds"
+        ],
+        "rank": 306474
+      },
+      {
+        "gloss": "a natural appreciation or ability",
+        "label": "noun",
+        "lemmas": [
+          "sense"
+        ],
+        "rank": 306477
+      },
+      {
+        "gloss": "detect some circumstance or entity automatically",
+        "label": "verb",
+        "lemmas": [
+          "sense"
+        ],
+        "rank": 306479
+      },
+      {
+        "gloss": "become aware of not through the senses but instinctively",
+        "label": "verb",
+        "lemmas": [
+          "sense",
+          "smell"
+        ],
+        "rank": 306480
+      },
+      {
+        "gloss": "discern",
+        "label": "verb",
+        "lemmas": [
+          "sense"
+        ],
+        "rank": 306481
+      },
+      {
+        "gloss": "preliminary drawing for later elaboration",
+        "label": "noun",
+        "lemmas": [
+          "sketch",
+          "sketches",
+          "sketchs",
+          "study"
+        ],
+        "rank": 315271
+      },
+      {
+        "gloss": "of Sling",
+        "label": "verb",
+        "lemmas": [
+          "slung"
+        ],
+        "rank": 317524
+      },
+      {
+        "gloss": "of Sling",
+        "label": "verb",
+        "lemmas": [
+          "slung"
+        ],
+        "rank": 317525
+      },
+      {
+        "gloss": "imp. & p. p. of Sling.",
+        "label": "verb",
+        "lemmas": [
+          "slung"
+        ],
+        "rank": 317526
+      },
+      {
+        "gloss": "An old name for a nonmetallic mineral, usually cleavable and somewhat lustrous; as, calc spar, or calcite, fluor spar, etc. It was especially used in the case of the gangue minerals of a metalliferous vein.",
+        "label": "noun",
+        "lemmas": [
+          "spar"
+        ],
+        "rank": 322686
+      },
+      {
+        "gloss": "A general term any round piece of timber used as a mast, yard, boom, or gaff.",
+        "label": "verb",
+        "lemmas": [
+          "spar"
+        ],
+        "rank": 322687
+      },
+      {
+        "gloss": "Formerly, a piece of timber, in a general sense; -- still applied locally to rafters.",
+        "label": "verb",
+        "lemmas": [
+          "spar"
+        ],
+        "rank": 322688
+      },
+      {
+        "gloss": "The bar of a gate or door.",
+        "label": "verb",
+        "lemmas": [
+          "spar"
+        ],
+        "rank": 322689
+      },
+      {
+        "gloss": "To bolt; to bar.",
+        "label": "verb",
+        "lemmas": [
+          "spar"
+        ],
+        "rank": 322690
+      },
+      {
+        "gloss": "To To supply or equip with spars, as a vessel.",
+        "label": "verb",
+        "lemmas": [
+          "spar"
+        ],
+        "rank": 322691
+      },
+      {
+        "gloss": "To strike with the feet or spurs, as cocks do.",
+        "label": "verb",
+        "lemmas": [
+          "spar"
+        ],
+        "rank": 322692
+      },
+      {
+        "gloss": "To use the fists and arms scientifically in attack or defense; to contend or combat with the fists, as for exercise or amusement; to box.",
+        "label": "verb",
+        "lemmas": [
+          "spar"
+        ],
+        "rank": 322693
+      },
+      {
+        "gloss": "To contest in words; to wrangle.",
+        "label": "verb",
+        "lemmas": [
+          "spar"
+        ],
+        "rank": 322694
+      },
+      {
+        "gloss": "A contest at sparring or boxing.",
+        "label": "noun",
+        "lemmas": [
+          "spar"
+        ],
+        "rank": 322695
+      },
+      {
+        "gloss": "A movement of offense or defense in boxing.",
+        "label": "noun",
+        "lemmas": [
+          "spar"
+        ],
+        "rank": 322696
+      },
+      {
+        "gloss": "any of various nonmetallic minerals (calcite or feldspar) that are light in color and transparent or translucent and cleavable",
+        "label": "noun",
+        "lemmas": [
+          "spar",
+          "spares",
+          "spars"
+        ],
+        "rank": 322697
+      },
+      {
+        "gloss": "a stout rounded pole of wood or metal used to support rigging",
+        "label": "noun",
+        "lemmas": [
+          "spar"
+        ],
+        "rank": 322698
+      },
+      {
+        "gloss": "making the motions of attack and defense with the fists and arms; a part of training for a boxer",
+        "label": "noun",
+        "lemmas": [
+          "spar",
+          "sparring"
+        ],
+        "rank": 322699
+      },
+      {
+        "gloss": "furnish with spars",
+        "label": "verb",
+        "lemmas": [
+          "spar"
+        ],
+        "rank": 322700
+      },
+      {
+        "gloss": "fight with spurs",
+        "label": "verb",
+        "lemmas": [
+          "spar"
+        ],
+        "rank": 322701
+      },
+      {
+        "gloss": "box lightly",
+        "label": "verb",
+        "lemmas": [
+          "spar"
+        ],
+        "rank": 322702
+      },
+      {
+        "gloss": "fight verbally",
+        "label": "verb",
+        "lemmas": [
+          "spar"
+        ],
+        "rank": 322703
+      },
+      {
+        "gloss": "A setting of the mind or thoughts upon a subject; hence, application of mind to books, arts, or science, or to any subject, for the purpose of acquiring knowledge.",
+        "label": "verb",
+        "lemmas": [
+          "study"
+        ],
+        "rank": 333966
+      },
+      {
+        "gloss": "Mental occupation; absorbed or thoughtful attention; meditation; contemplation.",
+        "label": "verb",
+        "lemmas": [
+          "study"
+        ],
+        "rank": 333967
+      },
+      {
+        "gloss": "Any particular branch of learning that is studied; any object of attentive consideration.",
+        "label": "verb",
+        "lemmas": [
+          "study"
+        ],
+        "rank": 333968
+      },
+      {
+        "gloss": "A building or apartment devoted to study or to literary work.",
+        "label": "verb",
+        "lemmas": [
+          "study"
+        ],
+        "rank": 333969
+      },
+      {
+        "gloss": "A representation or rendering of any object or scene intended, not for exhibition as an original work of art, but for the information, instruction, or assistance of the maker; as, a study of heads or of hands for a figure picture.",
+        "label": "verb",
+        "lemmas": [
+          "study"
+        ],
+        "rank": 333970
+      },
+      {
+        "gloss": "A piece for special practice. See Etude.",
+        "label": "verb",
+        "lemmas": [
+          "study"
+        ],
+        "rank": 333971
+      },
+      {
+        "gloss": "To fix the mind closely upon a subject; to dwell upon anything in thought; to muse; to ponder.",
+        "label": "noun",
+        "lemmas": [
+          "study"
+        ],
+        "rank": 333972
+      },
+      {
+        "gloss": "To apply the mind to books or learning.",
+        "label": "noun",
+        "lemmas": [
+          "study"
+        ],
+        "rank": 333973
+      },
+      {
+        "gloss": "To endeavor diligently; to be zealous.",
+        "label": "noun",
+        "lemmas": [
+          "study"
+        ],
+        "rank": 333974
+      },
+      {
+        "gloss": "To apply the mind to; to read and examine for the purpose of learning and understanding; as, to study law or theology; to study languages.",
+        "label": "verb",
+        "lemmas": [
+          "study"
+        ],
+        "rank": 333975
+      },
+      {
+        "gloss": "To consider attentively; to examine closely; as, to study the work of nature.",
+        "label": "verb",
+        "lemmas": [
+          "study"
+        ],
+        "rank": 333976
+      },
+      {
+        "gloss": "To form or arrange by previous thought; to con over, as in committing to memory; as, to study a speech.",
+        "label": "verb",
+        "lemmas": [
+          "study"
+        ],
+        "rank": 333977
+      },
+      {
+        "gloss": "To make an object of study; to aim at sedulously; to devote one's thoughts to; as, to study the welfare of others; to study variety in composition.",
+        "label": "verb",
+        "lemmas": [
+          "study"
+        ],
+        "rank": 333978
+      },
+      {
+        "gloss": "a detailed critical inspection",
+        "label": "noun",
+        "lemmas": [
+          "study",
+          "studys",
+          "survey",
+          "surveys"
+        ],
+        "rank": 333979
+      },
+      {
+        "gloss": "applying the mind to learning and understanding a subject (especially by reading)",
+        "label": "noun",
+        "lemmas": [
+          "study",
+          "work"
+        ],
+        "rank": 333980
+      },
+      {
+        "gloss": "a state of deep mental absorption",
+        "label": "noun",
+        "lemmas": [
+          "study"
+        ],
+        "rank": 333982
+      },
+      {
+        "gloss": "a room used for reading and writing and studying",
+        "label": "noun",
+        "lemmas": [
+          "study"
+        ],
+        "rank": 333983
+      },
+      {
+        "gloss": "someone who memorizes quickly and easily (as the lines for a part in a play)",
+        "label": "noun",
+        "lemmas": [
+          "study"
+        ],
+        "rank": 333987
+      },
+      {
+        "gloss": "a composition intended to develop one aspect of the performer's technique",
+        "label": "noun",
+        "lemmas": [
+          "study"
+        ],
+        "rank": 333988
+      },
+      {
+        "gloss": "be a student; follow a course of study; be enrolled at an institute of learning",
+        "label": "verb",
+        "lemmas": [
+          "study"
+        ],
+        "rank": 333990
+      },
+      {
+        "gloss": "inclined to anger or bad feelings with overtones of menace",
+        "label": "adjective",
+        "lemmas": [
+          "surly",
+          "ugly"
+        ],
+        "rank": 338798
+      },
+      {
+        "gloss": "The constellation Taurus.",
+        "label": "noun",
+        "lemmas": [
+          "taur"
+        ],
+        "rank": 344504
+      },
+      {
+        "gloss": "Trust.",
+        "label": "noun",
+        "lemmas": [
+          "tryst"
+        ],
+        "rank": 359422
+      },
+      {
+        "gloss": "An appointment to meet; also, an appointed place or time of meeting; as, to keep tryst; to break tryst.",
+        "label": "noun",
+        "lemmas": [
+          "tryst"
+        ],
+        "rank": 359423
+      },
+      {
+        "gloss": "To trust.",
+        "label": "noun",
+        "lemmas": [
+          "tryst"
+        ],
+        "rank": 359424
+      },
+      {
+        "gloss": "To agree with to meet at a certain place; to make an appointment with.",
+        "label": "noun",
+        "lemmas": [
+          "tryst"
+        ],
+        "rank": 359425
+      },
+      {
+        "gloss": "To mutually agree to meet at a certain place.",
+        "label": "verb",
+        "lemmas": [
+          "tryst"
+        ],
+        "rank": 359426
+      },
+      {
+        "gloss": "Offensive to the sight; contrary to beauty; being of disagreeable or loathsome aspect; unsightly; repulsive; deformed.",
+        "label": "adjective",
+        "lemmas": [
+          "ugly"
+        ],
+        "rank": 362030
+      },
+      {
+        "gloss": "Ill-natured; crossgrained; quarrelsome; as, an ugly temper; to feel ugly.",
+        "label": "adjective",
+        "lemmas": [
+          "ugly"
+        ],
+        "rank": 362031
+      },
+      {
+        "gloss": "Unpleasant; disagreeable; likely to cause trouble or loss; as, an ugly rumor; an ugly customer.",
+        "label": "adjective",
+        "lemmas": [
+          "ugly"
+        ],
+        "rank": 362032
+      },
+      {
+        "gloss": "A shade for the face, projecting from the bonnet.",
+        "label": "noun",
+        "lemmas": [
+          "ugly"
+        ],
+        "rank": 362033
+      },
+      {
+        "gloss": "To make ugly.",
+        "label": "verb",
+        "lemmas": [
+          "ugly"
+        ],
+        "rank": 362034
+      },
+      {
+        "gloss": "displeasing to the senses",
+        "label": "adjective",
+        "lemmas": [
+          "uglies",
+          "ugly"
+        ],
+        "rank": 362035
+      },
+      {
+        "gloss": "To deprive of the distinctive qualities of a human being, as reason, or the like.",
+        "label": "verb",
+        "lemmas": [
+          "unman"
+        ],
+        "rank": 366366
+      },
+      {
+        "gloss": "To emasculate; to deprive of virility.",
+        "label": "verb",
+        "lemmas": [
+          "unman"
+        ],
+        "rank": 366367
+      },
+      {
+        "gloss": "To deprive of the courage and fortitude of a man; to break or subdue the manly spirit in; to cause to despond; to dishearten; to make womanish.",
+        "label": "verb",
+        "lemmas": [
+          "unman"
+        ],
+        "rank": 366368
+      },
+      {
+        "gloss": "To deprive of men; as, to unman a ship.",
+        "label": "verb",
+        "lemmas": [
+          "unman"
+        ],
+        "rank": 366369
+      },
+      {
+        "gloss": "cause to lose one's nerve",
+        "label": "verb",
+        "lemmas": [
+          "unman"
+        ],
+        "rank": 366370
+      },
+      {
+        "gloss": "goddess of fate: a giantess who personified the past",
+        "label": "noun",
+        "lemmas": [
+          "urd",
+          "urds",
+          "urth"
+        ],
+        "rank": 369040
+      },
+      {
+        "gloss": "See Yeast.",
+        "label": "noun",
+        "lemmas": [
+          "yest"
+        ],
+        "rank": 387157
+      }
+    ]
+  }
+}

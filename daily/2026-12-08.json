@@ -1,0 +1,1176 @@
+{
+  "date": "2026-12-08",
+  "seed": 20261208,
+  "puzzle": {
+    "schemaVersion": 1,
+    "id": "seed-20261208",
+    "title": "",
+    "author": "",
+    "rows": 10,
+    "cols": 10,
+    "grid": [
+      "FLOODLAMP#",
+      "PORCELLIO#",
+      "SIGHTBILL#",
+      "#NYSE#BOY#",
+      "####CRISP#",
+      "#FAITH####",
+      "#ABM#YELL#",
+      "#CHANTRIES",
+      "#TOUGHNESS",
+      "#ARMAMENTS"
+    ],
+    "rebus": {},
+    "clues": {
+      "across": [
+        {
+          "number": 1,
+          "text": "light that is a source of artificial illumination having a broad beam; used in photography"
+        },
+        {
+          "number": 10,
+          "text": "Old World genus of isopod crustaceans"
+        },
+        {
+          "number": 11,
+          "text": "a draft payable on presentation"
+        },
+        {
+          "number": 12,
+          "text": "a stock exchange in New York, located at 11 Wall Street"
+        },
+        {
+          "number": 13,
+          "text": "a youthful male person"
+        },
+        {
+          "number": 14,
+          "text": "(of something seen or heard) clearly defined"
+        },
+        {
+          "number": 16,
+          "text": "a strong belief in a supernatural power or powers that control human destiny"
+        },
+        {
+          "number": 19,
+          "text": "a defensive missile designed to shoot down incoming intercontinental ballistic missiles"
+        },
+        {
+          "number": 20,
+          "text": "a loud utterance; often in protest or opposition"
+        },
+        {
+          "number": 24,
+          "text": "of Chantry"
+        },
+        {
+          "number": 27,
+          "text": "enduring strength and energy"
+        },
+        {
+          "number": 28,
+          "text": "Plural. weaponry used by military or naval force"
+        }
+      ],
+      "down": [
+        {
+          "number": 1,
+          "text": "an agency in the General Services Administration that is a security organization to provide a safe environment where Federal agencies can conduct their business"
+        },
+        {
+          "number": 2,
+          "text": "a cut of meat taken from the side and back of an animal between the ribs and the rump"
+        },
+        {
+          "number": 3,
+          "text": "any act of immoderate indulgence"
+        },
+        {
+          "number": 4,
+          "text": "United States newspaper publisher (1858-1935)"
+        },
+        {
+          "number": 5,
+          "text": "discover or determine the existence, presence, or fact of by perception with the eyes"
+        },
+        {
+          "number": 6,
+          "text": "a three-year law degree"
+        },
+        {
+          "number": 7,
+          "text": "(law) a defense by an accused person purporting to show that they could not have committed the crime in question"
+        },
+        {
+          "number": 8,
+          "text": "Plural. small drought-resistant sorghums having large yellow or whitish grains"
+        },
+        {
+          "number": 9,
+          "text": "a small vascular growth on the surface of a mucous membrane"
+        },
+        {
+          "number": 15,
+          "text": "the basic rhythmic unit in a piece of music"
+        },
+        {
+          "number": 16,
+          "text": "of Factum"
+        },
+        {
+          "number": 17,
+          "text": "find repugnant"
+        },
+        {
+          "number": 18,
+          "text": "(Islam) the man who leads prayers in a mosque; for Shiites an imam is a recognized authority on Islamic theology and law and a spiritual guide"
+        },
+        {
+          "number": 21,
+          "text": "bulky greyish-brown eagle with a short wedge-shaped white tail; of Europe and Greenland"
+        },
+        {
+          "number": 22,
+          "text": "the right to take another's property if an obligation is not discharged"
+        },
+        {
+          "number": 23,
+          "text": "To listen."
+        },
+        {
+          "number": 25,
+          "text": "a combat support agency that provides geographic intelligence in support of national security"
+        },
+        {
+          "number": 26,
+          "text": "an independent federal agency that administers compulsory military service"
+        }
+      ]
+    }
+  },
+  "thesaurus": {
+    "senses": [
+      {
+        "gloss": "To shrink back with shuddering from; to regard with horror or detestation; to feel excessive repugnance toward; to detest to extremity; to loathe.",
+        "label": "verb",
+        "lemmas": [
+          "abhor"
+        ],
+        "rank": 1172
+      },
+      {
+        "gloss": "To fill with horror or disgust.",
+        "label": "verb",
+        "lemmas": [
+          "abhor"
+        ],
+        "rank": 1173
+      },
+      {
+        "gloss": "To protest against; to reject solemnly.",
+        "label": "verb",
+        "lemmas": [
+          "abhor"
+        ],
+        "rank": 1174
+      },
+      {
+        "gloss": "To shrink back with horror, disgust, or dislike; to be contrary or averse; -- with",
+        "label": "verb",
+        "lemmas": [
+          "abhor"
+        ],
+        "rank": 1175
+      },
+      {
+        "gloss": "find repugnant",
+        "label": "verb",
+        "lemmas": [
+          "abhor",
+          "abominate",
+          "execrate",
+          "loathe"
+        ],
+        "rank": 1176
+      },
+      {
+        "gloss": "a defensive missile designed to shoot down incoming intercontinental ballistic missiles",
+        "label": "noun",
+        "lemmas": [
+          "abm",
+          "abms"
+        ],
+        "rank": 1396
+      },
+      {
+        "gloss": "United States newspaper publisher (1858-1935)",
+        "label": "noun",
+        "lemmas": [
+          "ochs"
+        ],
+        "rank": 5613
+      },
+      {
+        "gloss": "The plea or mode of defense under which a person on trial for a crime proves or attempts to prove that he was in another place when the alleged act was committed; as, to set up an alibi; to prove an alibi.",
+        "label": "noun",
+        "lemmas": [
+          "alibi"
+        ],
+        "rank": 9525
+      },
+      {
+        "gloss": "(law) a defense by an accused person purporting to show that they could not have committed the crime in question",
+        "label": "noun",
+        "lemmas": [
+          "alibi",
+          "alibies",
+          "alibis"
+        ],
+        "rank": 9526
+      },
+      {
+        "gloss": "a defense of some offensive behavior or some failure to keep a promise etc.",
+        "label": "noun",
+        "lemmas": [
+          "alibi",
+          "exculpation",
+          "exculpations",
+          "excuse",
+          "excuses"
+        ],
+        "rank": 9527
+      },
+      {
+        "gloss": "exonerate by means of an alibi",
+        "label": "verb",
+        "lemmas": [
+          "alibi"
+        ],
+        "rank": 9528
+      },
+      {
+        "gloss": "weaponry used by military or naval force",
+        "label": "noun",
+        "lemmas": [
+          "armament",
+          "armaments"
+        ],
+        "rank": 19562
+      },
+      {
+        "gloss": "a wild gathering involving excessive drinking and promiscuity",
+        "label": "noun",
+        "lemmas": [
+          "bacchanal",
+          "bacchanalia",
+          "debauch",
+          "debauchery",
+          "debauches",
+          "orgy",
+          "riot",
+          "saturnalia"
+        ],
+        "rank": 26100
+      },
+      {
+        "gloss": "a three-year law degree",
+        "label": "noun",
+        "lemmas": [
+          "llb",
+          "llbs"
+        ],
+        "rank": 26159
+      },
+      {
+        "gloss": "the basic rhythmic unit in a piece of music",
+        "label": "noun",
+        "lemmas": [
+          "beat",
+          "rhythm",
+          "rhythms"
+        ],
+        "rank": 31092
+      },
+      {
+        "gloss": "a stock exchange in New York, located at 11 Wall Street",
+        "label": "noun",
+        "lemmas": [
+          "nyse",
+          "nyses"
+        ],
+        "rank": 34781
+      },
+      {
+        "gloss": "any act of immoderate indulgence",
+        "label": "noun",
+        "lemmas": [
+          "binge",
+          "orgy",
+          "orgys",
+          "splurge"
+        ],
+        "rank": 35416
+      },
+      {
+        "gloss": "A male child, from birth to the age of puberty; a lad; hence, a son.",
+        "label": "noun",
+        "lemmas": [
+          "boy"
+        ],
+        "rank": 42151
+      },
+      {
+        "gloss": "To act as a boy; -- in allusion to the former practice of boys acting women's parts on the stage.",
+        "label": "verb",
+        "lemmas": [
+          "boy"
+        ],
+        "rank": 42152
+      },
+      {
+        "gloss": "a youthful male person",
+        "label": "noun",
+        "lemmas": [
+          "boies",
+          "boy",
+          "boys"
+        ],
+        "rank": 42153
+      },
+      {
+        "gloss": "a friendly informal reference to a grown man",
+        "label": "noun",
+        "lemmas": [
+          "boy"
+        ],
+        "rank": 42154
+      },
+      {
+        "gloss": "a male human offspring",
+        "label": "noun",
+        "lemmas": [
+          "boy",
+          "son"
+        ],
+        "rank": 42155
+      },
+      {
+        "gloss": "(ethnic slur) offensive and disparaging term for Black man",
+        "label": "noun",
+        "lemmas": [
+          "boy"
+        ],
+        "rank": 42156
+      },
+      {
+        "gloss": "natural family planning in which ovulation is assumed to occur 14 days before the onset of a period (the fertile period would be assumed to extend from day 10 through day 18 of her cycle)",
+        "label": "noun",
+        "lemmas": [
+          "rhythm"
+        ],
+        "rank": 49482
+      },
+      {
+        "gloss": "a loud utterance; often in protest or opposition",
+        "label": "noun",
+        "lemmas": [
+          "call",
+          "cry",
+          "cryes",
+          "crys",
+          "outcries",
+          "outcry",
+          "shout",
+          "shouts",
+          "vociferation",
+          "vociferations",
+          "yell",
+          "yells"
+        ],
+        "rank": 49715
+      },
+      {
+        "gloss": "utter a sudden loud cry",
+        "label": "verb",
+        "lemmas": [
+          "call",
+          "cry",
+          "holler",
+          "hollo",
+          "scream",
+          "shout",
+          "squall",
+          "yell"
+        ],
+        "rank": 49730
+      },
+      {
+        "gloss": "of Chantry",
+        "label": "noun",
+        "lemmas": [
+          "chantries"
+        ],
+        "rank": 58255
+      },
+      {
+        "gloss": "a thin crisp slice of potato fried in deep fat",
+        "label": "noun",
+        "lemmas": [
+          "chip",
+          "crisp"
+        ],
+        "rank": 60831
+      },
+      {
+        "gloss": "make wrinkles or creases on a smooth surface; make a pressed, folded or wrinkled line in; ‘crisp’ is archaic",
+        "label": "verb",
+        "lemmas": [
+          "crease",
+          "crinkle",
+          "crisp",
+          "ruckle",
+          "scrunch",
+          "wrinkle"
+        ],
+        "rank": 80875
+      },
+      {
+        "gloss": "Curling in stiff curls or ringlets; as, crisp hair.",
+        "label": "adjective",
+        "lemmas": [
+          "crisp"
+        ],
+        "rank": 81773
+      },
+      {
+        "gloss": "Curled with the ripple of the water.",
+        "label": "adjective",
+        "lemmas": [
+          "crisp"
+        ],
+        "rank": 81774
+      },
+      {
+        "gloss": "Brittle; friable; in a condition to break with a short, sharp fracture; as, crisp snow.",
+        "label": "adjective",
+        "lemmas": [
+          "crisp"
+        ],
+        "rank": 81775
+      },
+      {
+        "gloss": "Possessing a certain degree of firmness and freshness; in a fresh, unwilted condition.",
+        "label": "adjective",
+        "lemmas": [
+          "crisp"
+        ],
+        "rank": 81776
+      },
+      {
+        "gloss": "Lively; sparking; effervescing.",
+        "label": "adjective",
+        "lemmas": [
+          "crisp"
+        ],
+        "rank": 81777
+      },
+      {
+        "gloss": "Brisk; crackling; cheerful; lively.",
+        "label": "adjective",
+        "lemmas": [
+          "crisp"
+        ],
+        "rank": 81778
+      },
+      {
+        "gloss": "To curl; to form into ringlets, as hair, or the nap of cloth; to interweave, as the branches of trees.",
+        "label": "adjective",
+        "lemmas": [
+          "crisp"
+        ],
+        "rank": 81779
+      },
+      {
+        "gloss": "To cause to undulate irregularly, as crape or water; to wrinkle; to cause to ripple. Cf. Crimp.",
+        "label": "adjective",
+        "lemmas": [
+          "crisp"
+        ],
+        "rank": 81780
+      },
+      {
+        "gloss": "To make crisp or brittle, as in cooking.",
+        "label": "adjective",
+        "lemmas": [
+          "crisp"
+        ],
+        "rank": 81781
+      },
+      {
+        "gloss": "To undulate or ripple. Cf. Crisp, v. t.",
+        "label": "verb",
+        "lemmas": [
+          "crisp"
+        ],
+        "rank": 81782
+      },
+      {
+        "gloss": "That which is crisp or brittle; the state of being crisp or brittle; as, burned to a crisp; specifically, the rind of roasted pork; crackling.",
+        "label": "noun",
+        "lemmas": [
+          "crisp"
+        ],
+        "rank": 81783
+      },
+      {
+        "gloss": "(of something seen or heard) clearly defined",
+        "label": "adjective",
+        "lemmas": [
+          "crisp",
+          "crisps",
+          "sharp",
+          "sharps"
+        ],
+        "rank": 81784
+      },
+      {
+        "gloss": "tender and brittle",
+        "label": "adjective",
+        "lemmas": [
+          "crisp",
+          "crispy"
+        ],
+        "rank": 81785
+      },
+      {
+        "gloss": "pleasantly cold and invigorating",
+        "label": "adjective",
+        "lemmas": [
+          "crisp",
+          "frosty",
+          "nipping",
+          "nippy",
+          "snappy"
+        ],
+        "rank": 81786
+      },
+      {
+        "gloss": "pleasingly firm and fresh",
+        "label": "adjective",
+        "lemmas": [
+          "crisp"
+        ],
+        "rank": 81787
+      },
+      {
+        "gloss": "(of hair) in small tight curls",
+        "label": "adjective",
+        "lemmas": [
+          "crisp",
+          "frizzly",
+          "frizzy",
+          "kinky",
+          "nappy"
+        ],
+        "rank": 81788
+      },
+      {
+        "gloss": "brief and to the point; effectively cut short",
+        "label": "adjective",
+        "lemmas": [
+          "crisp",
+          "curt",
+          "laconic",
+          "terse"
+        ],
+        "rank": 81789
+      },
+      {
+        "gloss": "make brown and crisp by heating",
+        "label": "verb",
+        "lemmas": [
+          "crisp",
+          "crispen",
+          "toast"
+        ],
+        "rank": 81792
+      },
+      {
+        "gloss": "a loud utterance of emotion (especially when inarticulate)",
+        "label": "noun",
+        "lemmas": [
+          "cry",
+          "yell"
+        ],
+        "rank": 83167
+      },
+      {
+        "gloss": "an interval during which a recurring sequence of events occurs",
+        "label": "noun",
+        "lemmas": [
+          "cycle",
+          "cycles",
+          "rhythm",
+          "round"
+        ],
+        "rank": 85391
+      },
+      {
+        "gloss": "Detected.",
+        "label": "adjective",
+        "lemmas": [
+          "detect"
+        ],
+        "rank": 93836
+      },
+      {
+        "gloss": "To uncover; to discover; to find out; to bring to light; as, to detect a crime or a criminal; to detect a mistake in an account.",
+        "label": "verb",
+        "lemmas": [
+          "detect"
+        ],
+        "rank": 93837
+      },
+      {
+        "gloss": "To inform against; to accuse.",
+        "label": "verb",
+        "lemmas": [
+          "detect"
+        ],
+        "rank": 93838
+      },
+      {
+        "gloss": "discover or determine the existence, presence, or fact of by perception with the eyes",
+        "label": "verb",
+        "lemmas": [
+          "detect",
+          "discover",
+          "find",
+          "notice",
+          "observe"
+        ],
+        "rank": 93839
+      },
+      {
+        "gloss": "bulky greyish-brown eagle with a short wedge-shaped white tail; of Europe and Greenland",
+        "label": "noun",
+        "lemmas": [
+          "ern",
+          "erne",
+          "ernes",
+          "erns"
+        ],
+        "rank": 116623
+      },
+      {
+        "gloss": "A sea eagle, esp. the European white-tailed sea eagle (Haliaeetus albicilla).",
+        "label": "noun",
+        "lemmas": [
+          "erne"
+        ],
+        "rank": 116624
+      },
+      {
+        "gloss": "of Factum",
+        "label": "noun",
+        "lemmas": [
+          "facta"
+        ],
+        "rank": 122653
+      },
+      {
+        "gloss": "Belief; the assent of the mind to the truth of what is declared by another, resting solely and implicitly on his authority and veracity; reliance on testimony.",
+        "label": "noun",
+        "lemmas": [
+          "faith"
+        ],
+        "rank": 123152
+      },
+      {
+        "gloss": "The assent of the mind to the statement or proposition of another, on the ground of the manifest truth of what he utters; firm and earnest belief, on probable evidence of any kind, especially in regard to important moral truth.",
+        "label": "noun",
+        "lemmas": [
+          "faith"
+        ],
+        "rank": 123153
+      },
+      {
+        "gloss": "The belief in the historic truthfulness of the Scripture narrative, and the supernatural origin of its teachings, sometimes called historical and speculative faith.",
+        "label": "noun",
+        "lemmas": [
+          "faith"
+        ],
+        "rank": 123154
+      },
+      {
+        "gloss": "The belief in the facts and truth of the Scriptures, with a practical love of them; especially, that confiding and affectionate belief in the person and work of Christ, which affects the character and life, and makes a man a true Christian, -- called a practical, evangelical, or saving faith.",
+        "label": "noun",
+        "lemmas": [
+          "faith"
+        ],
+        "rank": 123155
+      },
+      {
+        "gloss": "That which is believed on any subject, whether in science, politics, or religion; especially (Theol.), a system of religious belief of any kind; as, the Jewish or Mohammedan faith; and especially, the system of truth taught by Christ; as, the Christian faith; also, the creed or belief of a Christian society or church.",
+        "label": "noun",
+        "lemmas": [
+          "faith"
+        ],
+        "rank": 123156
+      },
+      {
+        "gloss": "Fidelity to one's promises, or allegiance to duty, or to a person honored and beloved; loyalty.",
+        "label": "noun",
+        "lemmas": [
+          "faith"
+        ],
+        "rank": 123157
+      },
+      {
+        "gloss": "Word or honor pledged; promise given; fidelity; as, he violated his faith.",
+        "label": "noun",
+        "lemmas": [
+          "faith"
+        ],
+        "rank": 123158
+      },
+      {
+        "gloss": "Credibility or truth.",
+        "label": "noun",
+        "lemmas": [
+          "faith"
+        ],
+        "rank": 123159
+      },
+      {
+        "gloss": "By my faith; in truth; verily.",
+        "label": "interjection",
+        "lemmas": [
+          "faith"
+        ],
+        "rank": 123160
+      },
+      {
+        "gloss": "a strong belief in a supernatural power or powers that control human destiny",
+        "label": "noun",
+        "lemmas": [
+          "faith",
+          "faiths",
+          "religion",
+          "religions"
+        ],
+        "rank": 123161
+      },
+      {
+        "gloss": "complete confidence in a person or plan etc",
+        "label": "noun",
+        "lemmas": [
+          "faith",
+          "trust"
+        ],
+        "rank": 123162
+      },
+      {
+        "gloss": "an institution to express belief in a divine power",
+        "label": "noun",
+        "lemmas": [
+          "faith",
+          "religion"
+        ],
+        "rank": 123163
+      },
+      {
+        "gloss": "loyalty or allegiance to a cause or a person",
+        "label": "noun",
+        "lemmas": [
+          "faith"
+        ],
+        "rank": 123164
+      },
+      {
+        "gloss": "an agency in the General Services Administration that is a security organization to provide a safe environment where Federal agencies can conduct their business",
+        "label": "noun",
+        "lemmas": [
+          "fps",
+          "fpses"
+        ],
+        "rank": 126587
+      },
+      {
+        "gloss": "impressive difficulty",
+        "label": "noun",
+        "lemmas": [
+          "formidabilities",
+          "formidability",
+          "toughness"
+        ],
+        "rank": 135377
+      },
+      {
+        "gloss": "Old World genus of isopod crustaceans",
+        "label": "noun",
+        "lemmas": [
+          "porcellio"
+        ],
+        "rank": 145847
+      },
+      {
+        "gloss": "the property of being big and strong",
+        "label": "noun",
+        "lemmas": [
+          "huskiness",
+          "huskinesses",
+          "ruggedness",
+          "ruggednesses",
+          "toughness"
+        ],
+        "rank": 169058
+      },
+      {
+        "gloss": "(Islam) the man who leads prayers in a mosque; for Shiites an imam is a recognized authority on Islamic theology and law and a spiritual guide",
+        "label": "noun",
+        "lemmas": [
+          "imam",
+          "imams",
+          "imaum",
+          "imaums"
+        ],
+        "rank": 172187
+      },
+      {
+        "gloss": "Among the Mohammedans, a minister or priest who performs the regular service of the mosque.",
+        "label": "noun",
+        "lemmas": [
+          "imaum"
+        ],
+        "rank": 172192
+      },
+      {
+        "gloss": "A Mohammedan prince who, as a successor of Mohammed, unites in his person supreme spiritual and temporal power.",
+        "label": "noun",
+        "lemmas": [
+          "imaum"
+        ],
+        "rank": 172193
+      },
+      {
+        "gloss": "To listen.",
+        "label": "verb",
+        "lemmas": [
+          "lest"
+        ],
+        "rank": 197889
+      },
+      {
+        "gloss": "Lust; desire; pleasure.",
+        "label": "noun",
+        "lemmas": [
+          "lest"
+        ],
+        "rank": 197890
+      },
+      {
+        "gloss": "Last; least.",
+        "label": "adjective",
+        "lemmas": [
+          "lest"
+        ],
+        "rank": 197891
+      },
+      {
+        "gloss": "For fear that; that . . . not; in order that . . . not.",
+        "label": "adjective",
+        "lemmas": [
+          "lest"
+        ],
+        "rank": 197892
+      },
+      {
+        "gloss": "That (without the negative particle); -- after certain expressions denoting fear or apprehension.",
+        "label": "adjective",
+        "lemmas": [
+          "lest"
+        ],
+        "rank": 197893
+      },
+      {
+        "gloss": "of Lie",
+        "label": "",
+        "lemmas": [
+          "lien"
+        ],
+        "rank": 199004
+      },
+      {
+        "gloss": "of Lie. See Lain.",
+        "label": "verb",
+        "lemmas": [
+          "lien"
+        ],
+        "rank": 199005
+      },
+      {
+        "gloss": "A legal claim; a charge upon real or personal property for the satisfaction of some debt or duty; a right in one to control or hold and retain the property of another until some claim of the former is paid or satisfied.",
+        "label": "noun",
+        "lemmas": [
+          "lien"
+        ],
+        "rank": 199006
+      },
+      {
+        "gloss": "the right to take another's property if an obligation is not discharged",
+        "label": "noun",
+        "lemmas": [
+          "lien",
+          "liens"
+        ],
+        "rank": 199007
+      },
+      {
+        "gloss": "a large dark-red oval organ on the left side of the body between the stomach and the diaphragm; produces cells involved in immune responses",
+        "label": "noun",
+        "lemmas": [
+          "lien",
+          "spleen",
+          "spleens"
+        ],
+        "rank": 199008
+      },
+      {
+        "gloss": "That part of a human being or quadruped, which extends on either side of the spinal column between the hip bone and the false ribs. In human beings the loins are also called the reins. See Illust. of Beef.",
+        "label": "noun",
+        "lemmas": [
+          "loin"
+        ],
+        "rank": 202805
+      },
+      {
+        "gloss": "a cut of meat taken from the side and back of an animal between the ribs and the rump",
+        "label": "noun",
+        "lemmas": [
+          "loin"
+        ],
+        "rank": 202806
+      },
+      {
+        "gloss": "either side of the backbone between the hipbone and the ribs in humans as well as quadrupeds",
+        "label": "noun",
+        "lemmas": [
+          "loin",
+          "lumbus"
+        ],
+        "rank": 202807
+      },
+      {
+        "gloss": "small drought-resistant sorghums having large yellow or whitish grains",
+        "label": "noun",
+        "lemmas": [
+          "milo",
+          "milos"
+        ],
+        "rank": 217309
+      },
+      {
+        "gloss": "a combat support agency that provides geographic intelligence in support of national security",
+        "label": "noun",
+        "lemmas": [
+          "nga",
+          "ngas"
+        ],
+        "rank": 226948
+      },
+      {
+        "gloss": "A frantic revel; drunken revelry. See Orgies",
+        "label": "noun",
+        "lemmas": [
+          "orgy"
+        ],
+        "rank": 239325
+      },
+      {
+        "gloss": "secret rite in the cults of ancient Greek or Roman deities involving singing and dancing and drinking and sexual activity",
+        "label": "noun",
+        "lemmas": [
+          "orgy"
+        ],
+        "rank": 239327
+      },
+      {
+        "gloss": "One of the feeding or nutritive zooids of a hydroid or coral.",
+        "label": "noun",
+        "lemmas": [
+          "polyp"
+        ],
+        "rank": 262099
+      },
+      {
+        "gloss": "One of the Anthozoa.",
+        "label": "noun",
+        "lemmas": [
+          "polyp"
+        ],
+        "rank": 262100
+      },
+      {
+        "gloss": "Same as Anthozoa. See Anthozoa, Madreporaria, Hydroid.",
+        "label": "noun",
+        "lemmas": [
+          "polyp"
+        ],
+        "rank": 262101
+      },
+      {
+        "gloss": "a small vascular growth on the surface of a mucous membrane",
+        "label": "noun",
+        "lemmas": [
+          "polyp",
+          "polyps",
+          "polypus"
+        ],
+        "rank": 262102
+      },
+      {
+        "gloss": "one of two forms that coelenterates take (e.g. a hydra or coral): usually sedentary with a hollow cylindrical body usually with a ring of tentacles around the mouth",
+        "label": "noun",
+        "lemmas": [
+          "polyp"
+        ],
+        "rank": 262103
+      },
+      {
+        "gloss": "recurring at regular intervals",
+        "label": "noun",
+        "lemmas": [
+          "rhythm"
+        ],
+        "rank": 284083
+      },
+      {
+        "gloss": "In the widest sense, a dividing into short portions by a regular succession of motions, impulses, sounds, accents, etc., producing an agreeable effect, as in music poetry, the dance, or the like.",
+        "label": "noun",
+        "lemmas": [
+          "rhythm"
+        ],
+        "rank": 289994
+      },
+      {
+        "gloss": "Movement in musical time, with periodical recurrence of accent; the measured beat or pulse which marks the character and expression of the music; symmetry of movement and accent.",
+        "label": "noun",
+        "lemmas": [
+          "rhythm"
+        ],
+        "rank": 289995
+      },
+      {
+        "gloss": "A division of lines into short portions by a regular succession of arses and theses, or percussions and remissions of voice on words or syllables.",
+        "label": "noun",
+        "lemmas": [
+          "rhythm"
+        ],
+        "rank": 289996
+      },
+      {
+        "gloss": "The harmonious flow of vocal sounds.",
+        "label": "noun",
+        "lemmas": [
+          "rhythm"
+        ],
+        "rank": 289997
+      },
+      {
+        "gloss": "the arrangement of spoken words alternating stressed and unstressed elements",
+        "label": "noun",
+        "lemmas": [
+          "rhythm"
+        ],
+        "rank": 290001
+      },
+      {
+        "gloss": "(architecture) the repetitive use of a group of visual elements to establish a recognizable pattern",
+        "label": "noun",
+        "lemmas": [
+          "rhythm"
+        ],
+        "rank": 290003
+      },
+      {
+        "gloss": "utter or declare in a very loud voice",
+        "label": "verb",
+        "lemmas": [
+          "scream",
+          "yell"
+        ],
+        "rank": 302326
+      },
+      {
+        "gloss": "an independent federal agency that administers compulsory military service",
+        "label": "noun",
+        "lemmas": [
+          "sss"
+        ],
+        "rank": 305166
+      },
+      {
+        "gloss": "enduring strength and energy",
+        "label": "noun",
+        "lemmas": [
+          "stamina",
+          "staminas",
+          "toughness",
+          "toughnesses"
+        ],
+        "rank": 327918
+      },
+      {
+        "gloss": "the elasticity and hardness of a metal object; its ability to absorb considerable energy before cracking",
+        "label": "noun",
+        "lemmas": [
+          "temper",
+          "toughness"
+        ],
+        "rank": 345721
+      },
+      {
+        "gloss": "The quality or state of being tough.",
+        "label": "noun",
+        "lemmas": [
+          "toughness"
+        ],
+        "rank": 354158
+      },
+      {
+        "gloss": "To cry out, or shriek, with a hideous noise; to cry or scream as with agony or horror.",
+        "label": "verb",
+        "lemmas": [
+          "yell"
+        ],
+        "rank": 386827
+      },
+      {
+        "gloss": "To utter or declare with a yell; to proclaim in a loud tone.",
+        "label": "verb",
+        "lemmas": [
+          "yell"
+        ],
+        "rank": 386828
+      },
+      {
+        "gloss": "A sharp, loud, hideous outcry.",
+        "label": "noun",
+        "lemmas": [
+          "yell"
+        ],
+        "rank": 386829
+      },
+      {
+        "gloss": "light that is a source of artificial illumination having a broad beam; used in photography",
+        "label": "noun",
+        "lemmas": [
+          "floodlamp",
+          "floodlamps"
+        ],
+        "rank": 18446744073709551615
+      }
+    ]
+  }
+}

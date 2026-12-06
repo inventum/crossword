@@ -1,0 +1,1572 @@
+{
+  "date": "2026-12-18",
+  "seed": 20261222,
+  "puzzle": {
+    "schemaVersion": 1,
+    "id": "seed-20261222",
+    "title": "",
+    "author": "",
+    "rows": 10,
+    "cols": 10,
+    "grid": [
+      "ASH#UFAS##",
+      "BLUENOTES#",
+      "SALADBOWLS",
+      "#VARY#NEAL",
+      "####EMERGE",
+      "STEADY####",
+      "YARR#SHMO#",
+      "NUTRITIOUS",
+      "#REANIMATE",
+      "##SYNC#NSA"
+    ],
+    "rebus": {},
+    "clues": {
+      "across": [
+        {
+          "number": 1,
+          "text": "the residue that remains when something is burned"
+        },
+        {
+          "number": 4,
+          "text": "Plural. the capital city of the Republic of Bashkortostan, Russia"
+        },
+        {
+          "number": 8,
+          "text": "Plural. a flattened third or seventh"
+        },
+        {
+          "number": 11,
+          "text": "Plural. a plate or bowl for individual servings of salad"
+        },
+        {
+          "number": 13,
+          "text": "become different in some particular way, without permanently losing one's or its former characteristics or essence"
+        },
+        {
+          "number": 14,
+          "text": "To anneal."
+        },
+        {
+          "number": 15,
+          "text": "come out into view, as from concealment"
+        },
+        {
+          "number": 17,
+          "text": "not subject to change or variation especially in behavior"
+        },
+        {
+          "number": 21,
+          "text": "To growl or snarl as a dog."
+        },
+        {
+          "number": 22,
+          "text": "(Yiddish) a jerk"
+        },
+        {
+          "number": 26,
+          "text": "of or providing nourishment"
+        },
+        {
+          "number": 29,
+          "text": "give new life or energy to"
+        },
+        {
+          "number": 30,
+          "text": "make synchronous and adjust in time or manner"
+        },
+        {
+          "number": 31,
+          "text": "the United States cryptologic organization that coordinates and directs highly specialized activities to protect United States information systems and to produce foreign intelligence information"
+        }
+      ],
+      "down": [
+        {
+          "number": 1,
+          "text": "any of a class of composite plastics used to make car bodies and cases for computers and other appliances"
+        },
+        {
+          "number": 2,
+          "text": "speaking a Slavic language"
+        },
+        {
+          "number": 3,
+          "text": "a Polynesian rain dance performed by a woman"
+        },
+        {
+          "number": 4,
+          "text": "not artificially colored or bleached"
+        },
+        {
+          "number": 5,
+          "text": "a vest pocket to hold a pocket watch"
+        },
+        {
+          "number": 6,
+          "text": "make amends for"
+        },
+        {
+          "number": 7,
+          "text": "a waste pipe that carries away sewage or surface water"
+        },
+        {
+          "number": 9,
+          "text": "the sense organ for hearing and equilibrium"
+        },
+        {
+          "number": 10,
+          "text": "the scum formed by oxidation at the surface of molten metals"
+        },
+        {
+          "number": 12,
+          "text": "an inflammatory disease of connective tissue with variable features including fever and weakness and fatigability and joint pains and skin lesions on the face or neck or arms"
+        },
+        {
+          "number": 16,
+          "text": "having an import not apparent to the senses nor obvious to the intelligence; beyond ordinary understanding"
+        },
+        {
+          "number": 17,
+          "text": "A prefix meaning with, along with, together, at the same time. Syn- becomes sym- before p, b, and m, and syl- before l."
+        },
+        {
+          "number": 18,
+          "text": "The constellation Taurus."
+        },
+        {
+          "number": 19,
+          "text": "Plural. the coordinated universal time when an event is received on Earth"
+        },
+        {
+          "number": 20,
+          "text": "an orderly arrangement"
+        },
+        {
+          "number": 23,
+          "text": "Them. See Hem."
+        },
+        {
+          "number": 24,
+          "text": "an utterance expressing pain or disapproval"
+        },
+        {
+          "number": 25,
+          "text": "Plural. not allowed to continue to bat or run"
+        },
+        {
+          "number": 27,
+          "text": "a hotel providing overnight lodging for travelers"
+        },
+        {
+          "number": 28,
+          "text": "a division of an ocean or a large body of salt water partially enclosed by land"
+        }
+      ]
+    }
+  },
+  "thesaurus": {
+    "senses": [
+      {
+        "gloss": "any of a class of composite plastics used to make car bodies and cases for computers and other appliances",
+        "label": "noun",
+        "lemmas": [
+          "abs"
+        ],
+        "rank": 1778
+      },
+      {
+        "gloss": "make amends for",
+        "label": "verb",
+        "lemmas": [
+          "aby",
+          "abye",
+          "atone",
+          "expiate"
+        ],
+        "rank": 2247
+      },
+      {
+        "gloss": "align oneself with a group or a way of thinking",
+        "label": "verb",
+        "lemmas": [
+          "align",
+          "array"
+        ],
+        "rank": 9618
+      },
+      {
+        "gloss": "of or providing nourishment",
+        "label": "adjective",
+        "lemmas": [
+          "alimental",
+          "alimentary",
+          "nourishing",
+          "nutrient",
+          "nutrients",
+          "nutritious",
+          "nutritive"
+        ],
+        "rank": 9644
+      },
+      {
+        "gloss": "become different in some particular way, without permanently losing one's or its former characteristics or essence",
+        "label": "verb",
+        "lemmas": [
+          "alter",
+          "change",
+          "varies",
+          "vary",
+          "varys"
+        ],
+        "rank": 10897
+      },
+      {
+        "gloss": "give new life or energy to",
+        "label": "verb",
+        "lemmas": [
+          "animate",
+          "quicken",
+          "reanimate",
+          "recreate",
+          "renovate",
+          "repair",
+          "revive",
+          "revivify",
+          "vivify"
+        ],
+        "rank": 14350
+      },
+      {
+        "gloss": "Order; a regular and imposing arrangement; disposition in regular lines; hence, order of battle; as, drawn up in battle array.",
+        "label": "noun",
+        "lemmas": [
+          "array"
+        ],
+        "rank": 19993
+      },
+      {
+        "gloss": "The whole body of persons thus placed in order; an orderly collection; hence, a body of soldiers.",
+        "label": "noun",
+        "lemmas": [
+          "array"
+        ],
+        "rank": 19994
+      },
+      {
+        "gloss": "An imposing series of things.",
+        "label": "noun",
+        "lemmas": [
+          "array"
+        ],
+        "rank": 19995
+      },
+      {
+        "gloss": "Dress; garments disposed in order upon the person; rich or beautiful apparel.",
+        "label": "noun",
+        "lemmas": [
+          "array"
+        ],
+        "rank": 19996
+      },
+      {
+        "gloss": "A ranking or setting forth in order, by the proper officer, of a jury as impaneled in a cause.",
+        "label": "noun",
+        "lemmas": [
+          "array"
+        ],
+        "rank": 19997
+      },
+      {
+        "gloss": "The panel itself.",
+        "label": "noun",
+        "lemmas": [
+          "array"
+        ],
+        "rank": 19998
+      },
+      {
+        "gloss": "The whole body of jurors summoned to attend the court.",
+        "label": "noun",
+        "lemmas": [
+          "array"
+        ],
+        "rank": 19999
+      },
+      {
+        "gloss": "To place or dispose in order, as troops for battle; to marshal.",
+        "label": "noun",
+        "lemmas": [
+          "array"
+        ],
+        "rank": 20000
+      },
+      {
+        "gloss": "To deck or dress; to adorn with dress; to cloth to envelop; -- applied esp. to dress of a splendid kind.",
+        "label": "noun",
+        "lemmas": [
+          "array"
+        ],
+        "rank": 20001
+      },
+      {
+        "gloss": "To set in order, as a jury, for the trial of a cause; that is, to call them man by man.",
+        "label": "noun",
+        "lemmas": [
+          "array"
+        ],
+        "rank": 20002
+      },
+      {
+        "gloss": "an orderly arrangement",
+        "label": "noun",
+        "lemmas": [
+          "array",
+          "arrays"
+        ],
+        "rank": 20003
+      },
+      {
+        "gloss": "an impressive display",
+        "label": "noun",
+        "lemmas": [
+          "array"
+        ],
+        "rank": 20004
+      },
+      {
+        "gloss": "especially fine or decorative clothing",
+        "label": "noun",
+        "lemmas": [
+          "array",
+          "raiment",
+          "raiments",
+          "regalia"
+        ],
+        "rank": 20005
+      },
+      {
+        "gloss": "an arrangement of aerials spaced to give desired directional characteristics",
+        "label": "noun",
+        "lemmas": [
+          "array"
+        ],
+        "rank": 20006
+      },
+      {
+        "gloss": "lay out orderly or logically in a line or as if in a line",
+        "label": "verb",
+        "lemmas": [
+          "array",
+          "range"
+        ],
+        "rank": 20007
+      },
+      {
+        "gloss": "A genus of trees of the Olive family, having opposite pinnate leaves, many of the species furnishing valuable timber, as the European ash (Fraxinus excelsior) and the white ash (F. Americana).",
+        "label": "noun",
+        "lemmas": [
+          "ash"
+        ],
+        "rank": 21119
+      },
+      {
+        "gloss": "The tough, elastic wood of the ash tree.",
+        "label": "noun",
+        "lemmas": [
+          "ash"
+        ],
+        "rank": 21120
+      },
+      {
+        "gloss": "sing. of Ashes.",
+        "label": "noun",
+        "lemmas": [
+          "ash"
+        ],
+        "rank": 21121
+      },
+      {
+        "gloss": "To strew or sprinkle with ashes.",
+        "label": "verb",
+        "lemmas": [
+          "ash"
+        ],
+        "rank": 21122
+      },
+      {
+        "gloss": "the residue that remains when something is burned",
+        "label": "noun",
+        "lemmas": [
+          "ash",
+          "ashs"
+        ],
+        "rank": 21123
+      },
+      {
+        "gloss": "any of various deciduous pinnate-leaved ornamental or timber trees of the genus Fraxinus",
+        "label": "noun",
+        "lemmas": [
+          "ash"
+        ],
+        "rank": 21124
+      },
+      {
+        "gloss": "strong elastic wood of any of various ash trees; used for furniture and tool handles and sporting goods such as baseball bats",
+        "label": "noun",
+        "lemmas": [
+          "ash"
+        ],
+        "rank": 21125
+      },
+      {
+        "gloss": "convert into ashes",
+        "label": "verb",
+        "lemmas": [
+          "ash"
+        ],
+        "rank": 21126
+      },
+      {
+        "gloss": "In concord or friendship; in agreement (with each other); as, to be, bring, make, or set, at one, i. e., to be or bring in or to a state of agreement or reconciliation.",
+        "label": "",
+        "lemmas": [
+          "atone"
+        ],
+        "rank": 22682
+      },
+      {
+        "gloss": "Of the same opinion; agreed; as, on these points we are at one.",
+        "label": "",
+        "lemmas": [
+          "atone"
+        ],
+        "rank": 22683
+      },
+      {
+        "gloss": "Together.",
+        "label": "",
+        "lemmas": [
+          "atone"
+        ],
+        "rank": 22684
+      },
+      {
+        "gloss": "To agree; to be in accordance; to accord.",
+        "label": "verb",
+        "lemmas": [
+          "atone"
+        ],
+        "rank": 23216
+      },
+      {
+        "gloss": "To stand as an equivalent; to make reparation, compensation, or amends, for an offense or a crime.",
+        "label": "verb",
+        "lemmas": [
+          "atone"
+        ],
+        "rank": 23217
+      },
+      {
+        "gloss": "To set at one; to reduce to concord; to reconcile, as parties at variance; to appease.",
+        "label": "verb",
+        "lemmas": [
+          "atone"
+        ],
+        "rank": 23218
+      },
+      {
+        "gloss": "To unite in making.",
+        "label": "verb",
+        "lemmas": [
+          "atone"
+        ],
+        "rank": 23219
+      },
+      {
+        "gloss": "To make satisfaction for; to expiate.",
+        "label": "verb",
+        "lemmas": [
+          "atone"
+        ],
+        "rank": 23220
+      },
+      {
+        "gloss": "turn away from sin or do penitence",
+        "label": "verb",
+        "lemmas": [
+          "atone",
+          "repent"
+        ],
+        "rank": 23222
+      },
+      {
+        "gloss": "a hotel providing overnight lodging for travelers",
+        "label": "noun",
+        "lemmas": [
+          "auberge",
+          "auberges",
+          "hostel",
+          "hostelries",
+          "hostelry",
+          "hostels",
+          "inn",
+          "innes",
+          "inns",
+          "lodge"
+        ],
+        "rank": 23862
+      },
+      {
+        "gloss": "the externally visible cartilaginous structure of the external ear",
+        "label": "noun",
+        "lemmas": [
+          "auricle",
+          "ear",
+          "pinna"
+        ],
+        "rank": 24233
+      },
+      {
+        "gloss": "make steady",
+        "label": "verb",
+        "lemmas": [
+          "becalm",
+          "calm",
+          "steady"
+        ],
+        "rank": 31298
+      },
+      {
+        "gloss": "support or hold steady and make steadfast, with or as if with a brace",
+        "label": "verb",
+        "lemmas": [
+          "brace",
+          "stabilise",
+          "stabilize",
+          "steady"
+        ],
+        "rank": 42254
+      },
+      {
+        "gloss": "fruiting spike of a cereal plant especially corn",
+        "label": "noun",
+        "lemmas": [
+          "capitulum",
+          "ear",
+          "spike"
+        ],
+        "rank": 52089
+      },
+      {
+        "gloss": "a waste pipe that carries away sewage or surface water",
+        "label": "noun",
+        "lemmas": [
+          "cloaca",
+          "sewer",
+          "sewerage",
+          "sewers"
+        ],
+        "rank": 65415
+      },
+      {
+        "gloss": "come out of",
+        "label": "verb",
+        "lemmas": [
+          "egress",
+          "emerge",
+          "issue"
+        ],
+        "rank": 69264
+      },
+      {
+        "gloss": "happen or occur as a result of something",
+        "label": "verb",
+        "lemmas": [
+          "emerge"
+        ],
+        "rank": 69265
+      },
+      {
+        "gloss": "be at variance with; be out of line with",
+        "label": "verb",
+        "lemmas": [
+          "depart",
+          "deviate",
+          "diverge",
+          "vary"
+        ],
+        "rank": 92089
+      },
+      {
+        "gloss": "an inflammatory disease of connective tissue with variable features including fever and weakness and fatigability and joint pains and skin lesions on the face or neck or arms",
+        "label": "noun",
+        "lemmas": [
+          "sle",
+          "sles"
+        ],
+        "rank": 100076
+      },
+      {
+        "gloss": "the scum formed by oxidation at the surface of molten metals",
+        "label": "noun",
+        "lemmas": [
+          "dross",
+          "scoria",
+          "slag",
+          "slags"
+        ],
+        "rank": 105566
+      },
+      {
+        "gloss": "The organ of hearing; the external ear.",
+        "label": "noun",
+        "lemmas": [
+          "ear"
+        ],
+        "rank": 107502
+      },
+      {
+        "gloss": "The sense of hearing; the perception of sounds; the power of discriminating between different tones; as, a nice ear for music; -- in the singular only.",
+        "label": "noun",
+        "lemmas": [
+          "ear"
+        ],
+        "rank": 107503
+      },
+      {
+        "gloss": "That which resembles in shape or position the ear of an animal; any prominence or projection on an object, -- usually one for support or attachment; a lug; a handle; as, the ears of a tub, a skillet, or dish. The ears of a boat are outside kneepieces near the bow. See Illust. of Bell.",
+        "label": "noun",
+        "lemmas": [
+          "ear"
+        ],
+        "rank": 107504
+      },
+      {
+        "gloss": "Same as Acroterium.",
+        "label": "noun",
+        "lemmas": [
+          "ear"
+        ],
+        "rank": 107505
+      },
+      {
+        "gloss": "Same as Crossette.",
+        "label": "noun",
+        "lemmas": [
+          "ear"
+        ],
+        "rank": 107506
+      },
+      {
+        "gloss": "Privilege of being kindly heard; favor; attention.",
+        "label": "noun",
+        "lemmas": [
+          "ear"
+        ],
+        "rank": 107507
+      },
+      {
+        "gloss": "To take in with the ears; to hear.",
+        "label": "verb",
+        "lemmas": [
+          "ear"
+        ],
+        "rank": 107508
+      },
+      {
+        "gloss": "The spike or head of any cereal (as, wheat, rye, barley, Indian corn, etc.), containing the kernels.",
+        "label": "noun",
+        "lemmas": [
+          "ear"
+        ],
+        "rank": 107509
+      },
+      {
+        "gloss": "To put forth ears in growing; to form ears, as grain; as, this corn ears well.",
+        "label": "verb",
+        "lemmas": [
+          "ear"
+        ],
+        "rank": 107510
+      },
+      {
+        "gloss": "To plow or till; to cultivate.",
+        "label": "verb",
+        "lemmas": [
+          "ear"
+        ],
+        "rank": 107511
+      },
+      {
+        "gloss": "the sense organ for hearing and equilibrium",
+        "label": "noun",
+        "lemmas": [
+          "ear",
+          "ears"
+        ],
+        "rank": 107512
+      },
+      {
+        "gloss": "good hearing",
+        "label": "noun",
+        "lemmas": [
+          "ear"
+        ],
+        "rank": 107513
+      },
+      {
+        "gloss": "attention to what is said",
+        "label": "noun",
+        "lemmas": [
+          "ear"
+        ],
+        "rank": 107515
+      },
+      {
+        "gloss": "the coordinated universal time when an event is received on Earth",
+        "label": "noun",
+        "lemmas": [
+          "ert",
+          "ertes",
+          "erts"
+        ],
+        "rank": 107735
+      },
+      {
+        "gloss": "To rise out of a fluid; to come forth from that in which anything has been plunged, enveloped, or concealed; to issue and appear; as, to emerge from the water or the ocean; the sun emerges from behind the moon in an eclipse; to emerge from poverty or obscurity.",
+        "label": "verb",
+        "lemmas": [
+          "emerge"
+        ],
+        "rank": 111940
+      },
+      {
+        "gloss": "come out into view, as from concealment",
+        "label": "verb",
+        "lemmas": [
+          "emerge"
+        ],
+        "rank": 111941
+      },
+      {
+        "gloss": "become known or apparent",
+        "label": "verb",
+        "lemmas": [
+          "emerge"
+        ],
+        "rank": 111943
+      },
+      {
+        "gloss": "come up to the surface of or rise",
+        "label": "verb",
+        "lemmas": [
+          "emerge"
+        ],
+        "rank": 111944
+      },
+      {
+        "gloss": "marked by firm determination or resolution; not shakable",
+        "label": "adjective",
+        "lemmas": [
+          "firm",
+          "firmes",
+          "steadfast",
+          "steady",
+          "stiff",
+          "unbendable",
+          "unfaltering",
+          "unshakable",
+          "unwavering"
+        ],
+        "rank": 129836
+      },
+      {
+        "gloss": "not liable to fluctuate or especially to fall",
+        "label": "adjective",
+        "lemmas": [
+          "firm",
+          "steady",
+          "unfluctuating"
+        ],
+        "rank": 129841
+      },
+      {
+        "gloss": "deceive somebody",
+        "label": "verb",
+        "lemmas": [
+          "fob",
+          "fox",
+          "trick"
+        ],
+        "rank": 131823
+      },
+      {
+        "gloss": "A little pocket for a watch.",
+        "label": "noun",
+        "lemmas": [
+          "fob"
+        ],
+        "rank": 133289
+      },
+      {
+        "gloss": "To beat; to maul.",
+        "label": "verb",
+        "lemmas": [
+          "fob"
+        ],
+        "rank": 133290
+      },
+      {
+        "gloss": "To cheat; to trick; to impose on.",
+        "label": "verb",
+        "lemmas": [
+          "fob"
+        ],
+        "rank": 133291
+      },
+      {
+        "gloss": "a vest pocket to hold a pocket watch",
+        "label": "noun",
+        "lemmas": [
+          "fob",
+          "fobes",
+          "fobs"
+        ],
+        "rank": 133292
+      },
+      {
+        "gloss": "an adornment that hangs from a watch chain",
+        "label": "noun",
+        "lemmas": [
+          "fob"
+        ],
+        "rank": 133293
+      },
+      {
+        "gloss": "short chain or ribbon attaching a pocket watch to a man's vest",
+        "label": "noun",
+        "lemmas": [
+          "fob"
+        ],
+        "rank": 133294
+      },
+      {
+        "gloss": "an utterance expressing pain or disapproval",
+        "label": "noun",
+        "lemmas": [
+          "groan",
+          "groans",
+          "moan",
+          "moans"
+        ],
+        "rank": 154142
+      },
+      {
+        "gloss": "indicate pain, discomfort, or displeasure",
+        "label": "verb",
+        "lemmas": [
+          "groan",
+          "moan"
+        ],
+        "rank": 154143
+      },
+      {
+        "gloss": "misfortune resulting in lost effort or money",
+        "label": "noun",
+        "lemmas": [
+          "gutter",
+          "sewer",
+          "toilet"
+        ],
+        "rank": 155890
+      },
+      {
+        "gloss": "a Polynesian rain dance performed by a woman",
+        "label": "noun",
+        "lemmas": [
+          "hula",
+          "hulas"
+        ],
+        "rank": 159622
+      },
+      {
+        "gloss": "Them. See Hem.",
+        "label": "pronoun",
+        "lemmas": [
+          "him"
+        ],
+        "rank": 163979
+      },
+      {
+        "gloss": "The objective case of he. See He.",
+        "label": "pronoun",
+        "lemmas": [
+          "him"
+        ],
+        "rank": 163980
+      },
+      {
+        "gloss": "A place of shelter; hence, dwelling; habitation; residence; abode.",
+        "label": "noun",
+        "lemmas": [
+          "inn"
+        ],
+        "rank": 179061
+      },
+      {
+        "gloss": "A house for the lodging and entertainment of travelers or wayfarers; a tavern; a public house; a hotel.",
+        "label": "noun",
+        "lemmas": [
+          "inn"
+        ],
+        "rank": 179062
+      },
+      {
+        "gloss": "The town residence of a nobleman or distinguished person; as, Leicester Inn.",
+        "label": "noun",
+        "lemmas": [
+          "inn"
+        ],
+        "rank": 179063
+      },
+      {
+        "gloss": "One of the colleges (societies or buildings) in London, for students of the law barristers; as, the Inns of Court; the Inns of Chancery; Serjeants' Inns.",
+        "label": "noun",
+        "lemmas": [
+          "inn"
+        ],
+        "rank": 179064
+      },
+      {
+        "gloss": "To take lodging; to lodge.",
+        "label": "verb",
+        "lemmas": [
+          "inn"
+        ],
+        "rank": 179065
+      },
+      {
+        "gloss": "To house; to lodge.",
+        "label": "verb",
+        "lemmas": [
+          "inn"
+        ],
+        "rank": 179066
+      },
+      {
+        "gloss": "To get in; to in. See In, v. t.",
+        "label": "verb",
+        "lemmas": [
+          "inn"
+        ],
+        "rank": 179067
+      },
+      {
+        "gloss": "To make a low prolonged sound of grief or pain, whether articulate or not; to groan softly and continuously.",
+        "label": "verb",
+        "lemmas": [
+          "moan"
+        ],
+        "rank": 219474
+      },
+      {
+        "gloss": "To emit a sound like moan; -- said of things inanimate; as, the wind moans.",
+        "label": "verb",
+        "lemmas": [
+          "moan"
+        ],
+        "rank": 219475
+      },
+      {
+        "gloss": "To bewail audibly; to lament.",
+        "label": "verb",
+        "lemmas": [
+          "moan"
+        ],
+        "rank": 219476
+      },
+      {
+        "gloss": "To afflict; to distress.",
+        "label": "verb",
+        "lemmas": [
+          "moan"
+        ],
+        "rank": 219477
+      },
+      {
+        "gloss": "A low prolonged sound, articulate or not, indicative of pain or of grief; a low groan.",
+        "label": "verb",
+        "lemmas": [
+          "moan"
+        ],
+        "rank": 219478
+      },
+      {
+        "gloss": "A low mournful or murmuring sound; -- of things.",
+        "label": "verb",
+        "lemmas": [
+          "moan"
+        ],
+        "rank": 219479
+      },
+      {
+        "gloss": "make something more diverse and varied",
+        "label": "verb",
+        "lemmas": [
+          "motley",
+          "variegate",
+          "vary"
+        ],
+        "rank": 222715
+      },
+      {
+        "gloss": "having an import not apparent to the senses nor obvious to the intelligence; beyond ordinary understanding",
+        "label": "adjective",
+        "lemmas": [
+          "mysterious",
+          "mystic",
+          "mystical",
+          "mystics",
+          "occult",
+          "orphic",
+          "secret"
+        ],
+        "rank": 225871
+      },
+      {
+        "gloss": "Alt. of Mystical",
+        "label": "adjective",
+        "lemmas": [
+          "mystic"
+        ],
+        "rank": 225890
+      },
+      {
+        "gloss": "One given to mysticism; one who holds mystical views, interpretations, etc.; especially, in ecclesiastical history, one who professed mysticism. See Mysticism.",
+        "label": "noun",
+        "lemmas": [
+          "mystic"
+        ],
+        "rank": 225891
+      },
+      {
+        "gloss": "relating to or resembling mysticism",
+        "label": "adjective",
+        "lemmas": [
+          "mystic",
+          "mystical"
+        ],
+        "rank": 225893
+      },
+      {
+        "gloss": "relating to or characteristic of mysticism",
+        "label": "adjective",
+        "lemmas": [
+          "mystic",
+          "mystical"
+        ],
+        "rank": 225894
+      },
+      {
+        "gloss": "someone who believes in the existence of realities beyond human comprehension",
+        "label": "noun",
+        "lemmas": [
+          "mystic"
+        ],
+        "rank": 225895
+      },
+      {
+        "gloss": "the United States cryptologic organization that coordinates and directs highly specialized activities to protect United States information systems and to produce foreign intelligence information",
+        "label": "noun",
+        "lemmas": [
+          "nsa"
+        ],
+        "rank": 226971
+      },
+      {
+        "gloss": "To anneal.",
+        "label": "verb",
+        "lemmas": [
+          "neal"
+        ],
+        "rank": 227523
+      },
+      {
+        "gloss": "To be tempered by heat.",
+        "label": "verb",
+        "lemmas": [
+          "neal"
+        ],
+        "rank": 227524
+      },
+      {
+        "gloss": "Nourishing; promoting growth, or preventing decay; alimental.",
+        "label": "adjective",
+        "lemmas": [
+          "nutritious"
+        ],
+        "rank": 233590
+      },
+      {
+        "gloss": "anything apparently limitless in quantity or volume",
+        "label": "noun",
+        "lemmas": [
+          "ocean",
+          "sea"
+        ],
+        "rank": 234887
+      },
+      {
+        "gloss": "not allowed to continue to bat or run",
+        "label": "adjective",
+        "lemmas": [
+          "out",
+          "outs"
+        ],
+        "rank": 240632
+      },
+      {
+        "gloss": "To animate anew; to restore to animation or life; to infuse new life, vigor, spirit, or courage into; to revive; to reinvigorate; as, to reanimate a drowned person; to reanimate disheartened troops; to reanimate languid spirits.",
+        "label": "verb",
+        "lemmas": [
+          "reanimate"
+        ],
+        "rank": 280580
+      },
+      {
+        "gloss": "relating to a person who does something regularly",
+        "label": "adjective",
+        "lemmas": [
+          "regular",
+          "steady"
+        ],
+        "rank": 284058
+      },
+      {
+        "gloss": "(Yiddish) a jerk",
+        "label": "noun",
+        "lemmas": [
+          "schmo",
+          "schmoes",
+          "schmos",
+          "schmuck",
+          "schmucks",
+          "shmo",
+          "shmoes",
+          "shmuck",
+          "shmucks"
+        ],
+        "rank": 300978
+      },
+      {
+        "gloss": "One of the larger bodies of salt water, less than an ocean, found on the earth's surface; a body of salt water of second rank, generally forming part of, or connecting with, an ocean or a larger sea; as, the Mediterranean Sea; the Sea of Marmora; the North Sea; the Carribean Sea.",
+        "label": "noun",
+        "lemmas": [
+          "sea"
+        ],
+        "rank": 303103
+      },
+      {
+        "gloss": "An inland body of water, esp. if large or if salt or brackish; as, the Caspian Sea; the Sea of Aral; sometimes, a small fresh-water lake; as, the Sea of Galilee.",
+        "label": "noun",
+        "lemmas": [
+          "sea"
+        ],
+        "rank": 303104
+      },
+      {
+        "gloss": "The ocean; the whole body of the salt water which covers a large part of the globe.",
+        "label": "noun",
+        "lemmas": [
+          "sea"
+        ],
+        "rank": 303105
+      },
+      {
+        "gloss": "The swell of the ocean or other body of water in a high wind; motion of the water's surface; also, a single wave; a billow; as, there was a high sea after the storm; the vessel shipped a sea.",
+        "label": "noun",
+        "lemmas": [
+          "sea"
+        ],
+        "rank": 303106
+      },
+      {
+        "gloss": "A great brazen laver in the temple at Jerusalem; -- so called from its size.",
+        "label": "noun",
+        "lemmas": [
+          "sea"
+        ],
+        "rank": 303107
+      },
+      {
+        "gloss": "Fig.: Anything resembling the sea in vastness; as, a sea of glory.",
+        "label": "noun",
+        "lemmas": [
+          "sea"
+        ],
+        "rank": 303108
+      },
+      {
+        "gloss": "a division of an ocean or a large body of salt water partially enclosed by land",
+        "label": "noun",
+        "lemmas": [
+          "sea",
+          "seas"
+        ],
+        "rank": 303109
+      },
+      {
+        "gloss": "turbulent water with swells of considerable size",
+        "label": "noun",
+        "lemmas": [
+          "sea"
+        ],
+        "rank": 303111
+      },
+      {
+        "gloss": "One who sews, or stitches.",
+        "label": "noun",
+        "lemmas": [
+          "sewer"
+        ],
+        "rank": 308414
+      },
+      {
+        "gloss": "A small tortricid moth whose larva sews together the edges of a leaf by means of silk; as, the apple-leaf sewer (Phoxopteris nubeculana)",
+        "label": "noun",
+        "lemmas": [
+          "sewer"
+        ],
+        "rank": 308415
+      },
+      {
+        "gloss": "A drain or passage to carry off water and filth under ground; a subterraneous channel, particularly in cities.",
+        "label": "noun",
+        "lemmas": [
+          "sewer"
+        ],
+        "rank": 308416
+      },
+      {
+        "gloss": "Formerly, an upper servant, or household officer, who set on and removed the dishes at a feast, and who also brought water for the hands of the guests.",
+        "label": "noun",
+        "lemmas": [
+          "sewer"
+        ],
+        "rank": 308417
+      },
+      {
+        "gloss": "someone who sews",
+        "label": "noun",
+        "lemmas": [
+          "sewer"
+        ],
+        "rank": 308420
+      },
+      {
+        "gloss": "The dross, or recrement, of a metal; also, vitrified cinders.",
+        "label": "verb",
+        "lemmas": [
+          "slag"
+        ],
+        "rank": 315963
+      },
+      {
+        "gloss": "The scoria of a volcano.",
+        "label": "verb",
+        "lemmas": [
+          "slag"
+        ],
+        "rank": 315964
+      },
+      {
+        "gloss": "convert into slag",
+        "label": "verb",
+        "lemmas": [
+          "slag"
+        ],
+        "rank": 315966
+      },
+      {
+        "gloss": "One of a race of people occupying a large part of Eastern and Northern Europe, including the Russians, Bulgarians, Roumanians, Servo-Croats, Slovenes, Poles, Czechs, Wends or Sorbs, Slovaks, etc.",
+        "label": "noun",
+        "lemmas": [
+          "slav"
+        ],
+        "rank": 316254
+      },
+      {
+        "gloss": "speaking a Slavic language",
+        "label": "adjective",
+        "lemmas": [
+          "slav",
+          "slaves"
+        ],
+        "rank": 316255
+      },
+      {
+        "gloss": "any member of the people of eastern Europe or Asian Russia who speak a Slavonic language",
+        "label": "noun",
+        "lemmas": [
+          "slav"
+        ],
+        "rank": 316256
+      },
+      {
+        "gloss": "To slay.",
+        "label": "verb",
+        "lemmas": [
+          "sle"
+        ],
+        "rank": 316353
+      },
+      {
+        "gloss": "in a steady manner",
+        "label": "adverb",
+        "lemmas": [
+          "steadily",
+          "steady"
+        ],
+        "rank": 329184
+      },
+      {
+        "gloss": "Firm in standing or position; not tottering or shaking; fixed; firm.",
+        "label": "noun",
+        "lemmas": [
+          "steady"
+        ],
+        "rank": 329190
+      },
+      {
+        "gloss": "Constant in feeling, purpose, or pursuit; not fickle, changeable, or wavering; not easily moved or persuaded to alter a purpose; resolute; as, a man steady in his principles, in his purpose, or in the pursuit of an object.",
+        "label": "noun",
+        "lemmas": [
+          "steady"
+        ],
+        "rank": 329191
+      },
+      {
+        "gloss": "Regular; constant; undeviating; uniform; as, the steady course of the sun; a steady breeze of wind.",
+        "label": "noun",
+        "lemmas": [
+          "steady"
+        ],
+        "rank": 329192
+      },
+      {
+        "gloss": "To make steady; to hold or keep from shaking, reeling, or falling; to make or keep firm; to support; to make constant, regular, or resolute.",
+        "label": "verb",
+        "lemmas": [
+          "steady"
+        ],
+        "rank": 329193
+      },
+      {
+        "gloss": "To become steady; to regain a steady position or state; to move steadily.",
+        "label": "verb",
+        "lemmas": [
+          "steady"
+        ],
+        "rank": 329194
+      },
+      {
+        "gloss": "not subject to change or variation especially in behavior",
+        "label": "adjective",
+        "lemmas": [
+          "steadies",
+          "steady",
+          "steadys"
+        ],
+        "rank": 329195
+      },
+      {
+        "gloss": "securely in position; not shaky",
+        "label": "adjective",
+        "lemmas": [
+          "steady"
+        ],
+        "rank": 329197
+      },
+      {
+        "gloss": "not easily excited or upset",
+        "label": "adjective",
+        "lemmas": [
+          "steady"
+        ],
+        "rank": 329200
+      },
+      {
+        "gloss": "a person loved by another person",
+        "label": "noun",
+        "lemmas": [
+          "steady",
+          "sweetheart",
+          "sweetie",
+          "sweeties",
+          "truelove",
+          "trueloves"
+        ],
+        "rank": 329201
+      },
+      {
+        "gloss": "A prefix meaning with, along with, together, at the same time. Syn- becomes sym- before p, b, and m, and syl- before l.",
+        "label": "",
+        "lemmas": [
+          "syn"
+        ],
+        "rank": 341180
+      },
+      {
+        "gloss": "make synchronous and adjust in time or manner",
+        "label": "verb",
+        "lemmas": [
+          "sync",
+          "synchronise",
+          "synchronize"
+        ],
+        "rank": 341229
+      },
+      {
+        "gloss": "The constellation Taurus.",
+        "label": "noun",
+        "lemmas": [
+          "taur"
+        ],
+        "rank": 344504
+      },
+      {
+        "gloss": "the capital city of the Republic of Bashkortostan, Russia",
+        "label": "noun",
+        "lemmas": [
+          "ufa",
+          "ufas"
+        ],
+        "rank": 362010
+      },
+      {
+        "gloss": "not artificially colored or bleached",
+        "label": "adjective",
+        "lemmas": [
+          "unbleached",
+          "uncolored",
+          "undyed"
+        ],
+        "rank": 362964
+      },
+      {
+        "gloss": "To change the aspect of; to alter in form, appearance, substance, position, or the like; to make different by a partial change; to modify; as, to vary the properties, proportions, or nature of a thing; to vary a posture or an attitude; to vary one's dress or opinions.",
+        "label": "verb",
+        "lemmas": [
+          "vary"
+        ],
+        "rank": 370992
+      },
+      {
+        "gloss": "To change to something else; to transmute; to exchange; to alternate.",
+        "label": "verb",
+        "lemmas": [
+          "vary"
+        ],
+        "rank": 370993
+      },
+      {
+        "gloss": "To make of different kinds; to make different from one another; to diversity; to variegate.",
+        "label": "verb",
+        "lemmas": [
+          "vary"
+        ],
+        "rank": 370994
+      },
+      {
+        "gloss": "To embellish; to change fancifully; to present under new aspects, as of form, key, measure, etc. See Variation, 4.",
+        "label": "verb",
+        "lemmas": [
+          "vary"
+        ],
+        "rank": 370995
+      },
+      {
+        "gloss": "To alter, or be altered, in any manner; to suffer a partial change; to become different; to be modified; as, colors vary in different lights.",
+        "label": "verb",
+        "lemmas": [
+          "vary"
+        ],
+        "rank": 370996
+      },
+      {
+        "gloss": "To differ, or be different; to be unlike or diverse; as, the laws of France vary from those of England.",
+        "label": "verb",
+        "lemmas": [
+          "vary"
+        ],
+        "rank": 370997
+      },
+      {
+        "gloss": "To alter or change in succession; to alternate; as, one mathematical quantity varies inversely as another.",
+        "label": "verb",
+        "lemmas": [
+          "vary"
+        ],
+        "rank": 370998
+      },
+      {
+        "gloss": "To deviate; to depart; to swerve; -- followed by from; as, to vary from the law, or from reason.",
+        "label": "verb",
+        "lemmas": [
+          "vary"
+        ],
+        "rank": 370999
+      },
+      {
+        "gloss": "To disagree; to be at variance or in dissension; as, men vary in opinion.",
+        "label": "verb",
+        "lemmas": [
+          "vary"
+        ],
+        "rank": 371000
+      },
+      {
+        "gloss": "Alteration; change.",
+        "label": "noun",
+        "lemmas": [
+          "vary"
+        ],
+        "rank": 371001
+      },
+      {
+        "gloss": "be subject to change in accordance with a variable",
+        "label": "verb",
+        "lemmas": [
+          "vary"
+        ],
+        "rank": 371004
+      },
+      {
+        "gloss": "To growl or snarl as a dog.",
+        "label": "verb",
+        "lemmas": [
+          "yarr"
+        ],
+        "rank": 386652
+      },
+      {
+        "gloss": "a flattened third or seventh",
+        "label": "noun",
+        "lemmas": [
+          "bluenote",
+          "bluenotes"
+        ],
+        "rank": 18446744073709551615
+      },
+      {
+        "gloss": "a plate or bowl for individual servings of salad",
+        "label": "noun",
+        "lemmas": [
+          "saladbowl",
+          "saladbowls"
+        ],
+        "rank": 18446744073709551615
+      }
+    ]
+  }
+}

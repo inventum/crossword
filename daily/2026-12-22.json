@@ -1,0 +1,1165 @@
+{
+  "date": "2026-12-22",
+  "seed": 20261226,
+  "puzzle": {
+    "schemaVersion": 1,
+    "id": "seed-20261226",
+    "title": "",
+    "author": "",
+    "rows": 10,
+    "cols": 10,
+    "grid": [
+      "OUTTAKE###",
+      "TROUBADOUR",
+      "INEXORABLY",
+      "SSA##AMOVE",
+      "####ATSEA#",
+      "#PUFFS####",
+      "MOTIF##MOA",
+      "LOADEDDOWN",
+      "SPHECOIDEA",
+      "###STEPINS"
+    ],
+    "rebus": {},
+    "clues": {
+      "across": [
+        {
+          "number": 1,
+          "text": "a scene that is filmed but is not used in the final editing of the film"
+        },
+        {
+          "number": 8,
+          "text": "a singer of folk songs"
+        },
+        {
+          "number": 12,
+          "text": "in an inexorable manner"
+        },
+        {
+          "number": 13,
+          "text": "an independent government agency responsible for the Social Security system"
+        },
+        {
+          "number": 14,
+          "text": "To remove, as a person or thing, from a position."
+        },
+        {
+          "number": 15,
+          "text": "perplexed by many conflicting situations or statements; filled with bewilderment"
+        },
+        {
+          "number": 16,
+          "text": "Plural. gathered for protruding fullness"
+        },
+        {
+          "number": 19,
+          "text": "a design or figure that consists of recurring shapes or colors, as in architecture or decoration"
+        },
+        {
+          "number": 20,
+          "text": "extinct flightless bird of New Zealand"
+        },
+        {
+          "number": 23,
+          "text": "heavily burdened with work or cares"
+        },
+        {
+          "number": 26,
+          "text": "families Sphecidae and Stizidae"
+        },
+        {
+          "number": 27,
+          "text": "Plural. get involved, so as to alter or hinder an action, or through force or threat of force"
+        }
+      ],
+      "down": [
+        {
+          "number": 1,
+          "text": "United States inventor who manufactured the first elevator with a safety device (1811-1861)"
+        },
+        {
+          "number": 2,
+          "text": "Plural. a large vase that usually has a pedestal or feet"
+        },
+        {
+          "number": 3,
+          "text": "100 toea equal 1 kina in Papua New Guinea"
+        },
+        {
+          "number": 4,
+          "text": "semiformal evening dress for men"
+        },
+        {
+          "number": 5,
+          "text": "a dark-skinned member of a race of people living in Australia when Europeans arrived"
+        },
+        {
+          "number": 6,
+          "text": "Plural. the unit of measurement for the proportion of gold in an alloy; 18-karat gold is 75% gold; 24-karat gold is pure gold"
+        },
+        {
+          "number": 7,
+          "text": "Plural. mild yellow Dutch cheese made in balls encased in a red covering"
+        },
+        {
+          "number": 9,
+          "text": "a slender double-reed instrument; a woodwind with a conical bore and a double-reed mouthpiece"
+        },
+        {
+          "number": 10,
+          "text": "type genus of the family Ulvaceae; green seaweed having a thallus two cells thick: sea lettuce"
+        },
+        {
+          "number": 11,
+          "text": "the seed of the cereal grass"
+        },
+        {
+          "number": 15,
+          "text": "the conscious subjective aspect of feeling or emotion"
+        },
+        {
+          "number": 16,
+          "text": "obscene terms for feces"
+        },
+        {
+          "number": 17,
+          "text": "a state in the western United States; settled in 1847 by Mormons led by Brigham Young"
+        },
+        {
+          "number": 18,
+          "text": "Faith personified as a goddess; the goddess of faith."
+        },
+        {
+          "number": 19,
+          "text": "a master's degree in library science"
+        },
+        {
+          "number": 20,
+          "text": "of Modus"
+        },
+        {
+          "number": 21,
+          "text": "Welsh industrialist and social reformer who founded cooperative communities (1771-1858)"
+        },
+        {
+          "number": 22,
+          "text": "type genus of the Anatidae: freshwater ducks"
+        },
+        {
+          "number": 24,
+          "text": "the federal department responsible for maintaining a national energy policy of the United States; created in 1977"
+        },
+        {
+          "number": 25,
+          "text": "a depression in an otherwise level surface"
+        }
+      ]
+    }
+  },
+  "thesaurus": {
+    "senses": [
+      {
+        "gloss": "a dark-skinned member of a race of people living in Australia when Europeans arrived",
+        "label": "noun",
+        "lemmas": [
+          "abo",
+          "abos"
+        ],
+        "rank": 1435
+      },
+      {
+        "gloss": "To act upon; to produce an effect or change upon.",
+        "label": "verb",
+        "lemmas": [
+          "affect"
+        ],
+        "rank": 6590
+      },
+      {
+        "gloss": "To influence or move, as the feelings or passions; to touch.",
+        "label": "verb",
+        "lemmas": [
+          "affect"
+        ],
+        "rank": 6591
+      },
+      {
+        "gloss": "To love; to regard with affection.",
+        "label": "verb",
+        "lemmas": [
+          "affect"
+        ],
+        "rank": 6592
+      },
+      {
+        "gloss": "To show a fondness for; to like to use or practice; to choose; hence, to frequent habitually.",
+        "label": "verb",
+        "lemmas": [
+          "affect"
+        ],
+        "rank": 6593
+      },
+      {
+        "gloss": "To dispose or incline.",
+        "label": "verb",
+        "lemmas": [
+          "affect"
+        ],
+        "rank": 6594
+      },
+      {
+        "gloss": "To aim at; to aspire; to covet.",
+        "label": "verb",
+        "lemmas": [
+          "affect"
+        ],
+        "rank": 6595
+      },
+      {
+        "gloss": "To tend to by affinity or disposition.",
+        "label": "verb",
+        "lemmas": [
+          "affect"
+        ],
+        "rank": 6596
+      },
+      {
+        "gloss": "To make a show of; to put on a pretense of; to feign; to assume; as, to affect ignorance.",
+        "label": "verb",
+        "lemmas": [
+          "affect"
+        ],
+        "rank": 6597
+      },
+      {
+        "gloss": "To assign; to appoint.",
+        "label": "verb",
+        "lemmas": [
+          "affect"
+        ],
+        "rank": 6598
+      },
+      {
+        "gloss": "Affection; inclination; passion; feeling; disposition.",
+        "label": "noun",
+        "lemmas": [
+          "affect"
+        ],
+        "rank": 6599
+      },
+      {
+        "gloss": "the conscious subjective aspect of feeling or emotion",
+        "label": "noun",
+        "lemmas": [
+          "affect",
+          "affects"
+        ],
+        "rank": 6600
+      },
+      {
+        "gloss": "have an effect upon",
+        "label": "verb",
+        "lemmas": [
+          "affect",
+          "impact",
+          "touch"
+        ],
+        "rank": 6601
+      },
+      {
+        "gloss": "act physically on; have an effect upon",
+        "label": "verb",
+        "lemmas": [
+          "affect"
+        ],
+        "rank": 6602
+      },
+      {
+        "gloss": "connect closely and often incriminatingly",
+        "label": "verb",
+        "lemmas": [
+          "affect",
+          "involve",
+          "regard"
+        ],
+        "rank": 6603
+      },
+      {
+        "gloss": "make believe with the intent to deceive",
+        "label": "verb",
+        "lemmas": [
+          "affect",
+          "dissemble",
+          "feign",
+          "pretend",
+          "sham"
+        ],
+        "rank": 6604
+      },
+      {
+        "gloss": "have an emotional or cognitive impact upon",
+        "label": "verb",
+        "lemmas": [
+          "affect",
+          "impress",
+          "move",
+          "strike"
+        ],
+        "rank": 6605
+      },
+      {
+        "gloss": "the rear part of a ship",
+        "label": "noun",
+        "lemmas": [
+          "poop",
+          "quarter",
+          "stern",
+          "tail"
+        ],
+        "rank": 7130
+      },
+      {
+        "gloss": "To remove, as a person or thing, from a position.",
+        "label": "verb",
+        "lemmas": [
+          "amove"
+        ],
+        "rank": 12366
+      },
+      {
+        "gloss": "To dismiss from an office or station.",
+        "label": "verb",
+        "lemmas": [
+          "amove"
+        ],
+        "rank": 12367
+      },
+      {
+        "gloss": "To move or be moved; to excite.",
+        "label": "verb",
+        "lemmas": [
+          "amove"
+        ],
+        "rank": 12368
+      },
+      {
+        "gloss": "A genus of water fowls, of the order Anseres, including certain species of fresh-water ducks.",
+        "label": "noun",
+        "lemmas": [
+          "anas"
+        ],
+        "rank": 13197
+      },
+      {
+        "gloss": "type genus of the Anatidae: freshwater ducks",
+        "label": "noun",
+        "lemmas": [
+          "anas"
+        ],
+        "rank": 13198
+      },
+      {
+        "gloss": "(physics) the angle that a magnetic needle makes with the plane of the horizon",
+        "label": "noun",
+        "lemmas": [
+          "dip",
+          "inclination"
+        ],
+        "rank": 13968
+      },
+      {
+        "gloss": "a state in the western United States; settled in 1847 by Mormons led by Brigham Young",
+        "label": "noun",
+        "lemmas": [
+          "ut",
+          "utah",
+          "utahs"
+        ],
+        "rank": 31745
+      },
+      {
+        "gloss": "semiformal evening dress for men",
+        "label": "noun",
+        "lemmas": [
+          "tux",
+          "tuxedo",
+          "tuxedoes",
+          "tuxedos",
+          "tuxes",
+          "tuxs"
+        ],
+        "rank": 36696
+      },
+      {
+        "gloss": "the unit of measurement for the proportion of gold in an alloy; 18-karat gold is 75% gold; 24-karat gold is pure gold",
+        "label": "noun",
+        "lemmas": [
+          "carat",
+          "karat",
+          "karates",
+          "karats",
+          "kt"
+        ],
+        "rank": 52546
+      },
+      {
+        "gloss": "obscene terms for feces",
+        "label": "noun",
+        "lemmas": [
+          "crap",
+          "crapes",
+          "dirt",
+          "poop",
+          "poops",
+          "shit",
+          "shite",
+          "shites",
+          "shits",
+          "turd",
+          "turds"
+        ],
+        "rank": 80521
+      },
+      {
+        "gloss": "a thief who steals from the pockets or purses of others in public places",
+        "label": "noun",
+        "lemmas": [
+          "cutpurse",
+          "cutpurses",
+          "dip",
+          "pickpocket",
+          "pickpockets"
+        ],
+        "rank": 85170
+      },
+      {
+        "gloss": "the federal department responsible for maintaining a national energy policy of the United States; created in 1977",
+        "label": "noun",
+        "lemmas": [
+          "doe",
+          "energy",
+          "energys"
+        ],
+        "rank": 92126
+      },
+      {
+        "gloss": "switch (a car's headlights) from a higher to a lower beam",
+        "label": "verb",
+        "lemmas": [
+          "dim",
+          "dip"
+        ],
+        "rank": 96400
+      },
+      {
+        "gloss": "To plunge or immerse; especially, to put for a moment into a liquid; to insert into a fluid and withdraw again.",
+        "label": "verb",
+        "lemmas": [
+          "dip"
+        ],
+        "rank": 96823
+      },
+      {
+        "gloss": "To immerse for baptism; to baptize by immersion.",
+        "label": "verb",
+        "lemmas": [
+          "dip"
+        ],
+        "rank": 96824
+      },
+      {
+        "gloss": "To wet, as if by immersing; to moisten.",
+        "label": "verb",
+        "lemmas": [
+          "dip"
+        ],
+        "rank": 96825
+      },
+      {
+        "gloss": "To plunge or engage thoroughly in any affair.",
+        "label": "verb",
+        "lemmas": [
+          "dip"
+        ],
+        "rank": 96826
+      },
+      {
+        "gloss": "To take out, by dipping a dipper, ladle, or other receptacle, into a fluid and removing a part; -- often with out; as, to dip water from a boiler; to dip out water.",
+        "label": "verb",
+        "lemmas": [
+          "dip"
+        ],
+        "rank": 96827
+      },
+      {
+        "gloss": "To engage as a pledge; to mortgage.",
+        "label": "verb",
+        "lemmas": [
+          "dip"
+        ],
+        "rank": 96828
+      },
+      {
+        "gloss": "To immerse one's self; to become plunged in a liquid; to sink.",
+        "label": "verb",
+        "lemmas": [
+          "dip"
+        ],
+        "rank": 96829
+      },
+      {
+        "gloss": "To perform the action of plunging some receptacle, as a dipper, ladle. etc.; into a liquid or a soft substance and removing a part.",
+        "label": "verb",
+        "lemmas": [
+          "dip"
+        ],
+        "rank": 96830
+      },
+      {
+        "gloss": "To pierce; to penetrate; -- followed by in or into.",
+        "label": "verb",
+        "lemmas": [
+          "dip"
+        ],
+        "rank": 96831
+      },
+      {
+        "gloss": "To enter slightly or cursorily; to engage one's self desultorily or by the way; to partake limitedly; -- followed by in or into.",
+        "label": "verb",
+        "lemmas": [
+          "dip"
+        ],
+        "rank": 96832
+      },
+      {
+        "gloss": "To incline downward from the plane of the horizon; as, strata of rock dip.",
+        "label": "verb",
+        "lemmas": [
+          "dip"
+        ],
+        "rank": 96833
+      },
+      {
+        "gloss": "To dip snuff.",
+        "label": "verb",
+        "lemmas": [
+          "dip"
+        ],
+        "rank": 96834
+      },
+      {
+        "gloss": "The action of dipping or plunging for a moment into a liquid.",
+        "label": "noun",
+        "lemmas": [
+          "dip"
+        ],
+        "rank": 96835
+      },
+      {
+        "gloss": "Inclination downward; direction below a horizontal line; slope; pitch.",
+        "label": "noun",
+        "lemmas": [
+          "dip"
+        ],
+        "rank": 96836
+      },
+      {
+        "gloss": "A liquid, as a sauce or gravy, served at table with a ladle or spoon.",
+        "label": "noun",
+        "lemmas": [
+          "dip"
+        ],
+        "rank": 96837
+      },
+      {
+        "gloss": "A dipped candle.",
+        "label": "noun",
+        "lemmas": [
+          "dip"
+        ],
+        "rank": 96838
+      },
+      {
+        "gloss": "a depression in an otherwise level surface",
+        "label": "noun",
+        "lemmas": [
+          "dip",
+          "dipes",
+          "dips"
+        ],
+        "rank": 96839
+      },
+      {
+        "gloss": "tasty mixture or liquid into which bite-sized foods are dipped",
+        "label": "noun",
+        "lemmas": [
+          "dip"
+        ],
+        "rank": 96842
+      },
+      {
+        "gloss": "a brief immersion",
+        "label": "noun",
+        "lemmas": [
+          "dip"
+        ],
+        "rank": 96843
+      },
+      {
+        "gloss": "a sudden sharp decrease in some quantity",
+        "label": "noun",
+        "lemmas": [
+          "dip",
+          "drop",
+          "fall"
+        ],
+        "rank": 96844
+      },
+      {
+        "gloss": "a candle that is made by repeated dipping in a pool of wax or tallow",
+        "label": "noun",
+        "lemmas": [
+          "dip"
+        ],
+        "rank": 96845
+      },
+      {
+        "gloss": "a brief swim in water",
+        "label": "noun",
+        "lemmas": [
+          "dip",
+          "plunge",
+          "plunges"
+        ],
+        "rank": 96846
+      },
+      {
+        "gloss": "a gymnastic exercise on the parallel bars in which the body is lowered and raised by bending and straightening the arms",
+        "label": "noun",
+        "lemmas": [
+          "dip"
+        ],
+        "rank": 96847
+      },
+      {
+        "gloss": "immerse briefly into a liquid so as to wet, coat, or saturate",
+        "label": "verb",
+        "lemmas": [
+          "dip",
+          "douse",
+          "dunk",
+          "plunge",
+          "souse"
+        ],
+        "rank": 96848
+      },
+      {
+        "gloss": "dip into a liquid while eating",
+        "label": "verb",
+        "lemmas": [
+          "dip",
+          "dunk"
+        ],
+        "rank": 96849
+      },
+      {
+        "gloss": "go down momentarily",
+        "label": "verb",
+        "lemmas": [
+          "dip"
+        ],
+        "rank": 96850
+      },
+      {
+        "gloss": "stain an object by immersing it in a liquid",
+        "label": "verb",
+        "lemmas": [
+          "dip"
+        ],
+        "rank": 96851
+      },
+      {
+        "gloss": "take a small amount from",
+        "label": "verb",
+        "lemmas": [
+          "dip"
+        ],
+        "rank": 96852
+      },
+      {
+        "gloss": "lower briefly",
+        "label": "verb",
+        "lemmas": [
+          "dip"
+        ],
+        "rank": 96854
+      },
+      {
+        "gloss": "appear to move downward",
+        "label": "verb",
+        "lemmas": [
+          "dip",
+          "sink"
+        ],
+        "rank": 96855
+      },
+      {
+        "gloss": "slope downwards",
+        "label": "verb",
+        "lemmas": [
+          "dip"
+        ],
+        "rank": 96856
+      },
+      {
+        "gloss": "dip into a liquid",
+        "label": "verb",
+        "lemmas": [
+          "dip",
+          "douse",
+          "duck"
+        ],
+        "rank": 96857
+      },
+      {
+        "gloss": "place (candle wicks) into hot, liquid wax",
+        "label": "verb",
+        "lemmas": [
+          "dip"
+        ],
+        "rank": 96858
+      },
+      {
+        "gloss": "immerse in a disinfectant solution",
+        "label": "verb",
+        "lemmas": [
+          "dip"
+        ],
+        "rank": 96859
+      },
+      {
+        "gloss": "plunge (one's hand or a receptacle) into a container",
+        "label": "verb",
+        "lemmas": [
+          "dip"
+        ],
+        "rank": 96860
+      },
+      {
+        "gloss": "scoop up by plunging one's hand or a ladle below the surface",
+        "label": "verb",
+        "lemmas": [
+          "dip"
+        ],
+        "rank": 96861
+      },
+      {
+        "gloss": "A female deer or antelope; specifically, the female of the fallow deer, of which the male is called a buck. Also applied to the female of other animals, as the rabbit. See the Note under Buck.",
+        "label": "noun",
+        "lemmas": [
+          "doe"
+        ],
+        "rank": 101911
+      },
+      {
+        "gloss": "A feat. [Obs.] See Do, n.",
+        "label": "noun",
+        "lemmas": [
+          "doe"
+        ],
+        "rank": 101912
+      },
+      {
+        "gloss": "mature female of mammals of which the male is called ‘buck’",
+        "label": "noun",
+        "lemmas": [
+          "doe"
+        ],
+        "rank": 101914
+      },
+      {
+        "gloss": "slang terms for inside information",
+        "label": "noun",
+        "lemmas": [
+          "dope",
+          "poop"
+        ],
+        "rank": 102796
+      },
+      {
+        "gloss": "mild yellow Dutch cheese made in balls encased in a red covering",
+        "label": "noun",
+        "lemmas": [
+          "edam",
+          "edames",
+          "edams"
+        ],
+        "rank": 108749
+      },
+      {
+        "gloss": "United States inventor who manufactured the first elevator with a safety device (1811-1861)",
+        "label": "noun",
+        "lemmas": [
+          "otis",
+          "otises"
+        ],
+        "rank": 111053
+      },
+      {
+        "gloss": "Faith personified as a goddess; the goddess of faith.",
+        "label": "noun",
+        "lemmas": [
+          "fides"
+        ],
+        "rank": 128190
+      },
+      {
+        "gloss": "a singer of folk songs",
+        "label": "noun",
+        "lemmas": [
+          "jongleur",
+          "jongleurs",
+          "minstrel",
+          "minstrels",
+          "troubadour",
+          "troubadours"
+        ],
+        "rank": 133658
+      },
+      {
+        "gloss": "type genus of the Otididae: European bustard",
+        "label": "noun",
+        "lemmas": [
+          "otis"
+        ],
+        "rank": 145507
+      },
+      {
+        "gloss": "type genus of the family Ulvaceae; green seaweed having a thallus two cells thick: sea lettuce",
+        "label": "noun",
+        "lemmas": [
+          "ulva",
+          "ulvas"
+        ],
+        "rank": 146599
+      },
+      {
+        "gloss": "a slender double-reed instrument; a woodwind with a conical bore and a double-reed mouthpiece",
+        "label": "noun",
+        "lemmas": [
+          "hautbois",
+          "hautboy",
+          "hautboys",
+          "oboe",
+          "oboes"
+        ],
+        "rank": 159485
+      },
+      {
+        "gloss": "In an inexorable manner; inflexibly.",
+        "label": "adverb",
+        "lemmas": [
+          "inexorably"
+        ],
+        "rank": 177461
+      },
+      {
+        "gloss": "in an inexorable manner",
+        "label": "adverb",
+        "lemmas": [
+          "inexorably"
+        ],
+        "rank": 177462
+      },
+      {
+        "gloss": "a master's degree in library science",
+        "label": "noun",
+        "lemmas": [
+          "mls"
+        ],
+        "rank": 211235
+      },
+      {
+        "gloss": "Any one of several very large extinct species of wingless birds belonging to Dinornis, and other related genera, of the suborder Dinornithes, found in New Zealand. They are allied to the apteryx and the ostrich. They were probably exterminated by the natives before New Zealand was discovered by Europeans. Some species were much larger than the ostrich.",
+        "label": "noun",
+        "lemmas": [
+          "moa"
+        ],
+        "rank": 219469
+      },
+      {
+        "gloss": "extinct flightless bird of New Zealand",
+        "label": "noun",
+        "lemmas": [
+          "moa",
+          "moas"
+        ],
+        "rank": 219470
+      },
+      {
+        "gloss": "of Modus",
+        "label": "noun",
+        "lemmas": [
+          "modi"
+        ],
+        "rank": 219864
+      },
+      {
+        "gloss": "Motive.",
+        "label": "noun",
+        "lemmas": [
+          "motif"
+        ],
+        "rank": 222625
+      },
+      {
+        "gloss": "a design or figure that consists of recurring shapes or colors, as in architecture or decoration",
+        "label": "noun",
+        "lemmas": [
+          "motif",
+          "motifs",
+          "motive"
+        ],
+        "rank": 222626
+      },
+      {
+        "gloss": "a theme that is repeated or elaborated in a piece of music",
+        "label": "noun",
+        "lemmas": [
+          "motif",
+          "motive"
+        ],
+        "rank": 222627
+      },
+      {
+        "gloss": "a unifying idea that is a recurrent element in literary or artistic work",
+        "label": "noun",
+        "lemmas": [
+          "motif",
+          "theme"
+        ],
+        "rank": 222628
+      },
+      {
+        "gloss": "a stupid foolish person",
+        "label": "noun",
+        "lemmas": [
+          "nincompoop",
+          "nincompoops",
+          "ninny",
+          "poop"
+        ],
+        "rank": 230213
+      },
+      {
+        "gloss": "One of the higher wind instruments in the modern orchestra, yet of great antiquity, having a penetrating pastoral quality of tone, somewhat like the clarinet in form, but more slender, and sounded by means of a double reed; a hautboy.",
+        "label": "noun",
+        "lemmas": [
+          "oboe"
+        ],
+        "rank": 234270
+      },
+      {
+        "gloss": "A genus of birds including the bustards.",
+        "label": "noun",
+        "lemmas": [
+          "otis"
+        ],
+        "rank": 240441
+      },
+      {
+        "gloss": "Except.",
+        "label": "preposition",
+        "lemmas": [
+          "outtake"
+        ],
+        "rank": 241352
+      },
+      {
+        "gloss": "a scene that is filmed but is not used in the final editing of the film",
+        "label": "noun",
+        "lemmas": [
+          "outtake",
+          "outtakes"
+        ],
+        "rank": 241353
+      },
+      {
+        "gloss": "Own.",
+        "label": "adjective",
+        "lemmas": [
+          "owen"
+        ],
+        "rank": 242869
+      },
+      {
+        "gloss": "Welsh industrialist and social reformer who founded cooperative communities (1771-1858)",
+        "label": "noun",
+        "lemmas": [
+          "owen"
+        ],
+        "rank": 242870
+      },
+      {
+        "gloss": "English comparative anatomist and paleontologist who was an opponent of Darwinism (1804-1892)",
+        "label": "noun",
+        "lemmas": [
+          "owen"
+        ],
+        "rank": 242871
+      },
+      {
+        "gloss": "See 2d Poppy.",
+        "label": "noun",
+        "lemmas": [
+          "poop"
+        ],
+        "rank": 262689
+      },
+      {
+        "gloss": "To make a noise; to pop; also, to break wind.",
+        "label": "verb",
+        "lemmas": [
+          "poop"
+        ],
+        "rank": 262690
+      },
+      {
+        "gloss": "A deck raised above the after part of a vessel; the hindmost or after part of a vessel's hull; also, a cabin covered by such a deck. See Poop deck, under Deck. See also Roundhouse.",
+        "label": "noun",
+        "lemmas": [
+          "poop"
+        ],
+        "rank": 262691
+      },
+      {
+        "gloss": "To break over the poop or stern, as a wave.",
+        "label": "verb",
+        "lemmas": [
+          "poop"
+        ],
+        "rank": 262692
+      },
+      {
+        "gloss": "To strike in the stern, as by collision.",
+        "label": "verb",
+        "lemmas": [
+          "poop"
+        ],
+        "rank": 262693
+      },
+      {
+        "gloss": "gathered for protruding fullness",
+        "label": "adjective",
+        "lemmas": [
+          "puff",
+          "puffed",
+          "puffs"
+        ],
+        "rank": 272858
+      },
+      {
+        "gloss": "A grain yielded by a hardy cereal grass (Secale cereale), closely allied to wheat; also, the plant itself. Rye constitutes a large portion of the breadstuff used by man.",
+        "label": "noun",
+        "lemmas": [
+          "rye"
+        ],
+        "rank": 295999
+      },
+      {
+        "gloss": "A disease in a hawk.",
+        "label": "noun",
+        "lemmas": [
+          "rye"
+        ],
+        "rank": 296000
+      },
+      {
+        "gloss": "the seed of the cereal grass",
+        "label": "noun",
+        "lemmas": [
+          "rye",
+          "ryes"
+        ],
+        "rank": 296001
+      },
+      {
+        "gloss": "hardy annual cereal grass widely cultivated in northern Europe where its grain is the chief ingredient of black bread and in North America for forage and soil improvement",
+        "label": "noun",
+        "lemmas": [
+          "rye"
+        ],
+        "rank": 296002
+      },
+      {
+        "gloss": "whiskey distilled from rye or rye and malt",
+        "label": "noun",
+        "lemmas": [
+          "rye"
+        ],
+        "rank": 296003
+      },
+      {
+        "gloss": "an independent government agency responsible for the Social Security system",
+        "label": "noun",
+        "lemmas": [
+          "ssa",
+          "ssaes",
+          "ssas"
+        ],
+        "rank": 319604
+      },
+      {
+        "gloss": "families Sphecidae and Stizidae",
+        "label": "noun",
+        "lemmas": [
+          "sphecoidea"
+        ],
+        "rank": 323933
+      },
+      {
+        "gloss": "100 toea equal 1 kina in Papua New Guinea",
+        "label": "noun",
+        "lemmas": [
+          "toea"
+        ],
+        "rank": 352375
+      },
+      {
+        "gloss": "One of a school of poets who flourished from the eleventh to the thirteenth century, principally in Provence, in the south of France, and also in the north of Italy. They invented, and especially cultivated, a kind of lyrical poetry characterized by intricacy of meter and rhyme, and usually of a romantic, amatory strain.",
+        "label": "noun",
+        "lemmas": [
+          "troubadour"
+        ],
+        "rank": 358736
+      },
+      {
+        "gloss": "A genus of thin papery bright green seaweeds including the kinds called sea lettuce.",
+        "label": "noun",
+        "lemmas": [
+          "ulva"
+        ],
+        "rank": 362288
+      },
+      {
+        "gloss": "a large vase that usually has a pedestal or feet",
+        "label": "noun",
+        "lemmas": [
+          "urn",
+          "urnes",
+          "urns"
+        ],
+        "rank": 369187
+      },
+      {
+        "gloss": "get involved, so as to alter or hinder an action, or through force or threat of force",
+        "label": "noun",
+        "lemmas": [
+          "stepin",
+          "stepins"
+        ],
+        "rank": 18446744073709551615
+      }
+    ]
+  }
+}

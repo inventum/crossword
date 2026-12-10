@@ -1,165 +1,149 @@
 {
   "date": "2026-12-21",
-  "seed": 20261225,
+  "seed": 20261224,
   "puzzle": {
     "schemaVersion": 1,
-    "id": "seed-20261225",
+    "id": "seed-20261224",
     "title": "",
     "author": "",
     "rows": 10,
     "cols": 10,
     "grid": [
-      "BASSO##KIT",
-      "EXTOL#PUMA",
-      "AIOLI#CLAD",
-      "ULTIMATUM#",
-      "####BOSNS#",
-      "#BAYOU####",
-      "#ARMSDEALS",
-      "SEMI#AAMES",
-      "ODOR#DRIVE",
-      "WAR##SSRIS"
+      "ARCDEGREE#",
+      "DELIRIUMS#",
+      "DRESSAGES#",
+      "SEAPEN####",
+      "#AVE#TUBA#",
+      "#DELI#NON#",
+      "####MUSSES",
+      "#CLOISONNE",
+      "#FEUDALISM",
+      "#OUTOFDATE"
     ],
     "rebus": {},
     "clues": {
       "across": [
         {
           "number": 1,
-          "text": "an adult male singer with the lowest voice"
-        },
-        {
-          "number": 6,
-          "text": "a case for containing a set of articles"
-        },
-        {
-          "number": 9,
-          "text": "praise, glorify, or honor"
+          "text": "a measure for arcs and angles"
         },
         {
           "number": 10,
-          "text": "large American feline resembling a lion"
+          "text": "Plural. state of violent mental agitation"
         },
         {
           "number": 11,
-          "text": "garlic mayonnaise"
+          "text": "Plural. maneuvers of a horse in response to body signals by the rider"
         },
         {
           "number": 12,
-          "text": "wearing or provided with clothing; sometimes used in combination"
+          "text": "fleshy featherlike warm-water colonies"
         },
         {
           "number": 13,
-          "text": "a final peremptory demand"
+          "text": "An ave Maria."
         },
         {
-          "number": 15,
-          "text": "Plural. a petty officer on a merchant ship who controls the work of other seamen"
+          "number": 14,
+          "text": "the lowest brass wind instrument"
         },
         {
-          "number": 16,
-          "text": "a swampy arm or slow-moving outlet of a lake (term used mainly in Mississippi and Louisiana)"
+          "number": 18,
+          "text": "a shop selling ready-to-eat food products"
         },
         {
-          "number": 19,
-          "text": "Plural. a deal to provide military arms"
+          "number": 20,
+          "text": "negation of a word or group of words"
+        },
+        {
+          "number": 21,
+          "text": "Plural. a state of confusion and disorderliness"
         },
         {
           "number": 24,
-          "text": "one of the two competitions in the next to the last round of an elimination tournament"
-        },
-        {
-          "number": 25,
-          "text": "Plural. A Dutch and German measure of liquids, varying in different cities, being at Amsterdam about 41 wine gallons, at Antwerp 36 1/2, at Hamburg 38 1/4."
-        },
-        {
-          "number": 26,
-          "text": "any property detected by the olfactory system"
+          "text": "(for metals) having areas separated by metal and filled with colored enamel and fired"
         },
         {
           "number": 27,
-          "text": "the act of applying force to propel something"
+          "text": "the social system that developed in Europe in the 8th century; vassals were protected by lords who they had to serve in war"
         },
         {
           "number": 28,
-          "text": "the waging of armed conflict against an enemy"
-        },
-        {
-          "number": 29,
-          "text": "Plural. an antidepressant drug that acts by blocking the reuptake of serotonin so that more serotonin is available to act on receptors in the brain"
+          "text": "old; no longer valid or fashionable"
         }
       ],
       "down": [
         {
           "number": 1,
-          "text": "a man who is the lover of a man or woman"
+          "text": "Plural. a condition characterized by hyperactivity, impulsivity, and emotional dysregulation"
         },
         {
           "number": 2,
-          "text": "the upper angle between an axis and an offshoot such as a branch or leafstalk"
+          "text": "read anew; read again"
         },
         {
           "number": 3,
-          "text": "A horse."
+          "text": "separate or cut with a tool, such as a sharp instrument"
         },
         {
           "number": 4,
-          "text": "pl. of Solo."
+          "text": "force to go away; used both with concrete and metaphoric meanings"
         },
         {
           "number": 5,
-          "text": "a mountain peak in northeast Greece near the Aegean coast; believed by ancient Greeks to be the dwelling place of the gods (9,570 feet high)"
+          "text": "any of several related languages of the Celts in Ireland and Scotland"
         },
         {
           "number": 6,
-          "text": "the capital and largest city of Mongolia"
+          "text": "of great mass; huge and bulky"
         },
         {
           "number": 7,
-          "text": "Plural. (Islam) the man who leads prayers in a mosque; for Shiites an imam is a recognized authority on Islamic theology and law and a spiritual guide"
+          "text": "floor covering consisting of a piece of thick heavy fabric (usually with nap or pile)"
         },
         {
           "number": 8,
-          "text": "a slight amount or degree of difference"
+          "text": "An uncle."
         },
         {
-          "number": 10,
-          "text": "Plural. a proportion in relation to a whole (which is usually the amount per hundred); ten percent"
+          "number": 9,
+          "text": "A suffix used to form feminine nouns; as, actress, deaconess, songstress."
         },
         {
-          "number": 14,
-          "text": "Plural. wild sheep of northern Africa"
+          "number": 15,
+          "text": "not disposed of by purchase"
         },
         {
           "number": 16,
-          "text": "(Roman Catholic Church) English monk and scholar (672-735)"
+          "text": "the northern part of Bosnia-Herzegovina"
         },
         {
           "number": 17,
-          "text": "protective covering made of metal and used in combat"
+          "text": "Alt. of Anent"
         },
         {
-          "number": 18,
-          "text": "(Norse mythology) the primeval giant slain by Odin and his brothers and from whose body they created the world: the sea from his blood; the earth from his flesh; the mountains from his bones; the sky from his skull"
-        },
-        {
-          "number": 20,
-          "text": "Plural. the sense organ for hearing and equilibrium"
-        },
-        {
-          "number": 21,
-          "text": "an independent ruler or chieftain (especially in Africa or Arabia)"
+          "number": 19,
+          "text": "Pertaining to, containing, or combined with, the radical NH, which is called the imido group."
         },
         {
           "number": 22,
-          "text": "(New Testament) disciple of Jesus; traditionally considered to be the author of the first Gospel"
+          "text": "the airforce of the United States of America; the agency that defends the United States through control and exploitation of air and space"
         },
         {
           "number": 23,
-          "text": "Plural. the compass point midway between south and southeast"
+          "text": "Sprinkled or sown; -- said of field, or a charge, when strewed or covered with small charges."
         },
         {
           "number": 24,
-          "text": "an adult female hog"
+          "text": "the corporate executive having financial authority to make appropriations and authorize expenditures for a firm"
+        },
+        {
+          "number": 25,
+          "text": "the basic unit of money in Moldova"
+        },
+        {
+          "number": 26,
+          "text": "not allowed to continue to bat or run"
         }
       ]
     }
@@ -167,1381 +151,858 @@
   "thesaurus": {
     "senses": [
       {
-        "gloss": "A Dutch and German measure of liquids, varying in different cities, being at Amsterdam about 41 wine gallons, at Antwerp 36 1/2, at Hamburg 38 1/4.",
-        "label": "noun",
+        "gloss": "A suffix used to form feminine nouns; as, actress, deaconess, songstress.",
+        "label": "",
         "lemmas": [
-          "aam",
-          "aames"
+          "ess"
         ],
-        "rank": 742
+        "rank": 62
       },
       {
-        "gloss": "move into a desired direction of discourse",
+        "gloss": "a condition characterized by hyperactivity, impulsivity, and emotional dysregulation",
+        "label": "noun",
+        "lemmas": [
+          "add",
+          "addes",
+          "adds",
+          "adhd",
+          "mbd"
+        ],
+        "rank": 4751
+      },
+      {
+        "gloss": "come or be in close contact with; stick or hold together and resist separation",
         "label": "verb",
         "lemmas": [
-          "aim",
-          "drive",
-          "get"
+          "adhere",
+          "cleave",
+          "cling",
+          "cohere",
+          "stick"
         ],
-        "rank": 8175
+        "rank": 5061
       },
       {
-        "gloss": "garlic mayonnaise",
+        "gloss": "the airforce of the United States of America; the agency that defends the United States through control and exploitation of air and space",
         "label": "noun",
         "lemmas": [
-          "aioli",
-          "aiolis"
+          "usaf"
         ],
-        "rank": 8192
+        "rank": 8271
       },
       {
-        "gloss": "an independent ruler or chieftain (especially in Africa or Arabia)",
-        "label": "noun",
-        "lemmas": [
-          "ameer",
-          "ameers",
-          "amir",
-          "amirs",
-          "emeer",
-          "emeers",
-          "emir",
-          "emirs"
-        ],
-        "rank": 11657
-      },
-      {
-        "gloss": "Emir.",
-        "label": "noun",
-        "lemmas": [
-          "amir"
-        ],
-        "rank": 12099
-      },
-      {
-        "gloss": "One of the Mohammedan nobility of Afghanistan and Scinde.",
-        "label": "noun",
-        "lemmas": [
-          "amir"
-        ],
-        "rank": 12100
-      },
-      {
-        "gloss": "Same as Ameer.",
-        "label": "noun",
-        "lemmas": [
-          "amir"
-        ],
-        "rank": 12101
-      },
-      {
-        "gloss": "wild sheep of northern Africa",
-        "label": "noun",
-        "lemmas": [
-          "aoudad",
-          "aoudads",
-          "arui",
-          "audad",
-          "audads"
-        ],
-        "rank": 12178
-      },
-      {
-        "gloss": "Defensive arms for the body; any clothing or covering worn to protect one's person in battle.",
-        "label": "noun",
-        "lemmas": [
-          "armor"
-        ],
-        "rank": 19676
-      },
-      {
-        "gloss": "Steel or iron covering, whether of ships or forts, protecting them from the fire of artillery.",
-        "label": "noun",
-        "lemmas": [
-          "armor"
-        ],
-        "rank": 19677
-      },
-      {
-        "gloss": "protective covering made of metal and used in combat",
-        "label": "noun",
-        "lemmas": [
-          "armor",
-          "armors",
-          "armour"
-        ],
-        "rank": 19678
-      },
-      {
-        "gloss": "a military unit consisting of armored fighting vehicles",
-        "label": "noun",
-        "lemmas": [
-          "armor",
-          "armour",
-          "armours"
-        ],
-        "rank": 19679
-      },
-      {
-        "gloss": "tough more-or-less rigid protective covering of an animal or plant",
-        "label": "noun",
-        "lemmas": [
-          "armor",
-          "armour"
-        ],
-        "rank": 19680
-      },
-      {
-        "gloss": "equip with armor",
-        "label": "verb",
-        "lemmas": [
-          "armor",
-          "armour"
-        ],
-        "rank": 19681
-      },
-      {
-        "gloss": "any property detected by the olfactory system",
-        "label": "noun",
-        "lemmas": [
-          "aroma",
-          "aromas",
-          "odor",
-          "odors",
-          "odour",
-          "scent",
-          "smell"
-        ],
-        "rank": 19850
-      },
-      {
-        "gloss": "a truck consisting of a tractor and trailer together",
-        "label": "noun",
-        "lemmas": [
-          "rig",
-          "semi"
-        ],
-        "rank": 20604
-      },
-      {
-        "gloss": "The angle or point of divergence between the upper side of a branch, leaf, or petiole, and the stem or branch from which it springs.",
-        "label": "noun",
-        "lemmas": [
-          "axil"
-        ],
-        "rank": 25604
-      },
-      {
-        "gloss": "the upper angle between an axis and an offshoot such as a branch or leafstalk",
-        "label": "noun",
-        "lemmas": [
-          "axil",
-          "axils"
-        ],
-        "rank": 25605
-      },
-      {
-        "gloss": "(Roman Catholic Church) English monk and scholar (672-735)",
-        "label": "noun",
-        "lemmas": [
-          "baeda",
-          "beda",
-          "bedas",
-          "bede"
-        ],
-        "rank": 26784
-      },
-      {
-        "gloss": "an adult male singer with the lowest voice",
-        "label": "noun",
-        "lemmas": [
-          "bass",
-          "basso",
-          "bassos"
-        ],
-        "rank": 29631
-      },
-      {
-        "gloss": "the lowest adult male singing voice",
-        "label": "noun",
-        "lemmas": [
-          "bass",
-          "basso"
-        ],
-        "rank": 29632
-      },
-      {
-        "gloss": "The bass or lowest part; as, to sing basso.",
+        "gloss": "Alt. of Anent",
         "label": "adjective",
         "lemmas": [
-          "basso"
+          "anenst"
         ],
-        "rank": 29683
+        "rank": 13742
       },
       {
-        "gloss": "One who sings the lowest part.",
+        "gloss": "a measure for arcs and angles",
+        "label": "noun",
+        "lemmas": [
+          "arcdegree",
+          "degree"
+        ],
+        "rank": 18563
+      },
+      {
+        "gloss": "An ave Maria.",
+        "label": "noun",
+        "lemmas": [
+          "ave"
+        ],
+        "rank": 25030
+      },
+      {
+        "gloss": "A reverential salutation.",
+        "label": "noun",
+        "lemmas": [
+          "ave"
+        ],
+        "rank": 25031
+      },
+      {
+        "gloss": "from one's possession",
+        "label": "adverb",
+        "lemmas": [
+          "away",
+          "out"
+        ],
+        "rank": 25435
+      },
+      {
+        "gloss": "the lowest brass wind instrument",
+        "label": "noun",
+        "lemmas": [
+          "sousaphone",
+          "sousaphones",
+          "tuba",
+          "tubas"
+        ],
+        "rank": 29644
+      },
+      {
+        "gloss": "someone that is abnormally large and powerful",
+        "label": "noun",
+        "lemmas": [
+          "behemoth",
+          "behemoths",
+          "colossus",
+          "giant",
+          "goliath",
+          "monster"
+        ],
+        "rank": 32135
+      },
+      {
+        "gloss": "a person of exceptional importance and reputation",
+        "label": "noun",
+        "lemmas": [
+          "behemoth",
+          "colossus",
+          "giant",
+          "heavyweight",
+          "titan"
+        ],
+        "rank": 32136
+      },
+      {
+        "gloss": "a mountainous republic of south-central Europe; formerly part of the Ottoman Empire and then a part of Yugoslavia; voted for independence in 1992 but the mostly Serbian army of Yugoslavia refused to accept the vote and began ethnic cleansing in order to rid Bosnia of its Croats and Muslims",
+        "label": "noun",
+        "lemmas": [
+          "bosnia"
+        ],
+        "rank": 41117
+      },
+      {
+        "gloss": "the northern part of Bosnia-Herzegovina",
+        "label": "noun",
+        "lemmas": [
+          "bosnia"
+        ],
+        "rank": 41118
+      },
+      {
+        "gloss": "to cause to separate and go in different directions",
+        "label": "verb",
+        "lemmas": [
+          "dispel",
+          "disperse",
+          "dissipate",
+          "scatter"
+        ],
+        "rank": 43374
+      },
+      {
+        "gloss": "floor covering consisting of a piece of thick heavy fabric (usually with nap or pile)",
+        "label": "noun",
+        "lemmas": [
+          "carpet",
+          "carpeting",
+          "carpetings",
+          "carpets",
+          "rug",
+          "rugs"
+        ],
+        "rank": 53529
+      },
+      {
+        "gloss": "the corporate executive having financial authority to make appropriations and authorize expenditures for a firm",
+        "label": "noun",
+        "lemmas": [
+          "cfo",
+          "cfos"
+        ],
+        "rank": 57403
+      },
+      {
+        "gloss": "(for metals) having areas separated by metal and filled with colored enamel and fired",
         "label": "adjective",
         "lemmas": [
-          "basso"
+          "champleve",
+          "cloisonne",
+          "cloisonnes"
         ],
-        "rank": 29684
+        "rank": 57975
       },
       {
-        "gloss": "The double bass, or contrabasso.",
+        "gloss": "force to go away; used both with concrete and metaphoric meanings",
+        "label": "verb",
+        "lemmas": [
+          "dispel"
+        ],
+        "rank": 59019
+      },
+      {
+        "gloss": "To adhere closely; to stick; to hold fast; to cling.",
+        "label": "verb",
+        "lemmas": [
+          "cleave"
+        ],
+        "rank": 64795
+      },
+      {
+        "gloss": "To unite or be united closely in interest or affection; to adhere with strong attachment.",
+        "label": "verb",
+        "lemmas": [
+          "cleave"
+        ],
+        "rank": 64796
+      },
+      {
+        "gloss": "To fit; to be adapted; to assimilate.",
+        "label": "verb",
+        "lemmas": [
+          "cleave"
+        ],
+        "rank": 64797
+      },
+      {
+        "gloss": "To part or divide by force; to split or rive; to cut.",
+        "label": "verb",
+        "lemmas": [
+          "cleave"
+        ],
+        "rank": 64798
+      },
+      {
+        "gloss": "To part or open naturally; to divide.",
+        "label": "verb",
+        "lemmas": [
+          "cleave"
+        ],
+        "rank": 64799
+      },
+      {
+        "gloss": "To part; to open; to crack; to separate; as parts of bodies; as, the ground cleaves by frost.",
+        "label": "verb",
+        "lemmas": [
+          "cleave"
+        ],
+        "rank": 64800
+      },
+      {
+        "gloss": "separate or cut with a tool, such as a sharp instrument",
+        "label": "verb",
+        "lemmas": [
+          "cleave",
+          "rive",
+          "split"
+        ],
+        "rank": 64801
+      },
+      {
+        "gloss": "make by cutting into",
+        "label": "verb",
+        "lemmas": [
+          "cleave"
+        ],
+        "rank": 64802
+      },
+      {
+        "gloss": "Inlaid between partitions: -- said of enamel when the lines which divide the different patches of fields are composed of a kind of metal wire secured to the ground; as distinguished from champleve enamel, in which the ground is engraved or scooped out to receive the enamel.",
         "label": "adjective",
         "lemmas": [
-          "basso"
+          "cloisonne"
         ],
-        "rank": 29685
+        "rank": 65531
       },
       {
-        "gloss": "An inlet from the Gulf of Mexico, from a lake, or from a large river, sometimes sluggish, sometimes without perceptible movement except from tide and wind.",
+        "gloss": "enamelware in which colored areas are separated by thin metal strips",
         "label": "noun",
         "lemmas": [
-          "bayou"
+          "cloisonne"
         ],
-        "rank": 30517
+        "rank": 65533
       },
       {
-        "gloss": "a swampy arm or slow-moving outlet of a lake (term used mainly in Mississippi and Louisiana)",
-        "label": "noun",
-        "lemmas": [
-          "bayou"
-        ],
-        "rank": 30518
-      },
-      {
-        "gloss": "cause to move back by force or influence",
+        "gloss": "to state openly and publicly one's homosexuality",
         "label": "verb",
         "lemmas": [
-          "drive",
-          "repel",
-          "repulse"
+          "out"
         ],
-        "rank": 31126
+        "rank": 69298
       },
       {
-        "gloss": "A man who takes great care to dress in the latest fashion; a dandy.",
-        "label": "noun",
-        "lemmas": [
-          "beau"
-        ],
-        "rank": 31192
-      },
-      {
-        "gloss": "A man who escorts, or pays attentions to, a lady; an escort; a lover.",
-        "label": "noun",
-        "lemmas": [
-          "beau"
-        ],
-        "rank": 31193
-      },
-      {
-        "gloss": "a man who is the lover of a man or woman",
-        "label": "noun",
-        "lemmas": [
-          "beau",
-          "boyfriend",
-          "boyfriends",
-          "fellow",
-          "swain",
-          "swains"
-        ],
-        "rank": 31194
-      },
-      {
-        "gloss": "a man who is much concerned with his dress and appearance",
-        "label": "noun",
-        "lemmas": [
-          "beau",
-          "clotheshorse",
-          "dandy",
-          "dude",
-          "fop",
-          "fops",
-          "gallant",
-          "sheik",
-          "swell"
-        ],
-        "rank": 31195
-      },
-      {
-        "gloss": "a petty officer on a merchant ship who controls the work of other seamen",
-        "label": "noun",
-        "lemmas": [
-          "boatswain",
-          "boatswains",
-          "bosn",
-          "bosns",
-          "bosun",
-          "bosuns"
-        ],
-        "rank": 39060
-      },
-      {
-        "gloss": "a series of actions advancing a principle or tending toward a particular end",
-        "label": "noun",
-        "lemmas": [
-          "campaign",
-          "cause",
-          "crusade",
-          "drive",
-          "effort",
-          "movement"
-        ],
-        "rank": 50435
-      },
-      {
-        "gloss": "the capital and largest city of Mongolia",
-        "label": "noun",
-        "lemmas": [
-          "kulun",
-          "ulaanbaatar",
-          "urga"
-        ],
-        "rank": 51895
-      },
-      {
-        "gloss": "large American feline resembling a lion",
-        "label": "noun",
-        "lemmas": [
-          "catamount",
-          "cougar",
-          "cougars",
-          "painter",
-          "panther",
-          "puma",
-          "pumas"
-        ],
-        "rank": 54892
-      },
-      {
-        "gloss": "To clothe.",
+        "gloss": "be made known; be disclosed or revealed",
         "label": "verb",
         "lemmas": [
-          "clad"
+          "out"
         ],
-        "rank": 63703
+        "rank": 69299
       },
       {
-        "gloss": "imp. & p. p. of Clothe.",
+        "gloss": "state of violent mental agitation",
+        "label": "noun",
+        "lemmas": [
+          "craze",
+          "delirium",
+          "deliriums",
+          "frenzy",
+          "fury",
+          "hysteria",
+          "hysterias"
+        ],
+        "rank": 80757
+      },
+      {
+        "gloss": "a shop selling ready-to-eat food products",
+        "label": "noun",
+        "lemmas": [
+          "deli",
+          "delicatessen",
+          "delis"
+        ],
+        "rank": 90655
+      },
+      {
+        "gloss": "To drive away by scattering, or so to cause to vanish; to clear away; to banish; to dissipate; as, to dispel a cloud, vapors, cares, doubts, illusions.",
         "label": "verb",
         "lemmas": [
-          "clad"
+          "dispel"
         ],
-        "rank": 63704
+        "rank": 99497
       },
       {
-        "gloss": "of Clothe",
-        "label": "",
+        "gloss": "maneuvers of a horse in response to body signals by the rider",
+        "label": "noun",
         "lemmas": [
-          "clad"
+          "dressage",
+          "dressages"
         ],
-        "rank": 63705
+        "rank": 104796
       },
       {
-        "gloss": "wearing or provided with clothing; sometimes used in combination",
+        "gloss": "of great mass; huge and bulky",
         "label": "adjective",
         "lemmas": [
-          "clad",
-          "clothed"
+          "elephantine",
+          "gargantuan",
+          "giant",
+          "giants",
+          "jumbo"
         ],
-        "rank": 63706
+        "rank": 110858
       },
       {
-        "gloss": "having an outer covering especially of thin metal",
+        "gloss": "An uncle.",
+        "label": "noun",
+        "lemmas": [
+          "eme",
+          "emes"
+        ],
+        "rank": 111909
+      },
+      {
+        "gloss": "A name sometimes given to that dialect of the Celtic which is spoken in the Highlands of Scotland; -- called, by the Highlanders, Gaelic.",
+        "label": "noun",
+        "lemmas": [
+          "erse"
+        ],
+        "rank": 116786
+      },
+      {
+        "gloss": "Of or pertaining to the Celtic race in the Highlands of Scotland, or to their language.",
         "label": "adjective",
         "lemmas": [
-          "clad"
+          "erse"
         ],
-        "rank": 63707
+        "rank": 116787
       },
       {
-        "gloss": "To impel or urge onward by force in a direction away from one, or along before one; to push forward; to compel to move on; to communicate motion to; as, to drive cattle; to drive a nail; smoke drives persons from a room.",
-        "label": "verb",
-        "lemmas": [
-          "drive"
-        ],
-        "rank": 105135
-      },
-      {
-        "gloss": "To urge on and direct the motions of, as the beasts which draw a vehicle, or the vehicle borne by them; hence, also, to take in a carriage; to convey in a vehicle drawn by beasts; as, to drive a pair of horses or a stage; to drive a person to his own door.",
-        "label": "verb",
-        "lemmas": [
-          "drive"
-        ],
-        "rank": 105136
-      },
-      {
-        "gloss": "To urge, impel, or hurry forward; to force; to constrain; to urge, press, or bring to a point or state; as, to drive a person by necessity, by persuasion, by force of circumstances, by argument, and the like.",
-        "label": "verb",
-        "lemmas": [
-          "drive"
-        ],
-        "rank": 105137
-      },
-      {
-        "gloss": "To carry or; to keep in motion; to conduct; to prosecute.",
-        "label": "verb",
-        "lemmas": [
-          "drive"
-        ],
-        "rank": 105138
-      },
-      {
-        "gloss": "To clear, by forcing away what is contained.",
-        "label": "verb",
-        "lemmas": [
-          "drive"
-        ],
-        "rank": 105139
-      },
-      {
-        "gloss": "To dig Horizontally; to cut a horizontal gallery or tunnel.",
-        "label": "verb",
-        "lemmas": [
-          "drive"
-        ],
-        "rank": 105140
-      },
-      {
-        "gloss": "To pass away; -- said of time.",
-        "label": "verb",
-        "lemmas": [
-          "drive"
-        ],
-        "rank": 105141
-      },
-      {
-        "gloss": "To rush and press with violence; to move furiously.",
-        "label": "verb",
-        "lemmas": [
-          "drive"
-        ],
-        "rank": 105142
-      },
-      {
-        "gloss": "To be forced along; to be impelled; to be moved by any physical force or agent; to be driven.",
-        "label": "verb",
-        "lemmas": [
-          "drive"
-        ],
-        "rank": 105143
-      },
-      {
-        "gloss": "To go by carriage; to pass in a carriage; to proceed by directing or urging on a vehicle or the animals that draw it; as, the coachman drove to my door.",
-        "label": "verb",
-        "lemmas": [
-          "drive"
-        ],
-        "rank": 105144
-      },
-      {
-        "gloss": "To press forward; to aim, or tend, to a point; to make an effort; to strive; -- usually with at.",
-        "label": "verb",
-        "lemmas": [
-          "drive"
-        ],
-        "rank": 105145
-      },
-      {
-        "gloss": "To distrain for rent.",
-        "label": "verb",
-        "lemmas": [
-          "drive"
-        ],
-        "rank": 105146
-      },
-      {
-        "gloss": "Driven.",
-        "label": "verb",
-        "lemmas": [
-          "drive"
-        ],
-        "rank": 105147
-      },
-      {
-        "gloss": "The act of driving; a trip or an excursion in a carriage, as for exercise or pleasure; -- distinguished from a ride taken on horseback.",
+        "gloss": "any of several related languages of the Celts in Ireland and Scotland",
         "label": "noun",
         "lemmas": [
-          "drive"
+          "erse",
+          "gaelic",
+          "goidelic"
         ],
-        "rank": 105148
+        "rank": 116788
       },
       {
-        "gloss": "A place suitable or agreeable for driving; a road prepared for driving.",
-        "label": "noun",
-        "lemmas": [
-          "drive"
-        ],
-        "rank": 105149
-      },
-      {
-        "gloss": "Violent or rapid motion; a rushing onward or away; esp., a forced or hurried dispatch of business.",
-        "label": "noun",
-        "lemmas": [
-          "drive"
-        ],
-        "rank": 105150
-      },
-      {
-        "gloss": "In type founding and forging, an impression or matrix, formed by a punch drift.",
-        "label": "noun",
-        "lemmas": [
-          "drive"
-        ],
-        "rank": 105151
-      },
-      {
-        "gloss": "A collection of objects that are driven; a mass of logs to be floated down a river.",
-        "label": "noun",
-        "lemmas": [
-          "drive"
-        ],
-        "rank": 105152
-      },
-      {
-        "gloss": "the act of applying force to propel something",
-        "label": "noun",
-        "lemmas": [
-          "drive",
-          "drives",
-          "thrust"
-        ],
-        "rank": 105153
-      },
-      {
-        "gloss": "a mechanism by which force or power is transmitted in a machine",
-        "label": "noun",
-        "lemmas": [
-          "drive"
-        ],
-        "rank": 105154
-      },
-      {
-        "gloss": "a road leading up to a private house",
-        "label": "noun",
-        "lemmas": [
-          "drive",
-          "driveway",
-          "driveways"
-        ],
-        "rank": 105156
-      },
-      {
-        "gloss": "the trait of being highly motivated",
-        "label": "noun",
-        "lemmas": [
-          "drive"
-        ],
-        "rank": 105157
-      },
-      {
-        "gloss": "hitting a golf ball off of a tee with a driver",
-        "label": "noun",
-        "lemmas": [
-          "drive",
-          "driving"
-        ],
-        "rank": 105158
-      },
-      {
-        "gloss": "the act of driving a herd of animals overland",
-        "label": "noun",
-        "lemmas": [
-          "drive"
-        ],
-        "rank": 105159
-      },
-      {
-        "gloss": "a journey in a vehicle (usually an automobile)",
-        "label": "noun",
-        "lemmas": [
-          "drive",
-          "ride",
-          "rides"
-        ],
-        "rank": 105160
-      },
-      {
-        "gloss": "a physiological state corresponding to a strong need or desire",
-        "label": "noun",
-        "lemmas": [
-          "drive"
-        ],
-        "rank": 105161
-      },
-      {
-        "gloss": "(computer science) a device that writes data onto or reads data from a storage medium",
-        "label": "noun",
-        "lemmas": [
-          "drive"
-        ],
-        "rank": 105162
-      },
-      {
-        "gloss": "a wide scenic road planted with trees",
-        "label": "noun",
-        "lemmas": [
-          "drive",
-          "parkway",
-          "parkways"
-        ],
-        "rank": 105163
-      },
-      {
-        "gloss": "(sports) a hard straight return (as in tennis or squash)",
-        "label": "noun",
-        "lemmas": [
-          "drive"
-        ],
-        "rank": 105164
-      },
-      {
-        "gloss": "operate or control a vehicle",
-        "label": "verb",
-        "lemmas": [
-          "drive"
-        ],
-        "rank": 105165
-      },
-      {
-        "gloss": "travel or be transported in a vehicle",
-        "label": "verb",
-        "lemmas": [
-          "drive",
-          "motor"
-        ],
-        "rank": 105166
-      },
-      {
-        "gloss": "cause someone or something to move by driving",
-        "label": "verb",
-        "lemmas": [
-          "drive"
-        ],
-        "rank": 105167
-      },
-      {
-        "gloss": "force into or from an action or state, either physically or metaphorically",
-        "label": "verb",
-        "lemmas": [
-          "drive",
-          "force",
-          "ram"
-        ],
-        "rank": 105168
-      },
-      {
-        "gloss": "to compel or force or urge relentlessly or exert coercive pressure on, or motivate strongly",
-        "label": "verb",
-        "lemmas": [
-          "drive"
-        ],
-        "rank": 105169
-      },
-      {
-        "gloss": "compel somebody to do something, often against their own will or judgment",
-        "label": "verb",
-        "lemmas": [
-          "drive"
-        ],
-        "rank": 105171
-      },
-      {
-        "gloss": "push, propel, or press with force",
-        "label": "verb",
-        "lemmas": [
-          "drive"
-        ],
-        "rank": 105172
-      },
-      {
-        "gloss": "cause to move rapidly by striking or throwing with force",
-        "label": "verb",
-        "lemmas": [
-          "drive"
-        ],
-        "rank": 105173
-      },
-      {
-        "gloss": "strive and make an effort to reach a goal",
-        "label": "verb",
-        "lemmas": [
-          "drive",
-          "labor",
-          "labour",
-          "push",
-          "tug"
-        ],
-        "rank": 105174
-      },
-      {
-        "gloss": "have certain properties when driven",
-        "label": "verb",
-        "lemmas": [
-          "drive",
-          "ride"
-        ],
-        "rank": 105176
-      },
-      {
-        "gloss": "work as a driver",
-        "label": "verb",
-        "lemmas": [
-          "drive"
-        ],
-        "rank": 105177
-      },
-      {
-        "gloss": "move by being propelled by a force",
-        "label": "verb",
-        "lemmas": [
-          "drive"
-        ],
-        "rank": 105178
-      },
-      {
-        "gloss": "urge forward",
-        "label": "verb",
-        "lemmas": [
-          "drive"
-        ],
-        "rank": 105179
-      },
-      {
-        "gloss": "proceed along in a vehicle",
-        "label": "verb",
-        "lemmas": [
-          "drive",
-          "take"
-        ],
-        "rank": 105180
-      },
-      {
-        "gloss": "strike with a driver, as in teeing off",
-        "label": "verb",
-        "lemmas": [
-          "drive"
-        ],
-        "rank": 105181
-      },
-      {
-        "gloss": "hit very hard, as by swinging a bat horizontally",
-        "label": "verb",
-        "lemmas": [
-          "drive"
-        ],
-        "rank": 105182
-      },
-      {
-        "gloss": "excavate horizontally",
-        "label": "verb",
-        "lemmas": [
-          "drive"
-        ],
-        "rank": 105183
-      },
-      {
-        "gloss": "cause to function by supplying the force or power for or by controlling",
-        "label": "verb",
-        "lemmas": [
-          "drive"
-        ],
-        "rank": 105184
-      },
-      {
-        "gloss": "(hunting) search for game",
-        "label": "verb",
-        "lemmas": [
-          "drive"
-        ],
-        "rank": 105185
-      },
-      {
-        "gloss": "(hunting) chase from cover into more open ground",
-        "label": "verb",
-        "lemmas": [
-          "drive"
-        ],
-        "rank": 105186
-      },
-      {
-        "gloss": "the sense organ for hearing and equilibrium",
-        "label": "noun",
-        "lemmas": [
-          "ear",
-          "ears"
-        ],
-        "rank": 107512
-      },
-      {
-        "gloss": "praise, glorify, or honor",
-        "label": "verb",
-        "lemmas": [
-          "exalt",
-          "extol",
-          "glorify",
-          "laud",
-          "proclaim"
-        ],
-        "rank": 119286
-      },
-      {
-        "gloss": "To place on high; to lift up; to elevate.",
-        "label": "verb",
-        "lemmas": [
-          "extol"
-        ],
-        "rank": 121722
-      },
-      {
-        "gloss": "To elevate by praise; to eulogize; to praise; to magnify; as, to extol virtue; to extol an act or a person.",
-        "label": "verb",
-        "lemmas": [
-          "extol"
-        ],
-        "rank": 121723
-      },
-      {
-        "gloss": "(Islam) the man who leads prayers in a mosque; for Shiites an imam is a recognized authority on Islamic theology and law and a spiritual guide",
-        "label": "noun",
-        "lemmas": [
-          "imam",
-          "imams",
-          "imaum",
-          "imaums"
-        ],
-        "rank": 172187
-      },
-      {
-        "gloss": "place seeds in or on (the ground)",
-        "label": "verb",
-        "lemmas": [
-          "inseminate",
-          "sow"
-        ],
-        "rank": 179604
-      },
-      {
-        "gloss": "To cut.",
-        "label": "verb",
-        "lemmas": [
-          "kit"
-        ],
-        "rank": 191018
-      },
-      {
-        "gloss": "A kitten.",
-        "label": "noun",
-        "lemmas": [
-          "kit"
-        ],
-        "rank": 191019
-      },
-      {
-        "gloss": "A small violin.",
-        "label": "noun",
-        "lemmas": [
-          "kit"
-        ],
-        "rank": 191020
-      },
-      {
-        "gloss": "A large bottle.",
-        "label": "",
-        "lemmas": [
-          "kit"
-        ],
-        "rank": 191021
-      },
-      {
-        "gloss": "A wooden tub or pail, smaller at the top than at the bottom; as, a kit of butter, or of mackerel.",
-        "label": "",
-        "lemmas": [
-          "kit"
-        ],
-        "rank": 191022
-      },
-      {
-        "gloss": "straw or rush basket for fish; also, any kind of basket.",
-        "label": "",
-        "lemmas": [
-          "kit"
-        ],
-        "rank": 191023
-      },
-      {
-        "gloss": "A box for working implements; hence, a working outfit, as of a workman, a soldier, and the like.",
-        "label": "",
-        "lemmas": [
-          "kit"
-        ],
-        "rank": 191024
-      },
-      {
-        "gloss": "A group of separate parts, things, or individuals; -- used with whole, and generally contemptuously; as, the whole kit of them.",
-        "label": "",
-        "lemmas": [
-          "kit"
-        ],
-        "rank": 191025
-      },
-      {
-        "gloss": "a case for containing a set of articles",
-        "label": "noun",
-        "lemmas": [
-          "kit",
-          "kites",
-          "kits"
-        ],
-        "rank": 191026
-      },
-      {
-        "gloss": "gear consisting of a set of articles or tools for a specified purpose",
-        "label": "noun",
-        "lemmas": [
-          "kit",
-          "outfit"
-        ],
-        "rank": 191027
-      },
-      {
-        "gloss": "young of any of various fur-bearing animals",
-        "label": "noun",
-        "lemmas": [
-          "kit"
-        ],
-        "rank": 191028
-      },
-      {
-        "gloss": "supply with a set of articles or tools",
-        "label": "verb",
-        "lemmas": [
-          "kit"
-        ],
-        "rank": 191029
-      },
-      {
-        "gloss": "(New Testament) disciple of Jesus; traditionally considered to be the author of the first Gospel",
-        "label": "noun",
-        "lemmas": [
-          "levi",
-          "matthew",
-          "matthews"
-        ],
-        "rank": 198298
-      },
-      {
-        "gloss": "a mountain peak in northeast Greece near the Aegean coast; believed by ancient Greeks to be the dwelling place of the gods (9,570 feet high)",
-        "label": "noun",
-        "lemmas": [
-          "olimbos",
-          "olympus"
-        ],
-        "rank": 222972
-      },
-      {
-        "gloss": "Any smell, whether fragrant or offensive; scent; perfume.",
-        "label": "noun",
-        "lemmas": [
-          "odor"
-        ],
-        "rank": 235325
-      },
-      {
-        "gloss": "the sensation that results when olfactory receptors in the nose are stimulated by particular chemicals in gaseous form",
-        "label": "noun",
-        "lemmas": [
-          "odor",
-          "odour",
-          "odours",
-          "smell",
-          "smells"
-        ],
-        "rank": 235327
-      },
-      {
-        "gloss": "a proportion in relation to a whole (which is usually the amount per hundred); ten percent",
-        "label": "noun",
-        "lemmas": [
-          "pct",
-          "pcts",
-          "percent",
-          "percentage",
-          "percentages",
-          "percents"
-        ],
-        "rank": 249047
-      },
-      {
-        "gloss": "A large American carnivore (Felis concolor), found from Canada to Patagonia, especially among the mountains. Its color is tawny, or brownish yellow, without spots or stripes. Called also catamount, cougar, American lion, mountain lion, and panther or painter.",
-        "label": "noun",
-        "lemmas": [
-          "puma"
-        ],
-        "rank": 273344
-      },
-      {
-        "gloss": "place (seeds) in or on the ground for future growth",
-        "label": "verb",
-        "lemmas": [
-          "seed",
-          "sow"
-        ],
-        "rank": 304721
-      },
-      {
-        "gloss": "an antidepressant drug that acts by blocking the reuptake of serotonin so that more serotonin is available to act on receptors in the brain",
-        "label": "noun",
-        "lemmas": [
-          "ssri",
-          "ssris"
-        ],
-        "rank": 305169
-      },
-      {
-        "gloss": "one of the two competitions in the next to the last round of an elimination tournament",
-        "label": "noun",
-        "lemmas": [
-          "semi",
-          "semifinal",
-          "semifinals",
-          "semis"
-        ],
-        "rank": 305862
-      },
-      {
-        "gloss": "a trailer having wheels only in the rear; the front is supported by the towing vehicle",
-        "label": "noun",
-        "lemmas": [
-          "semi",
-          "semitrailer",
-          "semitrailers"
-        ],
-        "rank": 305864
-      },
-      {
-        "gloss": "A prefix signifying half, and sometimes partly or imperfectly; as, semiannual, half yearly; semitransparent, imperfectly transparent.",
-        "label": "",
-        "lemmas": [
-          "semi"
-        ],
-        "rank": 305868
-      },
-      {
-        "gloss": "a slight amount or degree of difference",
-        "label": "noun",
-        "lemmas": [
-          "shade",
-          "tad",
-          "tads"
-        ],
-        "rank": 308757
-      },
-      {
-        "gloss": "pl. of Solo.",
-        "label": "noun",
-        "lemmas": [
-          "soli",
-          "solis"
-        ],
-        "rank": 320454
-      },
-      {
-        "gloss": "of Solo",
-        "label": "noun",
-        "lemmas": [
-          "soli"
-        ],
-        "rank": 320455
-      },
-      {
-        "gloss": "the compass point midway between south and southeast",
-        "label": "noun",
-        "lemmas": [
-          "sse",
-          "sses"
-        ],
-        "rank": 321608
-      },
-      {
-        "gloss": "To sew. See Sew.",
-        "label": "verb",
-        "lemmas": [
-          "sow"
-        ],
-        "rank": 322277
-      },
-      {
-        "gloss": "The female of swine, or of the hog kind.",
-        "label": "noun",
-        "lemmas": [
-          "sow"
-        ],
-        "rank": 322278
-      },
-      {
-        "gloss": "A sow bug.",
-        "label": "noun",
-        "lemmas": [
-          "sow"
-        ],
-        "rank": 322279
-      },
-      {
-        "gloss": "A channel or runner which receives the rows of molds in the pig bed.",
-        "label": "noun",
-        "lemmas": [
-          "sow"
-        ],
-        "rank": 322280
-      },
-      {
-        "gloss": "The bar of metal which remains in such a runner.",
-        "label": "noun",
-        "lemmas": [
-          "sow"
-        ],
-        "rank": 322281
-      },
-      {
-        "gloss": "A mass of solidified metal in a furnace hearth; a salamander.",
-        "label": "noun",
-        "lemmas": [
-          "sow"
-        ],
-        "rank": 322282
-      },
-      {
-        "gloss": "A kind of covered shed, formerly used by besiegers in filling up and passing the ditch of a besieged place, sapping and mining the wall, or the like.",
-        "label": "noun",
-        "lemmas": [
-          "sow"
-        ],
-        "rank": 322283
-      },
-      {
-        "gloss": "To scatter, as seed, upon the earth; to plant by strewing; as, to sow wheat. Also used figuratively: To spread abroad; to propagate.",
-        "label": "verb",
-        "lemmas": [
-          "sow"
-        ],
-        "rank": 322284
-      },
-      {
-        "gloss": "To scatter seed upon, in, or over; to supply or stock, as land, with seeds. Also used figuratively: To scatter over; to besprinkle.",
-        "label": "verb",
-        "lemmas": [
-          "sow"
-        ],
-        "rank": 322285
-      },
-      {
-        "gloss": "To scatter seed for growth and the production of a crop; -- literally or figuratively.",
-        "label": "verb",
-        "lemmas": [
-          "sow"
-        ],
-        "rank": 322286
-      },
-      {
-        "gloss": "an adult female hog",
-        "label": "noun",
-        "lemmas": [
-          "sow",
-          "sows"
-        ],
-        "rank": 322287
-      },
-      {
-        "gloss": "introduce into an environment",
-        "label": "verb",
-        "lemmas": [
-          "sow"
-        ],
-        "rank": 322289
-      },
-      {
-        "gloss": "a legal state created by a declaration of war and ended by official declaration during which the international rules of war apply",
-        "label": "noun",
-        "lemmas": [
-          "war"
-        ],
-        "rank": 328804
-      },
-      {
-        "gloss": "A horse.",
-        "label": "noun",
-        "lemmas": [
-          "stot",
-          "stots"
-        ],
-        "rank": 331914
-      },
-      {
-        "gloss": "A young bull or ox, especially one three years old.",
-        "label": "noun",
-        "lemmas": [
-          "stot"
-        ],
-        "rank": 331915
-      },
-      {
-        "gloss": "A final proposition, concession, or condition; especially, the final propositions, conditions, or terms, offered by either of the parties in a diplomatic negotiation; the most favorable terms a negotiator can offer, the rejection of which usually puts an end to the hesitation.",
-        "label": "noun",
-        "lemmas": [
-          "ultimatum"
-        ],
-        "rank": 362205
-      },
-      {
-        "gloss": "a final peremptory demand",
-        "label": "noun",
-        "lemmas": [
-          "ultimatum"
-        ],
-        "rank": 362206
-      },
-      {
-        "gloss": "Ware; aware.",
+        "gloss": "being out or having grown cold",
         "label": "adjective",
         "lemmas": [
-          "war"
+          "extinct",
+          "out"
         ],
-        "rank": 376858
+        "rank": 121675
       },
       {
-        "gloss": "A contest between nations or states, carried on by force, whether for defence, for revenging insults and redressing wrongs, for the extension of commerce, for the acquisition of territory, for obtaining and establishing the superiority and dominion of one over the other, or for any other purpose; armed conflict of sovereign powers; declared and open hostilities.",
+        "gloss": "the social system that developed in Europe in the 8th century; vassals were protected by lords who they had to serve in war",
         "label": "noun",
         "lemmas": [
-          "war"
+          "feudalism",
+          "feudalisms"
         ],
-        "rank": 376859
+        "rank": 127835
       },
       {
-        "gloss": "A condition of belligerency to be maintained by physical force. In this sense, levying war against the sovereign authority is treason.",
+        "gloss": "The feudal system; a system by which the holding of estates in land is made dependent upon an obligation to render military service to the kind or feudal superior; feudal principles and usages.",
         "label": "noun",
         "lemmas": [
-          "war"
+          "feudalism"
         ],
-        "rank": 376860
+        "rank": 127836
       },
       {
-        "gloss": "Instruments of war.",
+        "gloss": "excluded from use or mention",
+        "label": "adjective",
+        "lemmas": [
+          "forbidden",
+          "out",
+          "prohibited",
+          "proscribed",
+          "taboo",
+          "taboos",
+          "tabu",
+          "verboten"
+        ],
+        "rank": 134305
+      },
+      {
+        "gloss": "A man of extraordinari bulk and stature.",
         "label": "noun",
         "lemmas": [
-          "war"
+          "giant"
         ],
-        "rank": 376861
+        "rank": 147731
       },
       {
-        "gloss": "Forces; army.",
+        "gloss": "A person of extraordinary strength or powers, bodily or intellectual.",
         "label": "noun",
         "lemmas": [
-          "war"
+          "giant"
         ],
-        "rank": 376862
+        "rank": 147732
       },
       {
-        "gloss": "The profession of arms; the art of war.",
+        "gloss": "Any animal, plant, or thing, of extraordinary size or power.",
         "label": "noun",
         "lemmas": [
-          "war"
+          "giant"
         ],
-        "rank": 376863
+        "rank": 147733
       },
       {
-        "gloss": "a state of opposition or contest; an act of opposition; an inimical contest, act, or action; enmity; hostility.",
+        "gloss": "Like a giant; extraordinary in size, strength, or power; as, giant brothers; a giant son.",
+        "label": "adjective",
+        "lemmas": [
+          "giant"
+        ],
+        "rank": 147734
+      },
+      {
+        "gloss": "any creature of exceptional size",
         "label": "noun",
         "lemmas": [
-          "war"
+          "giant"
         ],
-        "rank": 376864
+        "rank": 147736
       },
       {
-        "gloss": "To make war; to invade or attack a state or nation with force of arms; to carry on hostilities; to be in a state by violence.",
+        "gloss": "an unusually large enterprise",
+        "label": "noun",
+        "lemmas": [
+          "giant"
+        ],
+        "rank": 147738
+      },
+      {
+        "gloss": "a very large person; impressive in size or qualities",
+        "label": "noun",
+        "lemmas": [
+          "giant",
+          "heavyweight",
+          "hulk",
+          "hulks",
+          "whale",
+          "whales"
+        ],
+        "rank": 147739
+      },
+      {
+        "gloss": "an imaginary figure of superhuman size and strength; appears in folklore and fairy tales",
+        "label": "noun",
+        "lemmas": [
+          "giant"
+        ],
+        "rank": 147741
+      },
+      {
+        "gloss": "a very bright star of large diameter and low density (relative to the Sun)",
+        "label": "noun",
+        "lemmas": [
+          "giant"
+        ],
+        "rank": 147742
+      },
+      {
+        "gloss": "Pertaining to, containing, or combined with, the radical NH, which is called the imido group.",
+        "label": "adjective",
+        "lemmas": [
+          "imido"
+        ],
+        "rank": 172335
+      },
+      {
+        "gloss": "knocked unconscious by a heavy blow",
+        "label": "adjective",
+        "lemmas": [
+          "kayoed",
+          "kod",
+          "out",
+          "stunned"
+        ],
+        "rank": 189382
+      },
+      {
+        "gloss": "the basic unit of money in Moldova",
+        "label": "noun",
+        "lemmas": [
+          "leu",
+          "leus"
+        ],
+        "rank": 198073
+      },
+      {
+        "gloss": "the basic unit of money in Romania",
+        "label": "noun",
+        "lemmas": [
+          "leu"
+        ],
+        "rank": 198074
+      },
+      {
+        "gloss": "a state of confusion and disorderliness",
+        "label": "noun",
+        "lemmas": [
+          "mess",
+          "messes",
+          "messiness",
+          "messinesses",
+          "muss",
+          "musses",
+          "mussiness",
+          "mussinesses"
+        ],
+        "rank": 215106
+      },
+      {
+        "gloss": "No; not. See No, a.",
+        "label": "adjective",
+        "lemmas": [
+          "non"
+        ],
+        "rank": 231082
+      },
+      {
+        "gloss": "negation of a word or group of words",
+        "label": "adverb",
+        "lemmas": [
+          "non",
+          "not"
+        ],
+        "rank": 231083
+      },
+      {
+        "gloss": "A prefix used in the sense of not; un-; in-; as in nonattention, or non-attention, nonconformity, nonmetallic, nonsuit.",
+        "label": "",
+        "lemmas": [
+          "non"
+        ],
+        "rank": 231101
+      },
+      {
+        "gloss": "In its original and strict sense, out means from the interior of something; beyond the limits or boundary of somethings; in a position or relation which is exterior to something; -- opposed to in or into. The something may be expressed after of, from, etc. (see Out of, below); or, if not expressed, it is implied; as, he is out; or, he is out of the house, office, business, etc.; he came out; or, he came out from the ship, meeting, sect, party, etc.",
+        "label": "adjective",
+        "lemmas": [
+          "out"
+        ],
+        "rank": 240617
+      },
+      {
+        "gloss": "Away; abroad; off; from home, or from a certain, or a usual, place; not in; not in a particular, or a usual, place; as, the proprietor is out, his team was taken out.",
+        "label": "adjective",
+        "lemmas": [
+          "out"
+        ],
+        "rank": 240618
+      },
+      {
+        "gloss": "Beyond the limits of concealment, confinement, privacy, constraint, etc., actual of figurative; hence, not in concealment, constraint, etc., in, or into, a state of freedom, openness, disclosure, publicity, etc.; as, the sun shines out; he laughed out, to be out at the elbows; the secret has leaked out, or is out; the disease broke out on his face; the book is out.",
+        "label": "adjective",
+        "lemmas": [
+          "out"
+        ],
+        "rank": 240619
+      },
+      {
+        "gloss": "Beyond the limit of existence, continuance, or supply; to the end; completely; hence, in, or into, a condition of extinction, exhaustion, completion; as, the fuel, or the fire, has burned out.",
+        "label": "adjective",
+        "lemmas": [
+          "out"
+        ],
+        "rank": 240620
+      },
+      {
+        "gloss": "Beyond possession, control, or occupation; hence, in, or into, a state of want, loss, or deprivation; -- used of office, business, property, knowledge, etc.; as, the Democrats went out and the Whigs came in; he put his money out at interest.",
+        "label": "adjective",
+        "lemmas": [
+          "out"
+        ],
+        "rank": 240621
+      },
+      {
+        "gloss": "Beyond the bounds of what is true, reasonable, correct, proper, common, etc.; in error or mistake; in a wrong or incorrect position or opinion; in a state of disagreement, opposition, etc.; in an inharmonious relation.",
+        "label": "adjective",
+        "lemmas": [
+          "out"
+        ],
+        "rank": 240622
+      },
+      {
+        "gloss": "Not in the position to score in playing a game; not in the state or turn of the play for counting or gaining scores.",
+        "label": "adjective",
+        "lemmas": [
+          "out"
+        ],
+        "rank": 240623
+      },
+      {
+        "gloss": "One who, or that which, is out; especially, one who is out of office; -- generally in the plural.",
+        "label": "noun",
+        "lemmas": [
+          "out"
+        ],
+        "rank": 240624
+      },
+      {
+        "gloss": "A place or space outside of something; a nook or corner; an angle projecting outward; an open space; -- chiefly used in the phrase ins and outs; as, the ins and outs of a question. See under In.",
+        "label": "noun",
+        "lemmas": [
+          "out"
+        ],
+        "rank": 240625
+      },
+      {
+        "gloss": "A word or words omitted by the compositor in setting up copy; an omission.",
+        "label": "noun",
+        "lemmas": [
+          "out"
+        ],
+        "rank": 240626
+      },
+      {
+        "gloss": "To cause to be out; to eject; to expel.",
         "label": "verb",
         "lemmas": [
-          "war"
+          "out"
         ],
-        "rank": 376865
+        "rank": 240627
       },
       {
-        "gloss": "To contend; to strive violently; to fight.",
+        "gloss": "To come out with; to make known.",
         "label": "verb",
         "lemmas": [
-          "war"
+          "out"
         ],
-        "rank": 376866
+        "rank": 240628
       },
       {
-        "gloss": "To make war upon; to fight.",
+        "gloss": "To give out; to dispose of; to sell.",
         "label": "verb",
         "lemmas": [
-          "war"
+          "out"
         ],
-        "rank": 376867
+        "rank": 240629
       },
       {
-        "gloss": "To carry on, as a contest; to wage.",
+        "gloss": "To come or go out; to get out or away; to become public.",
         "label": "verb",
         "lemmas": [
-          "war"
+          "out"
         ],
-        "rank": 376868
+        "rank": 240630
       },
       {
-        "gloss": "the waging of armed conflict against an enemy",
+        "gloss": "Expressing impatience, anger, a desire to be rid of; -- with the force of command; go out; begone; away; off.",
+        "label": "interjection",
+        "lemmas": [
+          "out"
+        ],
+        "rank": 240631
+      },
+      {
+        "gloss": "not allowed to continue to bat or run",
+        "label": "adjective",
+        "lemmas": [
+          "out",
+          "outs"
+        ],
+        "rank": 240632
+      },
+      {
+        "gloss": "not worth considering as a possibility",
+        "label": "adjective",
+        "lemmas": [
+          "out"
+        ],
+        "rank": 240634
+      },
+      {
+        "gloss": "out of power; especially having been unsuccessful in an election",
+        "label": "adjective",
+        "lemmas": [
+          "out"
+        ],
+        "rank": 240635
+      },
+      {
+        "gloss": "directed outward or serving to direct something outward",
+        "label": "adjective",
+        "lemmas": [
+          "out"
+        ],
+        "rank": 240637
+      },
+      {
+        "gloss": "no longer fashionable",
+        "label": "adjective",
+        "lemmas": [
+          "out"
+        ],
+        "rank": 240638
+      },
+      {
+        "gloss": "outside or external",
+        "label": "adjective",
+        "lemmas": [
+          "out"
+        ],
+        "rank": 240639
+      },
+      {
+        "gloss": "outer or outlying",
+        "label": "adjective",
+        "lemmas": [
+          "out"
+        ],
+        "rank": 240640
+      },
+      {
+        "gloss": "(baseball) a failure by a batter or runner to reach a base safely in baseball",
         "label": "noun",
         "lemmas": [
-          "war",
-          "warfare",
-          "warfares",
-          "wars"
+          "out"
         ],
-        "rank": 376869
+        "rank": 240642
       },
       {
-        "gloss": "an active struggle between competing entities",
-        "label": "noun",
+        "gloss": "away from home",
+        "label": "adverb",
         "lemmas": [
-          "war",
-          "warfare"
+          "out"
         ],
-        "rank": 376871
+        "rank": 240643
       },
       {
-        "gloss": "a concerted campaign to end something that is injurious",
-        "label": "noun",
+        "gloss": "moving or appearing to move away from a place, especially one that is enclosed or hidden",
+        "label": "adverb",
         "lemmas": [
-          "war"
+          "out"
         ],
-        "rank": 376872
+        "rank": 240644
       },
       {
-        "gloss": "make or wage war",
+        "gloss": "reveal (something) about somebody's identity or lifestyle",
         "label": "verb",
         "lemmas": [
-          "war"
+          "out"
         ],
-        "rank": 376873
+        "rank": 240647
       },
       {
-        "gloss": "(Norse mythology) the primeval giant slain by Odin and his brothers and from whose body they created the world: the sea from his blood; the earth from his flesh; the mountains from his bones; the sky from his skull",
-        "label": "noun",
+        "gloss": "read anew; read again",
+        "label": "verb",
         "lemmas": [
-          "ymir"
+          "reread"
         ],
-        "rank": 387296
+        "rank": 286868
       },
       {
-        "gloss": "a deal to provide military arms",
+        "gloss": "A kind of coarse, heavy frieze, formerly used for garments.",
+        "label": "adjective",
+        "lemmas": [
+          "rug"
+        ],
+        "rank": 294880
+      },
+      {
+        "gloss": "A piece of thick, nappy fabric, commonly made of wool, -- used for various purposes, as for covering and ornamenting part of a bare floor, for hanging in a doorway as a potiere, for protecting a portion of carpet, for a wrap to protect the legs from cold, etc.",
+        "label": "adjective",
+        "lemmas": [
+          "rug"
+        ],
+        "rank": 294881
+      },
+      {
+        "gloss": "A rough, woolly, or shaggy dog.",
+        "label": "adjective",
+        "lemmas": [
+          "rug"
+        ],
+        "rank": 294882
+      },
+      {
+        "gloss": "To pull roughly or hastily; to plunder; to spoil; to tear.",
+        "label": "verb",
+        "lemmas": [
+          "rug"
+        ],
+        "rank": 294883
+      },
+      {
+        "gloss": "A pennatula.",
         "label": "noun",
         "lemmas": [
-          "armsdeal",
-          "armsdeals"
+          "seapen"
         ],
-        "rank": 18446744073709551615
+        "rank": 303536
+      },
+      {
+        "gloss": "Sprinkled or sown; -- said of field, or a charge, when strewed or covered with small charges.",
+        "label": "adjective",
+        "lemmas": [
+          "seme"
+        ],
+        "rank": 305844
+      },
+      {
+        "gloss": "An ancient trumpet.",
+        "label": "noun",
+        "lemmas": [
+          "tuba"
+        ],
+        "rank": 359506
+      },
+      {
+        "gloss": "A sax-tuba. See Sax-tuba.",
+        "label": "noun",
+        "lemmas": [
+          "tuba"
+        ],
+        "rank": 359507
+      },
+      {
+        "gloss": "not disposed of by purchase",
+        "label": "adjective",
+        "lemmas": [
+          "unsold"
+        ],
+        "rank": 367595
       }
     ]
   }

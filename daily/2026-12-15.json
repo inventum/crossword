@@ -1,149 +1,157 @@
 {
   "date": "2026-12-15",
-  "seed": 20261219,
+  "seed": 20261218,
   "puzzle": {
     "schemaVersion": 1,
-    "id": "seed-20261219",
+    "id": "seed-20261218",
     "title": "",
     "author": "",
     "rows": 10,
     "cols": 10,
     "grid": [
-      "SPARABLES#",
-      "LIFEBUOYS#",
-      "AEROLITES#",
-      "TRIPEL####",
-      "#ICE#TOMB#",
-      "#SANK#NEA#",
-      "####UNIATE",
-      "#GLADIOLAS",
-      "#MANZANITA",
-      "#TROUSSEAU"
+      "#SPOTES###",
+      "SPECIALIST",
+      "EAREDSEALS",
+      "TRULY##EEK",
+      "###OUTLAW#",
+      "#POTPIE###",
+      "ELM##NGWEE",
+      "SAINTSAENS",
+      "ENTIRETIES",
+      "###XYLOLS#"
     ],
     "rebus": {},
     "clues": {
       "across": [
         {
           "number": 1,
-          "text": "Plural. A kind of small nail used by shoemakers."
+          "text": "Plural. a point located with respect to surface features of some region"
         },
         {
-          "number": 10,
-          "text": "Plural. a life preserver in the form of a ring of buoyant material"
+          "number": 7,
+          "text": "an expert who is devoted to one occupation or branch of learning"
         },
         {
           "number": 11,
-          "text": "Plural. a stony meteorite consisting of silicate minerals"
+          "text": "Plural. pinniped mammal having external ear flaps and hind limbs used for locomotion on land; valued for its soft underfur"
         },
         {
           "number": 12,
-          "text": "Same as Tripoli."
+          "text": "in accordance with truth or fact or reality"
         },
         {
           "number": 13,
-          "text": "a heat engine in which combustion occurs inside the engine rather than in a separate furnace; heat expands a gas that either moves a piston or turns a gas turbine"
+          "text": "Alt. of Eeke"
         },
         {
           "number": 14,
-          "text": "a place for the burial of a corpse (especially beneath the ground and marked by a tombstone)"
+          "text": "contrary to or forbidden by law"
         },
         {
-          "number": 18,
-          "text": "imp. of Sink."
+          "number": 17,
+          "text": "deep-dish meat and vegetable pie or a meat stew with dumplings"
+        },
+        {
+          "number": 19,
+          "text": "any of various trees of the genus Ulmus: important timber or shade trees"
         },
         {
           "number": 20,
-          "text": "of Calcaneum"
-        },
-        {
-          "number": 21,
-          "text": "of or relating to former Eastern Christian or Orthodox churches that have been received under the jurisdiction of the Church of Rome but retain their own rituals and practices and canon law"
+          "text": "100 ngwee equal 1 kwacha in Zambia"
         },
         {
           "number": 24,
-          "text": "Plural. any of numerous plants of the genus Gladiolus native chiefly to tropical and South Africa having sword-shaped leaves and one-sided spikes of brightly colored funnel-shaped flowers; widely cultivated"
+          "text": "French pianist and composer (1835-1921)"
         },
         {
           "number": 27,
-          "text": "chiefly evergreen shrubs of warm dry areas of western North America"
+          "text": "Plural. the state of being total and complete"
         },
         {
           "number": 28,
-          "text": "the personal outfit of a bride; clothes and accessories and linens"
+          "text": "Plural. a colorless flammable volatile liquid hydrocarbon used as a solvent"
         }
       ],
       "down": [
         {
           "number": 1,
-          "text": "a thin strip (wood or metal)"
+          "text": "any of various nonmetallic minerals (calcite or feldspar) that are light in color and transparent or translucent and cleavable"
         },
         {
           "number": 2,
-          "text": "decorative evergreen shrubs of woody vines"
+          "text": "a republic in western South America; achieved independence from Spain in 1821; was the heart of the Inca empire from the 12th to 16th centuries"
         },
         {
           "number": 3,
-          "text": "the second largest continent; located to the south of Europe and bordered to the west by the South Atlantic and to the east by the Indian Ocean"
+          "text": "nocturnal wildcat of Central America and South America having a dark-spotted buff-brown coat"
         },
         {
           "number": 4,
-          "text": "open again or anew"
+          "text": "put (things or places) in order"
         },
         {
           "number": 5,
-          "text": "(usually followed by ‘to’) having the necessary means or skill or know-how or authority to do something"
+          "text": "a federal warning system that is activated by FEMA; enables the President to take over the United States airwaves to warn the whole country of major catastrophic events"
         },
         {
           "number": 6,
-          "text": "(used of soaps or cleaning agents) having a substance (an abrasive or filler) added to increase effectiveness"
+          "text": "an inflammatory disease of connective tissue with variable features including fever and weakness and fatigability and joint pains and skin lesions on the face or neck or arms"
         },
         {
           "number": 7,
-          "text": "(Old Testament) nephew of Abraham; God destroyed Sodom and Gomorrah but chose to spare Lot and his family who were told to flee without looking back at the destruction"
+          "text": "evil Egyptian god with the head of a beast that has high square ears and a long snout; brother and murderer of Osiris"
         },
         {
           "number": 8,
-          "text": "the organ of sight"
+          "text": "the United Nations agency concerned with atomic energy"
         },
         {
           "number": 9,
-          "text": "an independent federal agency that administers compulsory military service"
+          "text": "(often followed by ‘of’) a large number or amount or extent"
+        },
+        {
+          "number": 10,
+          "text": "utter ‘tsk,’ ‘tut,’ or ‘tut-tut,’ as in disapproval"
         },
         {
           "number": 15,
-          "text": "Plural. the bulb of an onion plant"
+          "text": "a showy decoration that is basically valueless"
         },
         {
           "number": 16,
-          "text": "an ear of corn"
+          "text": "(music) without breaks between notes; smooth and connected"
         },
         {
           "number": 17,
-          "text": "An aboriginal American name for the sweet potato (Ipomaea batatas)."
+          "text": "a series of steps to be carried out or goals to be accomplished"
+        },
+        {
+          "number": 18,
+          "text": "prevent from being included or considered or accepted"
         },
         {
           "number": 19,
-          "text": "fast-growing vine from eastern Asia having tuberous starchy roots and hairy trifoliate leaves and racemes of purple flowers followed by long hairy pods containing many seeds; grown for fodder and forage and root starch; widespread in the southern United States"
+          "text": "the compass point midway between east and southeast"
+        },
+        {
+          "number": 21,
+          "text": "French philosopher (1909-1943)"
         },
         {
           "number": 22,
-          "text": "A young hawk; an eyas; hence, an unsophisticated person."
+          "text": "Plural. the compass point midway between northeast and east"
         },
         {
           "number": 23,
-          "text": "(Old Testament) the eldest son of Isaac who would have inherited the covenant that God made with Abraham and that Abraham passed on to Isaac; he traded his birthright to his twin brother Jacob for a mess of pottage"
-        },
-        {
-          "number": 24,
-          "text": "the local time at the 0 meridian passing through Greenwich, England; it is the same everywhere"
+          "text": "A suffix used to form feminine nouns; as, actress, deaconess, songstress."
         },
         {
           "number": 25,
-          "text": "A tutelary deity; a deceased ancestor regarded as a protector of the family. The domestic Lares were the tutelar deities of a house; household gods. Hence, Eng.: Hearth or dwelling house."
+          "text": "a quantity of no importance; thing (object:), singular, negative pronoun; pronoun, thing, singular; quantifier: negative existential"
         },
         {
           "number": 26,
-          "text": "a Palestinian international terrorist organization that split from the PLO in 1974; has conducted terrorist attacks in 20 countries"
+          "text": "earnest and conscientious activity intended to do or accomplish something"
         }
       ]
     }
@@ -151,163 +159,127 @@
   "thesaurus": {
     "senses": [
       {
-        "gloss": "An adjective suffix now usually in a passive sense; able to be; fit to be; expressing capacity or worthiness in a passive sense; as, movable, able to be moved; amendable, able to be amended; blamable, fit to be blamed; salable.",
+        "gloss": "A suffix used to form feminine nouns; as, actress, deaconess, songstress.",
         "label": "",
         "lemmas": [
-          "able"
+          "ess"
         ],
-        "rank": 20
+        "rank": 62
       },
       {
-        "gloss": "of Calcaneum",
-        "label": "noun",
-        "lemmas": [
-          "nea",
-          "neas"
-        ],
-        "rank": 153
-      },
-      {
-        "gloss": "Fit; adapted; suitable.",
-        "label": "adjective",
-        "lemmas": [
-          "able"
-        ],
-        "rank": 1344
-      },
-      {
-        "gloss": "Having sufficient power, strength, force, skill, means, or resources of any kind to accomplish the object; possessed of qualifications rendering competent for some end; competent; qualified; capable; as, an able workman, soldier, seaman, a man able to work; a mind able to reason; a person able to be generous; able to endure pain; able to play on a piano.",
-        "label": "adjective",
-        "lemmas": [
-          "able"
-        ],
-        "rank": 1345
-      },
-      {
-        "gloss": "Specially: Having intellectual qualifications, or strong mental powers; showing ability or skill; talented; clever; powerful; as, the ablest man in the senate; an able speech.",
-        "label": "adjective",
-        "lemmas": [
-          "able"
-        ],
-        "rank": 1346
-      },
-      {
-        "gloss": "Legally qualified; possessed of legal competence; as, able to inherit or devise property.",
-        "label": "adjective",
-        "lemmas": [
-          "able"
-        ],
-        "rank": 1347
-      },
-      {
-        "gloss": "To make able; to enable; to strengthen.",
-        "label": "adjective",
-        "lemmas": [
-          "able"
-        ],
-        "rank": 1348
-      },
-      {
-        "gloss": "To vouch for.",
-        "label": "adjective",
-        "lemmas": [
-          "able"
-        ],
-        "rank": 1349
-      },
-      {
-        "gloss": "(usually followed by ‘to’) having the necessary means or skill or know-how or authority to do something",
-        "label": "adjective",
-        "lemmas": [
-          "able"
-        ],
-        "rank": 1350
-      },
-      {
-        "gloss": "have the skills and qualifications to do things well",
-        "label": "adjective",
-        "lemmas": [
-          "able",
-          "capable"
-        ],
-        "rank": 1351
-      },
-      {
-        "gloss": "having inherent physical or mental ability or capacity",
-        "label": "adjective",
-        "lemmas": [
-          "able"
-        ],
-        "rank": 1352
-      },
-      {
-        "gloss": "having a strong healthy body",
-        "label": "adjective",
-        "lemmas": [
-          "able"
-        ],
-        "rank": 1353
-      },
-      {
-        "gloss": "a Palestinian international terrorist organization that split from the PLO in 1974; has conducted terrorist attacks in 20 countries",
-        "label": "noun",
-        "lemmas": [
-          "ano",
-          "anos"
-        ],
-        "rank": 2165
-      },
-      {
-        "gloss": "administer or bestow, as in small portions",
+        "gloss": "put on trial or hear a case and sit as the judge at the trial of",
         "label": "verb",
         "lemmas": [
-          "administer",
-          "allot",
-          "deal",
-          "dispense",
-          "dispenses",
-          "distribute",
-          "lot"
+          "adjudicate",
+          "judge",
+          "try"
         ],
-        "rank": 5385
+        "rank": 5246
       },
       {
-        "gloss": "a stony meteorite consisting of silicate minerals",
-        "label": "noun",
+        "gloss": "alter or regulate so as to achieve accuracy or conform to a standard",
+        "label": "verb",
         "lemmas": [
-          "aerolite",
-          "aerolites"
+          "adjust",
+          "correct",
+          "set"
         ],
-        "rank": 6404
+        "rank": 5297
       },
       {
-        "gloss": "the second largest continent; located to the south of Europe and bordered to the west by the South Atlantic and to the east by the Indian Ocean",
+        "gloss": "United States mathematician (born in France) (1906-1998)",
         "label": "noun",
         "lemmas": [
-          "africa",
-          "africas"
+          "weil"
         ],
-        "rank": 7027
+        "rank": 13555
       },
       {
-        "gloss": "A black bird of tropical America, the West Indies and Florida (Crotophaga ani), allied to the cuckoos, and remarkable for communistic nesting.",
+        "gloss": "scale drawing of a structure",
         "label": "noun",
         "lemmas": [
-          "ano"
+          "plan"
         ],
-        "rank": 14798
+        "rank": 18804
       },
       {
-        "gloss": "evergreen tree of the Pacific coast of North America having glossy leathery leaves and orange-red edible berries; wood used for furniture and bark for tanning",
+        "gloss": "arrange attractively",
+        "label": "verb",
+        "lemmas": [
+          "arrange",
+          "coif",
+          "coiffe",
+          "coiffure",
+          "do",
+          "dress",
+          "set"
+        ],
+        "rank": 19957
+      },
+      {
+        "gloss": "adapt for performance in a different way",
+        "label": "verb",
+        "lemmas": [
+          "arrange",
+          "set"
+        ],
+        "rank": 19958
+      },
+      {
+        "gloss": "make an effort or attempt",
+        "label": "verb",
+        "lemmas": [
+          "assay",
+          "attempt",
+          "essay",
+          "seek",
+          "try"
+        ],
+        "rank": 21680
+      },
+      {
+        "gloss": "earnest and conscientious activity intended to do or accomplish something",
         "label": "noun",
         "lemmas": [
-          "madrona",
-          "madronas",
-          "madrono",
-          "madronos",
-          "manzanita"
+          "attempt",
+          "attempts",
+          "effort",
+          "efforts",
+          "endeavor",
+          "endeavour",
+          "try",
+          "tryes",
+          "trys"
         ],
-        "rank": 18513
+        "rank": 23517
+      },
+      {
+        "gloss": "a quantity of no importance; thing (object:), singular, negative pronoun; pronoun, thing, singular; quantifier: negative existential",
+        "label": "noun",
+        "lemmas": [
+          "aught",
+          "aughts",
+          "cipher",
+          "cypher",
+          "nada",
+          "nadas",
+          "naught",
+          "naughts",
+          "nil",
+          "niles",
+          "nils",
+          "nix",
+          "nixes",
+          "nothing",
+          "null",
+          "zero",
+          "zilch",
+          "zilches",
+          "zip",
+          "zippo",
+          "zippos"
+        ],
+        "rank": 24047
       },
       {
         "gloss": "an unofficial association of people or groups",
@@ -321,14 +293,6 @@
           "set"
         ],
         "rank": 27781
-      },
-      {
-        "gloss": "An aboriginal American name for the sweet potato (Ipomaea batatas).",
-        "label": "noun",
-        "lemmas": [
-          "batata"
-        ],
-        "rank": 29840
       },
       {
         "gloss": "(often followed by ‘of’) a large number or amount or extent",
@@ -366,855 +330,1876 @@
         "rank": 29847
       },
       {
-        "gloss": "of Build",
+        "gloss": "have the will and intention to carry out some action",
         "label": "verb",
         "lemmas": [
-          "built"
+          "plan"
         ],
-        "rank": 46258
+        "rank": 30568
       },
       {
-        "gloss": "Shape; build; form of structure; as, the built of a ship.",
+        "gloss": "a relatively permanent inclination to react in a particular way",
         "label": "noun",
         "lemmas": [
-          "built"
+          "bent",
+          "set"
         ],
-        "rank": 46259
+        "rank": 33206
       },
       {
-        "gloss": "Formed; shaped; constructed; made; -- often used in composition and preceded by the word denoting the form; as, frigate-built, clipper-built, etc.",
+        "gloss": "become gelatinous",
+        "label": "verb",
+        "lemmas": [
+          "congeal",
+          "jell",
+          "set"
+        ],
+        "rank": 73136
+      },
+      {
+        "gloss": "make or work out a plan for; devise",
+        "label": "verb",
+        "lemmas": [
+          "contrive",
+          "design",
+          "plan",
+          "project"
+        ],
+        "rank": 75556
+      },
+      {
+        "gloss": "insert (a nail or screw below the surface, as into a countersink)",
+        "label": "verb",
+        "lemmas": [
+          "countersink",
+          "set"
+        ],
+        "rank": 79133
+      },
+      {
+        "gloss": "someone who has committed a crime or has been legally convicted of a crime",
+        "label": "noun",
+        "lemmas": [
+          "criminal",
+          "crook",
+          "crooks",
+          "felon",
+          "felons",
+          "malefactor",
+          "malefactors",
+          "outlaw"
+        ],
+        "rank": 81591
+      },
+      {
+        "gloss": "declare illegal; outlaw",
+        "label": "verb",
+        "lemmas": [
+          "criminalise",
+          "criminalize",
+          "illegalise",
+          "illegalize",
+          "outlaw"
+        ],
+        "rank": 81608
+      },
+      {
+        "gloss": "the process of becoming hard or solid by cooling or drying or crystallization",
+        "label": "noun",
+        "lemmas": [
+          "curing",
+          "hardening",
+          "set",
+          "solidification",
+          "solidifications",
+          "solidifying"
+        ],
+        "rank": 84382
+      },
+      {
+        "gloss": "turn sharply; change direction abruptly",
+        "label": "verb",
+        "lemmas": [
+          "curve",
+          "cut",
+          "sheer",
+          "slew",
+          "slue",
+          "slues",
+          "swerve",
+          "trend",
+          "veer"
+        ],
+        "rank": 84717
+      },
+      {
+        "gloss": "decide upon or fix definitely",
+        "label": "verb",
+        "lemmas": [
+          "define",
+          "determine",
+          "fix",
+          "limit",
+          "set",
+          "specify"
+        ],
+        "rank": 90014
+      },
+      {
+        "gloss": "an arrangement scheme",
+        "label": "noun",
+        "lemmas": [
+          "design",
+          "plan"
+        ],
+        "rank": 93282
+      },
+      {
+        "gloss": "fix conclusively or authoritatively",
+        "label": "verb",
+        "lemmas": [
+          "determine",
+          "set"
+        ],
+        "rank": 93971
+      },
+      {
+        "gloss": "determined or decided upon as by an authority",
         "label": "adjective",
         "lemmas": [
-          "built"
+          "determined",
+          "dictated",
+          "set"
         ],
-        "rank": 46260
+        "rank": 93982
       },
       {
-        "gloss": "(used of soaps or cleaning agents) having a substance (an abrasive or filler) added to increase effectiveness",
+        "gloss": "command against",
+        "label": "verb",
+        "lemmas": [
+          "disallow",
+          "forbid",
+          "interdict",
+          "nix",
+          "prohibit",
+          "proscribe",
+          "veto"
+        ],
+        "rank": 97459
+      },
+      {
+        "gloss": "an inflammatory disease of connective tissue with variable features including fever and weakness and fatigability and joint pains and skin lesions on the face or neck or arms",
+        "label": "noun",
+        "lemmas": [
+          "sle",
+          "sles"
+        ],
+        "rank": 100076
+      },
+      {
+        "gloss": "leave undone or leave out",
+        "label": "verb",
+        "lemmas": [
+          "drop",
+          "miss",
+          "neglect",
+          "omit",
+          "overleap",
+          "overlook",
+          "pretermit"
+        ],
+        "rank": 105453
+      },
+      {
+        "gloss": "a federal warning system that is activated by FEMA; enables the President to take over the United States airwaves to warn the whole country of major catastrophic events",
+        "label": "noun",
+        "lemmas": [
+          "eas",
+          "eases"
+        ],
+        "rank": 107826
+      },
+      {
+        "gloss": "the compass point midway between northeast and east",
+        "label": "noun",
+        "lemmas": [
+          "ene",
+          "enes"
+        ],
+        "rank": 107921
+      },
+      {
+        "gloss": "the compass point midway between east and southeast",
+        "label": "noun",
+        "lemmas": [
+          "ese",
+          "eses"
+        ],
+        "rank": 107928
+      },
+      {
+        "gloss": "Alt. of Eeke",
+        "label": "verb",
+        "lemmas": [
+          "eek"
+        ],
+        "rank": 109170
+      },
+      {
+        "gloss": "A tree of the genus Ulmus, of several species, much used as a shade tree, particularly in America. The English elm is Ulmus campestris; the common American or white elm is U. Americana; the slippery or red elm, U. fulva.",
+        "label": "noun",
+        "lemmas": [
+          "elm"
+        ],
+        "rank": 111178
+      },
+      {
+        "gloss": "any of various trees of the genus Ulmus: important timber or shade trees",
+        "label": "noun",
+        "lemmas": [
+          "elm",
+          "elms"
+        ],
+        "rank": 111179
+      },
+      {
+        "gloss": "hard tough wood of an elm tree; used for e.g. implements and furniture",
+        "label": "noun",
+        "lemmas": [
+          "elm",
+          "elmwood"
+        ],
+        "rank": 111180
+      },
+      {
+        "gloss": "the state of being total and complete",
+        "label": "noun",
+        "lemmas": [
+          "entireness",
+          "entirenesses",
+          "entireties",
+          "entirety",
+          "integralities",
+          "integrality",
+          "totalities",
+          "totality",
+          "totalitys"
+        ],
+        "rank": 114686
+      },
+      {
+        "gloss": "Ease; pleasure.",
+        "label": "noun",
+        "lemmas": [
+          "ese"
+        ],
+        "rank": 117156
+      },
+      {
+        "gloss": "put to the test, as for its quality, or give experimental use to",
+        "label": "verb",
+        "lemmas": [
+          "essay",
+          "examine",
+          "prove",
+          "test",
+          "try"
+        ],
+        "rank": 117322
+      },
+      {
+        "gloss": "prevent from being included or considered or accepted",
+        "label": "verb",
+        "lemmas": [
+          "except",
+          "exclude",
+          "omit"
+        ],
+        "rank": 119515
+      },
+      {
+        "gloss": "several exercises intended to be done in series",
+        "label": "noun",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 120131
+      },
+      {
+        "gloss": "nocturnal wildcat of Central America and South America having a dark-spotted buff-brown coat",
+        "label": "noun",
+        "lemmas": [
+          "ocelot",
+          "ocelots"
+        ],
+        "rank": 126901
+      },
+      {
+        "gloss": "(usually followed by ‘to’ or ‘for’) on the point of or strongly disposed",
         "label": "adjective",
         "lemmas": [
-          "built",
-          "reinforced"
+          "fit",
+          "primed",
+          "set"
         ],
-        "rank": 46261
+        "rank": 130315
       },
       {
-        "gloss": "any collection in its entirety",
-        "label": "noun",
-        "lemmas": [
-          "bunch",
-          "caboodle",
-          "caboodles",
-          "lot"
-        ],
-        "rank": 46731
-      },
-      {
-        "gloss": "an area that is approximately central within some larger region",
-        "label": "noun",
-        "lemmas": [
-          "center",
-          "centre",
-          "eye",
-          "heart",
-          "middle"
-        ],
-        "rank": 56447
-      },
-      {
-        "gloss": "an amphetamine derivative (trade name Methedrine) used in the form of a crystalline hydrochloride; used as a stimulant to the nervous system and as an appetite suppressant",
-        "label": "noun",
-        "lemmas": [
-          "chalk",
-          "crank",
-          "deoxyephedrine",
-          "glass",
-          "ice",
-          "meth",
-          "methamphetamine",
-          "methedrine",
-          "methedrines",
-          "meths",
-          "shabu",
-          "trash"
-        ],
-        "rank": 57753
-      },
-      {
-        "gloss": "your overall circumstances or condition in life (including everything that happens to you)",
-        "label": "noun",
-        "lemmas": [
-          "circumstances",
-          "destiny",
-          "fate",
-          "fortune",
-          "lot",
-          "luck",
-          "lucks",
-          "portion"
-        ],
-        "rank": 63198
-      },
-      {
-        "gloss": "anything (straws or pebbles etc.) taken or chosen at random",
-        "label": "noun",
-        "lemmas": [
-          "draw",
-          "lot"
-        ],
-        "rank": 104388
-      },
-      {
-        "gloss": "(Old Testament) the eldest son of Isaac who would have inherited the covenant that God made with Abraham and that Abraham passed on to Isaac; he traded his birthright to his twin brother Jacob for a mess of pottage",
-        "label": "noun",
-        "lemmas": [
-          "esau",
-          "esaus"
-        ],
-        "rank": 116964
-      },
-      {
-        "gloss": "A brood; as, an eye of pheasants.",
-        "label": "noun",
-        "lemmas": [
-          "eye"
-        ],
-        "rank": 122144
-      },
-      {
-        "gloss": "The organ of sight or vision. In man, and the vertebrates generally, it is properly the movable ball or globe in the orbit, but the term often includes the adjacent parts. In most invertebrates the years are immovable ocelli, or compound eyes made up of numerous ocelli. See Ocellus.",
-        "label": "noun",
-        "lemmas": [
-          "eye"
-        ],
-        "rank": 122145
-      },
-      {
-        "gloss": "The faculty of seeing; power or range of vision; hence, judgment or taste in the use of the eye, and in judging of objects; as, to have the eye of sailor; an eye for the beautiful or picturesque.",
-        "label": "noun",
-        "lemmas": [
-          "eye"
-        ],
-        "rank": 122146
-      },
-      {
-        "gloss": "The action of the organ of sight; sight, look; view; ocular knowledge; judgment; opinion.",
-        "label": "noun",
-        "lemmas": [
-          "eye"
-        ],
-        "rank": 122147
-      },
-      {
-        "gloss": "The space commanded by the organ of sight; scope of vision; hence, face; front; the presence of an object which is directly opposed or confronted; immediate presence.",
-        "label": "noun",
-        "lemmas": [
-          "eye"
-        ],
-        "rank": 122148
-      },
-      {
-        "gloss": "Observation; oversight; watch; inspection; notice; attention; regard.",
-        "label": "noun",
-        "lemmas": [
-          "eye"
-        ],
-        "rank": 122149
-      },
-      {
-        "gloss": "That which resembles the organ of sight, in form, position, or appearance",
-        "label": "noun",
-        "lemmas": [
-          "eye"
-        ],
-        "rank": 122150
-      },
-      {
-        "gloss": "The spots on a feather, as of peacock.",
-        "label": "noun",
-        "lemmas": [
-          "eye"
-        ],
-        "rank": 122151
-      },
-      {
-        "gloss": "The scar to which the adductor muscle is attached in oysters and other bivalve shells; also, the adductor muscle itself, esp. when used as food, as in the scallop.",
-        "label": "noun",
-        "lemmas": [
-          "eye"
-        ],
-        "rank": 122152
-      },
-      {
-        "gloss": "The bud or sprout of a plant or tuber; as the eye of a potato.",
-        "label": "noun",
-        "lemmas": [
-          "eye"
-        ],
-        "rank": 122153
-      },
-      {
-        "gloss": "The center of a target; the bull's-eye.",
-        "label": "noun",
-        "lemmas": [
-          "eye"
-        ],
-        "rank": 122154
-      },
-      {
-        "gloss": "A small loop to receive a hook; as hooks and eyes on a dress.",
-        "label": "noun",
-        "lemmas": [
-          "eye"
-        ],
-        "rank": 122155
-      },
-      {
-        "gloss": "The hole through the head of a needle.",
-        "label": "noun",
-        "lemmas": [
-          "eye"
-        ],
-        "rank": 122156
-      },
-      {
-        "gloss": "A loop forming part of anything, or a hole through anything, to receive a rope, hook, pin, shaft, etc.; as an eye at the end of a tie bar in a bridge truss; as an eye through a crank; an eye at the end of rope.",
-        "label": "noun",
-        "lemmas": [
-          "eye"
-        ],
-        "rank": 122157
-      },
-      {
-        "gloss": "The hole through the upper millstone.",
-        "label": "noun",
-        "lemmas": [
-          "eye"
-        ],
-        "rank": 122158
-      },
-      {
-        "gloss": "That which resembles the eye in relative importance or beauty.",
-        "label": "noun",
-        "lemmas": [
-          "eye"
-        ],
-        "rank": 122159
-      },
-      {
-        "gloss": "Tinge; shade of color.",
-        "label": "noun",
-        "lemmas": [
-          "eye"
-        ],
-        "rank": 122160
-      },
-      {
-        "gloss": "To fix the eye on; to look on; to view; to observe; particularly, to observe or watch narrowly, or with fixed attention; to hold in view.",
+        "gloss": "make ready or suitable or equip in advance for a particular purpose or for some use, event, etc",
         "label": "verb",
         "lemmas": [
-          "eye"
+          "fix",
+          "prepare",
+          "prepares",
+          "ready",
+          "set"
         ],
-        "rank": 122161
+        "rank": 130471
       },
       {
-        "gloss": "To appear; to look.",
+        "gloss": "fixed and unmoving",
+        "label": "adjective",
+        "lemmas": [
+          "fixed",
+          "rigid",
+          "set"
+        ],
+        "rank": 130496
+      },
+      {
+        "gloss": "produce fruit",
         "label": "verb",
         "lemmas": [
-          "eye"
+          "fructify",
+          "set"
         ],
-        "rank": 122162
+        "rank": 138441
       },
       {
-        "gloss": "the organ of sight",
-        "label": "noun",
+        "gloss": "in accordance with truth or fact or reality",
+        "label": "adverb",
         "lemmas": [
-          "eye",
-          "eyees",
-          "oculus",
-          "optic"
+          "genuinely",
+          "really",
+          "truly"
         ],
-        "rank": 122163
+        "rank": 143064
       },
       {
-        "gloss": "good discernment (either visually or as if visually)",
-        "label": "noun",
-        "lemmas": [
-          "eye"
-        ],
-        "rank": 122164
-      },
-      {
-        "gloss": "attention to what is seen",
-        "label": "noun",
-        "lemmas": [
-          "eye"
-        ],
-        "rank": 122165
-      },
-      {
-        "gloss": "a small hole or loop (as in a needle)",
-        "label": "noun",
-        "lemmas": [
-          "eye"
-        ],
-        "rank": 122167
-      },
-      {
-        "gloss": "look at",
+        "gloss": "disappear beyond the horizon",
         "label": "verb",
         "lemmas": [
-          "eye",
-          "eyeball"
+          "set"
         ],
-        "rank": 122168
+        "rank": 150115
       },
       {
-        "gloss": "a frozen dessert with fruit flavoring (especially one containing no milk)",
-        "label": "noun",
+        "gloss": "converted to solid form (as concrete)",
+        "label": "adjective",
         "lemmas": [
-          "frappe",
-          "ice"
+          "hardened",
+          "set"
         ],
-        "rank": 136782
+        "rank": 158559
       },
       {
-        "gloss": "decorate with frosting",
+        "gloss": "examine or hear (evidence or a case) by judicial process",
         "label": "verb",
         "lemmas": [
-          "frost",
-          "ice"
+          "hear",
+          "try"
         ],
-        "rank": 138280
+        "rank": 160294
       },
       {
-        "gloss": "a flavored sugar topping used to coat and decorate cakes",
+        "gloss": "the United Nations agency concerned with atomic energy",
         "label": "noun",
         "lemmas": [
-          "frosting",
-          "frostings",
-          "ice",
-          "icing"
+          "iaea"
         ],
-        "rank": 138317
+        "rank": 170666
       },
       {
-        "gloss": "decorative evergreen shrubs of woody vines",
-        "label": "noun",
+        "gloss": "contrary to or forbidden by law",
+        "label": "adjective",
         "lemmas": [
-          "pieris"
+          "illegitimate",
+          "illegitimates",
+          "illicit",
+          "outlaw",
+          "outlawed",
+          "outlaws",
+          "unlawful"
         ],
-        "rank": 145720
+        "rank": 171873
       },
       {
-        "gloss": "type genus of the Pieridae",
-        "label": "noun",
+        "gloss": "in fact (used as intensifiers or sentence modifiers)",
+        "label": "adverb",
         "lemmas": [
-          "pieris"
+          "really",
+          "truly"
         ],
-        "rank": 145721
+        "rank": 174390
       },
       {
-        "gloss": "any of numerous plants of the genus Gladiolus native chiefly to tropical and South Africa having sword-shaped leaves and one-sided spikes of brightly colored funnel-shaped flowers; widely cultivated",
-        "label": "noun",
+        "gloss": "set down according to a plan",
+        "label": "adjective",
         "lemmas": [
-          "glad",
-          "gladiola",
-          "gladiolas",
-          "gladiolus"
+          "laid",
+          "set"
         ],
-        "rank": 148664
+        "rank": 193277
       },
       {
-        "gloss": "the local time at the 0 meridian passing through Greenwich, England; it is the same everywhere",
-        "label": "noun",
+        "gloss": "disobedient to or defiant of law",
+        "label": "adjective",
         "lemmas": [
-          "gmt",
-          "ut"
+          "lawless",
+          "outlaw"
         ],
-        "rank": 149897
+        "rank": 195668
       },
       {
-        "gloss": "a place for the burial of a corpse (especially beneath the ground and marked by a tombstone)",
-        "label": "noun",
-        "lemmas": [
-          "grave",
-          "tomb",
-          "tombs"
-        ],
-        "rank": 152767
-      },
-      {
-        "gloss": "Water or other fluid frozen or reduced to the solid state by cold; frozen water. It is a white or transparent colorless substance, crystalline, brittle, and viscoidal. Its specific gravity (0.92, that of water at 4° C. being 1.0) being less than that of water, ice floats.",
-        "label": "noun",
-        "lemmas": [
-          "ice"
-        ],
-        "rank": 170754
-      },
-      {
-        "gloss": "Concreted sugar.",
-        "label": "noun",
-        "lemmas": [
-          "ice"
-        ],
-        "rank": 170755
-      },
-      {
-        "gloss": "Water, cream, custard, etc., sweetened, flavored, and artificially frozen.",
-        "label": "noun",
-        "lemmas": [
-          "ice"
-        ],
-        "rank": 170756
-      },
-      {
-        "gloss": "Any substance having the appearance of ice; as, camphor ice.",
-        "label": "noun",
-        "lemmas": [
-          "ice"
-        ],
-        "rank": 170757
-      },
-      {
-        "gloss": "To cover with ice; to convert into ice, or into something resembling ice.",
+        "gloss": "put into a certain place or abstract location",
         "label": "verb",
         "lemmas": [
-          "ice"
+          "lay",
+          "place",
+          "pose",
+          "position",
+          "put",
+          "set"
         ],
-        "rank": 170758
+        "rank": 195794
       },
       {
-        "gloss": "To cover with icing, or frosting made of sugar and milk or white of egg; to frost, as cakes, tarts, etc.",
+        "gloss": "get ready for a particular purpose or event",
         "label": "verb",
         "lemmas": [
-          "ice"
+          "set"
         ],
-        "rank": 170759
+        "rank": 195812
       },
       {
-        "gloss": "To chill or cool, as with ice; to freeze.",
+        "gloss": "Connected; tied; -- a term used when successive tones are to be produced in a closely connected, smoothly gliding manner. It is often indicated by a tie, thus /, /, or /, /, written over or under the notes to be so performed; -- opposed to staccato.",
+        "label": "adjective",
+        "lemmas": [
+          "legato"
+        ],
+        "rank": 196977
+      },
+      {
+        "gloss": "(music) without breaks between notes; smooth and connected",
+        "label": "adjective",
+        "lemmas": [
+          "legato",
+          "smooth"
+        ],
+        "rank": 196978
+      },
+      {
+        "gloss": "connecting the notes; in music",
+        "label": "adverb",
+        "lemmas": [
+          "legato"
+        ],
+        "rank": 196979
+      },
+      {
+        "gloss": "locate",
         "label": "verb",
         "lemmas": [
-          "ice"
+          "localise",
+          "localize",
+          "place",
+          "set"
         ],
-        "rank": 170760
+        "rank": 202260
       },
       {
-        "gloss": "a heat engine in which combustion occurs inside the engine rather than in a separate furnace; heat expands a gas that either moves a piston or turns a gas turbine",
-        "label": "noun",
+        "gloss": "situated in a particular spot or position",
+        "label": "adjective",
         "lemmas": [
-          "ice",
-          "icees",
-          "ices"
+          "located",
+          "placed",
+          "set",
+          "situated"
         ],
-        "rank": 170761
+        "rank": 202301
       },
       {
-        "gloss": "water frozen in the solid state",
-        "label": "noun",
-        "lemmas": [
-          "ice"
-        ],
-        "rank": 170762
-      },
-      {
-        "gloss": "the frozen part of a body of water",
-        "label": "noun",
-        "lemmas": [
-          "ice"
-        ],
-        "rank": 170763
-      },
-      {
-        "gloss": "diamonds",
-        "label": "noun",
-        "lemmas": [
-          "ice",
-          "sparkler",
-          "sparklers"
-        ],
-        "rank": 170764
-      },
-      {
-        "gloss": "a rink with a floor of ice for ice hockey or ice skating",
-        "label": "noun",
-        "lemmas": [
-          "ice"
-        ],
-        "rank": 170768
-      },
-      {
-        "gloss": "cause to become ice or icy",
+        "gloss": "establish as the highest level or best performance",
         "label": "verb",
         "lemmas": [
-          "ice"
+          "mark",
+          "set"
         ],
-        "rank": 170770
+        "rank": 210171
       },
       {
-        "gloss": "put ice on or put on ice",
-        "label": "verb",
-        "lemmas": [
-          "ice"
-        ],
-        "rank": 170771
-      },
-      {
-        "gloss": "fast-growing vine from eastern Asia having tuberous starchy roots and hairy trifoliate leaves and racemes of purple flowers followed by long hairy pods containing many seeds; grown for fodder and forage and root starch; widespread in the southern United States",
+        "gloss": "practices one branch of medicine",
         "label": "noun",
         "lemmas": [
-          "kudzu",
-          "kudzus"
+          "specialist"
         ],
-        "rank": 192109
+        "rank": 213016
       },
       {
-        "gloss": "A tutelary deity; a deceased ancestor regarded as a protector of the family. The domestic Lares were the tutelar deities of a house; household gods. Hence, Eng.: Hearth or dwelling house.",
+        "gloss": "100 ngwee equal 1 kwacha in Zambia",
         "label": "noun",
         "lemmas": [
-          "lar"
+          "ngwee"
         ],
-        "rank": 194436
+        "rank": 229632
       },
       {
-        "gloss": "A species of gibbon (Hylobates lar), found in Burmah. Called also white-handed gibbon.",
-        "label": "noun",
-        "lemmas": [
-          "lar"
-        ],
-        "rank": 194437
-      },
-      {
-        "gloss": "That which happens without human design or forethought; chance; accident; hazard; fortune; fate.",
-        "label": "noun",
-        "lemmas": [
-          "lot"
-        ],
-        "rank": 203862
-      },
-      {
-        "gloss": "Anything (as a die, pebble, ball, or slip of paper) used in determining a question by chance, or without man's choice or will; as, to cast or draw lots.",
-        "label": "noun",
-        "lemmas": [
-          "lot"
-        ],
-        "rank": 203863
-      },
-      {
-        "gloss": "The part, or fate, which falls to one, as it were, by chance, or without his planning.",
-        "label": "noun",
-        "lemmas": [
-          "lot"
-        ],
-        "rank": 203864
-      },
-      {
-        "gloss": "A separate portion; a number of things taken collectively; as, a lot of stationery; -- colloquially, sometimes of people; as, a sorry lot; a bad lot.",
-        "label": "noun",
-        "lemmas": [
-          "lot"
-        ],
-        "rank": 203865
-      },
-      {
-        "gloss": "A distinct portion or plot of land, usually smaller than a field; as, a building lot in a city.",
-        "label": "noun",
-        "lemmas": [
-          "lot"
-        ],
-        "rank": 203866
-      },
-      {
-        "gloss": "A large quantity or number; a great deal; as, to spend a lot of money; lots of people think so.",
-        "label": "noun",
-        "lemmas": [
-          "lot"
-        ],
-        "rank": 203867
-      },
-      {
-        "gloss": "A prize in a lottery.",
-        "label": "noun",
-        "lemmas": [
-          "lot"
-        ],
-        "rank": 203868
-      },
-      {
-        "gloss": "To allot; to sort; to portion.",
-        "label": "verb",
-        "lemmas": [
-          "lot"
-        ],
-        "rank": 203869
-      },
-      {
-        "gloss": "(Old Testament) nephew of Abraham; God destroyed Sodom and Gomorrah but chose to spare Lot and his family who were told to flee without looking back at the destruction",
-        "label": "noun",
-        "lemmas": [
-          "lot",
-          "lotes"
-        ],
-        "rank": 203870
-      },
-      {
-        "gloss": "a parcel of land having fixed boundaries",
-        "label": "noun",
-        "lemmas": [
-          "lot"
-        ],
-        "rank": 203872
-      },
-      {
-        "gloss": "divide into lots, as of land, for example",
-        "label": "verb",
-        "lemmas": [
-          "lot"
-        ],
-        "rank": 203877
-      },
-      {
-        "gloss": "A name given to several species of Arctostaphylos, but mostly to A. glauca and A. pungens, shrubs of California, Oregon, etc., with reddish smooth bark, ovate or oval coriaceous evergreen leaves, and bearing clusters of red berries, which are said to be a favorite food of the grizzly bear.",
-        "label": "noun",
-        "lemmas": [
-          "manzanita"
-        ],
-        "rank": 209556
-      },
-      {
-        "gloss": "chiefly evergreen shrubs of warm dry areas of western North America",
-        "label": "noun",
-        "lemmas": [
-          "manzanita",
-          "manzanitas"
-        ],
-        "rank": 209557
-      },
-      {
-        "gloss": "an ear of corn",
-        "label": "noun",
-        "lemmas": [
-          "mealie"
-        ],
-        "rank": 212445
-      },
-      {
-        "gloss": "A young hawk; an eyas; hence, an unsophisticated person.",
-        "label": "noun",
-        "lemmas": [
-          "nias"
-        ],
-        "rank": 229647
-      },
-      {
-        "gloss": "the bulb of an onion plant",
-        "label": "noun",
-        "lemmas": [
-          "onion",
-          "onions"
-        ],
-        "rank": 237066
-      },
-      {
-        "gloss": "To open again.",
-        "label": "verb",
-        "lemmas": [
-          "reopen"
-        ],
-        "rank": 285774
-      },
-      {
-        "gloss": "open again or anew",
-        "label": "verb",
-        "lemmas": [
-          "reopen"
-        ],
-        "rank": 285775
-      },
-      {
-        "gloss": "imp. of Sink.",
-        "label": "verb",
-        "lemmas": [
-          "sank"
-        ],
-        "rank": 298479
-      },
-      {
-        "gloss": "of Sink",
+        "gloss": "One of a class of water spirits, commonly described as of a mischievous disposition.",
         "label": "",
         "lemmas": [
-          "sank"
+          "nix"
         ],
-        "rank": 298480
+        "rank": 230571
       },
       {
-        "gloss": "an independent federal agency that administers compulsory military service",
+        "gloss": "An American feline carnivore (Felis pardalis). It ranges from the Southwestern United States to Patagonia. It is covered with blackish ocellated spots and blotches, which are variously arranged. The ground color varies from reddish gray to tawny yellow.",
         "label": "noun",
         "lemmas": [
-          "sss"
+          "ocelot"
         ],
-        "rank": 305166
+        "rank": 234935
       },
       {
-        "gloss": "A thin, narrow strip or bar of wood or metal; as, the slats of a window blind.",
-        "label": "noun",
-        "lemmas": [
-          "slat"
-        ],
-        "rank": 316162
-      },
-      {
-        "gloss": "To slap; to strike; to beat; to throw down violently.",
+        "gloss": "To let go; to leave unmentioned; not to insert or name; to drop.",
         "label": "verb",
         "lemmas": [
-          "slat"
+          "omit"
         ],
-        "rank": 316163
+        "rank": 236603
       },
       {
-        "gloss": "To split; to crack.",
+        "gloss": "To pass by; to forbear or fail to perform or to make use of; to leave undone; to neglect.",
         "label": "verb",
         "lemmas": [
-          "slat"
+          "omit"
         ],
-        "rank": 316164
+        "rank": 236604
       },
       {
-        "gloss": "To set on; to incite. See 3d Slate.",
+        "gloss": "A person excluded from the benefit of the law, or deprived of its protection.",
+        "label": "noun",
+        "lemmas": [
+          "outlaw"
+        ],
+        "rank": 241001
+      },
+      {
+        "gloss": "To deprive of the benefit and protection of law; to declare to be an outlaw; to proscribe.",
         "label": "verb",
         "lemmas": [
-          "slat"
+          "outlaw"
         ],
-        "rank": 316165
+        "rank": 241002
       },
       {
-        "gloss": "a thin strip (wood or metal)",
-        "label": "noun",
-        "lemmas": [
-          "slat",
-          "slates",
-          "slats",
-          "spline"
-        ],
-        "rank": 316166
-      },
-      {
-        "gloss": "equip or bar with slats",
+        "gloss": "To remove from legal jurisdiction or enforcement; as, to outlaw a debt or claim; to deprive of legal force.",
         "label": "verb",
         "lemmas": [
-          "slat"
+          "outlaw"
         ],
-        "rank": 316167
+        "rank": 241003
       },
       {
-        "gloss": "close the slats of (windows)",
+        "gloss": "a republic in western South America; achieved independence from Spain in 1821; was the heart of the Inca empire from the 12th to 16th centuries",
+        "label": "noun",
+        "lemmas": [
+          "peru"
+        ],
+        "rank": 252721
+      },
+      {
+        "gloss": "a point located with respect to surface features of some region",
+        "label": "noun",
+        "lemmas": [
+          "place",
+          "places",
+          "spot",
+          "spotes"
+        ],
+        "rank": 257840
+      },
+      {
+        "gloss": "estimate",
         "label": "verb",
         "lemmas": [
-          "slat"
+          "place",
+          "put",
+          "set"
         ],
-        "rank": 316168
+        "rank": 257866
       },
       {
-        "gloss": "A kind of small nail used by shoemakers.",
-        "label": "noun",
-        "lemmas": [
-          "sparable",
-          "sparables"
-        ],
-        "rank": 322706
-      },
-      {
-        "gloss": "A pit in which the dead body of a human being is deposited; a grave; a sepulcher.",
-        "label": "noun",
-        "lemmas": [
-          "tomb"
-        ],
-        "rank": 352730
-      },
-      {
-        "gloss": "A house or vault, formed wholly or partly in the earth, with walls and a roof, for the reception of the dead.",
-        "label": "noun",
-        "lemmas": [
-          "tomb"
-        ],
-        "rank": 352731
-      },
-      {
-        "gloss": "A monument erected to inclose the body and preserve the name and memory of the dead.",
-        "label": "noun",
-        "lemmas": [
-          "tomb"
-        ],
-        "rank": 352732
-      },
-      {
-        "gloss": "To place in a tomb; to bury; to inter; to entomb.",
-        "label": "verb",
-        "lemmas": [
-          "tomb"
-        ],
-        "rank": 352733
-      },
-      {
-        "gloss": "Same as Tripoli.",
-        "label": "noun",
-        "lemmas": [
-          "tripel",
-          "tripels"
-        ],
-        "rank": 358049
-      },
-      {
-        "gloss": "The collective lighter equipments or outfit of a bride, including clothes, jewelry, and the like; especially, that which is provided for her by her family.",
-        "label": "noun",
-        "lemmas": [
-          "trousseau"
-        ],
-        "rank": 358814
-      },
-      {
-        "gloss": "the personal outfit of a bride; clothes and accessories and linens",
-        "label": "noun",
-        "lemmas": [
-          "trousseau",
-          "trousseaus"
-        ],
-        "rank": 358815
-      },
-      {
-        "gloss": "a member of the Uniat Church",
-        "label": "noun",
-        "lemmas": [
-          "uniat",
-          "uniate",
-          "uniates",
-          "uniats"
-        ],
-        "rank": 365450
-      },
-      {
-        "gloss": "A member of the Greek Church, who nevertheless acknowledges the supremacy of the Pope of Rome; one of the United Greeks. Also used adjectively.",
-        "label": "noun",
-        "lemmas": [
-          "uniate"
-        ],
-        "rank": 365452
-      },
-      {
-        "gloss": "of or relating to former Eastern Christian or Orthodox churches that have been received under the jurisdiction of the Church of Rome but retain their own rituals and practices and canon law",
+        "gloss": "A draught or form; properly, a representation drawn on a plane, as a map or a chart; especially, a top view, as of a machine, or the representation or delineation of a horizontal section of anything, as of a building; a graphic representation; a diagram.",
         "label": "adjective",
         "lemmas": [
-          "uniate"
+          "plan"
         ],
-        "rank": 365453
+        "rank": 258175
       },
       {
-        "gloss": "a life preserver in the form of a ring of buoyant material",
+        "gloss": "A scheme devised; a method of action or procedure expressed or described in language; a project; as, the plan of a constitution; the plan of an expedition.",
+        "label": "adjective",
+        "lemmas": [
+          "plan"
+        ],
+        "rank": 258176
+      },
+      {
+        "gloss": "A method; a way of procedure; a custom.",
+        "label": "adjective",
+        "lemmas": [
+          "plan"
+        ],
+        "rank": 258177
+      },
+      {
+        "gloss": "To form a delineation of; to draught; to represent, as by a diagram.",
+        "label": "verb",
+        "lemmas": [
+          "plan"
+        ],
+        "rank": 258178
+      },
+      {
+        "gloss": "To scheme; to devise; to contrive; to form in design; as, to plan the conquest of a country.",
+        "label": "verb",
+        "lemmas": [
+          "plan"
+        ],
+        "rank": 258179
+      },
+      {
+        "gloss": "a series of steps to be carried out or goals to be accomplished",
         "label": "noun",
         "lemmas": [
-          "lifebuoy",
-          "lifebuoys"
+          "plan",
+          "planes",
+          "plans",
+          "program",
+          "programes",
+          "programme",
+          "programs"
+        ],
+        "rank": 258180
+      },
+      {
+        "gloss": "make plans for something",
+        "label": "verb",
+        "lemmas": [
+          "plan"
+        ],
+        "rank": 258184
+      },
+      {
+        "gloss": "put or set (seeds, seedlings, or plants) into the ground",
+        "label": "verb",
+        "lemmas": [
+          "plant",
+          "set"
+        ],
+        "rank": 258397
+      },
+      {
+        "gloss": "A meat pie which is boiled instead of being baked.",
+        "label": "noun",
+        "lemmas": [
+          "potpie"
+        ],
+        "rank": 264472
+      },
+      {
+        "gloss": "deep-dish meat and vegetable pie or a meat stew with dumplings",
+        "label": "noun",
+        "lemmas": [
+          "potpie",
+          "potpies"
+        ],
+        "rank": 264473
+      },
+      {
+        "gloss": "(psychology) being temporarily ready to respond in a particular way",
+        "label": "noun",
+        "lemmas": [
+          "readiness",
+          "set"
+        ],
+        "rank": 280307
+      },
+      {
+        "gloss": "melt (fat or lard) in order to separate out impurities",
+        "label": "verb",
+        "lemmas": [
+          "render",
+          "try"
+        ],
+        "rank": 285533
+      },
+      {
+        "gloss": "equip with sails or masts",
+        "label": "verb",
+        "lemmas": [
+          "rig",
+          "set"
+        ],
+        "rank": 290648
+      },
+      {
+        "gloss": "by right",
+        "label": "adverb",
+        "lemmas": [
+          "rightfully",
+          "truly"
+        ],
+        "rank": 290859
+      },
+      {
+        "gloss": "take a sample of",
+        "label": "verb",
+        "lemmas": [
+          "sample",
+          "taste",
+          "try"
+        ],
+        "rank": 297997
+      },
+      {
+        "gloss": "of Set",
+        "label": "verb",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307836
+      },
+      {
+        "gloss": "To cause to sit; to make to assume a specified position or attitude; to give site or place to; to place; to put; to fix; as, to set a house on a stone foundation; to set a book on a shelf; to set a dish on a table; to set a chest or trunk on its bottom or on end.",
+        "label": "verb",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307837
+      },
+      {
+        "gloss": "Hence, to attach or affix (something) to something else, or in or upon a certain place.",
+        "label": "verb",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307838
+      },
+      {
+        "gloss": "To make to assume specified place, condition, or occupation; to put in a certain condition or state (described by the accompanying words); to cause to be.",
+        "label": "verb",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307839
+      },
+      {
+        "gloss": "To fix firmly; to make fast, permanent, or stable; to render motionless; to give an unchanging place, form, or condition to.",
+        "label": "verb",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307840
+      },
+      {
+        "gloss": "To cause to stop or stick; to obstruct; to fasten to a spot; hence, to occasion difficulty to; to embarrass; as, to set a coach in the mud.",
+        "label": "verb",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307841
+      },
+      {
+        "gloss": "To fix beforehand; to determine; hence, to make unyielding or obstinate; to render stiff, unpliant, or rigid; as, to set one's countenance.",
+        "label": "verb",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307842
+      },
+      {
+        "gloss": "To fix in the ground, as a post or a tree; to plant; as, to set pear trees in an orchard.",
+        "label": "verb",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307843
+      },
+      {
+        "gloss": "To fix, as a precious stone, in a border of metal; to place in a setting; hence, to place in or amid something which serves as a setting; as, to set glass in a sash.",
+        "label": "verb",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307844
+      },
+      {
+        "gloss": "To render stiff or solid; especially, to convert into curd; to curdle; as, to set milk for cheese.",
+        "label": "verb",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307845
+      },
+      {
+        "gloss": "To put into a desired position or condition; to adjust; to regulate; to adapt.",
+        "label": "verb",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307846
+      },
+      {
+        "gloss": "To put in order in a particular manner; to prepare; as, to set (that is, to hone) a razor; to set a saw.",
+        "label": "verb",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307847
+      },
+      {
+        "gloss": "To extend and bring into position; to spread; as, to set the sails of a ship.",
+        "label": "verb",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307848
+      },
+      {
+        "gloss": "To give a pitch to, as a tune; to start by fixing the keynote; as, to set a psalm.",
+        "label": "verb",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307849
+      },
+      {
+        "gloss": "To reduce from a dislocated or fractured state; to replace; as, to set a broken bone.",
+        "label": "verb",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307850
+      },
+      {
+        "gloss": "To make to agree with some standard; as, to set a watch or a clock.",
+        "label": "verb",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307851
+      },
+      {
+        "gloss": "To lower into place and fix solidly, as the blocks of cut stone in a structure.",
+        "label": "verb",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307852
+      },
+      {
+        "gloss": "To stake at play; to wager; to risk.",
+        "label": "verb",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307853
+      },
+      {
+        "gloss": "To fit with music; to adapt, as words to notes; to prepare for singing.",
+        "label": "verb",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307854
+      },
+      {
+        "gloss": "To determine; to appoint; to assign; to fix; as, to set a time for a meeting; to set a price on a horse.",
+        "label": "verb",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307855
+      },
+      {
+        "gloss": "To adorn with something infixed or affixed; to stud; to variegate with objects placed here and there.",
+        "label": "verb",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307856
+      },
+      {
+        "gloss": "To value; to rate; -- with at.",
+        "label": "verb",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307857
+      },
+      {
+        "gloss": "To point out the seat or position of, as birds, or other game; -- said of hunting dogs.",
+        "label": "verb",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307858
+      },
+      {
+        "gloss": "To establish as a rule; to furnish; to prescribe; to assign; as, to set an example; to set lessons to be learned.",
+        "label": "verb",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307859
+      },
+      {
+        "gloss": "To suit; to become; as, it sets him ill.",
+        "label": "verb",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307860
+      },
+      {
+        "gloss": "To compose; to arrange in words, lines, etc.; as, to set type; to set a page.",
+        "label": "verb",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307861
+      },
+      {
+        "gloss": "To pass below the horizon; to go down; to decline; to sink out of sight; to come to an end.",
+        "label": "verb",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307862
+      },
+      {
+        "gloss": "To fit music to words.",
+        "label": "verb",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307863
+      },
+      {
+        "gloss": "To place plants or shoots in the ground; to plant.",
+        "label": "verb",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307864
+      },
+      {
+        "gloss": "To be fixed for growth; to strike root; to begin to germinate or form; as, cuttings set well; the fruit has set well (i. e., not blasted in the blossom).",
+        "label": "verb",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307865
+      },
+      {
+        "gloss": "To become fixed or rigid; to be fastened.",
+        "label": "verb",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307866
+      },
+      {
+        "gloss": "To congeal; to concrete; to solidify.",
+        "label": "verb",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307867
+      },
+      {
+        "gloss": "To have a certain direction in motion; to flow; to move on; to tend; as, the current sets to the north; the tide sets to the windward.",
+        "label": "verb",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307868
+      },
+      {
+        "gloss": "To begin to move; to go out or forth; to start; -- now followed by out.",
+        "label": "verb",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307869
+      },
+      {
+        "gloss": "To indicate the position of game; -- said of a dog; as, the dog sets well; also, to hunt game by the aid of a setter.",
+        "label": "verb",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307870
+      },
+      {
+        "gloss": "To apply one's self; to undertake earnestly; -- now followed by out.",
+        "label": "verb",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307871
+      },
+      {
+        "gloss": "To fit or suit one; to sit; as, the coat sets well.",
+        "label": "verb",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307872
+      },
+      {
+        "gloss": "Fixed in position; immovable; rigid; as, a set line; a set countenance.",
+        "label": "adjective",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307873
+      },
+      {
+        "gloss": "Firm; unchanging; obstinate; as, set opinions or prejudices.",
+        "label": "adjective",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307874
+      },
+      {
+        "gloss": "Regular; uniform; formal; as, a set discourse; a set battle.",
+        "label": "adjective",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307875
+      },
+      {
+        "gloss": "Established; prescribed; as, set forms of prayer.",
+        "label": "adjective",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307876
+      },
+      {
+        "gloss": "Adjusted; arranged; formed; adapted.",
+        "label": "adjective",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307877
+      },
+      {
+        "gloss": "The act of setting, as of the sun or other heavenly body; descent; hence, the close; termination.",
+        "label": "noun",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307878
+      },
+      {
+        "gloss": "That which is set, placed, or fixed.",
+        "label": "noun",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307879
+      },
+      {
+        "gloss": "A young plant for growth; as, a set of white thorn.",
+        "label": "noun",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307880
+      },
+      {
+        "gloss": "That which is staked; a wager; a venture; a stake; hence, a game at venture.",
+        "label": "noun",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307881
+      },
+      {
+        "gloss": "Permanent change of figure in consequence of excessive strain, as from compression, tension, bending, twisting, etc.; as, the set of a spring.",
+        "label": "noun",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307882
+      },
+      {
+        "gloss": "A kind of punch used for bending, indenting, or giving shape to, metal; as, a saw set.",
+        "label": "noun",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307883
+      },
+      {
+        "gloss": "A piece placed temporarily upon the head of a pile when the latter cannot be reached by the weight, or hammer, except by means of such an intervening piece.",
+        "label": "noun",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307884
+      },
+      {
+        "gloss": "A short steel spike used for driving the head of a nail below the surface.",
+        "label": "noun",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307885
+      },
+      {
+        "gloss": "A number of things of the same kind, ordinarily used or classed together; a collection of articles which naturally complement each other, and usually go together; an assortment; a suit; as, a set of chairs, of china, of surgical or mathematical instruments, of books, etc.",
+        "label": "noun",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307886
+      },
+      {
+        "gloss": "A number of persons associated by custom, office, common opinion, quality, or the like; a division; a group; a clique.",
+        "label": "noun",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307887
+      },
+      {
+        "gloss": "Direction or course; as, the set of the wind, or of a current.",
+        "label": "noun",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307888
+      },
+      {
+        "gloss": "In dancing, the number of persons necessary to execute a quadrille; also, the series of figures or movements executed.",
+        "label": "noun",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307889
+      },
+      {
+        "gloss": "The deflection of a tooth, or of the teeth, of a saw, which causes the the saw to cut a kerf, or make an opening, wider than the blade.",
+        "label": "noun",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307890
+      },
+      {
+        "gloss": "A young oyster when first attached.",
+        "label": "noun",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307891
+      },
+      {
+        "gloss": "Collectively, the crop of young oysters in any locality.",
+        "label": "noun",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307892
+      },
+      {
+        "gloss": "A series of as many games as may be necessary to enable one side to win six. If at the end of the tenth game the score is a tie, the set is usually called a deuce set, and decided by an application of the rules for playing off deuce in a game. See Deuce.",
+        "label": "noun",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307893
+      },
+      {
+        "gloss": "That dimension of the body of a type called by printers the width.",
+        "label": "noun",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307894
+      },
+      {
+        "gloss": "evil Egyptian god with the head of a beast that has high square ears and a long snout; brother and murderer of Osiris",
+        "label": "noun",
+        "lemmas": [
+          "set",
+          "seth",
+          "sets"
+        ],
+        "rank": 307895
+      },
+      {
+        "gloss": "being below the horizon",
+        "label": "adjective",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307900
+      },
+      {
+        "gloss": "a group of things of the same kind that belong together and are so used",
+        "label": "noun",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307903
+      },
+      {
+        "gloss": "(mathematics) an abstract collection of numbers or symbols",
+        "label": "noun",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307904
+      },
+      {
+        "gloss": "representation consisting of the scenery and other properties used to identify the location of a dramatic production",
+        "label": "noun",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307906
+      },
+      {
+        "gloss": "the act of putting something in position",
+        "label": "noun",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307909
+      },
+      {
+        "gloss": "a unit of play in tennis or squash",
+        "label": "noun",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307910
+      },
+      {
+        "gloss": "the descent of a heavenly body below the horizon",
+        "label": "noun",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307912
+      },
+      {
+        "gloss": "any electronic equipment that receives or transmits radio or tv signals",
+        "label": "noun",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307914
+      },
+      {
+        "gloss": "put into a certain state; cause to be in a certain state",
+        "label": "verb",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307919
+      },
+      {
+        "gloss": "fix in a border",
+        "label": "verb",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307920
+      },
+      {
+        "gloss": "set to a certain position or cause to operate correctly",
+        "label": "verb",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307922
+      },
+      {
+        "gloss": "apply or start",
+        "label": "verb",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307927
+      },
+      {
+        "gloss": "set in type",
+        "label": "verb",
+        "lemmas": [
+          "set",
+          "typeset"
+        ],
+        "rank": 307929
+      },
+      {
+        "gloss": "put into a position that will restore a normal state",
+        "label": "verb",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307930
+      },
+      {
+        "gloss": "give a fine, sharp edge to a knife or razor",
+        "label": "verb",
+        "lemmas": [
+          "set"
+        ],
+        "rank": 307932
+      },
+      {
+        "gloss": "urge to attack someone",
+        "label": "verb",
+        "lemmas": [
+          "set",
+          "sic"
+        ],
+        "rank": 307933
+      },
+      {
+        "gloss": "French philosopher (1909-1943)",
+        "label": "noun",
+        "lemmas": [
+          "weil"
+        ],
+        "rank": 313662
+      },
+      {
+        "gloss": "with sincerity; without pretense",
+        "label": "adverb",
+        "lemmas": [
+          "sincerely",
+          "truly",
+          "unfeignedly"
+        ],
+        "rank": 313893
+      },
+      {
+        "gloss": "move obliquely or sideways, usually in an uncontrolled manner",
+        "label": "verb",
+        "lemmas": [
+          "skid",
+          "slew",
+          "slide",
+          "slip",
+          "slue"
+        ],
+        "rank": 315363
+      },
+      {
+        "gloss": "To slay.",
+        "label": "verb",
+        "lemmas": [
+          "sle"
+        ],
+        "rank": 316353
+      },
+      {
+        "gloss": "of Slay",
+        "label": "verb",
+        "lemmas": [
+          "slew"
+        ],
+        "rank": 316622
+      },
+      {
+        "gloss": "imp. of Slay.",
+        "label": "verb",
+        "lemmas": [
+          "slew"
+        ],
+        "rank": 316623
+      },
+      {
+        "gloss": "See Slue.",
+        "label": "verb",
+        "lemmas": [
+          "slew"
+        ],
+        "rank": 316624
+      },
+      {
+        "gloss": "An old name for a nonmetallic mineral, usually cleavable and somewhat lustrous; as, calc spar, or calcite, fluor spar, etc. It was especially used in the case of the gangue minerals of a metalliferous vein.",
+        "label": "noun",
+        "lemmas": [
+          "spar"
+        ],
+        "rank": 322686
+      },
+      {
+        "gloss": "A general term any round piece of timber used as a mast, yard, boom, or gaff.",
+        "label": "verb",
+        "lemmas": [
+          "spar"
+        ],
+        "rank": 322687
+      },
+      {
+        "gloss": "Formerly, a piece of timber, in a general sense; -- still applied locally to rafters.",
+        "label": "verb",
+        "lemmas": [
+          "spar"
+        ],
+        "rank": 322688
+      },
+      {
+        "gloss": "The bar of a gate or door.",
+        "label": "verb",
+        "lemmas": [
+          "spar"
+        ],
+        "rank": 322689
+      },
+      {
+        "gloss": "To bolt; to bar.",
+        "label": "verb",
+        "lemmas": [
+          "spar"
+        ],
+        "rank": 322690
+      },
+      {
+        "gloss": "To To supply or equip with spars, as a vessel.",
+        "label": "verb",
+        "lemmas": [
+          "spar"
+        ],
+        "rank": 322691
+      },
+      {
+        "gloss": "To strike with the feet or spurs, as cocks do.",
+        "label": "verb",
+        "lemmas": [
+          "spar"
+        ],
+        "rank": 322692
+      },
+      {
+        "gloss": "To use the fists and arms scientifically in attack or defense; to contend or combat with the fists, as for exercise or amusement; to box.",
+        "label": "verb",
+        "lemmas": [
+          "spar"
+        ],
+        "rank": 322693
+      },
+      {
+        "gloss": "To contest in words; to wrangle.",
+        "label": "verb",
+        "lemmas": [
+          "spar"
+        ],
+        "rank": 322694
+      },
+      {
+        "gloss": "A contest at sparring or boxing.",
+        "label": "noun",
+        "lemmas": [
+          "spar"
+        ],
+        "rank": 322695
+      },
+      {
+        "gloss": "A movement of offense or defense in boxing.",
+        "label": "noun",
+        "lemmas": [
+          "spar"
+        ],
+        "rank": 322696
+      },
+      {
+        "gloss": "any of various nonmetallic minerals (calcite or feldspar) that are light in color and transparent or translucent and cleavable",
+        "label": "noun",
+        "lemmas": [
+          "spar",
+          "spares",
+          "spars"
+        ],
+        "rank": 322697
+      },
+      {
+        "gloss": "a stout rounded pole of wood or metal used to support rigging",
+        "label": "noun",
+        "lemmas": [
+          "spar"
+        ],
+        "rank": 322698
+      },
+      {
+        "gloss": "making the motions of attack and defense with the fists and arms; a part of training for a boxer",
+        "label": "noun",
+        "lemmas": [
+          "spar",
+          "sparring"
+        ],
+        "rank": 322699
+      },
+      {
+        "gloss": "furnish with spars",
+        "label": "verb",
+        "lemmas": [
+          "spar"
+        ],
+        "rank": 322700
+      },
+      {
+        "gloss": "fight with spurs",
+        "label": "verb",
+        "lemmas": [
+          "spar"
+        ],
+        "rank": 322701
+      },
+      {
+        "gloss": "box lightly",
+        "label": "verb",
+        "lemmas": [
+          "spar"
+        ],
+        "rank": 322702
+      },
+      {
+        "gloss": "fight verbally",
+        "label": "verb",
+        "lemmas": [
+          "spar"
+        ],
+        "rank": 322703
+      },
+      {
+        "gloss": "an expert who is devoted to one occupation or branch of learning",
+        "label": "noun",
+        "lemmas": [
+          "specialiser",
+          "specialist",
+          "specialists",
+          "specializer",
+          "specializers"
+        ],
+        "rank": 323214
+      },
+      {
+        "gloss": "One who devotes himself to some specialty; as, a medical specialist, one who devotes himself to diseases of particular parts of the body, as the eye, the ear, the nerves, etc.",
+        "label": "noun",
+        "lemmas": [
+          "specialist"
+        ],
+        "rank": 323218
+      },
+      {
+        "gloss": "test the limits of",
+        "label": "verb",
+        "lemmas": [
+          "strain",
+          "stress",
+          "try"
+        ],
+        "rank": 332215
+      },
+      {
+        "gloss": "A shining material used for ornamental purposes; especially, a very thin, gauzelike cloth with much gold or silver woven into it; also, very thin metal overlaid with a thin coating of gold or silver, brass foil, or the like.",
+        "label": "noun",
+        "lemmas": [
+          "tinsel"
+        ],
+        "rank": 351635
+      },
+      {
+        "gloss": "Something shining and gaudy; something superficially shining and showy, or having a false luster, and more gay than valuable.",
+        "label": "noun",
+        "lemmas": [
+          "tinsel"
+        ],
+        "rank": 351636
+      },
+      {
+        "gloss": "Showy to excess; gaudy; specious; superficial.",
+        "label": "adjective",
+        "lemmas": [
+          "tinsel"
+        ],
+        "rank": 351637
+      },
+      {
+        "gloss": "To adorn with tinsel; to deck out with cheap but showy ornaments; to make gaudy.",
+        "label": "verb",
+        "lemmas": [
+          "tinsel"
+        ],
+        "rank": 351638
+      },
+      {
+        "gloss": "a showy decoration that is basically valueless",
+        "label": "noun",
+        "lemmas": [
+          "tinsel",
+          "tinsels"
+        ],
+        "rank": 351639
+      },
+      {
+        "gloss": "a thread with glittering metal foil attached",
+        "label": "noun",
+        "lemmas": [
+          "tinsel"
+        ],
+        "rank": 351640
+      },
+      {
+        "gloss": "impart a cheap brightness to",
+        "label": "verb",
+        "lemmas": [
+          "tinsel"
+        ],
+        "rank": 351641
+      },
+      {
+        "gloss": "adorn with tinsel",
+        "label": "verb",
+        "lemmas": [
+          "tinsel"
+        ],
+        "rank": 351642
+      },
+      {
+        "gloss": "interweave with tinsel",
+        "label": "verb",
+        "lemmas": [
+          "tinsel"
+        ],
+        "rank": 351643
+      },
+      {
+        "gloss": "In a true manner; according to truth; in agreement with fact; as, to state things truly; the facts are truly represented.",
+        "label": "adverb",
+        "lemmas": [
+          "truly"
+        ],
+        "rank": 359046
+      },
+      {
+        "gloss": "Exactly; justly; precisely; accurately; as, to estimate truly the weight of evidence.",
+        "label": "adverb",
+        "lemmas": [
+          "truly"
+        ],
+        "rank": 359047
+      },
+      {
+        "gloss": "Sincerely; honestly; really; faithfully; as, to be truly attached to a lover; the citizens are truly loyal to their prince or their country.",
+        "label": "adverb",
+        "lemmas": [
+          "truly"
+        ],
+        "rank": 359048
+      },
+      {
+        "gloss": "Conformably to law; legally; legitimately.",
+        "label": "adverb",
+        "lemmas": [
+          "truly"
+        ],
+        "rank": 359049
+      },
+      {
+        "gloss": "In fact; in deed; in reality; in truth.",
+        "label": "adverb",
+        "lemmas": [
+          "truly"
+        ],
+        "rank": 359050
+      },
+      {
+        "gloss": "To divide or separate, as one sort from another; to winnow; to sift; to pick out; -- frequently followed by out; as, to try out the wild corn from the good.",
+        "label": "verb",
+        "lemmas": [
+          "try"
+        ],
+        "rank": 359368
+      },
+      {
+        "gloss": "To purify or refine, as metals; to melt out, and procure in a pure state, as oil, tallow, lard, etc.",
+        "label": "verb",
+        "lemmas": [
+          "try"
+        ],
+        "rank": 359369
+      },
+      {
+        "gloss": "To prove by experiment; to apply a test to, for the purpose of determining the quality; to examine; to prove; to test; as, to try weights or measures by a standard; to try a man's opinions.",
+        "label": "verb",
+        "lemmas": [
+          "try"
+        ],
+        "rank": 359370
+      },
+      {
+        "gloss": "To subject to severe trial; to put to the test; to cause suffering or trouble to.",
+        "label": "verb",
+        "lemmas": [
+          "try"
+        ],
+        "rank": 359371
+      },
+      {
+        "gloss": "To experiment with; to test by use; as, to try a remedy for disease; to try a horse.",
+        "label": "verb",
+        "lemmas": [
+          "try"
+        ],
+        "rank": 359372
+      },
+      {
+        "gloss": "To strain; to subject to excessive tests; as, the light tries his eyes; repeated disappointments try one's patience.",
+        "label": "verb",
+        "lemmas": [
+          "try"
+        ],
+        "rank": 359373
+      },
+      {
+        "gloss": "To examine or investigate judicially; to examine by witnesses or other judicial evidence and the principles of law; as, to try a cause, or a criminal.",
+        "label": "verb",
+        "lemmas": [
+          "try"
+        ],
+        "rank": 359374
+      },
+      {
+        "gloss": "To settle; to decide; to determine; specifically, to decide by an appeal to arms; as, to try rival claims by a duel; to try conclusions.",
+        "label": "verb",
+        "lemmas": [
+          "try"
+        ],
+        "rank": 359375
+      },
+      {
+        "gloss": "To experience; to have or gain knowledge of by experience.",
+        "label": "verb",
+        "lemmas": [
+          "try"
+        ],
+        "rank": 359376
+      },
+      {
+        "gloss": "To essay; to attempt; to endeavor.",
+        "label": "verb",
+        "lemmas": [
+          "try"
+        ],
+        "rank": 359377
+      },
+      {
+        "gloss": "To exert strength; to endeavor; to make an effort or an attempt; as, you must try hard if you wish to learn.",
+        "label": "verb",
+        "lemmas": [
+          "try"
+        ],
+        "rank": 359378
+      },
+      {
+        "gloss": "To do; to fare; as, how do you try!",
+        "label": "verb",
+        "lemmas": [
+          "try"
+        ],
+        "rank": 359379
+      },
+      {
+        "gloss": "A screen, or sieve, for grain.",
+        "label": "noun",
+        "lemmas": [
+          "try"
+        ],
+        "rank": 359380
+      },
+      {
+        "gloss": "Act of trying; attempt; experiment; trial.",
+        "label": "noun",
+        "lemmas": [
+          "try"
+        ],
+        "rank": 359381
+      },
+      {
+        "gloss": "Refined; select; excellent; choice.",
+        "label": "verb",
+        "lemmas": [
+          "try"
+        ],
+        "rank": 359382
+      },
+      {
+        "gloss": "give pain or trouble to",
+        "label": "verb",
+        "lemmas": [
+          "try"
+        ],
+        "rank": 359389
+      },
+      {
+        "gloss": "put on a garment in order to see whether it fits and looks nice",
+        "label": "verb",
+        "lemmas": [
+          "try"
+        ],
+        "rank": 359392
+      },
+      {
+        "gloss": "utter ‘tsk,’ ‘tut,’ or ‘tut-tut,’ as in disapproval",
+        "label": "verb",
+        "lemmas": [
+          "tsk",
+          "tut",
+          "tutes",
+          "tuts"
+        ],
+        "rank": 359458
+      },
+      {
+        "gloss": "a colorless flammable volatile liquid hydrocarbon used as a solvent",
+        "label": "noun",
+        "lemmas": [
+          "xylene",
+          "xylenes",
+          "xylol",
+          "xylols"
+        ],
+        "rank": 386353
+      },
+      {
+        "gloss": "pinniped mammal having external ear flaps and hind limbs used for locomotion on land; valued for its soft underfur",
+        "label": "noun",
+        "lemmas": [
+          "earedseal",
+          "earedseals"
         ],
         "rank": 18446744073709551615
       }

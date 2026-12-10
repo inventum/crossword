@@ -1,173 +1,157 @@
 {
   "date": "2026-12-13",
-  "seed": 20261215,
+  "seed": 20261214,
   "puzzle": {
     "schemaVersion": 1,
-    "id": "seed-20261215",
+    "id": "seed-20261214",
     "title": "",
     "author": "",
     "rows": 10,
     "cols": 10,
     "grid": [
-      "JOKE#KAYAK",
-      "ORAD#ACUTE",
-      "YOGI#RELAY",
-      "#NUCHA#ERS",
-      "#OSTEO####",
-      "####SKIRT#",
-      "ESP#SEPIA#",
-      "CHILI#AFPS",
-      "HAKEA#DLES",
-      "THEGN#SERE"
+      "CLOACA####",
+      "PASSAGEWAY",
+      "ARTHROPODA",
+      "SKEE#NANAK",
+      "#SONDE####",
+      "####USURP#",
+      "IMPEL#NARK",
+      "GARRULINAE",
+      "APOSTATISE",
+      "####HOYDEN"
     ],
     "rebus": {},
     "clues": {
       "across": [
         {
           "number": 1,
-          "text": "a humorous anecdote or remark intended to provoke laughter"
+          "text": "(zoology) the cavity (in birds, reptiles, amphibians, most fish, and monotremes but not other mammals) at the end of the digestive tract into which the intestinal, genital, and urinary tracts open"
         },
         {
-          "number": 5,
-          "text": "a small canoe consisting of a light frame made watertight with animal skins; used by Eskimos"
-        },
-        {
-          "number": 10,
-          "text": "toward the mouth or oral region"
-        },
-        {
-          "number": 11,
-          "text": "having or experiencing a rapid onset and short but severe course"
+          "number": 7,
+          "text": "a passage between rooms or between buildings"
         },
         {
           "number": 12,
-          "text": "United States baseball player (born 1925)"
+          "text": "jointed-foot invertebrates: arachnids, crustaceans, insects, millipedes, centipedes"
         },
         {
           "number": 13,
-          "text": "the act of passing something along from one person or group to another"
+          "text": "A long strip of wood, curved upwards in front, used on the foot for sliding."
         },
         {
           "number": 14,
-          "text": "the back side of the neck"
+          "text": "Indian religious leader who founded Sikhism in dissent from the caste system of Hinduism; he taught that all men had a right to search for knowledge of God and that spiritual liberation could be attained by meditating on the name of God (1469-1538)"
         },
         {
-          "number": 16,
-          "text": "The bitter vetch (Ervum Ervilia)."
+          "number": 15,
+          "text": "That which is sent; a message or messenger; hence, also, a visitation of providence; an affliction or trial."
         },
         {
           "number": 17,
-          "text": "A combining form of Gr. / a bone."
+          "text": "seize and take control without authority and possibly with force; take as one's right or possession"
         },
         {
-          "number": 18,
-          "text": "cloth covering that forms the part of a garment below the waist"
-        },
-        {
-          "number": 22,
-          "text": "apparent power to perceive things that are not present to the senses"
+          "number": 21,
+          "text": "urge or force (a person) to an action; constrain or motivate"
         },
         {
           "number": 25,
-          "text": "type genus of the Sepiidae"
+          "text": "an informer or spy working for the police"
         },
         {
-          "number": 26,
-          "text": "ground beef and chili peppers or chili powder often with tomatoes and kidney beans"
+          "number": 27,
+          "text": "subfamily of the crow family: jays"
         },
         {
-          "number": 28,
-          "text": "Plural. an abnormally large amount of this fetoprotein in the fetus can signal an abnormality of the neural tube (as spina bifida or anencephaly)"
+          "number": 29,
+          "text": "abandon one's beliefs or allegiances"
         },
         {
           "number": 30,
-          "text": "Australian shrubs and small trees with evergreen usually spiny leaves and dense clusters of showy flowers"
-        },
-        {
-          "number": 31,
-          "text": "Plural. a chronic skin disease occurring primarily in women between the ages of 20 and 40; characterized by an eruption of red lesions over the cheeks and bridge of the nose"
-        },
-        {
-          "number": 32,
-          "text": "Thane. See Thane."
-        },
-        {
-          "number": 33,
-          "text": "(used especially of vegetation) having lost all moisture"
+          "text": "a girl who behaves in a boyish manner"
         }
       ],
       "down": [
         {
           "number": 1,
-          "text": "the emotion of great happiness"
+          "text": "Plural. an accountant who has passed certain examinations and met all other statutory and licensing requirements of a United States state to be certified by that state"
         },
         {
           "number": 2,
-          "text": "a university town in east central Maine on the Penobscot River to the north of Bangor"
+          "text": "Plural. North American songbirds having a yellow breast"
         },
         {
           "number": 3,
-          "text": "Plural. A singular, crested, grallatorial bird (Rhinochetos jubatus), native of New Caledonia. It is gray above, paler beneath, and the feathers of the wings and tail are handsomely barred with brown, black, and gray. It is allied to the sun bittern."
+          "text": "A combining form of Gr. / a bone."
         },
         {
           "number": 4,
-          "text": "a formal or authoritative proclamation"
+          "text": "anemic looking from illness or emotion"
         },
         {
           "number": 5,
-          "text": "singing popular songs accompanied by a recording of an orchestra (usually in bars or nightclubs)"
+          "text": "a motor vehicle with four wheels; usually propelled by an internal combustion engine"
         },
         {
           "number": 6,
-          "text": "proteolytic enzyme that converts angiotensin I into angiotensin II"
-        },
-        {
-          "number": 7,
-          "text": "period extending from Dec. 24 to Jan. 6"
+          "text": "of Agon"
         },
         {
           "number": 8,
-          "text": "essential oil or perfume obtained from flowers"
+          "text": "an independent federal agency established to coordinate programs aimed at reducing pollution and protecting the environment"
         },
         {
           "number": 9,
-          "text": "Plural. United States lawyer and poet who wrote a poem after witnessing the British attack on Baltimore during the War of 1812; the poem was later set to music and entitled ‘The Star-Spangled Banner’ (1779-1843)"
+          "text": "not subject to defeat"
         },
         {
-          "number": 15,
-          "text": "(19th century) a man's high tasseled boot"
+          "number": 10,
+          "text": "an enzyme found in mammals that can catalyze the deamination of adenosine into inosine and ammonia"
+        },
+        {
+          "number": 11,
+          "text": "noisy talk"
+        },
+        {
+          "number": 16,
+          "text": "a city in northeast Minnesota on Lake Superior"
+        },
+        {
+          "number": 18,
+          "text": "an undivided or unbroken completeness or totality with nothing wanting"
         },
         {
           "number": 19,
-          "text": "Plural. a table computer from Apple Inc"
+          "text": "insectivorous usually semiaquatic web-footed amphibian with smooth moist skin and long hind legs"
         },
         {
           "number": 20,
-          "text": "a shoulder firearm with a long barrel and a rifled bore"
+          "text": "A variety of cryptocrystalline of a leek-green color."
         },
         {
           "number": 21,
-          "text": "a convex shape that narrows toward a point"
+          "text": "one of the most common of the five major classes of immunoglobulins; the chief antibody in the membranes of the gastrointestinal and respiratory tracts"
         },
         {
           "number": 22,
-          "text": "not fake or counterfeit"
+          "text": "a diagrammatic representation of the earth's surface (or part of it)"
         },
         {
           "number": 23,
-          "text": "title for the former hereditary monarch of Iran"
+          "text": "in favor of (an action or proposal etc.)"
         },
         {
           "number": 24,
-          "text": "a broad highway designed for high-speed traffic"
+          "text": "The bitter vetch (Ervum Ervilia)."
         },
         {
-          "number": 27,
-          "text": "a human limb; commonly used to refer to a whole limb but technically only the part of the limb between the knee and ankle"
+          "number": 26,
+          "text": "having or demonstrating ability to recognize or draw fine distinctions"
         },
         {
-          "number": 29,
-          "text": "the compass point midway between south and southeast"
+          "number": 28,
+          "text": "of or relating to a member of the Buddhist people inhabiting the Mekong river in Laos and Thailand"
         }
       ]
     }
@@ -185,208 +169,6 @@
           "unity"
         ],
         "rank": 260
-      },
-      {
-        "gloss": "of the highest quality",
-        "label": "adjective",
-        "lemmas": [
-          "ace",
-          "crack",
-          "crackes",
-          "cracks",
-          "super",
-          "supers",
-          "tiptop",
-          "topnotch",
-          "tops"
-        ],
-        "rank": 702
-      },
-      {
-        "gloss": "A unit; a single point or spot on a card or die; the card or die so marked; as, the ace of diamonds.",
-        "label": "noun",
-        "lemmas": [
-          "ace"
-        ],
-        "rank": 3260
-      },
-      {
-        "gloss": "Hence: A very small quantity or degree; a particle; an atom; a jot.",
-        "label": "noun",
-        "lemmas": [
-          "ace"
-        ],
-        "rank": 3261
-      },
-      {
-        "gloss": "proteolytic enzyme that converts angiotensin I into angiotensin II",
-        "label": "noun",
-        "lemmas": [
-          "ace"
-        ],
-        "rank": 3262
-      },
-      {
-        "gloss": "a major strategic headquarters of NATO; safeguards an area extending from Norway to Turkey",
-        "label": "noun",
-        "lemmas": [
-          "ace"
-        ],
-        "rank": 3263
-      },
-      {
-        "gloss": "one of four playing cards in a deck having a single pip on its face",
-        "label": "noun",
-        "lemmas": [
-          "ace"
-        ],
-        "rank": 3266
-      },
-      {
-        "gloss": "someone who is dazzlingly skilled in any field",
-        "label": "noun",
-        "lemmas": [
-          "ace",
-          "adept",
-          "champion",
-          "genius",
-          "hotshot",
-          "hotshots",
-          "maven",
-          "mavens",
-          "mavin",
-          "mavins",
-          "sensation",
-          "star",
-          "superstar",
-          "superstars",
-          "virtuoso",
-          "whiz",
-          "whizz",
-          "whizzes",
-          "wiz",
-          "wizard",
-          "wizes"
-        ],
-        "rank": 3267
-      },
-      {
-        "gloss": "a serve that the receiver is unable to reach",
-        "label": "noun",
-        "lemmas": [
-          "ace"
-        ],
-        "rank": 3268
-      },
-      {
-        "gloss": "succeed at easily",
-        "label": "verb",
-        "lemmas": [
-          "ace",
-          "nail"
-        ],
-        "rank": 3269
-      },
-      {
-        "gloss": "score an ace against",
-        "label": "verb",
-        "lemmas": [
-          "ace"
-        ],
-        "rank": 3270
-      },
-      {
-        "gloss": "play (a hole) in one stroke",
-        "label": "verb",
-        "lemmas": [
-          "ace"
-        ],
-        "rank": 3271
-      },
-      {
-        "gloss": "serve an ace against (someone)",
-        "label": "verb",
-        "lemmas": [
-          "ace"
-        ],
-        "rank": 3272
-      },
-      {
-        "gloss": "ending in a sharp point",
-        "label": "adjective",
-        "lemmas": [
-          "acuate",
-          "acute",
-          "needlelike",
-          "sharp"
-        ],
-        "rank": 4501
-      },
-      {
-        "gloss": "Sharp at the end; ending in a sharp point; pointed; -- opposed to blunt or obtuse; as, an acute angle; an acute leaf.",
-        "label": "adjective",
-        "lemmas": [
-          "acute"
-        ],
-        "rank": 4544
-      },
-      {
-        "gloss": "Having nice discernment; perceiving or using minute distinctions; penetrating; clever; shrewd; -- opposed to dull or stupid; as, an acute observer; acute remarks, or reasoning.",
-        "label": "adjective",
-        "lemmas": [
-          "acute"
-        ],
-        "rank": 4545
-      },
-      {
-        "gloss": "Having nice or quick sensibility; susceptible to slight impressions; acting keenly on the senses; sharp; keen; intense; as, a man of acute eyesight, hearing, or feeling; acute pain or pleasure.",
-        "label": "adjective",
-        "lemmas": [
-          "acute"
-        ],
-        "rank": 4546
-      },
-      {
-        "gloss": "High, or shrill, in respect to some other sound; -- opposed to grave or low; as, an acute tone or accent.",
-        "label": "adjective",
-        "lemmas": [
-          "acute"
-        ],
-        "rank": 4547
-      },
-      {
-        "gloss": "Attended with symptoms of some degree of severity, and coming speedily to a crisis; -- opposed to chronic; as, an acute disease.",
-        "label": "adjective",
-        "lemmas": [
-          "acute"
-        ],
-        "rank": 4548
-      },
-      {
-        "gloss": "To give an acute sound to; as, he acutes his rising inflection too much.",
-        "label": "verb",
-        "lemmas": [
-          "acute"
-        ],
-        "rank": 4549
-      },
-      {
-        "gloss": "having or experiencing a rapid onset and short but severe course",
-        "label": "adjective",
-        "lemmas": [
-          "acute",
-          "acutes"
-        ],
-        "rank": 4550
-      },
-      {
-        "gloss": "extremely sharp or severe",
-        "label": "adjective",
-        "lemmas": [
-          "acute",
-          "intense"
-        ],
-        "rank": 4551
       },
       {
         "gloss": "having or demonstrating ability to recognize or draw fine distinctions",
@@ -407,315 +189,369 @@
         "rank": 4552
       },
       {
-        "gloss": "of an angle; less than 90 degrees",
-        "label": "adjective",
-        "lemmas": [
-          "acute"
-        ],
-        "rank": 4553
-      },
-      {
-        "gloss": "of critical importance and consequence",
-        "label": "adjective",
-        "lemmas": [
-          "acute"
-        ],
-        "rank": 4555
-      },
-      {
-        "gloss": "a mark placed above a vowel to indicate pronunciation",
+        "gloss": "an enzyme found in mammals that can catalyze the deamination of adenosine into inosine and ammonia",
         "label": "noun",
         "lemmas": [
-          "acute",
-          "aigu"
+          "ada",
+          "adas"
         ],
-        "rank": 4556
+        "rank": 4631
       },
       {
-        "gloss": "an abnormally large amount of this fetoprotein in the fetus can signal an abnormality of the neural tube (as spina bifida or anencephaly)",
+        "gloss": "of Agon",
         "label": "noun",
         "lemmas": [
-          "afp",
-          "afps"
+          "agones"
         ],
-        "rank": 7011
+        "rank": 7766
       },
       {
-        "gloss": "(Fungi) a remnant of the partial veil that in mature mushrooms surrounds the stem like a collar",
-        "label": "noun",
-        "lemmas": [
-          "annulus",
-          "skirt"
-        ],
-        "rank": 14772
-      },
-      {
-        "gloss": "a ludicrous or grotesque act done for fun and amusement",
-        "label": "noun",
-        "lemmas": [
-          "antic",
-          "caper",
-          "joke",
-          "prank",
-          "trick"
-        ],
-        "rank": 15668
-      },
-      {
-        "gloss": "essential oil or perfume obtained from flowers",
-        "label": "noun",
-        "lemmas": [
-          "atar",
-          "atars",
-          "athar",
-          "attar",
-          "attars",
-          "ottar",
-          "ottars"
-        ],
-        "rank": 22725
-      },
-      {
-        "gloss": "United States baseball player (born 1925)",
-        "label": "noun",
-        "lemmas": [
-          "berra",
-          "berras",
-          "yogi",
-          "yogis"
-        ],
-        "rank": 33497
-      },
-      {
-        "gloss": "informal terms for a (young) woman",
-        "label": "noun",
-        "lemmas": [
-          "bird",
-          "chick",
-          "dame",
-          "doll",
-          "skirt",
-          "wench",
-          "wenches",
-          "wenchs"
-        ],
-        "rank": 35753
-      },
-      {
-        "gloss": "extend on all sides of simultaneously; encircle",
+        "gloss": "cause annoyance in; disturb, especially by minor irritations",
         "label": "verb",
         "lemmas": [
-          "border",
-          "environ",
-          "ring",
-          "skirt",
-          "surround"
+          "annoy",
+          "annoyes",
+          "annoys",
+          "bother",
+          "chafe",
+          "devil",
+          "gravel",
+          "irritate",
+          "irritates",
+          "nark",
+          "nettle",
+          "rag",
+          "rile",
+          "vex"
         ],
-        "rank": 40881
+        "rank": 14677
       },
       {
-        "gloss": "a part of a forked or branching shape",
-        "label": "noun",
-        "lemmas": [
-          "branch",
-          "leg",
-          "ramification"
-        ],
-        "rank": 42702
-      },
-      {
-        "gloss": "a shade of brown with a tinge of red",
-        "label": "noun",
-        "lemmas": [
-          "mahogany",
-          "sepia"
-        ],
-        "rank": 47316
-      },
-      {
-        "gloss": "stick of wax with a wick in the middle",
-        "label": "noun",
-        "lemmas": [
-          "candle",
-          "candles",
-          "taper"
-        ],
-        "rank": 50859
-      },
-      {
-        "gloss": "very hot and finely tapering pepper of special pungency",
-        "label": "noun",
-        "lemmas": [
-          "chile",
-          "chili",
-          "chilli",
-          "chillis",
-          "chilly"
-        ],
-        "rank": 60413
-      },
-      {
-        "gloss": "A kind of red pepper. See Capsicum",
-        "label": "noun",
-        "lemmas": [
-          "chili"
-        ],
-        "rank": 60432
-      },
-      {
-        "gloss": "ground beef and chili peppers or chili powder often with tomatoes and kidney beans",
-        "label": "noun",
-        "lemmas": [
-          "chili",
-          "chilies",
-          "chilis"
-        ],
-        "rank": 60433
-      },
-      {
-        "gloss": "period extending from Dec. 24 to Jan. 6",
-        "label": "noun",
-        "lemmas": [
-          "christmas",
-          "christmases",
-          "christmastide",
-          "christmastime",
-          "noel",
-          "noels",
-          "yule",
-          "yules",
-          "yuletide",
-          "yuletides"
-        ],
-        "rank": 61895
-      },
-      {
-        "gloss": "avoid or try to avoid fulfilling, answering, or performing (duties, questions, or issues)",
+        "gloss": "abandon one's beliefs or allegiances",
         "label": "verb",
         "lemmas": [
-          "circumvent",
-          "dodge",
-          "duck",
-          "elude",
-          "evade",
-          "fudge",
-          "hedge",
-          "parry",
-          "sidestep",
-          "skirt"
+          "apostatise",
+          "apostatize",
+          "tergiversate"
         ],
-        "rank": 63232
+        "rank": 17008
       },
       {
-        "gloss": "apparent power to perceive things that are not present to the senses",
-        "label": "noun",
-        "lemmas": [
-          "clairvoyance",
-          "clairvoyances",
-          "esp",
-          "esps"
-        ],
-        "rank": 63766
-      },
-      {
-        "gloss": "a legally binding command or decision entered on the court record (as if issued by a court or judge)",
-        "label": "noun",
-        "lemmas": [
-          "decree",
-          "decrees",
-          "edict",
-          "fiat",
-          "fiats",
-          "order",
-          "rescript"
-        ],
-        "rank": 89257
-      },
-      {
-        "gloss": "something or someone that provides a source of happiness",
-        "label": "noun",
-        "lemmas": [
-          "delight",
-          "joy",
-          "pleasure"
-        ],
-        "rank": 90767
-      },
-      {
-        "gloss": "steal goods; take as spoils",
+        "gloss": "seize and take control without authority and possibly with force; take as one's right or possession",
         "label": "verb",
         "lemmas": [
-          "despoil",
-          "despoils",
-          "foray",
-          "loot",
-          "pillage",
-          "plunder",
-          "ransack",
-          "ransacks",
-          "reave",
-          "rifle",
-          "strip"
+          "arrogate",
+          "assume",
+          "seize",
+          "usurp"
         ],
-        "rank": 93571
+        "rank": 20125
       },
       {
-        "gloss": "a chronic skin disease occurring primarily in women between the ages of 20 and 40; characterized by an eruption of red lesions over the cheeks and bridge of the nose",
+        "gloss": "A large division of Articulata, embracing all those that have jointed legs. It includes Insects, Arachnida, Pychnogonida, and Crustacea.",
         "label": "noun",
         "lemmas": [
-          "dle",
-          "dles"
+          "arthropoda"
         ],
-        "rank": 97942
+        "rank": 20475
       },
       {
-        "gloss": "(used especially of vegetation) having lost all moisture",
+        "gloss": "jointed-foot invertebrates: arachnids, crustaceans, insects, millipedes, centipedes",
+        "label": "noun",
+        "lemmas": [
+          "arthropoda"
+        ],
+        "rank": 20476
+      },
+      {
+        "gloss": "Of or pertaining to the ash tree.",
         "label": "adjective",
         "lemmas": [
-          "sear",
-          "seares",
-          "sears",
-          "sere",
-          "seres",
-          "shriveled",
-          "shrivelled",
-          "withered"
+          "ashen"
         ],
-        "rank": 104901
+        "rank": 21162
       },
       {
-        "gloss": "not fake or counterfeit",
+        "gloss": "Consisting of, or resembling, ashes; of a color between brown and gray, or white and gray.",
         "label": "adjective",
         "lemmas": [
-          "echt",
-          "genuine"
+          "ashen"
         ],
-        "rank": 108451
+        "rank": 21163
       },
       {
-        "gloss": "A public command or ordinance by the sovereign power; the proclamation of a law made by an absolute authority, as if by the very act of announcement; a decree; as, the edicts of the Roman emperors; the edicts of the French monarch.",
+        "gloss": "obs. pl. for Ashes.",
         "label": "noun",
         "lemmas": [
-          "edict"
+          "ashen"
         ],
-        "rank": 108896
+        "rank": 21164
       },
       {
-        "gloss": "a formal or authoritative proclamation",
-        "label": "noun",
+        "gloss": "anemic looking from illness or emotion",
+        "label": "adjective",
         "lemmas": [
-          "edict",
-          "edicts"
+          "ashen",
+          "blanched",
+          "bloodless",
+          "livid",
+          "white"
         ],
-        "rank": 108897
+        "rank": 21165
       },
       {
-        "gloss": "electrical device such that current flowing through it in one circuit can switch on and off a current in a second circuit",
+        "gloss": "made of wood of the ash tree",
+        "label": "adjective",
+        "lemmas": [
+          "ashen"
+        ],
+        "rank": 21166
+      },
+      {
+        "gloss": "a motor vehicle with four wheels; usually propelled by an internal combustion engine",
         "label": "noun",
         "lemmas": [
-          "relay"
+          "auto",
+          "automobile",
+          "automobiles",
+          "autos",
+          "car",
+          "cares",
+          "cars",
+          "machine",
+          "motorcar",
+          "motorcars"
         ],
-        "rank": 110389
+        "rank": 24595
+      },
+      {
+        "gloss": "excellent",
+        "label": "adjective",
+        "lemmas": [
+          "bully",
+          "bullys",
+          "corking",
+          "cracking",
+          "crackings",
+          "dandy",
+          "dandys",
+          "great",
+          "groovy",
+          "keen",
+          "neat",
+          "nifty",
+          "old",
+          "peachy",
+          "smashing",
+          "swell",
+          "swells"
+        ],
+        "rank": 27952
+      },
+      {
+        "gloss": "large long-haired wild ox of Tibet often domesticated",
+        "label": "noun",
+        "lemmas": [
+          "yak"
+        ],
+        "rank": 41080
+      },
+      {
+        "gloss": "a conveyance for passengers or freight on a cable railway",
+        "label": "noun",
+        "lemmas": [
+          "car"
+        ],
+        "rank": 48613
+      },
+      {
+        "gloss": "noisy talk",
+        "label": "noun",
+        "lemmas": [
+          "cackle",
+          "chatter",
+          "chatters",
+          "yack",
+          "yacks",
+          "yak",
+          "yaks"
+        ],
+        "rank": 48720
+      },
+      {
+        "gloss": "A small vehicle moved on wheels; usually, one having but two wheels and drawn by one horse; a cart.",
+        "label": "noun",
+        "lemmas": [
+          "car"
+        ],
+        "rank": 52416
+      },
+      {
+        "gloss": "A vehicle adapted to the rails of a railroad.",
+        "label": "noun",
+        "lemmas": [
+          "car"
+        ],
+        "rank": 52417
+      },
+      {
+        "gloss": "A chariot of war or of triumph; a vehicle of splendor, dignity, or solemnity.",
+        "label": "noun",
+        "lemmas": [
+          "car"
+        ],
+        "rank": 52418
+      },
+      {
+        "gloss": "The stars also called Charles's Wain, the Great Bear, or the Dipper.",
+        "label": "noun",
+        "lemmas": [
+          "car"
+        ],
+        "rank": 52419
+      },
+      {
+        "gloss": "The cage of a lift or elevator.",
+        "label": "noun",
+        "lemmas": [
+          "car"
+        ],
+        "rank": 52420
+      },
+      {
+        "gloss": "The basket, box, or cage suspended from a balloon to contain passengers, ballast, etc.",
+        "label": "noun",
+        "lemmas": [
+          "car"
+        ],
+        "rank": 52421
+      },
+      {
+        "gloss": "A floating perforated box for living fish.",
+        "label": "noun",
+        "lemmas": [
+          "car"
+        ],
+        "rank": 52422
+      },
+      {
+        "gloss": "a wheeled vehicle adapted to the rails of railroad",
+        "label": "noun",
+        "lemmas": [
+          "car",
+          "railcar",
+          "railcars"
+        ],
+        "rank": 52424
+      },
+      {
+        "gloss": "the compartment that is suspended from an airship and that carries personnel and the cargo and the power plant",
+        "label": "noun",
+        "lemmas": [
+          "car",
+          "gondola"
+        ],
+        "rank": 52425
+      },
+      {
+        "gloss": "where passengers ride up and down",
+        "label": "noun",
+        "lemmas": [
+          "car"
+        ],
+        "rank": 52426
+      },
+      {
+        "gloss": "an accountant who has passed certain examinations and met all other statutory and licensing requirements of a United States state to be certified by that state",
+        "label": "noun",
+        "lemmas": [
+          "cpa",
+          "cpas"
+        ],
+        "rank": 57198
+      },
+      {
+        "gloss": "A sewer; as, the Cloaca Maxima of Rome.",
+        "label": "noun",
+        "lemmas": [
+          "cloaca"
+        ],
+        "rank": 65411
+      },
+      {
+        "gloss": "A privy.",
+        "label": "noun",
+        "lemmas": [
+          "cloaca"
+        ],
+        "rank": 65412
+      },
+      {
+        "gloss": "The common chamber into which the intestinal, urinary, and generative canals discharge in birds, reptiles, amphibians, and many fishes.",
+        "label": "noun",
+        "lemmas": [
+          "cloaca"
+        ],
+        "rank": 65413
+      },
+      {
+        "gloss": "(zoology) the cavity (in birds, reptiles, amphibians, most fish, and monotremes but not other mammals) at the end of the digestive tract into which the intestinal, genital, and urinary tracts open",
+        "label": "noun",
+        "lemmas": [
+          "cloaca",
+          "cloacas"
+        ],
+        "rank": 65414
+      },
+      {
+        "gloss": "a waste pipe that carries away sewage or surface water",
+        "label": "noun",
+        "lemmas": [
+          "cloaca",
+          "sewer",
+          "sewerage",
+          "sewers"
+        ],
+        "rank": 65415
+      },
+      {
+        "gloss": "an informer or spy working for the police",
+        "label": "noun",
+        "lemmas": [
+          "nark",
+          "narks"
+        ],
+        "rank": 76600
+      },
+      {
+        "gloss": "painful as if caused by a sharp instrument",
+        "label": "adjective",
+        "lemmas": [
+          "cutting",
+          "keen",
+          "knifelike",
+          "lancinate",
+          "lancinating",
+          "piercing",
+          "stabbing"
+        ],
+        "rank": 85200
+      },
+      {
+        "gloss": "a city in northeast Minnesota on Lake Superior",
+        "label": "noun",
+        "lemmas": [
+          "duluth"
+        ],
+        "rank": 106464
+      },
+      {
+        "gloss": "an independent federal agency established to coordinate programs aimed at reducing pollution and protecting the environment",
+        "label": "noun",
+        "lemmas": [
+          "epa"
+        ],
+        "rank": 107439
       },
       {
         "gloss": "The bitter vetch (Ervum Ervilia).",
@@ -727,530 +563,363 @@
         "rank": 116783
       },
       {
-        "gloss": "a broad highway designed for high-speed traffic",
-        "label": "noun",
-        "lemmas": [
-          "expressway",
-          "expressways",
-          "freeway",
-          "freeways",
-          "motorway",
-          "motorways",
-          "pike",
-          "pikes",
-          "superhighway",
-          "superhighways",
-          "throughway",
-          "throughways",
-          "thruway",
-          "thruways"
-        ],
-        "rank": 121309
-      },
-      {
-        "gloss": "United States lawyer and poet who wrote a poem after witnessing the British attack on Baltimore during the War of 1812; the poem was later set to music and entitled ‘The Star-Spangled Banner’ (1779-1843)",
-        "label": "noun",
-        "lemmas": [
-          "key",
-          "keyes",
-          "keys"
-        ],
-        "rank": 136600
-      },
-      {
-        "gloss": "a humorous anecdote or remark intended to provoke laughter",
-        "label": "noun",
-        "lemmas": [
-          "gag",
-          "gages",
-          "gags",
-          "jape",
-          "jest",
-          "jestes",
-          "jests",
-          "joke",
-          "jokes",
-          "laugh"
-        ],
-        "rank": 140098
-      },
-      {
-        "gloss": "Australian shrubs and small trees with evergreen usually spiny leaves and dense clusters of showy flowers",
-        "label": "noun",
-        "lemmas": [
-          "hakea"
-        ],
-        "rank": 144640
-      },
-      {
-        "gloss": "type genus of the Sepiidae",
-        "label": "noun",
-        "lemmas": [
-          "sepia"
-        ],
-        "rank": 146202
-      },
-      {
-        "gloss": "make glad or happy",
-        "label": "verb",
-        "lemmas": [
-          "gladden",
-          "joy"
-        ],
-        "rank": 148669
-      },
-      {
-        "gloss": "go through in search of something; search through someone's belongings in an unauthorized way",
-        "label": "verb",
-        "lemmas": [
-          "go",
-          "rifle"
-        ],
-        "rank": 150071
-      },
-      {
-        "gloss": "Of or relating to Hesse, in Germany, or to the Hessians.",
+        "gloss": "intense or sharp",
         "label": "adjective",
         "lemmas": [
-          "hessian"
+          "exquisite",
+          "exquisites",
+          "keen"
         ],
-        "rank": 162903
+        "rank": 121356
       },
       {
-        "gloss": "A native or inhabitant of Hesse.",
-        "label": "noun",
-        "lemmas": [
-          "hessian"
-        ],
-        "rank": 162904
-      },
-      {
-        "gloss": "A mercenary or venal person.",
-        "label": "noun",
-        "lemmas": [
-          "hessian"
-        ],
-        "rank": 162905
-      },
-      {
-        "gloss": "See Hessian boots and cloth, under Hessian, a.",
-        "label": "noun",
-        "lemmas": [
-          "hessian"
-        ],
-        "rank": 162906
-      },
-      {
-        "gloss": "(19th century) a man's high tasseled boot",
-        "label": "noun",
-        "lemmas": [
-          "hessian",
-          "hessians",
-          "jackboot",
-          "jackboots",
-          "wellington"
-        ],
-        "rank": 162907
-      },
-      {
-        "gloss": "a table computer from Apple Inc",
-        "label": "noun",
-        "lemmas": [
-          "ipad",
-          "ipads"
-        ],
-        "rank": 183456
-      },
-      {
-        "gloss": "activity characterized by good humor",
-        "label": "noun",
-        "lemmas": [
-          "jest",
-          "jocularity",
-          "joke"
-        ],
-        "rank": 186555
-      },
-      {
-        "gloss": "tell a joke; speak humorously",
+        "gloss": "urge or force (a person) to an action; constrain or motivate",
         "label": "verb",
         "lemmas": [
-          "jest",
-          "joke"
+          "force",
+          "impel"
         ],
-        "rank": 186556
+        "rank": 134358
       },
       {
-        "gloss": "act in a funny or teasing way",
+        "gloss": "(mathematics) a mathematical relation such that each element of a given set (the domain of the function) is associated with an element of another set (the range of the function)",
+        "label": "noun",
+        "lemmas": [
+          "function",
+          "functions",
+          "map",
+          "mapping",
+          "mappings"
+        ],
+        "rank": 139187
+      },
+      {
+        "gloss": "talk profusely",
         "label": "verb",
         "lemmas": [
-          "jest",
-          "joke"
+          "gab",
+          "yak"
         ],
-        "rank": 186557
+        "rank": 139925
       },
       {
-        "gloss": "Something said for the sake of exciting a laugh; something witty or sportive (commonly indicating more of hilarity or humor than jest); a jest; a witticism; as, to crack good-natured jokes.",
+        "gloss": "subfamily of the crow family: jays",
         "label": "noun",
         "lemmas": [
-          "joke"
+          "garrulinae"
         ],
-        "rank": 187497
+        "rank": 141435
       },
       {
-        "gloss": "Something not said seriously, or not actually meant; something done in sport.",
+        "gloss": "Indian religious leader who founded Sikhism in dissent from the caste system of Hinduism; he taught that all men had a right to search for knowledge of God and that spiritual liberation could be attained by meditating on the name of God (1469-1538)",
         "label": "noun",
         "lemmas": [
-          "joke"
+          "nanak"
         ],
-        "rank": 187498
+        "rank": 155754
       },
       {
-        "gloss": "To make merry with; to make jokes upon; to rally; to banter; as, to joke a comrade.",
+        "gloss": "Same as Hoiden.",
+        "label": "noun",
+        "lemmas": [
+          "hoyden"
+        ],
+        "rank": 167940
+      },
+      {
+        "gloss": "a girl who behaves in a boyish manner",
+        "label": "noun",
+        "lemmas": [
+          "hoyden",
+          "hoydens",
+          "romp",
+          "tomboy",
+          "tomboys"
+        ],
+        "rank": 167941
+      },
+      {
+        "gloss": "one of the most common of the five major classes of immunoglobulins; the chief antibody in the membranes of the gastrointestinal and respiratory tracts",
+        "label": "noun",
+        "lemmas": [
+          "iga",
+          "igas"
+        ],
+        "rank": 171474
+      },
+      {
+        "gloss": "To drive or urge forward or on; to press on; to incite to action or motion in any way.",
         "label": "verb",
         "lemmas": [
-          "joke"
+          "impel"
         ],
-        "rank": 187499
+        "rank": 173060
       },
       {
-        "gloss": "To do something for sport, or as a joke; to be merry in words or actions; to jest.",
+        "gloss": "cause to move forward with force",
         "label": "verb",
         "lemmas": [
-          "joke"
+          "impel",
+          "propel"
         ],
-        "rank": 187500
+        "rank": 173062
       },
       {
-        "gloss": "a triviality not to be taken seriously",
+        "gloss": "an undivided or unbroken completeness or totality with nothing wanting",
         "label": "noun",
         "lemmas": [
-          "joke"
+          "integrities",
+          "integrity",
+          "unity",
+          "unitys",
+          "wholeness",
+          "wholenesses"
         ],
-        "rank": 187504
+        "rank": 180602
       },
       {
-        "gloss": "The passion or emotion excited by the acquisition or expectation of good; pleasurable feelings or emotions caused by success, good fortune, and the like, or by a rational prospect of possessing what we love or desire; gladness; exhilaration of spirits; delight.",
-        "label": "noun",
+        "gloss": "Sharp; having a fine edge or point; as, a keen razor, or a razor with a keen edge.",
+        "label": "adjective",
         "lemmas": [
-          "joy"
+          "keen"
         ],
-        "rank": 187836
+        "rank": 189485
       },
       {
-        "gloss": "That which causes joy or happiness.",
-        "label": "noun",
+        "gloss": "Acute of mind; sharp; penetrating; having or expressing mental acuteness; as, a man of keen understanding; a keen look; keen features.",
+        "label": "adjective",
         "lemmas": [
-          "joy"
+          "keen"
         ],
-        "rank": 187837
+        "rank": 189486
       },
       {
-        "gloss": "The sign or exhibition of joy; gayety; mirth; merriment; festivity.",
-        "label": "noun",
+        "gloss": "Bitter; piercing; acrimonious; cutting; stinging; severe; as, keen satire or sarcasm.",
+        "label": "adjective",
         "lemmas": [
-          "joy"
+          "keen"
         ],
-        "rank": 187838
+        "rank": 189487
       },
       {
-        "gloss": "To rejoice; to be glad; to delight; to exult.",
-        "label": "noun",
+        "gloss": "Piercing; penetrating; cutting; sharp; -- applied to cold, wind, etc, ; as, a keen wind; the cold is very keen.",
+        "label": "adjective",
         "lemmas": [
-          "joy"
+          "keen"
         ],
-        "rank": 187839
+        "rank": 189488
       },
       {
-        "gloss": "To give joy to; to congratulate.",
+        "gloss": "Eager; vehement; fierce; as, a keen appetite.",
+        "label": "adjective",
+        "lemmas": [
+          "keen"
+        ],
+        "rank": 189489
+      },
+      {
+        "gloss": "To sharpen; to make cold.",
         "label": "verb",
         "lemmas": [
-          "joy"
+          "keen"
         ],
-        "rank": 187840
+        "rank": 189490
       },
       {
-        "gloss": "To gladden; to make joyful; to exhilarate.",
+        "gloss": "A prolonged wail for a deceased person. Cf. Coranach.",
+        "label": "noun",
+        "lemmas": [
+          "keen"
+        ],
+        "rank": 189491
+      },
+      {
+        "gloss": "To wail as a keener does.",
         "label": "verb",
         "lemmas": [
-          "joy"
+          "keen"
         ],
-        "rank": 187841
+        "rank": 189492
       },
       {
-        "gloss": "To enjoy.",
+        "gloss": "having a sharp cutting edge or point",
+        "label": "adjective",
+        "lemmas": [
+          "keen"
+        ],
+        "rank": 189497
+      },
+      {
+        "gloss": "a funeral lament sung with loud wailing",
+        "label": "noun",
+        "lemmas": [
+          "keen"
+        ],
+        "rank": 189498
+      },
+      {
+        "gloss": "express grief verbally",
         "label": "verb",
         "lemmas": [
-          "joy"
+          "keen",
+          "lament"
         ],
-        "rank": 187842
+        "rank": 189499
       },
       {
-        "gloss": "the emotion of great happiness",
+        "gloss": "of or relating to a member of the Buddhist people inhabiting the Mekong river in Laos and Thailand",
+        "label": "adjective",
+        "lemmas": [
+          "lao"
+        ],
+        "rank": 194225
+      },
+      {
+        "gloss": "a member of a Buddhist people inhabiting the area of the Mekong River in Laos and Thailand and speaking the Lao language; related to the Thais",
         "label": "noun",
         "lemmas": [
-          "joies",
-          "joy",
-          "joyes",
-          "joyfulness",
-          "joyfulnesses",
-          "joyousness",
-          "joyousnesses",
-          "joys"
+          "lao",
+          "laotian"
         ],
-        "rank": 187843
+        "rank": 194226
       },
       {
-        "gloss": "feel happiness or joy",
+        "gloss": "the Tai language of a Buddhist people living in the area of the Mekong River in Thailand and Laos",
+        "label": "noun",
+        "lemmas": [
+          "lao"
+        ],
+        "rank": 194227
+      },
+      {
+        "gloss": "North American songbirds having a yellow breast",
+        "label": "noun",
+        "lemmas": [
+          "lark",
+          "larks",
+          "meadowlark",
+          "meadowlarks"
+        ],
+        "rank": 194618
+      },
+      {
+        "gloss": "A representation of the surface of the earth, or of some portion of it, showing the relative position of the parts represented; -- usually on a flat surface. Also, such a representation of the celestial sphere, or of some part of it.",
+        "label": "noun",
+        "lemmas": [
+          "map"
+        ],
+        "rank": 209577
+      },
+      {
+        "gloss": "Anything which represents graphically a succession of events, states, or acts; as, an historical map.",
+        "label": "noun",
+        "lemmas": [
+          "map"
+        ],
+        "rank": 209578
+      },
+      {
+        "gloss": "To represent by a map; -- often with out; as, to survey and map, or map out, a county. Hence, figuratively: To represent or indicate systematically and clearly; to sketch; to plan; as, to map, or map out, a journey; to map out business.",
         "label": "verb",
         "lemmas": [
-          "joy",
-          "rejoice",
-          "rejoices"
+          "map"
         ],
-        "rank": 187845
+        "rank": 209579
       },
       {
-        "gloss": "A singular, crested, grallatorial bird (Rhinochetos jubatus), native of New Caledonia. It is gray above, paler beneath, and the feathers of the wings and tail are handsomely barred with brown, black, and gray. It is allied to the sun bittern.",
+        "gloss": "a diagrammatic representation of the earth's surface (or part of it)",
         "label": "noun",
         "lemmas": [
-          "kagu",
-          "kagus"
+          "map",
+          "mapes",
+          "maps"
         ],
-        "rank": 188907
+        "rank": 209580
       },
       {
-        "gloss": "singing popular songs accompanied by a recording of an orchestra (usually in bars or nightclubs)",
-        "label": "noun",
-        "lemmas": [
-          "karaoke",
-          "karaokes"
-        ],
-        "rank": 189185
-      },
-      {
-        "gloss": "A light canoe, made of skins stretched over a frame, and usually capable of carrying but one person, who sits amidships and uses a double-bladed paddle. It is peculiar to the Eskimos and other Arctic tribes.",
-        "label": "noun",
-        "lemmas": [
-          "kayak"
-        ],
-        "rank": 189373
-      },
-      {
-        "gloss": "a small canoe consisting of a light frame made watertight with animal skins; used by Eskimos",
-        "label": "noun",
-        "lemmas": [
-          "kayak",
-          "kayaks"
-        ],
-        "rank": 189374
-      },
-      {
-        "gloss": "travel in a small canoe",
+        "gloss": "make a map of; show or establish the features of details of",
         "label": "verb",
         "lemmas": [
-          "kayak"
+          "map"
         ],
-        "rank": 189375
+        "rank": 209582
       },
       {
-        "gloss": "A limb or member of an animal used for supporting the body, and in running, climbing, and swimming; esp., that part of the limb between the knee and foot.",
-        "label": "noun",
-        "lemmas": [
-          "leg"
-        ],
-        "rank": 196859
-      },
-      {
-        "gloss": "That which resembles a leg in form or use; especially, any long and slender support on which any object rests; as, the leg of a table; the leg of a pair of compasses or dividers.",
-        "label": "noun",
-        "lemmas": [
-          "leg"
-        ],
-        "rank": 196860
-      },
-      {
-        "gloss": "The part of any article of clothing which covers the leg; as, the leg of a stocking or of a pair of trousers.",
-        "label": "noun",
-        "lemmas": [
-          "leg"
-        ],
-        "rank": 196861
-      },
-      {
-        "gloss": "A bow, esp. in the phrase to make a leg; probably from drawing the leg backward in bowing.",
-        "label": "noun",
-        "lemmas": [
-          "leg"
-        ],
-        "rank": 196862
-      },
-      {
-        "gloss": "A disreputable sporting character; a blackleg.",
-        "label": "noun",
-        "lemmas": [
-          "leg"
-        ],
-        "rank": 196863
-      },
-      {
-        "gloss": "The course and distance made by a vessel on one tack or between tacks.",
-        "label": "noun",
-        "lemmas": [
-          "leg"
-        ],
-        "rank": 196864
-      },
-      {
-        "gloss": "An extension of the boiler downward, in the form of a narrow space between vertical plates, sometimes nearly surrounding the furnace and ash pit, and serving to support the boiler; -- called also water leg.",
-        "label": "noun",
-        "lemmas": [
-          "leg"
-        ],
-        "rank": 196865
-      },
-      {
-        "gloss": "The case containing the lower part of the belt which carries the buckets.",
-        "label": "noun",
-        "lemmas": [
-          "leg"
-        ],
-        "rank": 196866
-      },
-      {
-        "gloss": "A fielder whose position is on the outside, a little in rear of the batter.",
-        "label": "noun",
-        "lemmas": [
-          "leg"
-        ],
-        "rank": 196867
-      },
-      {
-        "gloss": "To use as a leg, with it as object",
+        "gloss": "explore or survey for the purpose of making a map",
         "label": "verb",
         "lemmas": [
-          "leg"
+          "map"
         ],
-        "rank": 196868
+        "rank": 209583
       },
       {
-        "gloss": "To bow.",
+        "gloss": "locate within a specific region of a chromosome in relation to known DNA or gene sequences",
         "label": "verb",
         "lemmas": [
-          "leg"
+          "map"
         ],
-        "rank": 196869
+        "rank": 209584
       },
       {
-        "gloss": "To run.",
+        "gloss": "plan, delineate, or arrange in detail",
         "label": "verb",
         "lemmas": [
-          "leg"
+          "map"
         ],
-        "rank": 196870
+        "rank": 209585
       },
       {
-        "gloss": "a human limb; commonly used to refer to a whole limb but technically only the part of the limb between the knee and ankle",
+        "gloss": "depict as if on a map",
+        "label": "verb",
+        "lemmas": [
+          "map"
+        ],
+        "rank": 209586
+      },
+      {
+        "gloss": "to establish a mapping (of mathematical elements or sets)",
+        "label": "verb",
+        "lemmas": [
+          "map",
+          "represent"
+        ],
+        "rank": 209587
+      },
+      {
+        "gloss": "a lawman concerned with narcotics violations",
         "label": "noun",
         "lemmas": [
-          "leg"
+          "narc",
+          "narcs",
+          "nark"
         ],
-        "rank": 196871
+        "rank": 226542
       },
       {
-        "gloss": "a structure in animals that is similar to a human leg and used for locomotion",
+        "gloss": "inform or spy (for the police)",
+        "label": "verb",
+        "lemmas": [
+          "nark"
+        ],
+        "rank": 226616
+      },
+      {
+        "gloss": "the basic unit of money in North Korea",
         "label": "noun",
         "lemmas": [
-          "leg"
+          "won"
         ],
-        "rank": 196872
+        "rank": 232095
       },
       {
-        "gloss": "one of the supports for a piece of furniture",
+        "gloss": "the quality of being united into one",
         "label": "noun",
         "lemmas": [
-          "leg"
+          "oneness",
+          "onenesses",
+          "unity"
         ],
-        "rank": 196873
-      },
-      {
-        "gloss": "the limb of an animal used for food",
-        "label": "noun",
-        "lemmas": [
-          "leg"
-        ],
-        "rank": 196875
-      },
-      {
-        "gloss": "a prosthesis that replaces a missing leg",
-        "label": "noun",
-        "lemmas": [
-          "leg",
-          "peg",
-          "pegleg",
-          "peglegs"
-        ],
-        "rank": 196876
-      },
-      {
-        "gloss": "a cloth covering consisting of the part of a pair of trousers that covers a person's leg",
-        "label": "noun",
-        "lemmas": [
-          "leg"
-        ],
-        "rank": 196877
-      },
-      {
-        "gloss": "(nautical) the distance traveled by a sailing vessel on a single tack",
-        "label": "noun",
-        "lemmas": [
-          "leg"
-        ],
-        "rank": 196878
-      },
-      {
-        "gloss": "a section or portion of a journey or course",
-        "label": "noun",
-        "lemmas": [
-          "leg",
-          "stage"
-        ],
-        "rank": 196879
-      },
-      {
-        "gloss": "the back side of the neck",
-        "label": "noun",
-        "lemmas": [
-          "nape",
-          "nucha",
-          "scruff",
-          "scruffs"
-        ],
-        "rank": 226453
-      },
-      {
-        "gloss": "The back or upper part of the neck; the nape.",
-        "label": "noun",
-        "lemmas": [
-          "nucha"
-        ],
-        "rank": 232968
-      },
-      {
-        "gloss": "toward the mouth or oral region",
-        "label": "adverb",
-        "lemmas": [
-          "orad"
-        ],
-        "rank": 238247
-      },
-      {
-        "gloss": "a university town in east central Maine on the Penobscot River to the north of Bangor",
-        "label": "noun",
-        "lemmas": [
-          "orono"
-        ],
-        "rank": 239642
+        "rank": 237045
       },
       {
         "gloss": "A combining form of Gr. / a bone.",
@@ -1261,590 +930,252 @@
         "rank": 240217
       },
       {
-        "gloss": "A foot soldier's weapon, consisting of a long wooden shaft or staff, with a pointed steel head. It is now superseded by the bayonet.",
+        "gloss": "a path or channel or duct through or along which something may pass",
         "label": "noun",
         "lemmas": [
-          "pike"
+          "passage",
+          "passageway"
         ],
-        "rank": 256041
+        "rank": 247735
       },
       {
-        "gloss": "A pointed head or spike; esp., one in the center of a shield or target.",
+        "gloss": "A way for passage; a hall. See Passage, 5.",
         "label": "noun",
         "lemmas": [
-          "pike"
+          "passageway"
         ],
-        "rank": 256042
+        "rank": 247740
       },
       {
-        "gloss": "A hayfork.",
+        "gloss": "a passage between rooms or between buildings",
         "label": "noun",
         "lemmas": [
-          "pike"
+          "passageway",
+          "passageways"
         ],
-        "rank": 256043
+        "rank": 247741
       },
       {
-        "gloss": "A pick.",
+        "gloss": "A variety of cryptocrystalline of a leek-green color.",
         "label": "noun",
         "lemmas": [
-          "pike"
+          "prase",
+          "prases"
         ],
-        "rank": 256044
+        "rank": 265309
       },
       {
-        "gloss": "A pointed or peaked hill.",
-        "label": "noun",
-        "lemmas": [
-          "pike"
-        ],
-        "rank": 256045
-      },
-      {
-        "gloss": "A large haycock.",
-        "label": "noun",
-        "lemmas": [
-          "pike"
-        ],
-        "rank": 256046
-      },
-      {
-        "gloss": "A turnpike; a toll bar.",
-        "label": "noun",
-        "lemmas": [
-          "pike"
-        ],
-        "rank": 256047
-      },
-      {
-        "gloss": "A large fresh-water fish (Esox lucius), found in Europe and America, highly valued as a food fish; -- called also pickerel, gedd, luce, and jack.",
-        "label": "noun",
-        "lemmas": [
-          "pike"
-        ],
-        "rank": 256048
-      },
-      {
-        "gloss": "highly valued northern freshwater fish with lean flesh",
-        "label": "noun",
-        "lemmas": [
-          "pike"
-        ],
-        "rank": 256050
-      },
-      {
-        "gloss": "a sharp point (as on the end of a spear)",
-        "label": "noun",
-        "lemmas": [
-          "pike"
-        ],
-        "rank": 256051
-      },
-      {
-        "gloss": "medieval weapon consisting of a spearhead attached to a long pole or pikestaff; superseded by the bayonet",
-        "label": "noun",
-        "lemmas": [
-          "pike"
-        ],
-        "rank": 256052
-      },
-      {
-        "gloss": "any of several elongate long-snouted freshwater game and food fishes widely distributed in cooler parts of the Northern Hemisphere",
-        "label": "noun",
-        "lemmas": [
-          "pike"
-        ],
-        "rank": 256053
-      },
-      {
-        "gloss": "give a point to",
-        "label": "verb",
-        "lemmas": [
-          "point",
-          "sharpen",
-          "taper"
-        ],
-        "rank": 260907
-      },
-      {
-        "gloss": "To lay again; to lay a second time; as, to relay a pavement.",
-        "label": "verb",
-        "lemmas": [
-          "relay"
-        ],
-        "rank": 284673
-      },
-      {
-        "gloss": "A supply of anything arranged beforehand for affording relief from time to time, or at successive stages; provision for successive relief.",
-        "label": "noun",
-        "lemmas": [
-          "relay"
-        ],
-        "rank": 284674
-      },
-      {
-        "gloss": "A supply of horses placced at stations to be in readiness to relieve others, so that a trveler may proceed without delay.",
-        "label": "noun",
-        "lemmas": [
-          "relay"
-        ],
-        "rank": 284675
-      },
-      {
-        "gloss": "A supply of hunting dogs or horses kept in readiness at certain places to relive the tired dogs or horses, and to continue the pursuit of the game if it comes that way.",
-        "label": "noun",
-        "lemmas": [
-          "relay"
-        ],
-        "rank": 284676
-      },
-      {
-        "gloss": "A number of men who relieve others in carrying on some work.",
-        "label": "noun",
-        "lemmas": [
-          "relay"
-        ],
-        "rank": 284677
-      },
-      {
-        "gloss": "In various forms of telegraphic apparatus, a magnet which receives the circuit current, and is caused by it to bring into into action the power of a local battery for performing the work of making the record; also, a similar device by which the current in one circuit is made to open or close another circuit in which a current is passing.",
-        "label": "noun",
-        "lemmas": [
-          "relay"
-        ],
-        "rank": 284678
-      },
-      {
-        "gloss": "the act of passing something along from one person or group to another",
-        "label": "noun",
-        "lemmas": [
-          "relay",
-          "relays"
-        ],
-        "rank": 284679
-      },
-      {
-        "gloss": "a crew of workers who relieve another crew",
-        "label": "noun",
-        "lemmas": [
-          "relay"
-        ],
-        "rank": 284680
-      },
-      {
-        "gloss": "a fresh team to relieve weary draft animals",
-        "label": "noun",
-        "lemmas": [
-          "relay"
-        ],
-        "rank": 284681
-      },
-      {
-        "gloss": "a race between teams; each member runs or swims part of the distance",
-        "label": "noun",
-        "lemmas": [
-          "relay"
-        ],
-        "rank": 284682
-      },
-      {
-        "gloss": "pass along",
-        "label": "verb",
-        "lemmas": [
-          "relay"
-        ],
-        "rank": 284684
-      },
-      {
-        "gloss": "control or operate by relay",
-        "label": "verb",
-        "lemmas": [
-          "relay"
-        ],
-        "rank": 284685
-      },
-      {
-        "gloss": "To seize and bear away by force; to snatch away; to carry off.",
-        "label": "verb",
-        "lemmas": [
-          "rifle"
-        ],
-        "rank": 290577
-      },
-      {
-        "gloss": "To strip; to rob; to pillage.",
-        "label": "verb",
-        "lemmas": [
-          "rifle"
-        ],
-        "rank": 290578
-      },
-      {
-        "gloss": "To raffle.",
-        "label": "verb",
-        "lemmas": [
-          "rifle"
-        ],
-        "rank": 290579
-      },
-      {
-        "gloss": "To raffle.",
-        "label": "verb",
-        "lemmas": [
-          "rifle"
-        ],
-        "rank": 290580
-      },
-      {
-        "gloss": "To commit robbery.",
-        "label": "verb",
-        "lemmas": [
-          "rifle"
-        ],
-        "rank": 290581
-      },
-      {
-        "gloss": "A gun, the inside of whose barrel is grooved with spiral channels, thus giving the ball a rotary motion and insuring greater accuracy of fire. As a military firearm it has superseded the musket.",
-        "label": "noun",
-        "lemmas": [
-          "rifle"
-        ],
-        "rank": 290582
-      },
-      {
-        "gloss": "A body of soldiers armed with rifles.",
-        "label": "noun",
-        "lemmas": [
-          "rifle"
-        ],
-        "rank": 290583
-      },
-      {
-        "gloss": "A strip of wood covered with emery or a similar material, used for sharpening scythes.",
-        "label": "noun",
-        "lemmas": [
-          "rifle"
-        ],
-        "rank": 290584
-      },
-      {
-        "gloss": "To grove; to channel; especially, to groove internally with spiral channels; as, to rifle a gun barrel or a cannon.",
-        "label": "verb",
-        "lemmas": [
-          "rifle"
-        ],
-        "rank": 290585
-      },
-      {
-        "gloss": "To whet with a rifle. See Rifle, n., 3.",
-        "label": "verb",
-        "lemmas": [
-          "rifle"
-        ],
-        "rank": 290586
-      },
-      {
-        "gloss": "a shoulder firearm with a long barrel and a rifled bore",
-        "label": "noun",
-        "lemmas": [
-          "rifle",
-          "rifles"
-        ],
-        "rank": 290587
-      },
-      {
-        "gloss": "The common European cuttlefish.",
-        "label": "noun",
-        "lemmas": [
-          "sepia"
-        ],
-        "rank": 306888
-      },
-      {
-        "gloss": "A genus comprising the common cuttlefish and numerous similar species. See Illustr. under Cuttlefish.",
-        "label": "noun",
-        "lemmas": [
-          "sepia"
-        ],
-        "rank": 306889
-      },
-      {
-        "gloss": "A pigment prepared from the ink, or black secretion, of the sepia, or cuttlefish. Treated with caustic potash, it has a rich brown color; and this mixed with a red forms Roman sepia. Cf. India ink, under India.",
-        "label": "noun",
-        "lemmas": [
-          "sepia"
-        ],
-        "rank": 306890
-      },
-      {
-        "gloss": "Of a dark brown color, with a little red in its composition; also, made of, or done in, sepia.",
+        "gloss": "A Latin preposition signifying for, before, forth.",
         "label": "adjective",
         "lemmas": [
-          "sepia"
+          "pro"
         ],
-        "rank": 306891
+        "rank": 268689
       },
       {
-        "gloss": "rich brown pigment prepared from the ink of cuttlefishes",
-        "label": "noun",
+        "gloss": "For, on, or in behalf of, the affirmative side; -- in contrast with con.",
+        "label": "adverb",
         "lemmas": [
-          "sepia"
+          "pro"
         ],
-        "rank": 306894
+        "rank": 268690
       },
       {
-        "gloss": "[OE. seer, AS. sear (assumed) fr. searian to wither; akin to D. zoor dry, LG. soor, OHG. sor/n to to wither, Gr. a\"y`ein to parch, to dry, Skr. /ush (for sush) to dry, to wither, Zend hush to dry. §152. Cf. Austere, Sorrel, a.] Dry; withered; no longer green; -- applied to leaves.",
+        "gloss": "in favor of (an action or proposal etc.)",
         "label": "adjective",
         "lemmas": [
-          "sere"
+          "pro",
+          "pros"
         ],
-        "rank": 307198
+        "rank": 268691
       },
       {
-        "gloss": "Dry; withered. Same as Sear.",
+        "gloss": "an athlete who plays for pay",
+        "label": "noun",
+        "lemmas": [
+          "pro",
+          "professional"
+        ],
+        "rank": 268692
+      },
+      {
+        "gloss": "an argument in favor of a proposal",
+        "label": "noun",
+        "lemmas": [
+          "pro"
+        ],
+        "rank": 268693
+      },
+      {
+        "gloss": "in favor of a proposition, opinion, etc.",
+        "label": "adverb",
+        "lemmas": [
+          "pro"
+        ],
+        "rank": 268694
+      },
+      {
+        "gloss": "A prefix signifying before, in front, forth, for, in behalf of, in place of, according to; as, propose, to place before; proceed, to go before or forward; project, to throw forward; prologue, part spoken before (the main piece); propel, prognathous; provide, to look out for; pronoun, a word instead of a noun; proconsul, a person acting in place of a consul; proportion, arrangement according to parts.",
+        "label": "",
+        "lemmas": [
+          "pro"
+        ],
+        "rank": 268706
+      },
+      {
+        "gloss": "insectivorous usually semiaquatic web-footed amphibian with smooth moist skin and long hind legs",
+        "label": "noun",
+        "lemmas": [
+          "ranid",
+          "ranids"
+        ],
+        "rank": 278898
+      },
+      {
+        "gloss": "A long strip of wood, curved upwards in front, used on the foot for sliding.",
+        "label": "noun",
+        "lemmas": [
+          "skee",
+          "skees"
+        ],
+        "rank": 315181
+      },
+      {
+        "gloss": "That which is sent; a message or messenger; hence, also, a visitation of providence; an affliction or trial.",
+        "label": "verb",
+        "lemmas": [
+          "sonde"
+        ],
+        "rank": 321019
+      },
+      {
+        "gloss": "the basic unit of money in South Korea",
+        "label": "noun",
+        "lemmas": [
+          "won"
+        ],
+        "rank": 322051
+      },
+      {
+        "gloss": "The state of being one; oneness.",
+        "label": "noun",
+        "lemmas": [
+          "unity"
+        ],
+        "rank": 365971
+      },
+      {
+        "gloss": "Concord; harmony; conjunction; agreement; uniformity; as, a unity of proofs; unity of doctrine.",
+        "label": "noun",
+        "lemmas": [
+          "unity"
+        ],
+        "rank": 365972
+      },
+      {
+        "gloss": "Any definite quantity, or aggregate of quantities or magnitudes taken as one, or for which 1 is made to stand in calculation; thus, in a table of natural sines, the radius of the circle is regarded as unity.",
+        "label": "noun",
+        "lemmas": [
+          "unity"
+        ],
+        "rank": 365973
+      },
+      {
+        "gloss": "In dramatic composition, one of the principles by which a uniform tenor of story and propriety of representation are preserved; conformity in a composition to these; in oratory, discourse, etc., the due subordination and reference of every part to the development of the leading idea or the eastablishment of the main proposition.",
+        "label": "noun",
+        "lemmas": [
+          "unity"
+        ],
+        "rank": 365974
+      },
+      {
+        "gloss": "Such a combination of parts as to constitute a whole, or a kind of symmetry of style and character.",
+        "label": "noun",
+        "lemmas": [
+          "unity"
+        ],
+        "rank": 365975
+      },
+      {
+        "gloss": "The peculiar characteristics of an estate held by several in joint tenancy.",
+        "label": "noun",
+        "lemmas": [
+          "unity"
+        ],
+        "rank": 365976
+      },
+      {
+        "gloss": "To seize, and hold in possession, by force, or without right; as, to usurp a throne; to usurp the prerogatives of the crown; to usurp power; to usurp the right of a patron is to oust or dispossess him.",
+        "label": "verb",
+        "lemmas": [
+          "usurp"
+        ],
+        "rank": 369561
+      },
+      {
+        "gloss": "To commit forcible seizure of place, power, functions, or the like, without right; to commit unjust encroachments; to be, or act as, a usurper.",
+        "label": "verb",
+        "lemmas": [
+          "usurp"
+        ],
+        "rank": 369562
+      },
+      {
+        "gloss": "take the place of",
+        "label": "verb",
+        "lemmas": [
+          "usurp"
+        ],
+        "rank": 369564
+      },
+      {
+        "gloss": "of Win",
+        "label": "verb",
+        "lemmas": [
+          "won"
+        ],
+        "rank": 384225
+      },
+      {
+        "gloss": "imp. & p. p. of Win.",
+        "label": "verb",
+        "lemmas": [
+          "won"
+        ],
+        "rank": 384226
+      },
+      {
+        "gloss": "To dwell or abide.",
+        "label": "verb",
+        "lemmas": [
+          "won"
+        ],
+        "rank": 384227
+      },
+      {
+        "gloss": "Dwelling; wone.",
+        "label": "noun",
+        "lemmas": [
+          "won"
+        ],
+        "rank": 384228
+      },
+      {
+        "gloss": "not subject to defeat",
         "label": "adjective",
         "lemmas": [
-          "sere"
+          "won",
+          "wons"
         ],
-        "rank": 307199
+        "rank": 384229
       },
       {
-        "gloss": "Claw; talon.",
+        "gloss": "A bovine mammal (Poephagus grunnies) native of the high plains of Central Asia. Its neck, the outer side of its legs, and its flanks, are covered with long, flowing, fine hair. Its tail is long and bushy, often white, and is valued as an ornament and for other purposes in India and China. There are several domesticated varieties, some of which lack the mane and the long hair on the flanks. Called also chauri gua, grunting cow, grunting ox, sarlac, sarlik, and sarluc.",
         "label": "noun",
         "lemmas": [
-          "sere"
+          "yak"
         ],
-        "rank": 307200
-      },
-      {
-        "gloss": "The title of the supreme ruler in certain Eastern countries, especially Persia.",
-        "label": "noun",
-        "lemmas": [
-          "shah"
-        ],
-        "rank": 308937
-      },
-      {
-        "gloss": "title for the former hereditary monarch of Iran",
-        "label": "noun",
-        "lemmas": [
-          "shah",
-          "shahs"
-        ],
-        "rank": 308938
-      },
-      {
-        "gloss": "The lower and loose part of a coat, dress, or other like garment; the part below the waist; as, the skirt of a coat, a dress, or a mantle.",
-        "label": "noun",
-        "lemmas": [
-          "skirt"
-        ],
-        "rank": 315672
-      },
-      {
-        "gloss": "A loose edging to any part of a dress.",
-        "label": "noun",
-        "lemmas": [
-          "skirt"
-        ],
-        "rank": 315673
-      },
-      {
-        "gloss": "Border; edge; margin; extreme part of anything",
-        "label": "noun",
-        "lemmas": [
-          "skirt"
-        ],
-        "rank": 315674
-      },
-      {
-        "gloss": "A petticoat.",
-        "label": "noun",
-        "lemmas": [
-          "skirt"
-        ],
-        "rank": 315675
-      },
-      {
-        "gloss": "The diaphragm, or midriff, in animals.",
-        "label": "noun",
-        "lemmas": [
-          "skirt"
-        ],
-        "rank": 315676
-      },
-      {
-        "gloss": "To cover with a skirt; to surround.",
-        "label": "verb",
-        "lemmas": [
-          "skirt"
-        ],
-        "rank": 315677
-      },
-      {
-        "gloss": "To border; to form the border or edge of; to run along the edge of; as, the plain was skirted by rows of trees.",
-        "label": "verb",
-        "lemmas": [
-          "skirt"
-        ],
-        "rank": 315678
-      },
-      {
-        "gloss": "To be on the border; to live near the border, or extremity.",
-        "label": "verb",
-        "lemmas": [
-          "skirt"
-        ],
-        "rank": 315679
-      },
-      {
-        "gloss": "cloth covering that forms the part of a garment below the waist",
-        "label": "noun",
-        "lemmas": [
-          "skirt",
-          "skirts"
-        ],
-        "rank": 315680
-      },
-      {
-        "gloss": "a garment hanging from the waist; worn mainly by girls and women",
-        "label": "noun",
-        "lemmas": [
-          "skirt"
-        ],
-        "rank": 315681
-      },
-      {
-        "gloss": "pass around or about; move along the border",
-        "label": "verb",
-        "lemmas": [
-          "skirt"
-        ],
-        "rank": 315685
-      },
-      {
-        "gloss": "form the edge of",
-        "label": "verb",
-        "lemmas": [
-          "skirt"
-        ],
-        "rank": 315686
-      },
-      {
-        "gloss": "the compass point midway between south and southeast",
-        "label": "noun",
-        "lemmas": [
-          "sse",
-          "sses"
-        ],
-        "rank": 321608
-      },
-      {
-        "gloss": "A small wax candle; a small lighted wax candle; hence, a small light.",
-        "label": "noun",
-        "lemmas": [
-          "taper"
-        ],
-        "rank": 343809
-      },
-      {
-        "gloss": "A tapering form; gradual diminution of thickness in an elongated object; as, the taper of a spire.",
-        "label": "noun",
-        "lemmas": [
-          "taper"
-        ],
-        "rank": 343810
-      },
-      {
-        "gloss": "Regularly narrowed toward the point; becoming small toward one end; conical; pyramidical; as, taper fingers.",
-        "label": "adjective",
-        "lemmas": [
-          "taper"
-        ],
-        "rank": 343811
-      },
-      {
-        "gloss": "To become gradually smaller toward one end; as, a sugar loaf tapers toward one end.",
-        "label": "verb",
-        "lemmas": [
-          "taper"
-        ],
-        "rank": 343812
-      },
-      {
-        "gloss": "To make or cause to taper.",
-        "label": "verb",
-        "lemmas": [
-          "taper"
-        ],
-        "rank": 343813
-      },
-      {
-        "gloss": "a convex shape that narrows toward a point",
-        "label": "noun",
-        "lemmas": [
-          "taper",
-          "tapers"
-        ],
-        "rank": 343814
-      },
-      {
-        "gloss": "the property possessed by a shape that narrows toward a point (as a wedge or cone)",
-        "label": "noun",
-        "lemmas": [
-          "taper"
-        ],
-        "rank": 343815
-      },
-      {
-        "gloss": "a loosely woven cord (in a candle or oil lamp) that draws fuel by capillary action up into the flame",
-        "label": "noun",
-        "lemmas": [
-          "taper",
-          "wick"
-        ],
-        "rank": 343816
-      },
-      {
-        "gloss": "diminish gradually",
-        "label": "verb",
-        "lemmas": [
-          "taper"
-        ],
-        "rank": 343818
-      },
-      {
-        "gloss": "Thane. See Thane.",
-        "label": "noun",
-        "lemmas": [
-          "thegn",
-          "thegns"
-        ],
-        "rank": 347993
-      },
-      {
-        "gloss": "A follower of the yoga philosophy; an ascetic.",
-        "label": "noun",
-        "lemmas": [
-          "yogi"
-        ],
-        "rank": 387328
-      },
-      {
-        "gloss": "one who practices yoga and has achieved a high level of spiritual insight",
-        "label": "noun",
-        "lemmas": [
-          "yogi"
-        ],
-        "rank": 387330
-      },
-      {
-        "gloss": "Christmas or Christmastide; the feast of the Nativity of our Savior.",
-        "label": "noun",
-        "lemmas": [
-          "yule"
-        ],
-        "rank": 387620
+        "rank": 386490
       }
     ]
   }

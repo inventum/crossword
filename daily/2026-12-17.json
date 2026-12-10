@@ -1,173 +1,149 @@
 {
   "date": "2026-12-17",
-  "seed": 20261221,
+  "seed": 20261220,
   "puzzle": {
     "schemaVersion": 1,
-    "id": "seed-20261221",
+    "id": "seed-20261220",
     "title": "",
     "author": "",
     "rows": 10,
     "cols": 10,
     "grid": [
-      "CHILI#SPAR",
-      "FACET#LURE",
-      "OTOES#URDS",
-      "SENSE#NEO#",
-      "####LAGER#",
-      "#RUFFS####",
-      "#ANI#STUDY",
-      "RIMS#EAGLE",
-      "UTAH#RULES",
-      "MANY#TRYST"
+      "#SWEATBAG#",
+      "#KIDNEYPIE",
+      "#INGENERAL",
+      "##CANT#IOS",
+      "#PERT##CUE",
+      "LAY##POOR#",
+      "ORE#CART##",
+      "ASTROLABE#",
+      "FETERITAS#",
+      "#REINSERT#"
     ],
     "rebus": {},
     "clues": {
       "across": [
         {
           "number": 1,
-          "text": "ground beef and chili peppers or chili powder often with tomatoes and kidney beans"
+          "text": "a porous bag (usually of canvas) that holds water and cools it by evaporation"
         },
         {
-          "number": 6,
-          "text": "any of various nonmetallic minerals (calcite or feldspar) that are light in color and transparent or translucent and cleavable"
-        },
-        {
-          "number": 10,
-          "text": "a distinct feature or element in a problem"
+          "number": 9,
+          "text": "like steak and kidney pie but without steak"
         },
         {
           "number": 11,
-          "text": "qualities that attract by seeming to promise some kind of reward"
+          "text": "without distinction of one from others"
         },
         {
           "number": 12,
-          "text": "Plural. a member of the Siouan people inhabiting the valleys of the Platte and Missouri rivers in Nebraska"
+          "text": "stock phrases that have become nonsense through endless repetition"
         },
         {
           "number": 13,
-          "text": "Plural. goddess of fate: a giantess who personified the past"
+          "text": "of Io"
         },
         {
           "number": 14,
-          "text": "a general conscious awareness"
+          "text": "characterized by a lightly pert and exuberant quality"
         },
         {
           "number": 15,
-          "text": "(used as a combining form) recent or new"
+          "text": "an actor's line that immediately precedes and serves as a reminder for some action or speech"
         },
         {
           "number": 16,
-          "text": "a camp defended by a circular formation of wagons"
+          "text": "characteristic of those who are not members of the clergy"
         },
         {
-          "number": 18,
-          "text": "Plural. an external body part consisting of feathers or hair about the neck of a bird or other animal"
+          "number": 17,
+          "text": "deserving or inciting pity"
+        },
+        {
+          "number": 19,
+          "text": "a mineral that contains metal that is valuable enough to be mined"
+        },
+        {
+          "number": 20,
+          "text": "a heavy open wagon usually having two wheels and drawn by an animal"
         },
         {
           "number": 21,
-          "text": "black tropical American cuckoo"
+          "text": "an early form of sextant"
         },
         {
-          "number": 22,
-          "text": "a detailed critical inspection"
+          "number": 24,
+          "text": "Plural. a Sudanese sorghum having exceptionally large soft white grains"
         },
         {
-          "number": 27,
-          "text": "Plural. the shape of a raised edge of a more or less circular object"
-        },
-        {
-          "number": 28,
-          "text": "any of various large keen-sighted diurnal birds of prey noted for their broad wings and strong soaring flight"
-        },
-        {
-          "number": 29,
-          "text": "a state in the western United States; settled in 1847 by Mormons led by Brigham Young"
-        },
-        {
-          "number": 30,
-          "text": "Plural. a principle or condition that customarily governs behavior"
-        },
-        {
-          "number": 31,
-          "text": "a quantifier that can be used with count nouns and is often preceded by ‘as’ or ‘too’ or ‘so’ or ‘that’; amounting to a large but indefinite number; quantifier, plural pronoun; quantifier, plural"
-        },
-        {
-          "number": 32,
-          "text": "a date; usually with a member of the opposite sex"
+          "number": 25,
+          "text": "To insert again."
         }
       ],
       "down": [
         {
           "number": 1,
-          "text": "Plural. the corporate executive having financial authority to make appropriations and authorize expenditures for a firm"
+          "text": "narrow wood or metal or plastic runners used in pairs for gliding over snow"
         },
         {
           "number": 2,
-          "text": "the emotion of intense dislike; a feeling of dislike so strong that it demands action"
+          "text": "cotton flannelette with a nap on both sides"
         },
         {
           "number": 3,
-          "text": "(computer science) a graphic symbol (usually a simple picture) that denotes a program or a command or a data file or a concept in a graphical user interface"
+          "text": "the younger brother of Edwy who became king of Northumbria when it renounced Edwy; on Edwy's death he succeeded to the throne of England (943-975)"
         },
         {
           "number": 4,
-          "text": "the sediment from fermentation of an alcoholic beverage"
+          "text": "Over against; as, he lives anent the church."
         },
         {
           "number": 5,
-          "text": "The neuter reciprocal pronoun of It; as, the thing is good in itself; it stands by itself."
+          "text": "a portable shelter (usually of canvas stretched over supporting poles and fastened to the ground with ropes and pegs)"
         },
         {
           "number": 6,
-          "text": "of Sling"
+          "text": "an automatic advance to the next round in a tournament without playing an opponent"
         },
         {
           "number": 7,
-          "text": "food prepared by cooking and straining or processed in a blender"
+          "text": "fruit bar containing apricot jam"
         },
         {
           "number": 8,
-          "text": "a feeling of strong eagerness (usually in favor of a person or cause)"
+          "text": "An infidel; -- a term applied by Turks to disbelievers in the Mohammedan religion, especially Christrians."
         },
         {
-          "number": 9,
-          "text": "a widely distributed system consisting of all the cells able to ingest bacteria or colloidal particles etc., except for certain white blood cells"
+          "number": 10,
+          "text": "Other; one or something beside; as, Who else is coming? What else shall I give? Do you expect anything else?"
+        },
+        {
+          "number": 14,
+          "text": "a computer program that divides code up into functional components"
+        },
+        {
+          "number": 16,
+          "text": "a shaped mass of baked bread that is usually sliced before eating"
         },
         {
           "number": 17,
-          "text": "state categorically"
+          "text": "Plural. an ancient Prakrit language (derived from Sanskrit) that is the scriptural and liturgical language of Theravada Buddhism"
         },
         {
           "number": 18,
-          "text": "an Indian side dish of yogurt and chopped cucumbers and spices"
-        },
-        {
-          "number": 19,
-          "text": "cause to lose one's nerve"
+          "text": "talk pompously"
         },
         {
           "number": 20,
-          "text": "of or relating to or resembling fish"
+          "text": "tall annual cereal grass bearing kernels on large ears: widely cultivated in America in many varieties; the principal cereal in Mexico and Central and South America since pre-Columbian times"
+        },
+        {
+          "number": 22,
+          "text": "A portuguese money of account, in value about one tenth of a cent."
         },
         {
           "number": 23,
-          "text": "The constellation Taurus."
-        },
-        {
-          "number": 24,
-          "text": "displeasing to the senses"
-        },
-        {
-          "number": 25,
-          "text": "Plural. a chronic skin disease occurring primarily in women between the ages of 20 and 40; characterized by an eruption of red lesions over the cheeks and bridge of the nose"
-        },
-        {
-          "number": 26,
-          "text": "See Yeast."
-        },
-        {
-          "number": 27,
-          "text": "beyond or deviating from the usual or expected"
+          "text": "standard time in the 5th time zone west of Greenwich, reckoned at the 75th meridian; used in the eastern United States"
         }
       ]
     }
@@ -175,1646 +151,1713 @@
   "thesaurus": {
     "senses": [
       {
-        "gloss": "to declare or affirm solemnly and formally as true",
-        "label": "verb",
-        "lemmas": [
-          "affirm",
-          "assert",
-          "aver",
-          "avow",
-          "avows",
-          "swan",
-          "swear",
-          "verify"
-        ],
-        "rank": 6744
-      },
-      {
-        "gloss": "consider in detail and subject to an analysis in order to discover essential features or meaning",
-        "label": "verb",
-        "lemmas": [
-          "analyse",
-          "analyze",
-          "canvass",
-          "examine",
-          "study"
-        ],
-        "rank": 13027
-      },
-      {
-        "gloss": "Alt. of Ano",
-        "label": "noun",
-        "lemmas": [
-          "ani"
-        ],
-        "rank": 14219
-      },
-      {
-        "gloss": "black tropical American cuckoo",
-        "label": "noun",
-        "lemmas": [
-          "ani",
-          "anis"
-        ],
-        "rank": 14220
-      },
-      {
-        "gloss": "Heat, in a literal sense; as, the ardor of the sun's rays.",
-        "label": "noun",
-        "lemmas": [
-          "ardor"
-        ],
-        "rank": 18973
-      },
-      {
-        "gloss": "Warmth or heat of passion or affection; eagerness; zeal; as, he pursues study with ardor; the fought with ardor; martial ardor.",
-        "label": "noun",
-        "lemmas": [
-          "ardor"
-        ],
-        "rank": 18974
-      },
-      {
-        "gloss": "Bright and effulgent spirits; seraphim.",
-        "label": "noun",
-        "lemmas": [
-          "ardor"
-        ],
-        "rank": 18975
-      },
-      {
-        "gloss": "a feeling of strong eagerness (usually in favor of a person or cause)",
-        "label": "noun",
-        "lemmas": [
-          "ardor",
-          "ardors",
-          "ardour",
-          "ardours",
-          "elan",
-          "elans",
-          "zeal",
-          "zeals"
-        ],
-        "rank": 18976
-      },
-      {
-        "gloss": "intense feeling of love",
-        "label": "noun",
-        "lemmas": [
-          "ardor",
-          "ardour"
-        ],
-        "rank": 18977
-      },
-      {
-        "gloss": "feelings of great warmth and intensity",
-        "label": "noun",
-        "lemmas": [
-          "ardor",
-          "ardour",
-          "fervencies",
-          "fervency",
-          "fervidness",
-          "fervidnesses",
-          "fervor",
-          "fervors",
-          "fervour",
-          "fire"
-        ],
-        "rank": 18978
-      },
-      {
-        "gloss": "a distinct feature or element in a problem",
-        "label": "noun",
-        "lemmas": [
-          "aspect",
-          "aspects",
-          "facet",
-          "facets"
-        ],
-        "rank": 21385
-      },
-      {
-        "gloss": "To affirm; to declare with assurance, or plainly and strongly; to state positively; to aver; to asseverate.",
-        "label": "verb",
-        "lemmas": [
-          "assert"
-        ],
-        "rank": 21752
-      },
-      {
-        "gloss": "To maintain; to defend.",
-        "label": "verb",
-        "lemmas": [
-          "assert"
-        ],
-        "rank": 21753
-      },
-      {
-        "gloss": "To maintain or defend, as a cause or a claim, by words or measures; to vindicate a claim or title to; as, to assert our rights and liberties.",
-        "label": "verb",
-        "lemmas": [
-          "assert"
-        ],
-        "rank": 21754
-      },
-      {
-        "gloss": "state categorically",
-        "label": "verb",
-        "lemmas": [
-          "assert",
-          "asseverate",
-          "maintain"
-        ],
-        "rank": 21755
-      },
-      {
-        "gloss": "insist on having one's opinions and rights recognized",
-        "label": "verb",
-        "lemmas": [
-          "assert"
-        ],
-        "rank": 21757
-      },
-      {
-        "gloss": "postulate positively and assertively",
-        "label": "verb",
-        "lemmas": [
-          "assert",
-          "insist"
-        ],
-        "rank": 21758
-      },
-      {
-        "gloss": "a secret rendezvous (especially between lovers)",
-        "label": "noun",
-        "lemmas": [
-          "assignation",
-          "assignations",
-          "tryst"
-        ],
-        "rank": 21870
-      },
-      {
-        "gloss": "provoking horror",
-        "label": "adjective",
-        "lemmas": [
-          "atrocious",
-          "frightful",
-          "horrible",
-          "horrifying",
-          "ugly"
-        ],
-        "rank": 23312
-      },
-      {
-        "gloss": "a branch of knowledge",
-        "label": "noun",
-        "lemmas": [
-          "bailiwick",
-          "discipline",
-          "disciplines",
-          "field",
-          "study",
-          "subject"
-        ],
-        "rank": 27010
-      },
-      {
-        "gloss": "anything that serves as an enticement",
-        "label": "noun",
-        "lemmas": [
-          "bait",
-          "baits",
-          "hook",
-          "lure",
-          "sweetener"
-        ],
-        "rank": 27043
-      },
-      {
-        "gloss": "something used to lure fish or other animals into danger so they can be trapped or killed",
-        "label": "noun",
-        "lemmas": [
-          "bait",
-          "decoy",
-          "lure"
-        ],
-        "rank": 27044
-      },
-      {
-        "gloss": "a state in the western United States; settled in 1847 by Mormons led by Brigham Young",
-        "label": "noun",
-        "lemmas": [
-          "ut",
-          "utah",
-          "utahs"
-        ],
-        "rank": 31745
-      },
-      {
-        "gloss": "any of various large keen-sighted diurnal birds of prey noted for their broad wings and strong soaring flight",
-        "label": "noun",
-        "lemmas": [
-          "eagle",
-          "eagles"
-        ],
-        "rank": 35772
-      },
-      {
-        "gloss": "the corporate executive having financial authority to make appropriations and authorize expenditures for a firm",
-        "label": "noun",
-        "lemmas": [
-          "cfo",
-          "cfos"
-        ],
-        "rank": 57403
-      },
-      {
-        "gloss": "very hot and finely tapering pepper of special pungency",
-        "label": "noun",
-        "lemmas": [
-          "chile",
-          "chili",
-          "chilli",
-          "chillis",
-          "chilly"
-        ],
-        "rank": 60413
-      },
-      {
-        "gloss": "A kind of red pepper. See Capsicum",
-        "label": "noun",
-        "lemmas": [
-          "chili"
-        ],
-        "rank": 60432
-      },
-      {
-        "gloss": "ground beef and chili peppers or chili powder often with tomatoes and kidney beans",
-        "label": "noun",
-        "lemmas": [
-          "chili",
-          "chilies",
-          "chilis"
-        ],
-        "rank": 60433
-      },
-      {
-        "gloss": "attentive consideration and meditation",
-        "label": "noun",
-        "lemmas": [
-          "cogitation",
-          "study"
-        ],
-        "rank": 67582
-      },
-      {
-        "gloss": "qualities that attract by seeming to promise some kind of reward",
-        "label": "noun",
-        "lemmas": [
-          "enticement",
-          "lure",
-          "lures"
-        ],
-        "rank": 69340
-      },
-      {
-        "gloss": "sound practical judgment",
-        "label": "noun",
-        "lemmas": [
-          "gumption",
-          "gumptions",
-          "sense"
-        ],
-        "rank": 70166
-      },
-      {
-        "gloss": "give careful consideration to",
-        "label": "verb",
-        "lemmas": [
-          "consider",
-          "study"
-        ],
-        "rank": 74047
-      },
-      {
-        "gloss": "think intently and at length, as for spiritual purposes",
-        "label": "verb",
-        "lemmas": [
-          "contemplate",
-          "meditate",
-          "study"
-        ],
-        "rank": 74853
-      },
-      {
-        "gloss": "beyond or deviating from the usual or expected",
-        "label": "adjective",
-        "lemmas": [
-          "curious",
-          "funny",
-          "odd",
-          "peculiar",
-          "peculiars",
-          "queer",
-          "queers",
-          "rum",
-          "rummy",
-          "rums",
-          "singular"
-        ],
-        "rank": 84400
-      },
-      {
-        "gloss": "morally reprehensible",
-        "label": "adjective",
-        "lemmas": [
-          "despicable",
-          "slimy",
-          "ugly",
-          "unworthy",
-          "vile",
-          "worthless",
-          "wretched"
-        ],
-        "rank": 93535
-      },
-      {
-        "gloss": "dislike intensely; feel antipathy or aversion towards",
-        "label": "verb",
-        "lemmas": [
-          "detest",
-          "hate"
-        ],
-        "rank": 94020
-      },
-      {
-        "gloss": "a chronic skin disease occurring primarily in women between the ages of 20 and 40; characterized by an eruption of red lesions over the cheeks and bridge of the nose",
-        "label": "noun",
-        "lemmas": [
-          "dle",
-          "dles"
-        ],
-        "rank": 97942
-      },
-      {
-        "gloss": "shoot two strokes under par",
-        "label": "verb",
-        "lemmas": [
-          "eagle"
-        ],
-        "rank": 103143
-      },
-      {
-        "gloss": "Any large, rapacious bird of the Falcon family, esp. of the genera Aquila and Haliaeetus. The eagle is remarkable for strength, size, graceful figure, keenness of vision, and extraordinary flight. The most noted species are the golden eagle (Aquila chrysaetus); the imperial eagle of Europe (A. mogilnik / imperialis); the American bald eagle (Haliaeetus leucocephalus); the European sea eagle (H. albicilla); and the great harpy eagle (Thrasaetus harpyia). The figure of the eagle, as the king of birds, is commonly used as an heraldic emblem, and also for standards and emblematic devices. See Bald eagle, Harpy, and Golden eagle.",
-        "label": "noun",
-        "lemmas": [
-          "eagle"
-        ],
-        "rank": 107469
-      },
-      {
-        "gloss": "A gold coin of the United States, of the value of ten dollars.",
-        "label": "noun",
-        "lemmas": [
-          "eagle"
-        ],
-        "rank": 107470
-      },
-      {
-        "gloss": "A northern constellation, containing Altair, a star of the first magnitude. See Aquila.",
-        "label": "noun",
-        "lemmas": [
-          "eagle"
-        ],
-        "rank": 107471
-      },
-      {
-        "gloss": "The figure of an eagle borne as an emblem on the standard of the ancient Romans, or so used upon the seal or standard of any people.",
-        "label": "noun",
-        "lemmas": [
-          "eagle"
-        ],
-        "rank": 107472
-      },
-      {
-        "gloss": "(golf) a score of two strokes under par on a hole",
-        "label": "noun",
-        "lemmas": [
-          "eagle"
-        ],
-        "rank": 107474
-      },
-      {
-        "gloss": "a former gold coin in the United States worth 10 dollars",
-        "label": "noun",
-        "lemmas": [
-          "eagle"
-        ],
-        "rank": 107475
-      },
-      {
-        "gloss": "an emblem representing power",
-        "label": "noun",
-        "lemmas": [
-          "eagle"
-        ],
-        "rank": 107476
-      },
-      {
-        "gloss": "shoot in two strokes under par",
-        "label": "verb",
-        "lemmas": [
-          "eagle"
-        ],
-        "rank": 107478
-      },
-      {
-        "gloss": "provoke someone to do something through (often false or exaggerated) promises or persuasion",
-        "label": "verb",
-        "lemmas": [
-          "entice",
-          "lure",
-          "tempt"
-        ],
-        "rank": 114650
-      },
-      {
-        "gloss": "A little face; a small, plane surface; as, the facets of a diamond.",
-        "label": "noun",
-        "lemmas": [
-          "facet"
-        ],
-        "rank": 122541
-      },
-      {
-        "gloss": "A smooth circumscribed surface; as, the articular facet of a bone.",
-        "label": "noun",
-        "lemmas": [
-          "facet"
-        ],
-        "rank": 122542
-      },
-      {
-        "gloss": "The narrow plane surface between flutings of a column.",
-        "label": "noun",
-        "lemmas": [
-          "facet"
-        ],
-        "rank": 122543
-      },
-      {
-        "gloss": "One of the numerous small eyes which make up the compound eyes of insects and crustaceans.",
-        "label": "noun",
-        "lemmas": [
-          "facet"
-        ],
-        "rank": 122544
-      },
-      {
-        "gloss": "To cut facets or small faces upon; as, to facet a diamond.",
-        "label": "verb",
-        "lemmas": [
-          "facet"
-        ],
-        "rank": 122545
-      },
-      {
-        "gloss": "a smooth surface (as of a bone or cut gemstone)",
-        "label": "noun",
-        "lemmas": [
-          "facet"
-        ],
-        "rank": 122547
-      },
-      {
-        "gloss": "perceive by a physical sensation, e.g., coming from the skin or muscles",
-        "label": "verb",
-        "lemmas": [
-          "feel",
-          "sense"
-        ],
-        "rank": 126769
-      },
-      {
-        "gloss": "Consisting of fish; fishlike; having the qualities or taste of fish; abounding in fish.",
-        "label": "adjective",
-        "lemmas": [
-          "fishy"
-        ],
-        "rank": 130199
-      },
-      {
-        "gloss": "Extravagant, like some stories about catching fish; improbable; also, rank or foul.",
-        "label": "adjective",
-        "lemmas": [
-          "fishy"
-        ],
-        "rank": 130200
-      },
-      {
-        "gloss": "of or relating to or resembling fish",
-        "label": "adjective",
-        "lemmas": [
-          "fishy"
-        ],
-        "rank": 130201
-      },
-      {
-        "gloss": "not as expected",
-        "label": "adjective",
-        "lemmas": [
-          "fishy",
-          "funny",
-          "shady",
-          "suspect",
-          "suspectes",
-          "suspects",
-          "suspicious"
-        ],
-        "rank": 130202
-      },
-      {
-        "gloss": "an external body part consisting of feathers or hair about the neck of a bird or other animal",
-        "label": "noun",
-        "lemmas": [
-          "frill",
-          "ruff",
-          "ruffes",
-          "ruffs"
-        ],
-        "rank": 137854
-      },
-      {
-        "gloss": "To have a great aversion to, with a strong desire that evil should befall the person toward whom the feeling is directed; to dislike intensely; to detest; as, to hate one's enemies; to hate hypocrisy.",
-        "label": "noun",
-        "lemmas": [
-          "hate"
-        ],
-        "rank": 159343
-      },
-      {
-        "gloss": "To be very unwilling; followed by an infinitive, or a substantive clause with that; as, to hate to get into debt; to hate that anything should be wasted.",
-        "label": "noun",
-        "lemmas": [
-          "hate"
-        ],
-        "rank": 159344
-      },
-      {
-        "gloss": "To love less, relatively.",
-        "label": "noun",
-        "lemmas": [
-          "hate"
-        ],
-        "rank": 159345
-      },
-      {
-        "gloss": "Strong aversion coupled with desire that evil should befall the person toward whom the feeling is directed; as exercised toward things, intense dislike; hatred; detestation; -- opposed to love.",
-        "label": "verb",
-        "lemmas": [
-          "hate"
-        ],
-        "rank": 159346
-      },
-      {
-        "gloss": "the emotion of intense dislike; a feeling of dislike so strong that it demands action",
-        "label": "noun",
-        "lemmas": [
-          "hate",
-          "hatred",
-          "hatreds"
-        ],
-        "rank": 159347
-      },
-      {
-        "gloss": "to have and express negative sentiments about a person",
-        "label": "verb",
-        "lemmas": [
-          "hate"
-        ],
-        "rank": 159349
-      },
-      {
-        "gloss": "learn by reading books",
-        "label": "verb",
-        "lemmas": [
-          "study"
-        ],
-        "rank": 164529
-      },
-      {
-        "gloss": "An image or representation; a portrait or pretended portrait.",
-        "label": "noun",
-        "lemmas": [
-          "icon"
-        ],
-        "rank": 170980
-      },
-      {
-        "gloss": "(computer science) a graphic symbol (usually a simple picture) that denotes a program or a command or a data file or a concept in a graphical user interface",
-        "label": "noun",
-        "lemmas": [
-          "icon",
-          "icones",
-          "icons"
-        ],
-        "rank": 170981
-      },
-      {
-        "gloss": "a visual representation (of an object or scene or person or abstraction) produced on a surface",
-        "label": "noun",
-        "lemmas": [
-          "icon",
-          "ikon",
-          "ikons",
-          "image",
-          "picture",
-          "picturees",
-          "pictures"
-        ],
-        "rank": 170982
-      },
-      {
-        "gloss": "a conventional religious painting in oil on a small wooden panel; venerated in the Eastern Church",
-        "label": "noun",
-        "lemmas": [
-          "icon",
-          "ikon"
-        ],
-        "rank": 170983
-      },
-      {
-        "gloss": "The neuter reciprocal pronoun of It; as, the thing is good in itself; it stands by itself.",
-        "label": "pronoun",
-        "lemmas": [
-          "itself"
-        ],
-        "rank": 184938
-      },
-      {
-        "gloss": "a camp defended by a circular formation of wagons",
-        "label": "noun",
-        "lemmas": [
-          "laager",
-          "laagers",
-          "lager",
-          "lagers"
-        ],
-        "rank": 192350
-      },
-      {
-        "gloss": "Lager beer.",
-        "label": "noun",
-        "lemmas": [
-          "lager"
-        ],
-        "rank": 193212
-      },
-      {
-        "gloss": "a general term for beer made with bottom fermenting yeast (usually by decoction mashing); originally it was brewed in March or April and matured until September",
-        "label": "noun",
-        "lemmas": [
-          "lager"
-        ],
-        "rank": 193214
-      },
-      {
-        "gloss": "be a student of a certain subject",
-        "label": "verb",
-        "lemmas": [
-          "learn",
-          "read",
-          "study",
-          "take"
-        ],
-        "rank": 196354
-      },
-      {
-        "gloss": "of Lee",
-        "label": "noun",
-        "lemmas": [
-          "lees"
-        ],
-        "rank": 196755
-      },
-      {
-        "gloss": "Dregs. See 2d Lee.",
-        "label": "noun",
-        "lemmas": [
-          "lees"
-        ],
-        "rank": 196756
-      },
-      {
-        "gloss": "A leash.",
-        "label": "noun",
-        "lemmas": [
-          "lees"
-        ],
-        "rank": 196757
-      },
-      {
-        "gloss": "the sediment from fermentation of an alcoholic beverage",
-        "label": "noun",
-        "lemmas": [
-          "lees"
-        ],
-        "rank": 196758
-      },
-      {
-        "gloss": "A contrivance somewhat resembling a bird, and often baited with raw meat; -- used by falconers in recalling hawks.",
-        "label": "noun",
-        "lemmas": [
-          "lure"
-        ],
-        "rank": 205283
-      },
-      {
-        "gloss": "Any enticement; that which invites by the prospect of advantage or pleasure; a decoy.",
-        "label": "noun",
-        "lemmas": [
-          "lure"
-        ],
-        "rank": 205284
-      },
-      {
-        "gloss": "A velvet smoothing brush.",
-        "label": "noun",
-        "lemmas": [
-          "lure"
-        ],
-        "rank": 205285
-      },
-      {
-        "gloss": "To draw to the lure; hence, to allure or invite by means of anything that promises pleasure or advantage; to entice; to attract.",
-        "label": "noun",
-        "lemmas": [
-          "lure"
-        ],
-        "rank": 205286
-      },
-      {
-        "gloss": "To recall a hawk or other animal.",
-        "label": "verb",
-        "lemmas": [
-          "lure"
-        ],
-        "rank": 205287
-      },
-      {
-        "gloss": "A retinue of servants; a household.",
-        "label": "noun",
-        "lemmas": [
-          "many"
-        ],
-        "rank": 209536
-      },
-      {
-        "gloss": "Consisting of a great number; numerous; not few.",
-        "label": "adjective",
-        "lemmas": [
-          "many"
-        ],
-        "rank": 209537
-      },
-      {
-        "gloss": "The populace; the common people; the majority of people, or of a community.",
-        "label": "adjective",
-        "lemmas": [
-          "many"
-        ],
-        "rank": 209538
-      },
-      {
-        "gloss": "A large or considerable number.",
-        "label": "adjective",
-        "lemmas": [
-          "many"
-        ],
-        "rank": 209539
-      },
-      {
-        "gloss": "a quantifier that can be used with count nouns and is often preceded by ‘as’ or ‘too’ or ‘so’ or ‘that’; amounting to a large but indefinite number; quantifier, plural pronoun; quantifier, plural",
-        "label": "adjective",
-        "lemmas": [
-          "many",
-          "manys"
-        ],
-        "rank": 209540
-      },
-      {
-        "gloss": "(used as a combining form) recent or new",
-        "label": "adjective",
-        "lemmas": [
-          "neo"
-        ],
-        "rank": 228350
-      },
-      {
-        "gloss": "A prefix meaning new, recent, late; and in chemistry designating specifically that variety of metameric hydrocarbons which, when the name was applied, had been recently classified, and in which at least one carbon atom in connected directly with four other carbon atoms; -- contrasted with normal and iso-; as, neopentane; the neoparaffins. Also used adjectively.",
+        "gloss": "A suffix used to form the superlative of adjectives and adverbs; as, smoothest; earl(y)iest.",
         "label": "",
         "lemmas": [
-          "neo"
+          "est"
         ],
-        "rank": 228352
+        "rank": 63
       },
       {
-        "gloss": "a member of the Siouan people inhabiting the valleys of the Platte and Missouri rivers in Nebraska",
+        "gloss": "a farewell remark",
         "label": "noun",
         "lemmas": [
-          "oto",
-          "otoe",
-          "otoes",
-          "otos"
+          "adieu",
+          "adios",
+          "adioses",
+          "arrivederci",
+          "bye",
+          "cheerio",
+          "cheerios",
+          "goodbies",
+          "goodby",
+          "goodbye",
+          "goodbyes",
+          "goodbys",
+          "sayonara",
+          "sayonaras"
         ],
-        "rank": 240451
+        "rank": 5144
       },
       {
-        "gloss": "A dish made by boiling any article of food to a pulp and rubbing it through a sieve; as, a puree of fish, or of potatoes; especially, a soup the thickening of which is so treated.",
-        "label": "noun",
-        "lemmas": [
-          "puree"
-        ],
-        "rank": 273820
-      },
-      {
-        "gloss": "food prepared by cooking and straining or processed in a blender",
-        "label": "noun",
-        "lemmas": [
-          "puree",
-          "purees"
-        ],
-        "rank": 273821
-      },
-      {
-        "gloss": "rub through a strainer or process in an electric blender",
-        "label": "verb",
-        "lemmas": [
-          "puree",
-          "strain"
-        ],
-        "rank": 273822
-      },
-      {
-        "gloss": "an Indian side dish of yogurt and chopped cucumbers and spices",
-        "label": "noun",
-        "lemmas": [
-          "raita"
-        ],
-        "rank": 278362
-      },
-      {
-        "gloss": "a principle or condition that customarily governs behavior",
-        "label": "noun",
-        "lemmas": [
-          "regulation",
-          "rule",
-          "rules"
-        ],
-        "rank": 284118
-      },
-      {
-        "gloss": "a date; usually with a member of the opposite sex",
-        "label": "noun",
-        "lemmas": [
-          "rendezvous",
-          "tryst",
-          "trystes",
-          "trysts"
-        ],
-        "rank": 285562
-      },
-      {
-        "gloss": "a written document describing the findings of some individual or group",
-        "label": "noun",
-        "lemmas": [
-          "report",
-          "reports",
-          "study"
-        ],
-        "rank": 286193
-      },
-      {
-        "gloss": "of Res",
-        "label": "noun",
-        "lemmas": [
-          "res"
-        ],
-        "rank": 286886
-      },
-      {
-        "gloss": "A thing; the particular thing; a matter; a point.",
-        "label": "noun",
-        "lemmas": [
-          "res"
-        ],
-        "rank": 286887
-      },
-      {
-        "gloss": "a widely distributed system consisting of all the cells able to ingest bacteria or colloidal particles etc., except for certain white blood cells",
-        "label": "noun",
-        "lemmas": [
-          "res",
-          "reses"
-        ],
-        "rank": 286888
-      },
-      {
-        "gloss": "the shape of a raised edge of a more or less circular object",
-        "label": "noun",
-        "lemmas": [
-          "rim",
-          "rimes",
-          "rims"
-        ],
-        "rank": 290981
-      },
-      {
-        "gloss": "A kind of intoxicating liquor distilled from cane juice, or from the scummings of the boiled juice, or from treacle or molasses, or from the lees of former distillations. Also, sometimes used colloquially as a generic or a collective name for intoxicating liquor.",
-        "label": "noun",
-        "lemmas": [
-          "rum"
-        ],
-        "rank": 295067
-      },
-      {
-        "gloss": "Old-fashioned; queer; odd; as, a rum idea; a rum fellow.",
+        "gloss": "Over against; as, he lives anent the church.",
         "label": "adjective",
         "lemmas": [
-          "rum"
+          "anent"
         ],
-        "rank": 295068
+        "rank": 13743
       },
       {
-        "gloss": "A queer or odd person or thing; a country parson.",
-        "label": "noun",
-        "lemmas": [
-          "rum"
-        ],
-        "rank": 295069
-      },
-      {
-        "gloss": "liquor distilled from fermented molasses",
-        "label": "noun",
-        "lemmas": [
-          "rum"
-        ],
-        "rank": 295071
-      },
-      {
-        "gloss": "a card game based on collecting sets and sequences; the winner is the first to meld all their cards",
-        "label": "noun",
-        "lemmas": [
-          "rum",
-          "rummy"
-        ],
-        "rank": 295072
-      },
-      {
-        "gloss": "the faculty through which the external world is apprehended",
-        "label": "noun",
-        "lemmas": [
-          "sensation",
-          "sense",
-          "sentience",
-          "sentiency"
-        ],
-        "rank": 306446
-      },
-      {
-        "gloss": "A faculty, possessed by animals, of perceiving external objects by means of impressions made upon certain organs (sensory or sense organs) of the body, or of perceiving changes in the condition of the body; as, the senses of sight, smell, hearing, taste, and touch. See Muscular sense, under Muscular, and Temperature sense, under Temperature.",
-        "label": "verb",
-        "lemmas": [
-          "sense"
-        ],
-        "rank": 306464
-      },
-      {
-        "gloss": "Perception by the sensory organs of the body; sensation; sensibility; feeling.",
-        "label": "verb",
-        "lemmas": [
-          "sense"
-        ],
-        "rank": 306465
-      },
-      {
-        "gloss": "Perception through the intellect; apprehension; recognition; understanding; discernment; appreciation.",
-        "label": "verb",
-        "lemmas": [
-          "sense"
-        ],
-        "rank": 306466
-      },
-      {
-        "gloss": "Sound perception and reasoning; correct judgment; good mental capacity; understanding; also, that which is sound, true, or reasonable; rational meaning.",
-        "label": "verb",
-        "lemmas": [
-          "sense"
-        ],
-        "rank": 306467
-      },
-      {
-        "gloss": "That which is felt or is held as a sentiment, view, or opinion; judgment; notion; opinion.",
-        "label": "verb",
-        "lemmas": [
-          "sense"
-        ],
-        "rank": 306468
-      },
-      {
-        "gloss": "Meaning; import; signification; as, the true sense of words or phrases; the sense of a remark.",
-        "label": "verb",
-        "lemmas": [
-          "sense"
-        ],
-        "rank": 306469
-      },
-      {
-        "gloss": "Moral perception or appreciation.",
-        "label": "verb",
-        "lemmas": [
-          "sense"
-        ],
-        "rank": 306470
-      },
-      {
-        "gloss": "One of two opposite directions in which a line, surface, or volume, may be supposed to be described by the motion of a point, line, or surface.",
-        "label": "verb",
-        "lemmas": [
-          "sense"
-        ],
-        "rank": 306471
-      },
-      {
-        "gloss": "To perceive by the senses; to recognize.",
-        "label": "verb",
-        "lemmas": [
-          "sense"
-        ],
-        "rank": 306472
-      },
-      {
-        "gloss": "a general conscious awareness",
-        "label": "noun",
-        "lemmas": [
-          "sense"
-        ],
-        "rank": 306473
-      },
-      {
-        "gloss": "the meaning of a word or expression; the way in which a word or expression or situation can be interpreted",
-        "label": "noun",
-        "lemmas": [
-          "sense",
-          "signified",
-          "signifieds"
-        ],
-        "rank": 306474
-      },
-      {
-        "gloss": "a natural appreciation or ability",
-        "label": "noun",
-        "lemmas": [
-          "sense"
-        ],
-        "rank": 306477
-      },
-      {
-        "gloss": "detect some circumstance or entity automatically",
-        "label": "verb",
-        "lemmas": [
-          "sense"
-        ],
-        "rank": 306479
-      },
-      {
-        "gloss": "become aware of not through the senses but instinctively",
-        "label": "verb",
-        "lemmas": [
-          "sense",
-          "smell"
-        ],
-        "rank": 306480
-      },
-      {
-        "gloss": "discern",
-        "label": "verb",
-        "lemmas": [
-          "sense"
-        ],
-        "rank": 306481
-      },
-      {
-        "gloss": "preliminary drawing for later elaboration",
-        "label": "noun",
-        "lemmas": [
-          "sketch",
-          "sketches",
-          "sketchs",
-          "study"
-        ],
-        "rank": 315271
-      },
-      {
-        "gloss": "of Sling",
-        "label": "verb",
-        "lemmas": [
-          "slung"
-        ],
-        "rank": 317524
-      },
-      {
-        "gloss": "of Sling",
-        "label": "verb",
-        "lemmas": [
-          "slung"
-        ],
-        "rank": 317525
-      },
-      {
-        "gloss": "imp. & p. p. of Sling.",
-        "label": "verb",
-        "lemmas": [
-          "slung"
-        ],
-        "rank": 317526
-      },
-      {
-        "gloss": "An old name for a nonmetallic mineral, usually cleavable and somewhat lustrous; as, calc spar, or calcite, fluor spar, etc. It was especially used in the case of the gangue minerals of a metalliferous vein.",
-        "label": "noun",
-        "lemmas": [
-          "spar"
-        ],
-        "rank": 322686
-      },
-      {
-        "gloss": "A general term any round piece of timber used as a mast, yard, boom, or gaff.",
-        "label": "verb",
-        "lemmas": [
-          "spar"
-        ],
-        "rank": 322687
-      },
-      {
-        "gloss": "Formerly, a piece of timber, in a general sense; -- still applied locally to rafters.",
-        "label": "verb",
-        "lemmas": [
-          "spar"
-        ],
-        "rank": 322688
-      },
-      {
-        "gloss": "The bar of a gate or door.",
-        "label": "verb",
-        "lemmas": [
-          "spar"
-        ],
-        "rank": 322689
-      },
-      {
-        "gloss": "To bolt; to bar.",
-        "label": "verb",
-        "lemmas": [
-          "spar"
-        ],
-        "rank": 322690
-      },
-      {
-        "gloss": "To To supply or equip with spars, as a vessel.",
-        "label": "verb",
-        "lemmas": [
-          "spar"
-        ],
-        "rank": 322691
-      },
-      {
-        "gloss": "To strike with the feet or spurs, as cocks do.",
-        "label": "verb",
-        "lemmas": [
-          "spar"
-        ],
-        "rank": 322692
-      },
-      {
-        "gloss": "To use the fists and arms scientifically in attack or defense; to contend or combat with the fists, as for exercise or amusement; to box.",
-        "label": "verb",
-        "lemmas": [
-          "spar"
-        ],
-        "rank": 322693
-      },
-      {
-        "gloss": "To contest in words; to wrangle.",
-        "label": "verb",
-        "lemmas": [
-          "spar"
-        ],
-        "rank": 322694
-      },
-      {
-        "gloss": "A contest at sparring or boxing.",
-        "label": "noun",
-        "lemmas": [
-          "spar"
-        ],
-        "rank": 322695
-      },
-      {
-        "gloss": "A movement of offense or defense in boxing.",
-        "label": "noun",
-        "lemmas": [
-          "spar"
-        ],
-        "rank": 322696
-      },
-      {
-        "gloss": "any of various nonmetallic minerals (calcite or feldspar) that are light in color and transparent or translucent and cleavable",
-        "label": "noun",
-        "lemmas": [
-          "spar",
-          "spares",
-          "spars"
-        ],
-        "rank": 322697
-      },
-      {
-        "gloss": "a stout rounded pole of wood or metal used to support rigging",
-        "label": "noun",
-        "lemmas": [
-          "spar"
-        ],
-        "rank": 322698
-      },
-      {
-        "gloss": "making the motions of attack and defense with the fists and arms; a part of training for a boxer",
-        "label": "noun",
-        "lemmas": [
-          "spar",
-          "sparring"
-        ],
-        "rank": 322699
-      },
-      {
-        "gloss": "furnish with spars",
-        "label": "verb",
-        "lemmas": [
-          "spar"
-        ],
-        "rank": 322700
-      },
-      {
-        "gloss": "fight with spurs",
-        "label": "verb",
-        "lemmas": [
-          "spar"
-        ],
-        "rank": 322701
-      },
-      {
-        "gloss": "box lightly",
-        "label": "verb",
-        "lemmas": [
-          "spar"
-        ],
-        "rank": 322702
-      },
-      {
-        "gloss": "fight verbally",
-        "label": "verb",
-        "lemmas": [
-          "spar"
-        ],
-        "rank": 322703
-      },
-      {
-        "gloss": "A setting of the mind or thoughts upon a subject; hence, application of mind to books, arts, or science, or to any subject, for the purpose of acquiring knowledge.",
-        "label": "verb",
-        "lemmas": [
-          "study"
-        ],
-        "rank": 333966
-      },
-      {
-        "gloss": "Mental occupation; absorbed or thoughtful attention; meditation; contemplation.",
-        "label": "verb",
-        "lemmas": [
-          "study"
-        ],
-        "rank": 333967
-      },
-      {
-        "gloss": "Any particular branch of learning that is studied; any object of attentive consideration.",
-        "label": "verb",
-        "lemmas": [
-          "study"
-        ],
-        "rank": 333968
-      },
-      {
-        "gloss": "A building or apartment devoted to study or to literary work.",
-        "label": "verb",
-        "lemmas": [
-          "study"
-        ],
-        "rank": 333969
-      },
-      {
-        "gloss": "A representation or rendering of any object or scene intended, not for exhibition as an original work of art, but for the information, instruction, or assistance of the maker; as, a study of heads or of hands for a figure picture.",
-        "label": "verb",
-        "lemmas": [
-          "study"
-        ],
-        "rank": 333970
-      },
-      {
-        "gloss": "A piece for special practice. See Etude.",
-        "label": "verb",
-        "lemmas": [
-          "study"
-        ],
-        "rank": 333971
-      },
-      {
-        "gloss": "To fix the mind closely upon a subject; to dwell upon anything in thought; to muse; to ponder.",
-        "label": "noun",
-        "lemmas": [
-          "study"
-        ],
-        "rank": 333972
-      },
-      {
-        "gloss": "To apply the mind to books or learning.",
-        "label": "noun",
-        "lemmas": [
-          "study"
-        ],
-        "rank": 333973
-      },
-      {
-        "gloss": "To endeavor diligently; to be zealous.",
-        "label": "noun",
-        "lemmas": [
-          "study"
-        ],
-        "rank": 333974
-      },
-      {
-        "gloss": "To apply the mind to; to read and examine for the purpose of learning and understanding; as, to study law or theology; to study languages.",
-        "label": "verb",
-        "lemmas": [
-          "study"
-        ],
-        "rank": 333975
-      },
-      {
-        "gloss": "To consider attentively; to examine closely; as, to study the work of nature.",
-        "label": "verb",
-        "lemmas": [
-          "study"
-        ],
-        "rank": 333976
-      },
-      {
-        "gloss": "To form or arrange by previous thought; to con over, as in committing to memory; as, to study a speech.",
-        "label": "verb",
-        "lemmas": [
-          "study"
-        ],
-        "rank": 333977
-      },
-      {
-        "gloss": "To make an object of study; to aim at sedulously; to devote one's thoughts to; as, to study the welfare of others; to study variety in composition.",
-        "label": "verb",
-        "lemmas": [
-          "study"
-        ],
-        "rank": 333978
-      },
-      {
-        "gloss": "a detailed critical inspection",
-        "label": "noun",
-        "lemmas": [
-          "study",
-          "studys",
-          "survey",
-          "surveys"
-        ],
-        "rank": 333979
-      },
-      {
-        "gloss": "applying the mind to learning and understanding a subject (especially by reading)",
-        "label": "noun",
-        "lemmas": [
-          "study",
-          "work"
-        ],
-        "rank": 333980
-      },
-      {
-        "gloss": "a state of deep mental absorption",
-        "label": "noun",
-        "lemmas": [
-          "study"
-        ],
-        "rank": 333982
-      },
-      {
-        "gloss": "a room used for reading and writing and studying",
-        "label": "noun",
-        "lemmas": [
-          "study"
-        ],
-        "rank": 333983
-      },
-      {
-        "gloss": "someone who memorizes quickly and easily (as the lines for a part in a play)",
-        "label": "noun",
-        "lemmas": [
-          "study"
-        ],
-        "rank": 333987
-      },
-      {
-        "gloss": "a composition intended to develop one aspect of the performer's technique",
-        "label": "noun",
-        "lemmas": [
-          "study"
-        ],
-        "rank": 333988
-      },
-      {
-        "gloss": "be a student; follow a course of study; be enrolled at an institute of learning",
-        "label": "verb",
-        "lemmas": [
-          "study"
-        ],
-        "rank": 333990
-      },
-      {
-        "gloss": "inclined to anger or bad feelings with overtones of menace",
+        "gloss": "About; concerning; in respect; as, he said nothing anent this particular.",
         "label": "adjective",
         "lemmas": [
-          "surly",
-          "ugly"
+          "anent"
         ],
-        "rank": 338798
+        "rank": 13744
       },
       {
-        "gloss": "The constellation Taurus.",
+        "gloss": "a characteristic language of a particular group (as among thieves)",
         "label": "noun",
         "lemmas": [
-          "taur"
+          "argot",
+          "argots",
+          "cant",
+          "jargon",
+          "jargons",
+          "lingo",
+          "lingoes",
+          "lingos",
+          "patois",
+          "slang",
+          "vernacular"
         ],
-        "rank": 344504
+        "rank": 19215
       },
       {
-        "gloss": "Trust.",
-        "label": "noun",
-        "lemmas": [
-          "tryst"
-        ],
-        "rank": 359422
-      },
-      {
-        "gloss": "An appointment to meet; also, an appointed place or time of meeting; as, to keep tryst; to break tryst.",
-        "label": "noun",
-        "lemmas": [
-          "tryst"
-        ],
-        "rank": 359423
-      },
-      {
-        "gloss": "To trust.",
-        "label": "noun",
-        "lemmas": [
-          "tryst"
-        ],
-        "rank": 359424
-      },
-      {
-        "gloss": "To agree with to meet at a certain place; to make an appointment with.",
-        "label": "noun",
-        "lemmas": [
-          "tryst"
-        ],
-        "rank": 359425
-      },
-      {
-        "gloss": "To mutually agree to meet at a certain place.",
+        "gloss": "be lazy or idle",
         "label": "verb",
         "lemmas": [
-          "tryst"
+          "bum",
+          "loaf",
+          "loll"
         ],
-        "rank": 359426
+        "rank": 20174
       },
       {
-        "gloss": "Offensive to the sight; contrary to beauty; being of disagreeable or loathsome aspect; unsightly; repulsive; deformed.",
+        "gloss": "An instrument for observing or showing the positions of the stars. It is now disused.",
+        "label": "noun",
+        "lemmas": [
+          "astrolabe"
+        ],
+        "rank": 22483
+      },
+      {
+        "gloss": "A stereographic projection of the sphere on the plane of a great circle, as the equator, or a meridian; a planisphere.",
+        "label": "noun",
+        "lemmas": [
+          "astrolabe"
+        ],
+        "rank": 22484
+      },
+      {
+        "gloss": "an early form of sextant",
+        "label": "noun",
+        "lemmas": [
+          "astrolabe",
+          "astrolabes"
+        ],
+        "rank": 22485
+      },
+      {
+        "gloss": "a narrative song with a recurrent refrain",
+        "label": "noun",
+        "lemmas": [
+          "ballad",
+          "ballades",
+          "ballads",
+          "lay"
+        ],
+        "rank": 27442
+      },
+      {
+        "gloss": "a narrative poem of popular origin",
+        "label": "noun",
+        "lemmas": [
+          "ballad",
+          "lay"
+        ],
+        "rank": 27443
+      },
+      {
+        "gloss": "a slope in the turn of a road or track; the outside is higher than the inside in order to reduce the effects of centrifugal force",
+        "label": "noun",
+        "lemmas": [
+          "bank",
+          "camber",
+          "cant"
+        ],
+        "rank": 28035
+      },
+      {
+        "gloss": "a state in northwestern United States on the Pacific with capital Salem",
+        "label": "noun",
+        "lemmas": [
+          "or",
+          "ore",
+          "oregon",
+          "oregons"
+        ],
+        "rank": 31283
+      },
+      {
+        "gloss": "two surfaces meeting at an angle different from 90 degrees",
+        "label": "noun",
+        "lemmas": [
+          "bevel",
+          "bevels",
+          "cant",
+          "chamfer",
+          "chamfers"
+        ],
+        "rank": 34157
+      },
+      {
+        "gloss": "live in or as if in a tent",
+        "label": "verb",
+        "lemmas": [
+          "bivouac",
+          "camp",
+          "encamp",
+          "tent"
+        ],
+        "rank": 36397
+      },
+      {
+        "gloss": "stock phrases that have become nonsense through endless repetition",
+        "label": "noun",
+        "lemmas": [
+          "buzzword",
+          "buzzwords",
+          "cant",
+          "cants"
+        ],
+        "rank": 48210
+      },
+      {
+        "gloss": "A thing not directly aimed at; something which is a secondary object of regard; an object by the way, etc.; as in on or upon the bye, i. e., in passing; indirectly; by implication.",
+        "label": "noun",
+        "lemmas": [
+          "bye"
+        ],
+        "rank": 48304
+      },
+      {
+        "gloss": "A run made upon a missed ball; as, to steal a bye.",
+        "label": "noun",
+        "lemmas": [
+          "bye"
+        ],
+        "rank": 48305
+      },
+      {
+        "gloss": "A dwelling.",
+        "label": "noun",
+        "lemmas": [
+          "bye"
+        ],
+        "rank": 48306
+      },
+      {
+        "gloss": "In certain games, a station or place of an individual player.",
+        "label": "noun",
+        "lemmas": [
+          "bye"
+        ],
+        "rank": 48307
+      },
+      {
+        "gloss": "an automatic advance to the next round in a tournament without playing an opponent",
+        "label": "noun",
+        "lemmas": [
+          "bye",
+          "byes",
+          "pass"
+        ],
+        "rank": 48308
+      },
+      {
+        "gloss": "A colloquial contraction for can not.",
+        "label": "",
+        "lemmas": [
+          "cant"
+        ],
+        "rank": 50587
+      },
+      {
+        "gloss": "A corner; angle; niche.",
+        "label": "noun",
+        "lemmas": [
+          "cant"
+        ],
+        "rank": 51253
+      },
+      {
+        "gloss": "An outer or external angle.",
+        "label": "noun",
+        "lemmas": [
+          "cant"
+        ],
+        "rank": 51254
+      },
+      {
+        "gloss": "An inclination from a horizontal or vertical line; a slope or bevel; a titl.",
+        "label": "noun",
+        "lemmas": [
+          "cant"
+        ],
+        "rank": 51255
+      },
+      {
+        "gloss": "A sudden thrust, push, kick, or other impulse, producing a bias or change of direction; also, the bias or turn so give; as, to give a ball a cant.",
+        "label": "noun",
+        "lemmas": [
+          "cant"
+        ],
+        "rank": 51256
+      },
+      {
+        "gloss": "A segment forming a side piece in the head of a cask.",
+        "label": "noun",
+        "lemmas": [
+          "cant"
+        ],
+        "rank": 51257
+      },
+      {
+        "gloss": "A segment of he rim of a wooden cogwheel.",
+        "label": "noun",
+        "lemmas": [
+          "cant"
+        ],
+        "rank": 51258
+      },
+      {
+        "gloss": "A piece of wood laid upon the deck of a vessel to support the bulkheads.",
+        "label": "noun",
+        "lemmas": [
+          "cant"
+        ],
+        "rank": 51259
+      },
+      {
+        "gloss": "To incline; to set at an angle; to tilt over; to tip upon the edge; as, to cant a cask; to cant a ship.",
+        "label": "verb",
+        "lemmas": [
+          "cant"
+        ],
+        "rank": 51260
+      },
+      {
+        "gloss": "To give a sudden turn or new direction to; as, to cant round a stick of timber; to cant a football.",
+        "label": "verb",
+        "lemmas": [
+          "cant"
+        ],
+        "rank": 51261
+      },
+      {
+        "gloss": "To cut off an angle from, as from a square piece of timber, or from the head of a bolt.",
+        "label": "verb",
+        "lemmas": [
+          "cant"
+        ],
+        "rank": 51262
+      },
+      {
+        "gloss": "An affected, singsong mode of speaking.",
+        "label": "noun",
+        "lemmas": [
+          "cant"
+        ],
+        "rank": 51263
+      },
+      {
+        "gloss": "The idioms and peculiarities of speech in any sect, class, or occupation.",
+        "label": "noun",
+        "lemmas": [
+          "cant"
+        ],
+        "rank": 51264
+      },
+      {
+        "gloss": "The use of religious phraseology without understanding or sincerity; empty, solemn speech, implying what is not felt; hypocrisy.",
+        "label": "noun",
+        "lemmas": [
+          "cant"
+        ],
+        "rank": 51265
+      },
+      {
+        "gloss": "Vulgar jargon; slang; the secret language spoker by gipsies, thieves, tramps, or beggars.",
+        "label": "noun",
+        "lemmas": [
+          "cant"
+        ],
+        "rank": 51266
+      },
+      {
+        "gloss": "Of the nature of cant; affected; vulgar.",
         "label": "adjective",
         "lemmas": [
-          "ugly"
+          "cant"
         ],
-        "rank": 362030
+        "rank": 51267
       },
       {
-        "gloss": "Ill-natured; crossgrained; quarrelsome; as, an ugly temper; to feel ugly.",
-        "label": "adjective",
+        "gloss": "To speak in a whining voice, or an affected, singsong tone.",
+        "label": "verb",
         "lemmas": [
-          "ugly"
+          "cant"
         ],
-        "rank": 362031
+        "rank": 51268
       },
       {
-        "gloss": "Unpleasant; disagreeable; likely to cause trouble or loss; as, an ugly rumor; an ugly customer.",
-        "label": "adjective",
+        "gloss": "To make whining pretensions to goodness; to talk with an affectation of religion, philanthropy, etc.; to practice hypocrisy; as, a canting fanatic.",
+        "label": "verb",
         "lemmas": [
-          "ugly"
+          "cant"
         ],
-        "rank": 362032
+        "rank": 51269
       },
       {
-        "gloss": "A shade for the face, projecting from the bonnet.",
+        "gloss": "To use pretentious language, barbarous jargon, or technical terms; to talk with an affectation of learning.",
+        "label": "verb",
+        "lemmas": [
+          "cant"
+        ],
+        "rank": 51270
+      },
+      {
+        "gloss": "A call for bidders at a public sale; an auction.",
         "label": "noun",
         "lemmas": [
-          "ugly"
+          "cant"
         ],
-        "rank": 362033
+        "rank": 51271
       },
       {
-        "gloss": "To make ugly.",
+        "gloss": "to sell by auction, or bid a price at a sale by auction.",
         "label": "verb",
         "lemmas": [
-          "ugly"
+          "cant"
         ],
-        "rank": 362034
+        "rank": 51272
       },
       {
-        "gloss": "displeasing to the senses",
+        "gloss": "insincere talk about religion or morals",
+        "label": "noun",
+        "lemmas": [
+          "cant"
+        ],
+        "rank": 51276
+      },
+      {
+        "gloss": "heel over",
+        "label": "verb",
+        "lemmas": [
+          "cant",
+          "pitch",
+          "slant",
+          "tilt"
+        ],
+        "rank": 51278
+      },
+      {
+        "gloss": "A common name for various kinds of vehicles, as a Scythian dwelling on wheels, or a chariot.",
+        "label": "noun",
+        "lemmas": [
+          "cart"
+        ],
+        "rank": 53808
+      },
+      {
+        "gloss": "A two-wheeled vehicle for the ordinary purposes of husbandry, or for transporting bulky and heavy articles.",
+        "label": "noun",
+        "lemmas": [
+          "cart"
+        ],
+        "rank": 53809
+      },
+      {
+        "gloss": "A light business wagon used by bakers, grocerymen, butchers, etc.",
+        "label": "noun",
+        "lemmas": [
+          "cart"
+        ],
+        "rank": 53810
+      },
+      {
+        "gloss": "An open two-wheeled pleasure carriage.",
+        "label": "noun",
+        "lemmas": [
+          "cart"
+        ],
+        "rank": 53811
+      },
+      {
+        "gloss": "To carry or convey in a cart.",
+        "label": "verb",
+        "lemmas": [
+          "cart"
+        ],
+        "rank": 53812
+      },
+      {
+        "gloss": "To expose in a cart by way of punishment.",
+        "label": "verb",
+        "lemmas": [
+          "cart"
+        ],
+        "rank": 53813
+      },
+      {
+        "gloss": "To carry burdens in a cart; to follow the business of a carter.",
+        "label": "verb",
+        "lemmas": [
+          "cart"
+        ],
+        "rank": 53814
+      },
+      {
+        "gloss": "a heavy open wagon usually having two wheels and drawn by an animal",
+        "label": "noun",
+        "lemmas": [
+          "cart",
+          "cartes",
+          "carts"
+        ],
+        "rank": 53815
+      },
+      {
+        "gloss": "wheeled vehicle that can be pushed by a person; may have one or two or four wheels",
+        "label": "noun",
+        "lemmas": [
+          "cart",
+          "handcart",
+          "handcarts",
+          "pushcart",
+          "pushcarts"
+        ],
+        "rank": 53816
+      },
+      {
+        "gloss": "draw slowly or heavily",
+        "label": "verb",
+        "lemmas": [
+          "cart",
+          "drag",
+          "hale",
+          "haul"
+        ],
+        "rank": 53817
+      },
+      {
+        "gloss": "transport something in a cart",
+        "label": "verb",
+        "lemmas": [
+          "cart"
+        ],
+        "rank": 53818
+      },
+      {
+        "gloss": "a hard thickening of the skin (especially on the top or sides of the toes) caused by the pressure of ill-fitting shoes",
+        "label": "noun",
+        "lemmas": [
+          "clavus",
+          "corn"
+        ],
+        "rank": 64432
+      },
+      {
+        "gloss": "evidence that helps to solve a problem",
+        "label": "noun",
+        "lemmas": [
+          "clew",
+          "clue",
+          "cue"
+        ],
+        "rank": 64994
+      },
+      {
+        "gloss": "a portable shelter (usually of canvas stretched over supporting poles and fastened to the ground with ropes and pegs)",
+        "label": "noun",
+        "lemmas": [
+          "tent",
+          "tentes",
+          "tents"
+        ],
+        "rank": 68134
+      },
+      {
+        "gloss": "A thickening of the epidermis at some point, esp. on the toes, by friction or pressure. It is usually painful and troublesome.",
+        "label": "noun",
+        "lemmas": [
+          "corn"
+        ],
+        "rank": 77164
+      },
+      {
+        "gloss": "A single seed of certain plants, as wheat, rye, barley, and maize; a grain.",
+        "label": "noun",
+        "lemmas": [
+          "corn"
+        ],
+        "rank": 77165
+      },
+      {
+        "gloss": "The various farinaceous grains of the cereal grasses used for food, as wheat, rye, barley, maize, oats.",
+        "label": "noun",
+        "lemmas": [
+          "corn"
+        ],
+        "rank": 77166
+      },
+      {
+        "gloss": "The plants which produce corn, when growing in the field; the stalks and ears, or the stalks, ears, and seeds, after reaping and before thrashing.",
+        "label": "noun",
+        "lemmas": [
+          "corn"
+        ],
+        "rank": 77167
+      },
+      {
+        "gloss": "A small, hard particle; a grain.",
+        "label": "noun",
+        "lemmas": [
+          "corn"
+        ],
+        "rank": 77168
+      },
+      {
+        "gloss": "To preserve and season with salt in grains; to sprinkle with salt; to cure by salting; now, specifically, to salt slightly in brine or otherwise; as, to corn beef; to corn a tongue.",
+        "label": "verb",
+        "lemmas": [
+          "corn"
+        ],
+        "rank": 77169
+      },
+      {
+        "gloss": "To form into small grains; to granulate; as, to corn gunpowder.",
+        "label": "verb",
+        "lemmas": [
+          "corn"
+        ],
+        "rank": 77170
+      },
+      {
+        "gloss": "To feed with corn or (in Sctland) oats; as, to corn horses.",
+        "label": "verb",
+        "lemmas": [
+          "corn"
+        ],
+        "rank": 77171
+      },
+      {
+        "gloss": "To render intoxicated; as, ale strong enough to corn one.",
+        "label": "verb",
+        "lemmas": [
+          "corn"
+        ],
+        "rank": 77172
+      },
+      {
+        "gloss": "tall annual cereal grass bearing kernels on large ears: widely cultivated in America in many varieties; the principal cereal in Mexico and Central and South America since pre-Columbian times",
+        "label": "noun",
+        "lemmas": [
+          "corn",
+          "cornes",
+          "corns",
+          "maize",
+          "maizes"
+        ],
+        "rank": 77173
+      },
+      {
+        "gloss": "the dried grains or kernels or corn used as animal feed or ground for meal",
+        "label": "noun",
+        "lemmas": [
+          "corn"
+        ],
+        "rank": 77174
+      },
+      {
+        "gloss": "ears of corn that can be prepared and served for human food",
+        "label": "noun",
+        "lemmas": [
+          "corn"
+        ],
+        "rank": 77175
+      },
+      {
+        "gloss": "(Great Britain) any of various cereal plants (especially the dominant crop of the region — wheat in Great Britain or oats in Scotland and Ireland)",
+        "label": "noun",
+        "lemmas": [
+          "corn"
+        ],
+        "rank": 77177
+      },
+      {
+        "gloss": "whiskey distilled from a mash of not less than 80 percent corn",
+        "label": "noun",
+        "lemmas": [
+          "corn"
+        ],
+        "rank": 77178
+      },
+      {
+        "gloss": "something sentimental or trite",
+        "label": "noun",
+        "lemmas": [
+          "corn"
+        ],
+        "rank": 77179
+      },
+      {
+        "gloss": "feed (cattle) with corn",
+        "label": "verb",
+        "lemmas": [
+          "corn"
+        ],
+        "rank": 77180
+      },
+      {
+        "gloss": "preserve with large-grained rock salt",
+        "label": "verb",
+        "lemmas": [
+          "corn"
+        ],
+        "rank": 77181
+      },
+      {
+        "gloss": "The tail; the end of a thing; especially, a tail-like twist of hair worn at the back of the head; a queue.",
+        "label": "noun",
+        "lemmas": [
+          "cue"
+        ],
+        "rank": 83688
+      },
+      {
+        "gloss": "The last words of a play actor's speech, serving as an intimation for the next succeeding player to speak; any word or words which serve to remind a player to speak or to do something; a catchword.",
+        "label": "noun",
+        "lemmas": [
+          "cue"
+        ],
+        "rank": 83689
+      },
+      {
+        "gloss": "A hint or intimation.",
+        "label": "noun",
+        "lemmas": [
+          "cue"
+        ],
+        "rank": 83690
+      },
+      {
+        "gloss": "The part one has to perform in, or as in, a play.",
+        "label": "noun",
+        "lemmas": [
+          "cue"
+        ],
+        "rank": 83691
+      },
+      {
+        "gloss": "Humor; temper of mind.",
+        "label": "noun",
+        "lemmas": [
+          "cue"
+        ],
+        "rank": 83692
+      },
+      {
+        "gloss": "A straight tapering rod used to impel the balls in playing billiards.",
+        "label": "noun",
+        "lemmas": [
+          "cue"
+        ],
+        "rank": 83693
+      },
+      {
+        "gloss": "To form into a cue; to braid; to twist.",
+        "label": "verb",
+        "lemmas": [
+          "cue"
+        ],
+        "rank": 83694
+      },
+      {
+        "gloss": "A small portion of bread or beer; the quantity bought with a farthing or half farthing.",
+        "label": "noun",
+        "lemmas": [
+          "cue"
+        ],
+        "rank": 83695
+      },
+      {
+        "gloss": "an actor's line that immediately precedes and serves as a reminder for some action or speech",
+        "label": "noun",
+        "lemmas": [
+          "cue",
+          "cues"
+        ],
+        "rank": 83696
+      },
+      {
+        "gloss": "a stimulus that provides information about what to do",
+        "label": "noun",
+        "lemmas": [
+          "cue"
+        ],
+        "rank": 83698
+      },
+      {
+        "gloss": "sports implement consisting of a tapering rod used to strike a cue ball in pool or billiards",
+        "label": "noun",
+        "lemmas": [
+          "cue"
+        ],
+        "rank": 83699
+      },
+      {
+        "gloss": "assist (somebody acting or reciting) by suggesting the next words of something forgotten or imperfectly learned",
+        "label": "verb",
+        "lemmas": [
+          "cue",
+          "prompt",
+          "remind"
+        ],
+        "rank": 83700
+      },
+      {
+        "gloss": "standard time in the 5th time zone west of Greenwich, reckoned at the 75th meridian; used in the eastern United States",
+        "label": "noun",
+        "lemmas": [
+          "est",
+          "estes",
+          "ests"
+        ],
+        "rank": 108016
+      },
+      {
+        "gloss": "the younger brother of Edwy who became king of Northumbria when it renounced Edwy; on Edwy's death he succeeded to the throne of England (943-975)",
+        "label": "noun",
+        "lemmas": [
+          "edgar",
+          "edgars"
+        ],
+        "rank": 108809
+      },
+      {
+        "gloss": "Other; one or something beside; as, Who else is coming? What else shall I give? Do you expect anything else?",
         "label": "adjective",
         "lemmas": [
-          "uglies",
-          "ugly"
+          "else"
         ],
-        "rank": 362035
+        "rank": 111277
       },
       {
-        "gloss": "To deprive of the distinctive qualities of a human being, as reason, or the like.",
-        "label": "verb",
+        "gloss": "Besides; except that mentioned; in addition; as, nowhere else; no one else.",
+        "label": "adverb",
         "lemmas": [
-          "unman"
+          "else"
         ],
-        "rank": 366366
+        "rank": 111278
       },
       {
-        "gloss": "To emasculate; to deprive of virility.",
-        "label": "verb",
+        "gloss": "Otherwise; in the other, or the contrary, case; if the facts were different.",
+        "label": "adverb",
         "lemmas": [
-          "unman"
+          "else"
         ],
-        "rank": 366367
+        "rank": 111279
       },
       {
-        "gloss": "To deprive of the courage and fortitude of a man; to break or subdue the manly spirit in; to cause to despond; to dishearten; to make womanish.",
-        "label": "verb",
-        "lemmas": [
-          "unman"
-        ],
-        "rank": 366368
-      },
-      {
-        "gloss": "To deprive of men; as, to unman a ship.",
-        "label": "verb",
-        "lemmas": [
-          "unman"
-        ],
-        "rank": 366369
-      },
-      {
-        "gloss": "cause to lose one's nerve",
-        "label": "verb",
-        "lemmas": [
-          "unman"
-        ],
-        "rank": 366370
-      },
-      {
-        "gloss": "goddess of fate: a giantess who personified the past",
+        "gloss": "East.",
         "label": "noun",
         "lemmas": [
-          "urd",
-          "urds",
-          "urth"
+          "est"
         ],
-        "rank": 369040
+        "rank": 117387
       },
       {
-        "gloss": "See Yeast.",
+        "gloss": "a Sudanese sorghum having exceptionally large soft white grains",
         "label": "noun",
         "lemmas": [
-          "yest"
+          "federita",
+          "feterita",
+          "feteritas"
         ],
-        "rank": 387157
+        "rank": 126643
+      },
+      {
+        "gloss": "be about a place without any apparent purpose",
+        "label": "verb",
+        "lemmas": [
+          "footle",
+          "lallygag",
+          "linger",
+          "loaf",
+          "loiter",
+          "lollygag",
+          "lounge",
+          "lurk",
+          "tarry"
+        ],
+        "rank": 134104
+      },
+      {
+        "gloss": "An infidel; -- a term applied by Turks to disbelievers in the Mohammedan religion, especially Christrians.",
+        "label": "noun",
+        "lemmas": [
+          "giaour",
+          "giaours"
+        ],
+        "rank": 147804
+      },
+      {
+        "gloss": "deserving or inciting pity",
+        "label": "adjective",
+        "lemmas": [
+          "hapless",
+          "miserable",
+          "misfortunate",
+          "pathetic",
+          "piteous",
+          "pitiable",
+          "pitiful",
+          "poor",
+          "poors",
+          "wretched"
+        ],
+        "rank": 158260
+      },
+      {
+        "gloss": "characterized by a lightly pert and exuberant quality",
+        "label": "adjective",
+        "lemmas": [
+          "impertinent",
+          "irreverent",
+          "pert",
+          "saucy"
+        ],
+        "rank": 173308
+      },
+      {
+        "gloss": "of insufficient quantity to meet a need",
+        "label": "adjective",
+        "lemmas": [
+          "inadequate",
+          "jejune",
+          "poor",
+          "short"
+        ],
+        "rank": 174490
+      },
+      {
+        "gloss": "of Io",
+        "label": "noun",
+        "lemmas": [
+          "ios"
+        ],
+        "rank": 183438
+      },
+      {
+        "gloss": "characteristic of those who are not members of the clergy",
+        "label": "adjective",
+        "lemmas": [
+          "laic",
+          "laics",
+          "lay",
+          "layes",
+          "lays",
+          "secular"
+        ],
+        "rank": 193269
+      },
+      {
+        "gloss": "of Lie, to recline.",
+        "label": "verb",
+        "lemmas": [
+          "lay"
+        ],
+        "rank": 195750
+      },
+      {
+        "gloss": "Of or pertaining to the laity, as distinct from the clergy; as, a lay person; a lay preacher; a lay brother.",
+        "label": "adjective",
+        "lemmas": [
+          "lay"
+        ],
+        "rank": 195751
+      },
+      {
+        "gloss": "Not educated or cultivated; ignorant.",
+        "label": "adjective",
+        "lemmas": [
+          "lay"
+        ],
+        "rank": 195752
+      },
+      {
+        "gloss": "Not belonging to, or emanating from, a particular profession; unprofessional; as, a lay opinion regarding the nature of a disease.",
+        "label": "adjective",
+        "lemmas": [
+          "lay"
+        ],
+        "rank": 195753
+      },
+      {
+        "gloss": "The laity; the common people.",
+        "label": "noun",
+        "lemmas": [
+          "lay"
+        ],
+        "rank": 195754
+      },
+      {
+        "gloss": "A meadow. See Lea.",
+        "label": "noun",
+        "lemmas": [
+          "lay"
+        ],
+        "rank": 195755
+      },
+      {
+        "gloss": "Faith; creed; religious profession.",
+        "label": "noun",
+        "lemmas": [
+          "lay"
+        ],
+        "rank": 195756
+      },
+      {
+        "gloss": "A law.",
+        "label": "noun",
+        "lemmas": [
+          "lay"
+        ],
+        "rank": 195757
+      },
+      {
+        "gloss": "An obligation; a vow.",
+        "label": "noun",
+        "lemmas": [
+          "lay"
+        ],
+        "rank": 195758
+      },
+      {
+        "gloss": "A song; a simple lyrical poem; a ballad.",
+        "label": "adjective",
+        "lemmas": [
+          "lay"
+        ],
+        "rank": 195759
+      },
+      {
+        "gloss": "A melody; any musical utterance.",
+        "label": "adjective",
+        "lemmas": [
+          "lay"
+        ],
+        "rank": 195760
+      },
+      {
+        "gloss": "To cause to lie down, to be prostrate, or to lie against something; to put or set down; to deposit; as, to lay a book on the table; to lay a body in the grave; a shower lays the dust.",
+        "label": "verb",
+        "lemmas": [
+          "lay"
+        ],
+        "rank": 195761
+      },
+      {
+        "gloss": "To place in position; to establish firmly; to arrange with regularity; to dispose in ranks or tiers; as, to lay a corner stone; to lay bricks in a wall; to lay the covers on a table.",
+        "label": "verb",
+        "lemmas": [
+          "lay"
+        ],
+        "rank": 195762
+      },
+      {
+        "gloss": "To prepare; to make ready; to contrive; to provide; as, to lay a snare, an ambush, or a plan.",
+        "label": "verb",
+        "lemmas": [
+          "lay"
+        ],
+        "rank": 195763
+      },
+      {
+        "gloss": "To spread on a surface; as, to lay plaster or paint.",
+        "label": "verb",
+        "lemmas": [
+          "lay"
+        ],
+        "rank": 195764
+      },
+      {
+        "gloss": "To cause to be still; to calm; to allay; to suppress; to exorcise, as an evil spirit.",
+        "label": "verb",
+        "lemmas": [
+          "lay"
+        ],
+        "rank": 195765
+      },
+      {
+        "gloss": "To cause to lie dead or dying.",
+        "label": "verb",
+        "lemmas": [
+          "lay"
+        ],
+        "rank": 195766
+      },
+      {
+        "gloss": "To deposit, as a wager; to stake; to risk.",
+        "label": "verb",
+        "lemmas": [
+          "lay"
+        ],
+        "rank": 195767
+      },
+      {
+        "gloss": "To bring forth and deposit; as, to lay eggs.",
+        "label": "verb",
+        "lemmas": [
+          "lay"
+        ],
+        "rank": 195768
+      },
+      {
+        "gloss": "To apply; to put.",
+        "label": "verb",
+        "lemmas": [
+          "lay"
+        ],
+        "rank": 195769
+      },
+      {
+        "gloss": "To impose, as a burden, suffering, or punishment; to assess, as a tax; as, to lay a tax on land.",
+        "label": "verb",
+        "lemmas": [
+          "lay"
+        ],
+        "rank": 195770
+      },
+      {
+        "gloss": "To impute; to charge; to allege.",
+        "label": "verb",
+        "lemmas": [
+          "lay"
+        ],
+        "rank": 195771
+      },
+      {
+        "gloss": "To impose, as a command or a duty; as, to lay commands on one.",
+        "label": "verb",
+        "lemmas": [
+          "lay"
+        ],
+        "rank": 195772
+      },
+      {
+        "gloss": "To present or offer; as, to lay an indictment in a particular county; to lay a scheme before one.",
+        "label": "verb",
+        "lemmas": [
+          "lay"
+        ],
+        "rank": 195773
+      },
+      {
+        "gloss": "To state; to allege; as, to lay the venue.",
+        "label": "verb",
+        "lemmas": [
+          "lay"
+        ],
+        "rank": 195774
+      },
+      {
+        "gloss": "To point; to aim; as, to lay a gun.",
+        "label": "verb",
+        "lemmas": [
+          "lay"
+        ],
+        "rank": 195775
+      },
+      {
+        "gloss": "To put the strands of (a rope, a cable, etc.) in their proper places and twist or unite them; as, to lay a cable or rope.",
+        "label": "verb",
+        "lemmas": [
+          "lay"
+        ],
+        "rank": 195776
+      },
+      {
+        "gloss": "To place and arrange (pages) for a form upon the imposing stone.",
+        "label": "verb",
+        "lemmas": [
+          "lay"
+        ],
+        "rank": 195777
+      },
+      {
+        "gloss": "To place (new type) properly in the cases.",
+        "label": "verb",
+        "lemmas": [
+          "lay"
+        ],
+        "rank": 195778
+      },
+      {
+        "gloss": "To produce and deposit eggs.",
+        "label": "verb",
+        "lemmas": [
+          "lay"
+        ],
+        "rank": 195779
+      },
+      {
+        "gloss": "To take a position; to come or go; as, to lay forward; to lay aloft.",
+        "label": "verb",
+        "lemmas": [
+          "lay"
+        ],
+        "rank": 195780
+      },
+      {
+        "gloss": "To lay a wager; to bet.",
+        "label": "verb",
+        "lemmas": [
+          "lay"
+        ],
+        "rank": 195781
+      },
+      {
+        "gloss": "That which lies or is laid or is conceived of as having been laid or placed in its position; a row; a stratum; a layer; as, a lay of stone or wood.",
+        "label": "noun",
+        "lemmas": [
+          "lay"
+        ],
+        "rank": 195782
+      },
+      {
+        "gloss": "A wager.",
+        "label": "verb",
+        "lemmas": [
+          "lay"
+        ],
+        "rank": 195783
+      },
+      {
+        "gloss": "A job, price, or profit.",
+        "label": "verb",
+        "lemmas": [
+          "lay"
+        ],
+        "rank": 195784
+      },
+      {
+        "gloss": "A share of the proceeds or profits of an enterprise; as, when a man ships for a whaling voyage, he agrees for a certain lay.",
+        "label": "verb",
+        "lemmas": [
+          "lay"
+        ],
+        "rank": 195785
+      },
+      {
+        "gloss": "A measure of yarn; a lea. See 1st Lea (a).",
+        "label": "verb",
+        "lemmas": [
+          "lay"
+        ],
+        "rank": 195786
+      },
+      {
+        "gloss": "The lathe of a loom. See Lathe, 3.",
+        "label": "verb",
+        "lemmas": [
+          "lay"
+        ],
+        "rank": 195787
+      },
+      {
+        "gloss": "A plan; a scheme.",
+        "label": "verb",
+        "lemmas": [
+          "lay"
+        ],
+        "rank": 195788
+      },
+      {
+        "gloss": "of Lie",
+        "label": "verb",
+        "lemmas": [
+          "lay"
+        ],
+        "rank": 195789
+      },
+      {
+        "gloss": "not of or from a profession",
+        "label": "adjective",
+        "lemmas": [
+          "lay"
+        ],
+        "rank": 195791
+      },
+      {
+        "gloss": "put into a certain place or abstract location",
+        "label": "verb",
+        "lemmas": [
+          "lay",
+          "place",
+          "pose",
+          "position",
+          "put",
+          "set"
+        ],
+        "rank": 195794
+      },
+      {
+        "gloss": "put in a horizontal position",
+        "label": "verb",
+        "lemmas": [
+          "lay",
+          "repose"
+        ],
+        "rank": 195795
+      },
+      {
+        "gloss": "prepare or position for action or operation",
+        "label": "verb",
+        "lemmas": [
+          "lay"
+        ],
+        "rank": 195796
+      },
+      {
+        "gloss": "lay eggs",
+        "label": "verb",
+        "lemmas": [
+          "lay"
+        ],
+        "rank": 195797
+      },
+      {
+        "gloss": "impose as a duty, burden, or punishment",
+        "label": "verb",
+        "lemmas": [
+          "lay"
+        ],
+        "rank": 195798
+      },
+      {
+        "gloss": "Any thick lump, mass, or cake; especially, a large regularly shaped or molded mass, as of bread, sugar, or cake.",
+        "label": "noun",
+        "lemmas": [
+          "loaf"
+        ],
+        "rank": 202017
+      },
+      {
+        "gloss": "To spend time in idleness; to lounge or loiter about.",
+        "label": "verb",
+        "lemmas": [
+          "loaf"
+        ],
+        "rank": 202018
+      },
+      {
+        "gloss": "To spend in idleness; -- with away; as, to loaf time away.",
+        "label": "verb",
+        "lemmas": [
+          "loaf"
+        ],
+        "rank": 202019
+      },
+      {
+        "gloss": "a shaped mass of baked bread that is usually sliced before eating",
+        "label": "noun",
+        "lemmas": [
+          "loaf",
+          "loafs"
+        ],
+        "rank": 202020
+      },
+      {
+        "gloss": "a quantity of food (other than bread) formed in a particular shape",
+        "label": "noun",
+        "lemmas": [
+          "loaf"
+        ],
+        "rank": 202021
+      },
+      {
+        "gloss": "talk pompously",
+        "label": "verb",
+        "lemmas": [
+          "orate"
+        ],
+        "rank": 238357
+      },
+      {
+        "gloss": "Honor; grace; favor; mercy; clemency; happy augry.",
+        "label": "noun",
+        "lemmas": [
+          "ore"
+        ],
+        "rank": 239082
+      },
+      {
+        "gloss": "The native form of a metal, whether free and uncombined, as gold, copper, etc., or combined, as iron, lead, etc. Usually the ores contain the metals combined with oxygen, sulphur, arsenic, etc. (called mineralizers).",
+        "label": "noun",
+        "lemmas": [
+          "ore"
+        ],
+        "rank": 239083
+      },
+      {
+        "gloss": "A native metal or its compound with the rock in which it occurs, after it has been picked over to throw out what is worthless.",
+        "label": "noun",
+        "lemmas": [
+          "ore"
+        ],
+        "rank": 239084
+      },
+      {
+        "gloss": "Metal; as, the liquid ore.",
+        "label": "noun",
+        "lemmas": [
+          "ore"
+        ],
+        "rank": 239085
+      },
+      {
+        "gloss": "a mineral that contains metal that is valuable enough to be mined",
+        "label": "noun",
+        "lemmas": [
+          "ore",
+          "orees",
+          "ores"
+        ],
+        "rank": 239086
+      },
+      {
+        "gloss": "a monetary subunit in Denmark and Norway and Sweden; 100 ore equal 1 krona",
+        "label": "noun",
+        "lemmas": [
+          "ore"
+        ],
+        "rank": 239087
+      },
+      {
+        "gloss": "an ancient Prakrit language (derived from Sanskrit) that is the scriptural and liturgical language of Theravada Buddhism",
+        "label": "noun",
+        "lemmas": [
+          "pali",
+          "palis"
+        ],
+        "rank": 244457
+      },
+      {
+        "gloss": "One who parses.",
+        "label": "noun",
+        "lemmas": [
+          "parser"
+        ],
+        "rank": 247015
+      },
+      {
+        "gloss": "a computer program that divides code up into functional components",
+        "label": "noun",
+        "lemmas": [
+          "parser",
+          "parsers"
+        ],
+        "rank": 247016
+      },
+      {
+        "gloss": "Open; evident; apert.",
+        "label": "adjective",
+        "lemmas": [
+          "pert"
+        ],
+        "rank": 252645
+      },
+      {
+        "gloss": "Lively; brisk; sprightly; smart.",
+        "label": "adjective",
+        "lemmas": [
+          "pert"
+        ],
+        "rank": 252646
+      },
+      {
+        "gloss": "Indecorously free, or presuming; saucy; bold; impertinent.",
+        "label": "adjective",
+        "lemmas": [
+          "pert"
+        ],
+        "rank": 252647
+      },
+      {
+        "gloss": "To behave with pertness.",
+        "label": "verb",
+        "lemmas": [
+          "pert"
+        ],
+        "rank": 252648
+      },
+      {
+        "gloss": "Destitute of property; wanting in material riches or goods; needy; indigent.",
+        "label": "adjective",
+        "lemmas": [
+          "poor"
+        ],
+        "rank": 262705
+      },
+      {
+        "gloss": "So completely destitute of property as to be entitled to maintenance from the public.",
+        "label": "adjective",
+        "lemmas": [
+          "poor"
+        ],
+        "rank": 262706
+      },
+      {
+        "gloss": "Destitute of such qualities as are desirable, or might naturally be expected",
+        "label": "adjective",
+        "lemmas": [
+          "poor"
+        ],
+        "rank": 262707
+      },
+      {
+        "gloss": "Wanting in fat, plumpness, or fleshiness; lean; emaciated; meager; as, a poor horse, ox, dog, etc.",
+        "label": "adjective",
+        "lemmas": [
+          "poor"
+        ],
+        "rank": 262708
+      },
+      {
+        "gloss": "Wanting in strength or vigor; feeble; dejected; as, poor health; poor spirits.",
+        "label": "adjective",
+        "lemmas": [
+          "poor"
+        ],
+        "rank": 262709
+      },
+      {
+        "gloss": "Of little value or worth; not good; inferior; shabby; mean; as, poor clothes; poor lodgings.",
+        "label": "adjective",
+        "lemmas": [
+          "poor"
+        ],
+        "rank": 262710
+      },
+      {
+        "gloss": "Destitute of fertility; exhausted; barren; sterile; -- said of land; as, poor soil.",
+        "label": "adjective",
+        "lemmas": [
+          "poor"
+        ],
+        "rank": 262711
+      },
+      {
+        "gloss": "Destitute of beauty, fitness, or merit; as, a poor discourse; a poor picture.",
+        "label": "adjective",
+        "lemmas": [
+          "poor"
+        ],
+        "rank": 262712
+      },
+      {
+        "gloss": "Without prosperous conditions or good results; unfavorable; unfortunate; unconformable; as, a poor business; the sick man had a poor night.",
+        "label": "adjective",
+        "lemmas": [
+          "poor"
+        ],
+        "rank": 262713
+      },
+      {
+        "gloss": "Inadequate; insufficient; insignificant; as, a poor excuse.",
+        "label": "adjective",
+        "lemmas": [
+          "poor"
+        ],
+        "rank": 262714
+      },
+      {
+        "gloss": "Worthy of pity or sympathy; -- used also sometimes as a term of endearment, or as an expression of modesty, and sometimes as a word of contempt.",
+        "label": "adjective",
+        "lemmas": [
+          "poor"
+        ],
+        "rank": 262715
+      },
+      {
+        "gloss": "Free from self-assertion; not proud or arrogant; meek.",
+        "label": "adjective",
+        "lemmas": [
+          "poor"
+        ],
+        "rank": 262716
+      },
+      {
+        "gloss": "A small European codfish (Gadus minutus); -- called also power cod.",
+        "label": "noun",
+        "lemmas": [
+          "poor"
+        ],
+        "rank": 262717
+      },
+      {
+        "gloss": "having little money or few possessions",
+        "label": "adjective",
+        "lemmas": [
+          "poor"
+        ],
+        "rank": 262719
+      },
+      {
+        "gloss": "characterized by or indicating poverty",
+        "label": "adjective",
+        "lemmas": [
+          "poor"
+        ],
+        "rank": 262720
+      },
+      {
+        "gloss": "lacking in quality or substances",
+        "label": "adjective",
+        "lemmas": [
+          "poor"
+        ],
+        "rank": 262721
+      },
+      {
+        "gloss": "people without possessions or wealth (considered as a group)",
+        "label": "noun",
+        "lemmas": [
+          "poor"
+        ],
+        "rank": 262723
+      },
+      {
+        "gloss": "A portuguese money of account, in value about one tenth of a cent.",
+        "label": "noun",
+        "lemmas": [
+          "rei"
+        ],
+        "rank": 284215
+      },
+      {
+        "gloss": "To insert again.",
+        "label": "verb",
+        "lemmas": [
+          "reinsert"
+        ],
+        "rank": 284340
+      },
+      {
+        "gloss": "narrow wood or metal or plastic runners used in pairs for gliding over snow",
+        "label": "noun",
+        "lemmas": [
+          "ski",
+          "skis"
+        ],
+        "rank": 315320
+      },
+      {
+        "gloss": "move along on skis",
+        "label": "verb",
+        "lemmas": [
+          "ski"
+        ],
+        "rank": 315321
+      },
+      {
+        "gloss": "A kind of wine of a deep red color, chiefly from Galicia or Malaga in Spain; -- called also tent wine, and tinta.",
+        "label": "noun",
+        "lemmas": [
+          "tent"
+        ],
+        "rank": 346337
+      },
+      {
+        "gloss": "Attention; regard, care.",
+        "label": "noun",
+        "lemmas": [
+          "tent"
+        ],
+        "rank": 346338
+      },
+      {
+        "gloss": "Intention; design.",
+        "label": "noun",
+        "lemmas": [
+          "tent"
+        ],
+        "rank": 346339
+      },
+      {
+        "gloss": "To attend to; to heed; hence, to guard; to hinder.",
+        "label": "verb",
+        "lemmas": [
+          "tent"
+        ],
+        "rank": 346340
+      },
+      {
+        "gloss": "To probe or to search with a tent; to keep open with a tent; as, to tent a wound. Used also figuratively.",
+        "label": "verb",
+        "lemmas": [
+          "tent"
+        ],
+        "rank": 346341
+      },
+      {
+        "gloss": "A roll of lint or linen, or a conical or cylindrical piece of sponge or other absorbent, used chiefly to dilate a natural canal, to keep open the orifice of a wound, or to absorb discharges.",
+        "label": "noun",
+        "lemmas": [
+          "tent"
+        ],
+        "rank": 346342
+      },
+      {
+        "gloss": "A probe for searching a wound.",
+        "label": "noun",
+        "lemmas": [
+          "tent"
+        ],
+        "rank": 346343
+      },
+      {
+        "gloss": "A pavilion or portable lodge consisting of skins, canvas, or some strong cloth, stretched and sustained by poles, -- used for sheltering persons from the weather, especially soldiers in camp.",
+        "label": "noun",
+        "lemmas": [
+          "tent"
+        ],
+        "rank": 346344
+      },
+      {
+        "gloss": "The representation of a tent used as a bearing.",
+        "label": "noun",
+        "lemmas": [
+          "tent"
+        ],
+        "rank": 346345
+      },
+      {
+        "gloss": "To lodge as a tent; to tabernacle.",
+        "label": "verb",
+        "lemmas": [
+          "tent"
+        ],
+        "rank": 346346
+      },
+      {
+        "gloss": "a web that resembles a tent or carpet",
+        "label": "noun",
+        "lemmas": [
+          "tent"
+        ],
+        "rank": 346348
+      },
+      {
+        "gloss": "cotton flannelette with a nap on both sides",
+        "label": "noun",
+        "lemmas": [
+          "winceyette"
+        ],
+        "rank": 382803
       }
     ]
   }

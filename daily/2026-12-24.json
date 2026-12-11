@@ -1,0 +1,1660 @@
+{
+  "date": "2026-12-24",
+  "seed": 20261227,
+  "puzzle": {
+    "schemaVersion": 1,
+    "id": "seed-20261227",
+    "title": "",
+    "author": "",
+    "rows": 10,
+    "cols": 10,
+    "grid": [
+      "GAS#PASHA#",
+      "HIM#ARLES#",
+      "OLEANDERS#",
+      "SELL#EIRE#",
+      "TYTHING###",
+      "###ANTHEMS",
+      "#ISMS#TROT",
+      "#DEBITSIDE",
+      "#PARDO#CER",
+      "#SSAES#ALE"
+    ],
+    "rebus": {},
+    "clues": {
+      "across": [
+        {
+          "number": 1,
+          "text": "the state of matter distinguished from the solid and liquid states by: relatively low density and viscosity; relatively great expansion and contraction with changes in pressure and temperature; the ability to diffuse readily; and the spontaneous tendency to become distributed uniformly throughout any container"
+        },
+        {
+          "number": 4,
+          "text": "a civil or military authority in Turkey or Egypt"
+        },
+        {
+          "number": 9,
+          "text": "Them. See Hem."
+        },
+        {
+          "number": 10,
+          "text": "money given by a buyer to a seller to bind a contract"
+        },
+        {
+          "number": 11,
+          "text": "Plural. an ornamental but poisonous flowering shrub having narrow evergreen leaves and clusters of fragrant white to pink or red flowers: native to East Indies but widely cultivated in warm regions"
+        },
+        {
+          "number": 13,
+          "text": "the activity of persuading someone to buy"
+        },
+        {
+          "number": 14,
+          "text": "a republic consisting of 26 of 32 counties comprising the island of Ireland; achieved independence from the United Kingdom in 1921"
+        },
+        {
+          "number": 15,
+          "text": "See Tithing."
+        },
+        {
+          "number": 17,
+          "text": "Plural. a song of devotion or loyalty (as to a nation or school)"
+        },
+        {
+          "number": 21,
+          "text": "Plural. a belief (or system of beliefs) accepted as authoritative by some group or school"
+        },
+        {
+          "number": 23,
+          "text": "radicals who support Trotsky's theory that socialism must be established throughout the world by continuing revolution"
+        },
+        {
+          "number": 24,
+          "text": "account of payments owed; usually the left side of a financial statement"
+        },
+        {
+          "number": 26,
+          "text": "A money of account in Goa, India, equivalent to about 2s. 6d. sterling. or 60 cts."
+        },
+        {
+          "number": 27,
+          "text": "an emotional response that has been acquired by conditioning"
+        },
+        {
+          "number": 28,
+          "text": "Plural. an independent government agency responsible for the Social Security system"
+        },
+        {
+          "number": 29,
+          "text": "a general name for beer made with a top fermenting yeast; in some of the United States an ale is (by law) a brew of more than 4% alcohol by volume"
+        }
+      ],
+      "down": [
+        {
+          "number": 1,
+          "text": "a mental representation of some haunting experience"
+        },
+        {
+          "number": 2,
+          "text": "United States choreographer noted for his use of African elements (born in 1931)"
+        },
+        {
+          "number": 3,
+          "text": "small cold-water silvery fish; migrate between salt and fresh water"
+        },
+        {
+          "number": 4,
+          "text": "(Greek mythology) god of fields and woods and shepherds and flocks; represented as a man with goat's legs and horns and ears; identified with Roman Sylvanus or Faunus"
+        },
+        {
+          "number": 5,
+          "text": "characterized by intense emotion"
+        },
+        {
+          "number": 6,
+          "text": "Plural. adroitness in using the hands"
+        },
+        {
+          "number": 7,
+          "text": "a German man; used before the name as a title equivalent to Mr in English"
+        },
+        {
+          "number": 8,
+          "text": "A small foxlike animal (Vulpes cama) of South Africa, valued for its fur."
+        },
+        {
+          "number": 12,
+          "text": "a fortified Moorish palace built near Granada by Muslim kings in the Middle Ages"
+        },
+        {
+          "number": 16,
+          "text": "relating to or being on the side closer to the center or within a defined space"
+        },
+        {
+          "number": 18,
+          "text": "any plant of the genus Erica"
+        },
+        {
+          "number": 19,
+          "text": "worthy of imitation"
+        },
+        {
+          "number": 20,
+          "text": "A unit of cubic measure in the metric system, being a cubic meter, or kiloliter, and equal to 35.3 cubic feet, or nearly 1/ cubic yards."
+        },
+        {
+          "number": 21,
+          "text": "Plural. automatic data processing in which data acquisition and other stages or processing are integrated into a coherent system"
+        },
+        {
+          "number": 22,
+          "text": "Plural. a division of an ocean or a large body of salt water partially enclosed by land"
+        },
+        {
+          "number": 25,
+          "text": "of Vigesimo-quarto"
+        }
+      ]
+    }
+  },
+  "thesaurus": {
+    "senses": [
+      {
+        "gloss": "of Vigesimo-quarto",
+        "label": "noun",
+        "lemmas": [
+          "tos"
+        ],
+        "rank": 222
+      },
+      {
+        "gloss": "a pedal that controls the throttle valve",
+        "label": "noun",
+        "lemmas": [
+          "accelerator",
+          "accelerators",
+          "gas",
+          "gun",
+          "throttle"
+        ],
+        "rank": 2517
+      },
+      {
+        "gloss": "United States choreographer noted for his use of African elements (born in 1931)",
+        "label": "noun",
+        "lemmas": [
+          "ailey"
+        ],
+        "rank": 8149
+      },
+      {
+        "gloss": "An intoxicating liquor made from an infusion of malt by fermentation and the addition of a bitter, usually hops.",
+        "label": "noun",
+        "lemmas": [
+          "ale"
+        ],
+        "rank": 9134
+      },
+      {
+        "gloss": "A festival in English country places, so called from the liquor drunk.",
+        "label": "noun",
+        "lemmas": [
+          "ale"
+        ],
+        "rank": 9135
+      },
+      {
+        "gloss": "a general name for beer made with a top fermenting yeast; in some of the United States an ale is (by law) a brew of more than 4% alcohol by volume",
+        "label": "noun",
+        "lemmas": [
+          "ale",
+          "ales"
+        ],
+        "rank": 9136
+      },
+      {
+        "gloss": "The palace of the Moorish kings at Granada.",
+        "label": "noun",
+        "lemmas": [
+          "alhambra"
+        ],
+        "rank": 9508
+      },
+      {
+        "gloss": "a fortified Moorish palace built near Granada by Muslim kings in the Middle Ages",
+        "label": "noun",
+        "lemmas": [
+          "alhambra"
+        ],
+        "rank": 9509
+      },
+      {
+        "gloss": "a song of devotion or loyalty (as to a nation or school)",
+        "label": "noun",
+        "lemmas": [
+          "anthem",
+          "anthems"
+        ],
+        "rank": 15353
+      },
+      {
+        "gloss": "Hot or burning; causing a sensation of burning; fiery; as, ardent spirits, that is, distilled liquors; an ardent fever.",
+        "label": "adjective",
+        "lemmas": [
+          "ardent"
+        ],
+        "rank": 18959
+      },
+      {
+        "gloss": "Having the appearance or quality of fire; fierce; glowing; shining; as, ardent eyes.",
+        "label": "adjective",
+        "lemmas": [
+          "ardent"
+        ],
+        "rank": 18960
+      },
+      {
+        "gloss": "Warm, applied to the passions and affections; passionate; fervent; zealous; vehement; as, ardent love, feelings, zeal, hope, temper.",
+        "label": "adjective",
+        "lemmas": [
+          "ardent"
+        ],
+        "rank": 18961
+      },
+      {
+        "gloss": "characterized by intense emotion",
+        "label": "adjective",
+        "lemmas": [
+          "ardent",
+          "fervent",
+          "fervid",
+          "fiery",
+          "impassioned",
+          "perfervid",
+          "torrid"
+        ],
+        "rank": 18962
+      },
+      {
+        "gloss": "characterized by strong enthusiasm",
+        "label": "adjective",
+        "lemmas": [
+          "ardent",
+          "warm"
+        ],
+        "rank": 18963
+      },
+      {
+        "gloss": "glowing or shining like fire",
+        "label": "adjective",
+        "lemmas": [
+          "ardent"
+        ],
+        "rank": 18964
+      },
+      {
+        "gloss": "An earnest; earnest money; money paid to bind a bargain.",
+        "label": "noun",
+        "lemmas": [
+          "arles"
+        ],
+        "rank": 19507
+      },
+      {
+        "gloss": "money given by a buyer to a seller to bind a contract",
+        "label": "noun",
+        "lemmas": [
+          "arles"
+        ],
+        "rank": 19508
+      },
+      {
+        "gloss": "A small foxlike animal (Vulpes cama) of South Africa, valued for its fur.",
+        "label": "noun",
+        "lemmas": [
+          "asse"
+        ],
+        "rank": 21688
+      },
+      {
+        "gloss": "in reality",
+        "label": "adverb",
+        "lemmas": [
+          "inside"
+        ],
+        "rank": 22653
+      },
+      {
+        "gloss": "deliver to an enemy by treachery",
+        "label": "verb",
+        "lemmas": [
+          "betray",
+          "sell"
+        ],
+        "rank": 34018
+      },
+      {
+        "gloss": "show off",
+        "label": "verb",
+        "lemmas": [
+          "blow",
+          "bluster",
+          "boast",
+          "brag",
+          "gas",
+          "gasconade",
+          "swash",
+          "tout",
+          "vaunt"
+        ],
+        "rank": 38455
+      },
+      {
+        "gloss": "an emotional response that has been acquired by conditioning",
+        "label": "noun",
+        "lemmas": [
+          "cer",
+          "cers"
+        ],
+        "rank": 56856
+      },
+      {
+        "gloss": "run at a moderately swift pace",
+        "label": "verb",
+        "lemmas": [
+          "clip",
+          "jog",
+          "trot"
+        ],
+        "rank": 65344
+      },
+      {
+        "gloss": "cooking utensil consisting of a wide metal vessel",
+        "label": "noun",
+        "lemmas": [
+          "pan"
+        ],
+        "rank": 76256
+      },
+      {
+        "gloss": "a literal translation used in studying a foreign language (often used illicitly)",
+        "label": "noun",
+        "lemmas": [
+          "crib",
+          "pony",
+          "trot"
+        ],
+        "rank": 81502
+      },
+      {
+        "gloss": "do business; offer for sale as for one's livelihood",
+        "label": "verb",
+        "lemmas": [
+          "deal",
+          "sell",
+          "trade"
+        ],
+        "rank": 88035
+      },
+      {
+        "gloss": "adroitness in using the hands",
+        "label": "noun",
+        "lemmas": [
+          "dexterities",
+          "dexterity",
+          "sleight",
+          "sleights"
+        ],
+        "rank": 94663
+      },
+      {
+        "gloss": "a belief (or system of beliefs) accepted as authoritative by some group or school",
+        "label": "noun",
+        "lemmas": [
+          "doctrine",
+          "doctrines",
+          "ism",
+          "isms",
+          "philosophy",
+          "philosophys"
+        ],
+        "rank": 101812
+      },
+      {
+        "gloss": "Air.",
+        "label": "noun",
+        "lemmas": [
+          "eire"
+        ],
+        "rank": 109837
+      },
+      {
+        "gloss": "a republic consisting of 26 of 32 counties comprising the island of Ireland; achieved independence from the United Kingdom in 1921",
+        "label": "noun",
+        "lemmas": [
+          "eire",
+          "ireland",
+          "irelands"
+        ],
+        "rank": 109838
+      },
+      {
+        "gloss": "A genus of shrubby plants, including the heaths, many of them producing beautiful flowers.",
+        "label": "noun",
+        "lemmas": [
+          "erica"
+        ],
+        "rank": 116509
+      },
+      {
+        "gloss": "any plant of the genus Erica",
+        "label": "noun",
+        "lemmas": [
+          "erica",
+          "ericas"
+        ],
+        "rank": 116510
+      },
+      {
+        "gloss": "a representative form or pattern",
+        "label": "noun",
+        "lemmas": [
+          "example",
+          "model"
+        ],
+        "rank": 119349
+      },
+      {
+        "gloss": "something to be imitated",
+        "label": "noun",
+        "lemmas": [
+          "example",
+          "exemplar",
+          "exemplars",
+          "model"
+        ],
+        "rank": 119350
+      },
+      {
+        "gloss": "worthy of imitation",
+        "label": "adjective",
+        "lemmas": [
+          "exemplary",
+          "model",
+          "modeles",
+          "models"
+        ],
+        "rank": 120057
+      },
+      {
+        "gloss": "a woman who wears clothes to display fashions",
+        "label": "noun",
+        "lemmas": [
+          "manakin",
+          "manakins",
+          "manikin",
+          "mannequin",
+          "mannequins",
+          "mannikin",
+          "model"
+        ],
+        "rank": 125604
+      },
+      {
+        "gloss": "a state of excessive gas in the alimentary canal",
+        "label": "noun",
+        "lemmas": [
+          "flatulence",
+          "flatulences",
+          "flatulencies",
+          "flatulency",
+          "gas"
+        ],
+        "rank": 131293
+      },
+      {
+        "gloss": "a hypothetical description of a complex entity or process",
+        "label": "noun",
+        "lemmas": [
+          "framework",
+          "frameworks",
+          "model"
+        ],
+        "rank": 136544
+      },
+      {
+        "gloss": "An aeriform fluid; -- a term used at first by chemists as synonymous with air, but since restricted to fluids supposed to be permanently elastic, as oxygen, hydrogen, etc., in distinction from vapors, as steam, which become liquid on a reduction of temperature. In present usage, since all of the supposed permanent gases have been liquified by cold and pressure, the term has resumed nearly its original signification, and is applied to any substance in the elastic or aeriform state.",
+        "label": "noun",
+        "lemmas": [
+          "gas"
+        ],
+        "rank": 141472
+      },
+      {
+        "gloss": "A complex mixture of gases, of which the most important constituents are marsh gas, olefiant gas, and hydrogen, artificially produced by the destructive distillation of gas coal, or sometimes of peat, wood, oil, resin, etc. It gives a brilliant light when burned, and is the common gas used for illuminating purposes.",
+        "label": "noun",
+        "lemmas": [
+          "gas"
+        ],
+        "rank": 141473
+      },
+      {
+        "gloss": "Laughing gas.",
+        "label": "noun",
+        "lemmas": [
+          "gas"
+        ],
+        "rank": 141474
+      },
+      {
+        "gloss": "Any irrespirable aeriform fluid.",
+        "label": "noun",
+        "lemmas": [
+          "gas"
+        ],
+        "rank": 141475
+      },
+      {
+        "gloss": "the state of matter distinguished from the solid and liquid states by: relatively low density and viscosity; relatively great expansion and contraction with changes in pressure and temperature; the ability to diffuse readily; and the spontaneous tendency to become distributed uniformly throughout any container",
+        "label": "noun",
+        "lemmas": [
+          "gas"
+        ],
+        "rank": 141476
+      },
+      {
+        "gloss": "a fluid in the gaseous state having neither independent shape nor volume and being able to expand indefinitely",
+        "label": "noun",
+        "lemmas": [
+          "gas"
+        ],
+        "rank": 141477
+      },
+      {
+        "gloss": "a volatile flammable mixture of hydrocarbons (hexane and heptane and octane etc.) derived from petroleum; used mainly as a fuel in internal-combustion engines",
+        "label": "noun",
+        "lemmas": [
+          "gas",
+          "gasolene",
+          "gasolenes",
+          "gasoline",
+          "gasolines",
+          "petrol",
+          "petrols"
+        ],
+        "rank": 141478
+      },
+      {
+        "gloss": "a fossil fuel in the gaseous state; used for cooking and heating homes",
+        "label": "noun",
+        "lemmas": [
+          "gas"
+        ],
+        "rank": 141481
+      },
+      {
+        "gloss": "attack with gas; subject to gas fumes",
+        "label": "verb",
+        "lemmas": [
+          "gas"
+        ],
+        "rank": 141482
+      },
+      {
+        "gloss": "chimpanzees; more closely related to Australopithecus than to other pongids",
+        "label": "noun",
+        "lemmas": [
+          "pan"
+        ],
+        "rank": 145539
+      },
+      {
+        "gloss": "The spirit; the soul of man.",
+        "label": "noun",
+        "lemmas": [
+          "ghost"
+        ],
+        "rank": 147665
+      },
+      {
+        "gloss": "The disembodied soul; the soul or spirit of a deceased person; a spirit appearing after death; an apparition; a specter.",
+        "label": "noun",
+        "lemmas": [
+          "ghost"
+        ],
+        "rank": 147666
+      },
+      {
+        "gloss": "Any faint shadowy semblance; an unsubstantial image; a phantom; a glimmering; as, not a ghost of a chance; the ghost of an idea.",
+        "label": "noun",
+        "lemmas": [
+          "ghost"
+        ],
+        "rank": 147667
+      },
+      {
+        "gloss": "A false image formed in a telescope by reflection from the surfaces of one or more lenses.",
+        "label": "noun",
+        "lemmas": [
+          "ghost"
+        ],
+        "rank": 147668
+      },
+      {
+        "gloss": "To die; to expire.",
+        "label": "verb",
+        "lemmas": [
+          "ghost"
+        ],
+        "rank": 147669
+      },
+      {
+        "gloss": "To appear to or haunt in the form of an apparition.",
+        "label": "verb",
+        "lemmas": [
+          "ghost"
+        ],
+        "rank": 147670
+      },
+      {
+        "gloss": "a mental representation of some haunting experience",
+        "label": "noun",
+        "lemmas": [
+          "ghost",
+          "ghosts",
+          "shade",
+          "specter",
+          "specters",
+          "spectre",
+          "spook",
+          "wraith",
+          "wraiths"
+        ],
+        "rank": 147671
+      },
+      {
+        "gloss": "a writer who gives the credit of authorship to someone else",
+        "label": "noun",
+        "lemmas": [
+          "ghost",
+          "ghostwriter",
+          "ghostwriters"
+        ],
+        "rank": 147672
+      },
+      {
+        "gloss": "the visible disembodied soul of a dead person",
+        "label": "noun",
+        "lemmas": [
+          "ghost"
+        ],
+        "rank": 147673
+      },
+      {
+        "gloss": "a suggestion of some quality",
+        "label": "noun",
+        "lemmas": [
+          "ghost",
+          "touch",
+          "trace"
+        ],
+        "rank": 147674
+      },
+      {
+        "gloss": "move like a ghost",
+        "label": "verb",
+        "lemmas": [
+          "ghost"
+        ],
+        "rank": 147675
+      },
+      {
+        "gloss": "haunt like a ghost; pursue",
+        "label": "verb",
+        "lemmas": [
+          "ghost",
+          "haunt",
+          "obsess"
+        ],
+        "rank": 147676
+      },
+      {
+        "gloss": "write for someone else",
+        "label": "verb",
+        "lemmas": [
+          "ghost",
+          "ghostwrite"
+        ],
+        "rank": 147677
+      },
+      {
+        "gloss": "(Greek mythology) god of fields and woods and shepherds and flocks; represented as a man with goat's legs and horns and ears; identified with Roman Sylvanus or Faunus",
+        "label": "noun",
+        "lemmas": [
+          "pan",
+          "panes",
+          "pans"
+        ],
+        "rank": 150254
+      },
+      {
+        "gloss": "A title of respect given to gentlemen in Germany, equivalent to the English Mister.",
+        "label": "noun",
+        "lemmas": [
+          "herr"
+        ],
+        "rank": 162797
+      },
+      {
+        "gloss": "a German man; used before the name as a title equivalent to Mr in English",
+        "label": "noun",
+        "lemmas": [
+          "herr",
+          "herrs"
+        ],
+        "rank": 162798
+      },
+      {
+        "gloss": "a German courtesy title or form of address for a man",
+        "label": "noun",
+        "lemmas": [
+          "herr"
+        ],
+        "rank": 162799
+      },
+      {
+        "gloss": "Them. See Hem.",
+        "label": "pronoun",
+        "lemmas": [
+          "him"
+        ],
+        "rank": 163979
+      },
+      {
+        "gloss": "The objective case of he. See He.",
+        "label": "pronoun",
+        "lemmas": [
+          "him"
+        ],
+        "rank": 163980
+      },
+      {
+        "gloss": "automatic data processing in which data acquisition and other stages or processing are integrated into a coherent system",
+        "label": "noun",
+        "lemmas": [
+          "idp",
+          "idps"
+        ],
+        "rank": 171445
+      },
+      {
+        "gloss": "within a building",
+        "label": "adverb",
+        "lemmas": [
+          "indoors",
+          "inside"
+        ],
+        "rank": 176909
+      },
+      {
+        "gloss": "confined to an exclusive group",
+        "label": "adjective",
+        "lemmas": [
+          "inner",
+          "inside",
+          "privileged"
+        ],
+        "rank": 179092
+      },
+      {
+        "gloss": "Within the sides of; in the interior; contained within; as, inside a house, book, bottle, etc.",
+        "label": "adverb",
+        "lemmas": [
+          "inside"
+        ],
+        "rank": 179699
+      },
+      {
+        "gloss": "Being within; included or inclosed in anything; contained; interior; internal; as, the inside passengers of a stagecoach; inside decoration.",
+        "label": "adjective",
+        "lemmas": [
+          "inside"
+        ],
+        "rank": 179700
+      },
+      {
+        "gloss": "Adapted to the interior.",
+        "label": "adjective",
+        "lemmas": [
+          "inside"
+        ],
+        "rank": 179701
+      },
+      {
+        "gloss": "The part within; interior or internal portion; content.",
+        "label": "noun",
+        "lemmas": [
+          "inside"
+        ],
+        "rank": 179702
+      },
+      {
+        "gloss": "The inward parts; entrails; bowels; hence, that which is within; private thoughts and feelings.",
+        "label": "noun",
+        "lemmas": [
+          "inside"
+        ],
+        "rank": 179703
+      },
+      {
+        "gloss": "An inside passenger of a coach or carriage, as distinguished from one upon the outside.",
+        "label": "noun",
+        "lemmas": [
+          "inside"
+        ],
+        "rank": 179704
+      },
+      {
+        "gloss": "relating to or being on the side closer to the center or within a defined space",
+        "label": "adjective",
+        "lemmas": [
+          "inside"
+        ],
+        "rank": 179705
+      },
+      {
+        "gloss": "being or applying to the inside of a building",
+        "label": "adjective",
+        "lemmas": [
+          "inside"
+        ],
+        "rank": 179706
+      },
+      {
+        "gloss": "away from the outer edge",
+        "label": "adjective",
+        "lemmas": [
+          "inside"
+        ],
+        "rank": 179708
+      },
+      {
+        "gloss": "the region that is inside of something",
+        "label": "noun",
+        "lemmas": [
+          "inside",
+          "interior"
+        ],
+        "rank": 179709
+      },
+      {
+        "gloss": "the inner or enclosed surface of something",
+        "label": "noun",
+        "lemmas": [
+          "inside",
+          "interior"
+        ],
+        "rank": 179710
+      },
+      {
+        "gloss": "on the inside",
+        "label": "adverb",
+        "lemmas": [
+          "inside",
+          "within"
+        ],
+        "rank": 179712
+      },
+      {
+        "gloss": "with respect to private feelings",
+        "label": "adverb",
+        "lemmas": [
+          "inside",
+          "inwardly"
+        ],
+        "rank": 179713
+      },
+      {
+        "gloss": "a slow pace of running",
+        "label": "noun",
+        "lemmas": [
+          "jog",
+          "lope",
+          "trot"
+        ],
+        "rank": 187077
+      },
+      {
+        "gloss": "construct a model in the likeness of",
+        "label": "verb",
+        "lemmas": [
+          "model"
+        ],
+        "rank": 219601
+      },
+      {
+        "gloss": "A miniature representation of a thing, with the several parts in due proportion; sometimes, a facsimile of the same size.",
+        "label": "noun",
+        "lemmas": [
+          "model"
+        ],
+        "rank": 219676
+      },
+      {
+        "gloss": "Something intended to serve, or that may serve, as a pattern of something to be made; a material representation or embodiment of an ideal; sometimes, a drawing; a plan; as, the clay model of a sculpture; the inventor's model of a machine.",
+        "label": "noun",
+        "lemmas": [
+          "model"
+        ],
+        "rank": 219677
+      },
+      {
+        "gloss": "Anything which serves, or may serve, as an example for imitation; as, a government formed on the model of the American constitution; a model of eloquence, virtue, or behavior.",
+        "label": "noun",
+        "lemmas": [
+          "model"
+        ],
+        "rank": 219678
+      },
+      {
+        "gloss": "That by which a thing is to be measured; standard.",
+        "label": "noun",
+        "lemmas": [
+          "model"
+        ],
+        "rank": 219679
+      },
+      {
+        "gloss": "Any copy, or resemblance, more or less exact.",
+        "label": "noun",
+        "lemmas": [
+          "model"
+        ],
+        "rank": 219680
+      },
+      {
+        "gloss": "A person who poses as a pattern to an artist.",
+        "label": "noun",
+        "lemmas": [
+          "model"
+        ],
+        "rank": 219681
+      },
+      {
+        "gloss": "Suitable to be taken as a model or pattern; as, a model house; a model husband.",
+        "label": "adjective",
+        "lemmas": [
+          "model"
+        ],
+        "rank": 219682
+      },
+      {
+        "gloss": "To plan or form after a pattern; to form in model; to form a model or pattern for; to shape; to mold; to fashion; as, to model a house or a government; to model an edifice according to the plan delineated.",
+        "label": "verb",
+        "lemmas": [
+          "model"
+        ],
+        "rank": 219683
+      },
+      {
+        "gloss": "To make a copy or a pattern; to design or imitate forms; as, to model in wax.",
+        "label": "verb",
+        "lemmas": [
+          "model"
+        ],
+        "rank": 219684
+      },
+      {
+        "gloss": "a type of product",
+        "label": "noun",
+        "lemmas": [
+          "model"
+        ],
+        "rank": 219687
+      },
+      {
+        "gloss": "a person who poses for a photographer or painter or sculptor",
+        "label": "noun",
+        "lemmas": [
+          "model",
+          "poser"
+        ],
+        "rank": 219688
+      },
+      {
+        "gloss": "representation of something (sometimes on a smaller scale)",
+        "label": "noun",
+        "lemmas": [
+          "model",
+          "simulation"
+        ],
+        "rank": 219689
+      },
+      {
+        "gloss": "someone worthy of imitation",
+        "label": "noun",
+        "lemmas": [
+          "model"
+        ],
+        "rank": 219691
+      },
+      {
+        "gloss": "the act of representing something (usually on a smaller scale)",
+        "label": "noun",
+        "lemmas": [
+          "model",
+          "modeling",
+          "modelling"
+        ],
+        "rank": 219694
+      },
+      {
+        "gloss": "plan or create according to a model or models",
+        "label": "verb",
+        "lemmas": [
+          "model",
+          "pattern"
+        ],
+        "rank": 219695
+      },
+      {
+        "gloss": "form in clay, wax, etc",
+        "label": "verb",
+        "lemmas": [
+          "model",
+          "mold",
+          "mould"
+        ],
+        "rank": 219696
+      },
+      {
+        "gloss": "assume a posture as for artistic purposes",
+        "label": "verb",
+        "lemmas": [
+          "model",
+          "pose",
+          "posture",
+          "sit"
+        ],
+        "rank": 219697
+      },
+      {
+        "gloss": "display (clothes) as a mannequin",
+        "label": "verb",
+        "lemmas": [
+          "model"
+        ],
+        "rank": 219698
+      },
+      {
+        "gloss": "create a representation or simulation of",
+        "label": "verb",
+        "lemmas": [
+          "model",
+          "simulate"
+        ],
+        "rank": 219699
+      },
+      {
+        "gloss": "an ornamental but poisonous flowering shrub having narrow evergreen leaves and clusters of fragrant white to pink or red flowers: native to East Indies but widely cultivated in warm regions",
+        "label": "noun",
+        "lemmas": [
+          "oleander",
+          "oleanders"
+        ],
+        "rank": 228664
+      },
+      {
+        "gloss": "a civil or military authority in Turkey or Egypt",
+        "label": "noun",
+        "lemmas": [
+          "pacha",
+          "pachas",
+          "pasha",
+          "pashas"
+        ],
+        "rank": 243393
+      },
+      {
+        "gloss": "A part; a portion.",
+        "label": "noun",
+        "lemmas": [
+          "pan"
+        ],
+        "rank": 244892
+      },
+      {
+        "gloss": "The distance comprised between the angle of the epaule and the flanked angle.",
+        "label": "noun",
+        "lemmas": [
+          "pan"
+        ],
+        "rank": 244893
+      },
+      {
+        "gloss": "A leaf of gold or silver.",
+        "label": "noun",
+        "lemmas": [
+          "pan"
+        ],
+        "rank": 244894
+      },
+      {
+        "gloss": "To join or fit together; to unite.",
+        "label": "verb",
+        "lemmas": [
+          "pan"
+        ],
+        "rank": 244895
+      },
+      {
+        "gloss": "The betel leaf; also, the masticatory made of the betel leaf, etc. See /etel.",
+        "label": "noun",
+        "lemmas": [
+          "pan"
+        ],
+        "rank": 244896
+      },
+      {
+        "gloss": "The god of shepherds, guardian of bees, and patron of fishing and hunting. He is usually represented as having the head and trunk of a man, with the legs, horns, and tail of a goat, and as playing on the shepherd's pipe, which he is said to have invented.",
+        "label": "noun",
+        "lemmas": [
+          "pan"
+        ],
+        "rank": 244897
+      },
+      {
+        "gloss": "A shallow, open dish or vessel, usually of metal, employed for many domestic uses, as for setting milk for cream, for frying or baking food, etc.; also employed for various uses in manufacturing.",
+        "label": "noun",
+        "lemmas": [
+          "pan"
+        ],
+        "rank": 244898
+      },
+      {
+        "gloss": "A closed vessel for boiling or evaporating. See Vacuum pan, under Vacuum.",
+        "label": "noun",
+        "lemmas": [
+          "pan"
+        ],
+        "rank": 244899
+      },
+      {
+        "gloss": "The part of a flintlock which holds the priming.",
+        "label": "noun",
+        "lemmas": [
+          "pan"
+        ],
+        "rank": 244900
+      },
+      {
+        "gloss": "The skull, considered as a vessel containing the brain; the upper part of the head; the brainpan; the cranium.",
+        "label": "noun",
+        "lemmas": [
+          "pan"
+        ],
+        "rank": 244901
+      },
+      {
+        "gloss": "A recess, or bed, for the leaf of a hinge.",
+        "label": "noun",
+        "lemmas": [
+          "pan"
+        ],
+        "rank": 244902
+      },
+      {
+        "gloss": "The hard stratum of earth that lies below the soil. See Hard pan, under Hard.",
+        "label": "noun",
+        "lemmas": [
+          "pan"
+        ],
+        "rank": 244903
+      },
+      {
+        "gloss": "A natural basin, containing salt or fresh water, or mud.",
+        "label": "noun",
+        "lemmas": [
+          "pan"
+        ],
+        "rank": 244904
+      },
+      {
+        "gloss": "To separate, as gold, from dirt or sand, by washing in a kind of pan.",
+        "label": "verb",
+        "lemmas": [
+          "pan"
+        ],
+        "rank": 244905
+      },
+      {
+        "gloss": "To yield gold in, or as in, the process of panning; -- usually with out; as, the gravel panned out richly.",
+        "label": "verb",
+        "lemmas": [
+          "pan"
+        ],
+        "rank": 244906
+      },
+      {
+        "gloss": "To turn out (profitably or unprofitably); to result; to develop; as, the investigation, or the speculation, panned out poorly.",
+        "label": "verb",
+        "lemmas": [
+          "pan"
+        ],
+        "rank": 244907
+      },
+      {
+        "gloss": "shallow container made of metal",
+        "label": "noun",
+        "lemmas": [
+          "pan"
+        ],
+        "rank": 244911
+      },
+      {
+        "gloss": "make a sweeping movement",
+        "label": "verb",
+        "lemmas": [
+          "pan"
+        ],
+        "rank": 244912
+      },
+      {
+        "gloss": "wash dirt in a pan to separate out the precious minerals",
+        "label": "verb",
+        "lemmas": [
+          "pan"
+        ],
+        "rank": 244913
+      },
+      {
+        "gloss": "express a totally negative opinion of",
+        "label": "verb",
+        "lemmas": [
+          "pan",
+          "trash"
+        ],
+        "rank": 244914
+      },
+      {
+        "gloss": "Alt. of Panto-",
+        "label": "",
+        "lemmas": [
+          "pan"
+        ],
+        "rank": 244927
+      },
+      {
+        "gloss": "A money of account in Goa, India, equivalent to about 2s. 6d. sterling. or 60 cts.",
+        "label": "noun",
+        "lemmas": [
+          "pardo"
+        ],
+        "rank": 246442
+      },
+      {
+        "gloss": "An honorary title given to officers of high rank in Turkey, as to governers of provinces, military commanders, etc. The earlier form was bashaw.",
+        "label": "noun",
+        "lemmas": [
+          "pasha"
+        ],
+        "rank": 247543
+      },
+      {
+        "gloss": "a division of an ocean or a large body of salt water partially enclosed by land",
+        "label": "noun",
+        "lemmas": [
+          "sea",
+          "seas"
+        ],
+        "rank": 303109
+      },
+      {
+        "gloss": "Self.",
+        "label": "noun",
+        "lemmas": [
+          "sell"
+        ],
+        "rank": 305728
+      },
+      {
+        "gloss": "A sill.",
+        "label": "noun",
+        "lemmas": [
+          "sell"
+        ],
+        "rank": 305729
+      },
+      {
+        "gloss": "A cell; a house.",
+        "label": "noun",
+        "lemmas": [
+          "sell"
+        ],
+        "rank": 305730
+      },
+      {
+        "gloss": "A saddle for a horse.",
+        "label": "noun",
+        "lemmas": [
+          "sell"
+        ],
+        "rank": 305731
+      },
+      {
+        "gloss": "A throne or lofty seat.",
+        "label": "noun",
+        "lemmas": [
+          "sell"
+        ],
+        "rank": 305732
+      },
+      {
+        "gloss": "To transfer to another for an equivalent; to give up for a valuable consideration; to dispose of in return for something, especially for money.",
+        "label": "verb",
+        "lemmas": [
+          "sell"
+        ],
+        "rank": 305733
+      },
+      {
+        "gloss": "To make a matter of bargain and sale of; to accept a price or reward for, as for a breach of duty, trust, or the like; to betray.",
+        "label": "verb",
+        "lemmas": [
+          "sell"
+        ],
+        "rank": 305734
+      },
+      {
+        "gloss": "To impose upon; to trick; to deceive; to make a fool of; to cheat.",
+        "label": "verb",
+        "lemmas": [
+          "sell"
+        ],
+        "rank": 305735
+      },
+      {
+        "gloss": "To practice selling commodities.",
+        "label": "verb",
+        "lemmas": [
+          "sell"
+        ],
+        "rank": 305736
+      },
+      {
+        "gloss": "To be sold; as, corn sells at a good price.",
+        "label": "verb",
+        "lemmas": [
+          "sell"
+        ],
+        "rank": 305737
+      },
+      {
+        "gloss": "An imposition; a cheat; a hoax.",
+        "label": "noun",
+        "lemmas": [
+          "sell"
+        ],
+        "rank": 305738
+      },
+      {
+        "gloss": "the activity of persuading someone to buy",
+        "label": "noun",
+        "lemmas": [
+          "sell",
+          "selles",
+          "sells"
+        ],
+        "rank": 305739
+      },
+      {
+        "gloss": "exchange or deliver for money or its equivalent",
+        "label": "verb",
+        "lemmas": [
+          "sell"
+        ],
+        "rank": 305740
+      },
+      {
+        "gloss": "be sold at a certain price or in a certain way",
+        "label": "verb",
+        "lemmas": [
+          "sell"
+        ],
+        "rank": 305741
+      },
+      {
+        "gloss": "persuade somebody to accept something",
+        "label": "verb",
+        "lemmas": [
+          "sell"
+        ],
+        "rank": 305742
+      },
+      {
+        "gloss": "give up for a price or reward",
+        "label": "verb",
+        "lemmas": [
+          "sell"
+        ],
+        "rank": 305744
+      },
+      {
+        "gloss": "be approved of or gain acceptance",
+        "label": "verb",
+        "lemmas": [
+          "sell"
+        ],
+        "rank": 305745
+      },
+      {
+        "gloss": "be responsible for the sale of",
+        "label": "verb",
+        "lemmas": [
+          "sell"
+        ],
+        "rank": 305746
+      },
+      {
+        "gloss": "of Smell",
+        "label": "",
+        "lemmas": [
+          "smelt"
+        ],
+        "rank": 317928
+      },
+      {
+        "gloss": "imp. & p. p. of Smell.",
+        "label": "verb",
+        "lemmas": [
+          "smelt"
+        ],
+        "rank": 317929
+      },
+      {
+        "gloss": "Any one of numerous species of small silvery salmonoid fishes of the genus Osmerus and allied genera, which ascend rivers to spawn, and sometimes become landlocked in lakes. They are esteemed as food, and have a peculiar odor and taste.",
+        "label": "noun",
+        "lemmas": [
+          "smelt"
+        ],
+        "rank": 317930
+      },
+      {
+        "gloss": "A gull; a simpleton.",
+        "label": "noun",
+        "lemmas": [
+          "smelt"
+        ],
+        "rank": 317931
+      },
+      {
+        "gloss": "To melt or fuse, as, ore, for the purpose of separating and refining the metal; hence, to reduce; to refine; to flux or scorify; as, to smelt tin.",
+        "label": "verb",
+        "lemmas": [
+          "smelt"
+        ],
+        "rank": 317932
+      },
+      {
+        "gloss": "small cold-water silvery fish; migrate between salt and fresh water",
+        "label": "noun",
+        "lemmas": [
+          "smelt",
+          "smelts"
+        ],
+        "rank": 317933
+      },
+      {
+        "gloss": "small trout-like silvery marine or freshwater food fishes of cold northern waters",
+        "label": "noun",
+        "lemmas": [
+          "smelt"
+        ],
+        "rank": 317934
+      },
+      {
+        "gloss": "extract (metals) by heating",
+        "label": "verb",
+        "lemmas": [
+          "smelt"
+        ],
+        "rank": 317935
+      },
+      {
+        "gloss": "an independent government agency responsible for the Social Security system",
+        "label": "noun",
+        "lemmas": [
+          "ssa",
+          "ssaes",
+          "ssas"
+        ],
+        "rank": 319604
+      },
+      {
+        "gloss": "A unit of cubic measure in the metric system, being a cubic meter, or kiloliter, and equal to 35.3 cubic feet, or nearly 1/ cubic yards.",
+        "label": "noun",
+        "lemmas": [
+          "stere",
+          "steres"
+        ],
+        "rank": 329977
+      },
+      {
+        "gloss": "To stir.",
+        "label": "verb",
+        "lemmas": [
+          "stere"
+        ],
+        "rank": 329978
+      },
+      {
+        "gloss": "A rudder. See 5th Steer.",
+        "label": "noun",
+        "lemmas": [
+          "stere"
+        ],
+        "rank": 329979
+      },
+      {
+        "gloss": "Helmsman. See 6th Steer.",
+        "label": "noun",
+        "lemmas": [
+          "stere"
+        ],
+        "rank": 329980
+      },
+      {
+        "gloss": "To proceed by a certain gait peculiar to quadrupeds; to ride or drive at a trot. See Trot, n.",
+        "label": "verb",
+        "lemmas": [
+          "trot"
+        ],
+        "rank": 358697
+      },
+      {
+        "gloss": "Fig.: To run; to jog; to hurry.",
+        "label": "noun",
+        "lemmas": [
+          "trot"
+        ],
+        "rank": 358698
+      },
+      {
+        "gloss": "To cause to move, as a horse or other animal, in the pace called a trot; to cause to run without galloping or cantering.",
+        "label": "verb",
+        "lemmas": [
+          "trot"
+        ],
+        "rank": 358699
+      },
+      {
+        "gloss": "The pace of a horse or other quadruped, more rapid than a walk, but of various degrees of swiftness, in which one fore foot and the hind foot of the opposite side are lifted at the same time.",
+        "label": "verb",
+        "lemmas": [
+          "trot"
+        ],
+        "rank": 358700
+      },
+      {
+        "gloss": "Fig.: A jogging pace, as of a person hurrying.",
+        "label": "verb",
+        "lemmas": [
+          "trot"
+        ],
+        "rank": 358701
+      },
+      {
+        "gloss": "One who trots; a child; a woman.",
+        "label": "verb",
+        "lemmas": [
+          "trot"
+        ],
+        "rank": 358702
+      },
+      {
+        "gloss": "radicals who support Trotsky's theory that socialism must be established throughout the world by continuing revolution",
+        "label": "noun",
+        "lemmas": [
+          "trot",
+          "trots",
+          "trotskyist",
+          "trotskyists",
+          "trotskyite",
+          "trotskyites"
+        ],
+        "rank": 358703
+      },
+      {
+        "gloss": "a gait faster than a walk; diagonally opposite legs strike the ground together",
+        "label": "noun",
+        "lemmas": [
+          "trot"
+        ],
+        "rank": 358706
+      },
+      {
+        "gloss": "ride at a trot",
+        "label": "verb",
+        "lemmas": [
+          "trot"
+        ],
+        "rank": 358708
+      },
+      {
+        "gloss": "cause to trot",
+        "label": "verb",
+        "lemmas": [
+          "trot"
+        ],
+        "rank": 358709
+      },
+      {
+        "gloss": "See Tithing.",
+        "label": "noun",
+        "lemmas": [
+          "tything"
+        ],
+        "rank": 361921
+      }
+    ]
+  }
+}

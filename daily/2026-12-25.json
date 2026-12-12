@@ -1,0 +1,1600 @@
+{
+  "date": "2026-12-25",
+  "seed": 20261228,
+  "puzzle": {
+    "schemaVersion": 1,
+    "id": "seed-20261228",
+    "title": "",
+    "author": "",
+    "rows": 10,
+    "cols": 10,
+    "grid": [
+      "LACROSSE##",
+      "AGLAONEMA#",
+      "GOATHERDS#",
+      "ERIE#ABAS#",
+      "RAMROD####",
+      "####BSARCH",
+      "#SLOT#MILO",
+      "#POLARISES",
+      "#ALLIACEAE",
+      "##LANTERNS"
+    ],
+    "rebus": {},
+    "clues": {
+      "across": [
+        {
+          "number": 1,
+          "text": "a town in western Wisconsin on the Mississippi River"
+        },
+        {
+          "number": 9,
+          "text": "climbing herbs of southeastern Asia having thick fleshy oblong leaves and naked unisexual flowers: Chinese evergreen"
+        },
+        {
+          "number": 11,
+          "text": "Plural. a person who tends a flock of goats"
+        },
+        {
+          "number": 12,
+          "text": "a member of an Iroquoian people formerly living on the south shore of Lake Erie in northern Ohio and northwest Pennsylvania and western New York"
+        },
+        {
+          "number": 13,
+          "text": "Plural. a loose sleeveless outer garment made from aba cloth; worn by Arabs"
+        },
+        {
+          "number": 14,
+          "text": "a rod used to ram the charge into a muzzle-loading firearm"
+        },
+        {
+          "number": 16,
+          "text": "a bachelor's degree in architecture"
+        },
+        {
+          "number": 21,
+          "text": "a position in a grammatical linguistic construction in which a variety of alternative units are interchangeable"
+        },
+        {
+          "number": 24,
+          "text": "small drought-resistant sorghums having large yellow or whitish grains"
+        },
+        {
+          "number": 25,
+          "text": "Plural. the brightest star in Ursa Minor; at the end of the handle of the Little Dipper; the northern axis of the earth points toward it"
+        },
+        {
+          "number": 27,
+          "text": "one of many families or subfamilies into which some classification systems subdivide the Liliaceae but not widely accepted; includes especially genus Allium"
+        },
+        {
+          "number": 28,
+          "text": "Plural. light in a transparent protective case"
+        }
+      ],
+      "down": [
+        {
+          "number": 1,
+          "text": "a camp defended by a circular formation of wagons"
+        },
+        {
+          "number": 2,
+          "text": "100 agorot equal 1 shekel in Israel"
+        },
+        {
+          "number": 3,
+          "text": "an assertion of a right (as to money or property)"
+        },
+        {
+          "number": 4,
+          "text": "One who rates or estimates."
+        },
+        {
+          "number": 5,
+          "text": "express admiration and pleasure by uttering ‘ooh’ or ‘aah’"
+        },
+        {
+          "number": 6,
+          "text": "Plural. United States golfer known for the graceful arc of his swing (1912-2002)"
+        },
+        {
+          "number": 7,
+          "text": "a member of a Slavic people who settled in Serbia and neighboring areas in the 6th and 7th centuries"
+        },
+        {
+          "number": 8,
+          "text": "therapy that uses a local electric current to introduce the ions of a medicine into the tissues"
+        },
+        {
+          "number": 10,
+          "text": "the fleshy part of the human body that you sit on"
+        },
+        {
+          "number": 15,
+          "text": "come into possession of"
+        },
+        {
+          "number": 17,
+          "text": "A square of white linen worn at first on the head, but now about the neck and shoulders, by priests of the Roman Catholic Church while saying Mass."
+        },
+        {
+          "number": 18,
+          "text": "a person who rises (especially from bed)"
+        },
+        {
+          "number": 19,
+          "text": "free from dirt or impurities; or having clean habits"
+        },
+        {
+          "number": 20,
+          "text": "Plural. socks and stockings and tights collectively (the British include underwear)"
+        },
+        {
+          "number": 21,
+          "text": "a health resort near a spring or at the seaside"
+        },
+        {
+          "number": 22,
+          "text": "hang loosely or laxly"
+        },
+        {
+          "number": 23,
+          "text": "leaf or strip from a leaf of the talipot palm used in India for writing paper"
+        },
+        {
+          "number": 26,
+          "text": "any of various long-tailed rodents similar to but larger than a mouse"
+        }
+      ]
+    }
+  },
+  "thesaurus": {
+    "senses": [
+      {
+        "gloss": "express admiration and pleasure by uttering ‘ooh’ or ‘aah’",
+        "label": "verb",
+        "lemmas": [
+          "aah",
+          "ooh"
+        ],
+        "rank": 736
+      },
+      {
+        "gloss": "a loose sleeveless outer garment made from aba cloth; worn by Arabs",
+        "label": "noun",
+        "lemmas": [
+          "aba",
+          "abas"
+        ],
+        "rank": 771
+      },
+      {
+        "gloss": "climbing herbs of southeastern Asia having thick fleshy oblong leaves and naked unisexual flowers: Chinese evergreen",
+        "label": "noun",
+        "lemmas": [
+          "aglaonema"
+        ],
+        "rank": 7685
+      },
+      {
+        "gloss": "An assembly; hence, the place of assembly, especially the market place, in an ancient Greek city.",
+        "label": "noun",
+        "lemmas": [
+          "agora"
+        ],
+        "rank": 7814
+      },
+      {
+        "gloss": "100 agorot equal 1 shekel in Israel",
+        "label": "noun",
+        "lemmas": [
+          "agora",
+          "agoras"
+        ],
+        "rank": 7815
+      },
+      {
+        "gloss": "the marketplace in ancient Greece",
+        "label": "noun",
+        "lemmas": [
+          "agora"
+        ],
+        "rank": 7816
+      },
+      {
+        "gloss": "a place of assembly for the people in ancient Greece",
+        "label": "noun",
+        "lemmas": [
+          "agora"
+        ],
+        "rank": 7817
+      },
+      {
+        "gloss": "one of many families or subfamilies into which some classification systems subdivide the Liliaceae but not widely accepted; includes especially genus Allium",
+        "label": "noun",
+        "lemmas": [
+          "alliaceae"
+        ],
+        "rank": 10103
+      },
+      {
+        "gloss": "A square of white linen worn at first on the head, but now about the neck and shoulders, by priests of the Roman Catholic Church while saying Mass.",
+        "label": "noun",
+        "lemmas": [
+          "amice",
+          "amices"
+        ],
+        "rank": 12055
+      },
+      {
+        "gloss": "A hood, or cape with a hood, made of lined with gray fur, formerly worn by the clergy; -- written also amess, amyss, and almuce.",
+        "label": "noun",
+        "lemmas": [
+          "amice"
+        ],
+        "rank": 12056
+      },
+      {
+        "gloss": "demand as being one's due or property; assert one's right or title to",
+        "label": "verb",
+        "lemmas": [
+          "arrogate",
+          "claim"
+        ],
+        "rank": 20123
+      },
+      {
+        "gloss": "the fleshy part of the human body that you sit on",
+        "label": "noun",
+        "lemmas": [
+          "arse",
+          "arses",
+          "ass",
+          "backside",
+          "behind",
+          "bottom",
+          "bum",
+          "buns",
+          "butt",
+          "buttocks",
+          "can",
+          "derriere",
+          "derrieres",
+          "fannies",
+          "fanny",
+          "fannys",
+          "fundament",
+          "hindquarters",
+          "keister",
+          "keisters",
+          "nates",
+          "posterior",
+          "prat",
+          "prates",
+          "prats",
+          "rear",
+          "rump",
+          "seat",
+          "stern",
+          "tail",
+          "tooshie",
+          "tush",
+          "tushes"
+        ],
+        "rank": 20172
+      },
+      {
+        "gloss": "be lazy or idle",
+        "label": "verb",
+        "lemmas": [
+          "bum",
+          "loaf",
+          "loll"
+        ],
+        "rank": 20174
+      },
+      {
+        "gloss": "A quadruped of the genus Equus (E. asinus), smaller than the horse, and having a peculiarly harsh bray and long ears. The tame or domestic ass is patient, slow, and sure-footed, and has become the type of obstinacy and stupidity. There are several species of wild asses which are swift-footed.",
+        "label": "noun",
+        "lemmas": [
+          "ass"
+        ],
+        "rank": 21579
+      },
+      {
+        "gloss": "A dull, heavy, stupid fellow; a dolt.",
+        "label": "noun",
+        "lemmas": [
+          "ass"
+        ],
+        "rank": 21580
+      },
+      {
+        "gloss": "a pompous fool",
+        "label": "noun",
+        "lemmas": [
+          "ass"
+        ],
+        "rank": 21582
+      },
+      {
+        "gloss": "hardy and sure-footed animal smaller and with longer ears than the horse",
+        "label": "noun",
+        "lemmas": [
+          "ass"
+        ],
+        "rank": 21583
+      },
+      {
+        "gloss": "slang for sexual intercourse",
+        "label": "noun",
+        "lemmas": [
+          "ass",
+          "fuck",
+          "fucking",
+          "fucks",
+          "nookie",
+          "nookies",
+          "nooky",
+          "screw",
+          "screwing",
+          "screwings",
+          "shag",
+          "shtup"
+        ],
+        "rank": 21584
+      },
+      {
+        "gloss": "a bachelor's degree in architecture",
+        "label": "noun",
+        "lemmas": [
+          "bsarch"
+        ],
+        "rank": 26165
+      },
+      {
+        "gloss": "give away information about somebody",
+        "label": "verb",
+        "lemmas": [
+          "betray",
+          "denounce",
+          "grass",
+          "rat",
+          "shit",
+          "shop",
+          "snitch",
+          "stag"
+        ],
+        "rank": 34021
+      },
+      {
+        "gloss": "one who reveals confidential information to the police or other authority",
+        "label": "noun",
+        "lemmas": [
+          "betrayer",
+          "betrayers",
+          "blabber",
+          "blabbers",
+          "informer",
+          "informers",
+          "rat",
+          "squealer",
+          "squealers"
+        ],
+        "rank": 34028
+      },
+      {
+        "gloss": "someone who works (or provides workers) during a strike",
+        "label": "noun",
+        "lemmas": [
+          "blackleg",
+          "blacklegs",
+          "rat",
+          "scab",
+          "scabes",
+          "scabs",
+          "strikebreaker",
+          "strikebreakers"
+        ],
+        "rank": 36896
+      },
+      {
+        "gloss": "take the place of work of someone on strike",
+        "label": "verb",
+        "lemmas": [
+          "blackleg",
+          "fink",
+          "rat",
+          "scab"
+        ],
+        "rank": 36897
+      },
+      {
+        "gloss": "(of a surface) not written or printed on",
+        "label": "adjective",
+        "lemmas": [
+          "blank",
+          "blankes",
+          "blanks",
+          "clean",
+          "white"
+        ],
+        "rank": 37160
+      },
+      {
+        "gloss": "a person who is deemed to be despicable or contemptible",
+        "label": "noun",
+        "lemmas": [
+          "bum",
+          "crumb",
+          "git",
+          "gits",
+          "lowlife",
+          "lowlifes",
+          "puke",
+          "pukes",
+          "rat",
+          "rotter",
+          "rotters",
+          "scumbag",
+          "scumbags",
+          "skunk",
+          "skunks",
+          "stinker",
+          "stinkers",
+          "stinkpot",
+          "stinkpots"
+        ],
+        "rank": 46633
+      },
+      {
+        "gloss": "a demand",
+        "label": "noun",
+        "lemmas": [
+          "call",
+          "claim"
+        ],
+        "rank": 49716
+      },
+      {
+        "gloss": "To ask for, or seek to obtain, by virtue of authority, right, or supposed right; to challenge as a right; to demand as due.",
+        "label": "verb",
+        "lemmas": [
+          "claim"
+        ],
+        "rank": 63731
+      },
+      {
+        "gloss": "To proclaim.",
+        "label": "verb",
+        "lemmas": [
+          "claim"
+        ],
+        "rank": 63732
+      },
+      {
+        "gloss": "To call or name.",
+        "label": "verb",
+        "lemmas": [
+          "claim"
+        ],
+        "rank": 63733
+      },
+      {
+        "gloss": "To assert; to maintain.",
+        "label": "verb",
+        "lemmas": [
+          "claim"
+        ],
+        "rank": 63734
+      },
+      {
+        "gloss": "To be entitled to anything; to deduce a right or title; to have a claim.",
+        "label": "verb",
+        "lemmas": [
+          "claim"
+        ],
+        "rank": 63735
+      },
+      {
+        "gloss": "A demand of a right or supposed right; a calling on another for something due or supposed to be due; an assertion of a right or fact.",
+        "label": "noun",
+        "lemmas": [
+          "claim"
+        ],
+        "rank": 63736
+      },
+      {
+        "gloss": "A right to claim or demand something; a title to any debt, privilege, or other thing in possession of another; also, a title to anything which another should give or concede to, or confer on, the claimant.",
+        "label": "noun",
+        "lemmas": [
+          "claim"
+        ],
+        "rank": 63737
+      },
+      {
+        "gloss": "The thing claimed or demanded; that (as land) to which any one intends to establish a right; as a settler's claim; a miner's claim.",
+        "label": "noun",
+        "lemmas": [
+          "claim"
+        ],
+        "rank": 63738
+      },
+      {
+        "gloss": "A loud call.",
+        "label": "noun",
+        "lemmas": [
+          "claim"
+        ],
+        "rank": 63739
+      },
+      {
+        "gloss": "an assertion of a right (as to money or property)",
+        "label": "noun",
+        "lemmas": [
+          "claim",
+          "claimes",
+          "claims"
+        ],
+        "rank": 63740
+      },
+      {
+        "gloss": "an assertion that something is true or factual",
+        "label": "noun",
+        "lemmas": [
+          "claim"
+        ],
+        "rank": 63741
+      },
+      {
+        "gloss": "demand for something as rightful or due",
+        "label": "noun",
+        "lemmas": [
+          "claim"
+        ],
+        "rank": 63742
+      },
+      {
+        "gloss": "an informal right to something",
+        "label": "noun",
+        "lemmas": [
+          "claim",
+          "title"
+        ],
+        "rank": 63743
+      },
+      {
+        "gloss": "an established or recognized right",
+        "label": "noun",
+        "lemmas": [
+          "claim",
+          "title"
+        ],
+        "rank": 63744
+      },
+      {
+        "gloss": "assert or affirm strongly; state to be true or existing",
+        "label": "verb",
+        "lemmas": [
+          "claim"
+        ],
+        "rank": 63746
+      },
+      {
+        "gloss": "ask for legally or make a legal claim to, as of debts, for example",
+        "label": "verb",
+        "lemmas": [
+          "claim"
+        ],
+        "rank": 63748
+      },
+      {
+        "gloss": "lay claim to; as of an idea",
+        "label": "verb",
+        "lemmas": [
+          "claim",
+          "take"
+        ],
+        "rank": 63749
+      },
+      {
+        "gloss": "take as an undesirable consequence of some event or state of affairs",
+        "label": "verb",
+        "lemmas": [
+          "claim",
+          "exact",
+          "take"
+        ],
+        "rank": 63750
+      },
+      {
+        "gloss": "Free from dirt or filth; as, clean clothes.",
+        "label": "adjective",
+        "lemmas": [
+          "clean"
+        ],
+        "rank": 64509
+      },
+      {
+        "gloss": "Free from that which is useless or injurious; without defects; as, clean land; clean timber.",
+        "label": "adjective",
+        "lemmas": [
+          "clean"
+        ],
+        "rank": 64510
+      },
+      {
+        "gloss": "Free from awkwardness; not bungling; adroit; dexterous; as, aclean trick; a clean leap over a fence.",
+        "label": "adjective",
+        "lemmas": [
+          "clean"
+        ],
+        "rank": 64511
+      },
+      {
+        "gloss": "Free from errors and vulgarisms; as, a clean style.",
+        "label": "adjective",
+        "lemmas": [
+          "clean"
+        ],
+        "rank": 64512
+      },
+      {
+        "gloss": "Free from restraint or neglect; complete; entire.",
+        "label": "adjective",
+        "lemmas": [
+          "clean"
+        ],
+        "rank": 64513
+      },
+      {
+        "gloss": "Free from moral defilement; sinless; pure.",
+        "label": "adjective",
+        "lemmas": [
+          "clean"
+        ],
+        "rank": 64514
+      },
+      {
+        "gloss": "Free from ceremonial defilement.",
+        "label": "adjective",
+        "lemmas": [
+          "clean"
+        ],
+        "rank": 64515
+      },
+      {
+        "gloss": "Free from that which is corrupting to the morals; pure in tone; healthy.",
+        "label": "adjective",
+        "lemmas": [
+          "clean"
+        ],
+        "rank": 64516
+      },
+      {
+        "gloss": "Well-proportioned; shapely; as, clean limbs.",
+        "label": "adjective",
+        "lemmas": [
+          "clean"
+        ],
+        "rank": 64517
+      },
+      {
+        "gloss": "Without limitation or remainder; quite; perfectly; wholly; entirely.",
+        "label": "adverb",
+        "lemmas": [
+          "clean"
+        ],
+        "rank": 64518
+      },
+      {
+        "gloss": "Without miscarriage; not bunglingly; dexterously.",
+        "label": "adverb",
+        "lemmas": [
+          "clean"
+        ],
+        "rank": 64519
+      },
+      {
+        "gloss": "To render clean; to free from whatever is foul, offensive, or extraneous; to purify; to cleanse.",
+        "label": "adjective",
+        "lemmas": [
+          "clean"
+        ],
+        "rank": 64520
+      },
+      {
+        "gloss": "free from dirt or impurities; or having clean habits",
+        "label": "adjective",
+        "lemmas": [
+          "clean",
+          "cleanes",
+          "cleans"
+        ],
+        "rank": 64521
+      },
+      {
+        "gloss": "free of restrictions or qualifications",
+        "label": "adjective",
+        "lemmas": [
+          "clean",
+          "clear"
+        ],
+        "rank": 64522
+      },
+      {
+        "gloss": "(of sound or color) free from anything that dulls or dims",
+        "label": "adjective",
+        "lemmas": [
+          "clean",
+          "clear",
+          "light",
+          "unclouded"
+        ],
+        "rank": 64523
+      },
+      {
+        "gloss": "free from impurities",
+        "label": "adjective",
+        "lemmas": [
+          "clean",
+          "fresh"
+        ],
+        "rank": 64524
+      },
+      {
+        "gloss": "(of a record) having no marks of discredit or offense",
+        "label": "adjective",
+        "lemmas": [
+          "clean"
+        ],
+        "rank": 64525
+      },
+      {
+        "gloss": "ritually clean or pure",
+        "label": "adjective",
+        "lemmas": [
+          "clean"
+        ],
+        "rank": 64526
+      },
+      {
+        "gloss": "not spreading pollution or contamination; especially radioactive contamination",
+        "label": "adjective",
+        "lemmas": [
+          "clean",
+          "uncontaminating"
+        ],
+        "rank": 64527
+      },
+      {
+        "gloss": "(of behavior or especially language) free from objectionable elements; fit for all observers",
+        "label": "adjective",
+        "lemmas": [
+          "clean",
+          "unobjectionable"
+        ],
+        "rank": 64528
+      },
+      {
+        "gloss": "free from sepsis or infection",
+        "label": "adjective",
+        "lemmas": [
+          "clean",
+          "uninfected"
+        ],
+        "rank": 64529
+      },
+      {
+        "gloss": "morally pure",
+        "label": "adjective",
+        "lemmas": [
+          "clean"
+        ],
+        "rank": 64530
+      },
+      {
+        "gloss": "(of a manuscript) having few alterations or corrections",
+        "label": "adjective",
+        "lemmas": [
+          "clean",
+          "fair"
+        ],
+        "rank": 64531
+      },
+      {
+        "gloss": "exhibiting or calling for sportsmanship or fair play",
+        "label": "adjective",
+        "lemmas": [
+          "clean",
+          "sporting",
+          "sportsmanlike",
+          "sporty"
+        ],
+        "rank": 64533
+      },
+      {
+        "gloss": "without difficulties or problems",
+        "label": "adjective",
+        "lemmas": [
+          "clean"
+        ],
+        "rank": 64534
+      },
+      {
+        "gloss": "thorough and without qualification",
+        "label": "adjective",
+        "lemmas": [
+          "clean"
+        ],
+        "rank": 64535
+      },
+      {
+        "gloss": "not carrying concealed weapons",
+        "label": "adjective",
+        "lemmas": [
+          "clean"
+        ],
+        "rank": 64536
+      },
+      {
+        "gloss": "free from clumsiness; precisely or deftly executed",
+        "label": "adjective",
+        "lemmas": [
+          "clean",
+          "neat"
+        ],
+        "rank": 64537
+      },
+      {
+        "gloss": "free of drugs",
+        "label": "adjective",
+        "lemmas": [
+          "clean"
+        ],
+        "rank": 64538
+      },
+      {
+        "gloss": "a weightlift in which the barbell is lifted to shoulder height and then jerked overhead",
+        "label": "noun",
+        "lemmas": [
+          "clean"
+        ],
+        "rank": 64539
+      },
+      {
+        "gloss": "completely; used as intensifiers",
+        "label": "adverb",
+        "lemmas": [
+          "clean",
+          "plum",
+          "plumb"
+        ],
+        "rank": 64540
+      },
+      {
+        "gloss": "in conformity with the rules or laws and without fraud or cheating",
+        "label": "adverb",
+        "lemmas": [
+          "clean",
+          "fair",
+          "fairly"
+        ],
+        "rank": 64541
+      },
+      {
+        "gloss": "make clean by removing dirt, filth, or unwanted substances from",
+        "label": "verb",
+        "lemmas": [
+          "clean"
+        ],
+        "rank": 64542
+      },
+      {
+        "gloss": "remove unwanted substances from, such as feathers or pits",
+        "label": "verb",
+        "lemmas": [
+          "clean",
+          "pick"
+        ],
+        "rank": 64543
+      },
+      {
+        "gloss": "clean and tidy up the house",
+        "label": "verb",
+        "lemmas": [
+          "clean",
+          "houseclean"
+        ],
+        "rank": 64544
+      },
+      {
+        "gloss": "clean one's body or parts thereof, as by washing",
+        "label": "verb",
+        "lemmas": [
+          "clean",
+          "cleanse"
+        ],
+        "rank": 64545
+      },
+      {
+        "gloss": "be cleanable",
+        "label": "verb",
+        "lemmas": [
+          "clean"
+        ],
+        "rank": 64546
+      },
+      {
+        "gloss": "deprive wholly of money in a gambling game, robbery, etc.",
+        "label": "verb",
+        "lemmas": [
+          "clean"
+        ],
+        "rank": 64547
+      },
+      {
+        "gloss": "remove all contents or possession from, or empty completely",
+        "label": "verb",
+        "lemmas": [
+          "clean",
+          "strip"
+        ],
+        "rank": 64548
+      },
+      {
+        "gloss": "remove while making clean",
+        "label": "verb",
+        "lemmas": [
+          "clean"
+        ],
+        "rank": 64549
+      },
+      {
+        "gloss": "remove unwanted substances from",
+        "label": "verb",
+        "lemmas": [
+          "clean",
+          "scavenge"
+        ],
+        "rank": 64550
+      },
+      {
+        "gloss": "remove shells or husks from",
+        "label": "verb",
+        "lemmas": [
+          "clean"
+        ],
+        "rank": 64551
+      },
+      {
+        "gloss": "hang loosely or laxly",
+        "label": "verb",
+        "lemmas": [
+          "droop",
+          "loll"
+        ],
+        "rank": 105382
+      },
+      {
+        "gloss": "therapy that uses a local electric current to introduce the ions of a medicine into the tissues",
+        "label": "noun",
+        "lemmas": [
+          "emda",
+          "iontophoresis",
+          "iontotherapy"
+        ],
+        "rank": 110561
+      },
+      {
+        "gloss": "a member of an Iroquoian people formerly living on the south shore of Lake Erie in northern Ohio and northwest Pennsylvania and western New York",
+        "label": "noun",
+        "lemmas": [
+          "erie",
+          "eries"
+        ],
+        "rank": 116529
+      },
+      {
+        "gloss": "the 4th largest of the Great Lakes; it is linked to the Hudson River by the New York State Barge Canal",
+        "label": "noun",
+        "lemmas": [
+          "erie"
+        ],
+        "rank": 116530
+      },
+      {
+        "gloss": "a port city on Lake Erie in northwestern Pennsylvania",
+        "label": "noun",
+        "lemmas": [
+          "erie"
+        ],
+        "rank": 116531
+      },
+      {
+        "gloss": "(computer) a socket in a microcomputer that will accept a plug-in circuit board",
+        "label": "noun",
+        "lemmas": [
+          "slot"
+        ],
+        "rank": 120622
+      },
+      {
+        "gloss": "receive a specified treatment (abstract)",
+        "label": "verb",
+        "lemmas": [
+          "find",
+          "get",
+          "incur",
+          "obtain",
+          "receive"
+        ],
+        "rank": 129212
+      },
+      {
+        "gloss": "a person who tends a flock of goats",
+        "label": "noun",
+        "lemmas": [
+          "goatherd",
+          "goatherds"
+        ],
+        "rank": 150256
+      },
+      {
+        "gloss": "a place of business with equipment and facilities for exercising and improving physical fitness",
+        "label": "noun",
+        "lemmas": [
+          "spa"
+        ],
+        "rank": 160223
+      },
+      {
+        "gloss": "be valid, applicable, or true",
+        "label": "verb",
+        "lemmas": [
+          "hold",
+          "obtain",
+          "prevail"
+        ],
+        "rank": 165114
+      },
+      {
+        "gloss": "socks and stockings and tights collectively (the British include underwear)",
+        "label": "noun",
+        "lemmas": [
+          "hose",
+          "hoses",
+          "hosieries",
+          "hosiery"
+        ],
+        "rank": 167222
+      },
+      {
+        "gloss": "a camp defended by a circular formation of wagons",
+        "label": "noun",
+        "lemmas": [
+          "laager",
+          "laagers",
+          "lager",
+          "lagers"
+        ],
+        "rank": 192350
+      },
+      {
+        "gloss": "A game of ball, originating among the North American Indians, now the popular field sport of Canada, and played also in England and the United States. Each player carries a long-handled racket, called a \"crosse\". The ball is not handled but caught with the crosse and carried on it, or tossed from it, the object being to carry it or throw it through one of the goals placed at opposite ends of the field.",
+        "label": "noun",
+        "lemmas": [
+          "lacrosse"
+        ],
+        "rank": 192850
+      },
+      {
+        "gloss": "a game invented by American Indians; now played by two teams who use long-handled rackets to catch and carry and throw the ball toward the opponents' goal",
+        "label": "noun",
+        "lemmas": [
+          "lacrosse"
+        ],
+        "rank": 192851
+      },
+      {
+        "gloss": "Lager beer.",
+        "label": "noun",
+        "lemmas": [
+          "lager"
+        ],
+        "rank": 193212
+      },
+      {
+        "gloss": "a general term for beer made with bottom fermenting yeast (usually by decoction mashing); originally it was brewed in March or April and matured until September",
+        "label": "noun",
+        "lemmas": [
+          "lager"
+        ],
+        "rank": 193214
+      },
+      {
+        "gloss": "light in a transparent protective case",
+        "label": "noun",
+        "lemmas": [
+          "lantern",
+          "lanterns"
+        ],
+        "rank": 194190
+      },
+      {
+        "gloss": "To act lazily or indolently; to recline; to lean; to throw one's self down; to lie at ease.",
+        "label": "verb",
+        "lemmas": [
+          "loll"
+        ],
+        "rank": 202841
+      },
+      {
+        "gloss": "To hand extended from the mouth, as the tongue of an ox or a log when heated with labor or exertion.",
+        "label": "verb",
+        "lemmas": [
+          "loll"
+        ],
+        "rank": 202842
+      },
+      {
+        "gloss": "To let the tongue hang from the mouth, as an ox, dog, or other animal, when heated by labor; as, the ox stood lolling in the furrow.",
+        "label": "verb",
+        "lemmas": [
+          "loll"
+        ],
+        "rank": 202843
+      },
+      {
+        "gloss": "To let hang from the mouth, as the tongue.",
+        "label": "verb",
+        "lemmas": [
+          "loll"
+        ],
+        "rank": 202844
+      },
+      {
+        "gloss": "small drought-resistant sorghums having large yellow or whitish grains",
+        "label": "noun",
+        "lemmas": [
+          "milo",
+          "milos"
+        ],
+        "rank": 217309
+      },
+      {
+        "gloss": "the brightest star in Ursa Minor; at the end of the handle of the Little Dipper; the northern axis of the earth points toward it",
+        "label": "noun",
+        "lemmas": [
+          "polaris",
+          "polarises",
+          "polestar",
+          "polestars"
+        ],
+        "rank": 232106
+      },
+      {
+        "gloss": "To hold; to keep; to possess.",
+        "label": "verb",
+        "lemmas": [
+          "obtain"
+        ],
+        "rank": 234579
+      },
+      {
+        "gloss": "To get hold of by effort; to gain possession of; to procure; to acquire, in any way.",
+        "label": "verb",
+        "lemmas": [
+          "obtain"
+        ],
+        "rank": 234580
+      },
+      {
+        "gloss": "To become held; to gain or have a firm footing; to be recognized or established; to subsist; to become prevalent or general; to prevail; as, the custom obtains of going to the seashore in summer.",
+        "label": "verb",
+        "lemmas": [
+          "obtain"
+        ],
+        "rank": 234581
+      },
+      {
+        "gloss": "To prevail; to succeed.",
+        "label": "verb",
+        "lemmas": [
+          "obtain"
+        ],
+        "rank": 234582
+      },
+      {
+        "gloss": "come into possession of",
+        "label": "verb",
+        "lemmas": [
+          "obtain"
+        ],
+        "rank": 234583
+      },
+      {
+        "gloss": "leaf or strip from a leaf of the talipot palm used in India for writing paper",
+        "label": "noun",
+        "lemmas": [
+          "ola",
+          "olas",
+          "olla",
+          "ollas"
+        ],
+        "rank": 236070
+      },
+      {
+        "gloss": "A pot or jar having a wide mouth; a cinerary urn, especially one of baked clay.",
+        "label": "noun",
+        "lemmas": [
+          "olla"
+        ],
+        "rank": 236484
+      },
+      {
+        "gloss": "A dish of stewed meat; an olio; an olla-podrida.",
+        "label": "noun",
+        "lemmas": [
+          "olla"
+        ],
+        "rank": 236485
+      },
+      {
+        "gloss": "a slot machine that is used for gambling",
+        "label": "noun",
+        "lemmas": [
+          "slot"
+        ],
+        "rank": 236946
+      },
+      {
+        "gloss": "The rod used in ramming home the charge in a muzzle-loading firearm.",
+        "label": "noun",
+        "lemmas": [
+          "ramrod"
+        ],
+        "rank": 278697
+      },
+      {
+        "gloss": "a rod used to ram the charge into a muzzle-loading firearm",
+        "label": "noun",
+        "lemmas": [
+          "ramrod",
+          "ramrods"
+        ],
+        "rank": 278698
+      },
+      {
+        "gloss": "a harshly demanding overseer",
+        "label": "noun",
+        "lemmas": [
+          "ramrod"
+        ],
+        "rank": 278699
+      },
+      {
+        "gloss": "a rod used to clean the barrel of a firearm",
+        "label": "noun",
+        "lemmas": [
+          "ramrod"
+        ],
+        "rank": 278700
+      },
+      {
+        "gloss": "One of several species of small rodents of the genus Mus and allied genera, larger than mice, that infest houses, stores, and ships, especially the Norway, or brown, rat (M. decumanus), the black rat (M. rattus), and the roof rat (M. Alexandrinus). These were introduced into America from the Old World.",
+        "label": "noun",
+        "lemmas": [
+          "rat"
+        ],
+        "rank": 279387
+      },
+      {
+        "gloss": "A round and tapering mass of hair, or similar material, used by women to support the puffs and rolls of their natural hair.",
+        "label": "noun",
+        "lemmas": [
+          "rat"
+        ],
+        "rank": 279388
+      },
+      {
+        "gloss": "One who deserts his party or associates; hence, in the trades, one who works for lower wages than those prescribed by a trades union.",
+        "label": "noun",
+        "lemmas": [
+          "rat"
+        ],
+        "rank": 279389
+      },
+      {
+        "gloss": "In English politics, to desert one's party from interested motives; to forsake one's associates for one's own advantage; in the trades, to work for less wages, or on other conditions, than those established by a trades union.",
+        "label": "verb",
+        "lemmas": [
+          "rat"
+        ],
+        "rank": 279390
+      },
+      {
+        "gloss": "To catch or kill rats.",
+        "label": "verb",
+        "lemmas": [
+          "rat"
+        ],
+        "rank": 279391
+      },
+      {
+        "gloss": "any of various long-tailed rodents similar to but larger than a mouse",
+        "label": "noun",
+        "lemmas": [
+          "rat",
+          "rats"
+        ],
+        "rank": 279392
+      },
+      {
+        "gloss": "a pad (usually made of hair) worn as part of a woman's coiffure",
+        "label": "noun",
+        "lemmas": [
+          "rat"
+        ],
+        "rank": 279396
+      },
+      {
+        "gloss": "desert one's party or group of friends, for example, for one's personal advantage",
+        "label": "verb",
+        "lemmas": [
+          "rat"
+        ],
+        "rank": 279397
+      },
+      {
+        "gloss": "employ scabs or strike breakers in",
+        "label": "verb",
+        "lemmas": [
+          "rat"
+        ],
+        "rank": 279398
+      },
+      {
+        "gloss": "give (hair) the appearance of being fuller by using a rat",
+        "label": "verb",
+        "lemmas": [
+          "rat"
+        ],
+        "rank": 279400
+      },
+      {
+        "gloss": "catch rats, especially with dogs",
+        "label": "verb",
+        "lemmas": [
+          "rat"
+        ],
+        "rank": 279401
+      },
+      {
+        "gloss": "One who rates or estimates.",
+        "label": "noun",
+        "lemmas": [
+          "rater",
+          "raters"
+        ],
+        "rank": 279498
+      },
+      {
+        "gloss": "One who rates or scolds.",
+        "label": "noun",
+        "lemmas": [
+          "rater"
+        ],
+        "rank": 279499
+      },
+      {
+        "gloss": "a fashionable hotel usually in a resort area",
+        "label": "noun",
+        "lemmas": [
+          "spa"
+        ],
+        "rank": 287478
+      },
+      {
+        "gloss": "One who rises; as, an early riser.",
+        "label": "noun",
+        "lemmas": [
+          "riser"
+        ],
+        "rank": 291469
+      },
+      {
+        "gloss": "The upright piece of a step, from tread to tread.",
+        "label": "noun",
+        "lemmas": [
+          "riser"
+        ],
+        "rank": 291470
+      },
+      {
+        "gloss": "Any small upright face, as of a seat, platform, veranda, or the like.",
+        "label": "noun",
+        "lemmas": [
+          "riser"
+        ],
+        "rank": 291471
+      },
+      {
+        "gloss": "A shaft excavated from below upward.",
+        "label": "noun",
+        "lemmas": [
+          "riser"
+        ],
+        "rank": 291472
+      },
+      {
+        "gloss": "A feed head. See under Feed, n.",
+        "label": "noun",
+        "lemmas": [
+          "riser"
+        ],
+        "rank": 291473
+      },
+      {
+        "gloss": "a person who rises (especially from bed)",
+        "label": "noun",
+        "lemmas": [
+          "riser",
+          "risers"
+        ],
+        "rank": 291474
+      },
+      {
+        "gloss": "a vertical pipe in a building",
+        "label": "noun",
+        "lemmas": [
+          "riser"
+        ],
+        "rank": 291475
+      },
+      {
+        "gloss": "structural member consisting of the vertical part of a stair or step",
+        "label": "noun",
+        "lemmas": [
+          "riser"
+        ],
+        "rank": 291476
+      },
+      {
+        "gloss": "United States golfer known for the graceful arc of his swing (1912-2002)",
+        "label": "noun",
+        "lemmas": [
+          "snead",
+          "sneads"
+        ],
+        "rank": 297875
+      },
+      {
+        "gloss": "a member of a Slavic people who settled in Serbia and neighboring areas in the 6th and 7th centuries",
+        "label": "noun",
+        "lemmas": [
+          "serb",
+          "serbian",
+          "serbs"
+        ],
+        "rank": 307187
+      },
+      {
+        "gloss": "A broad, flat, wooden bar; a slat or sloat.",
+        "label": "noun",
+        "lemmas": [
+          "slot"
+        ],
+        "rank": 317211
+      },
+      {
+        "gloss": "A bolt or bar for fastening a door.",
+        "label": "noun",
+        "lemmas": [
+          "slot"
+        ],
+        "rank": 317212
+      },
+      {
+        "gloss": "A narrow depression, perforation, or aperture; esp., one for the reception of a piece fitting or sliding in it.",
+        "label": "noun",
+        "lemmas": [
+          "slot"
+        ],
+        "rank": 317213
+      },
+      {
+        "gloss": "To shut with violence; to slam; as, to slot a door.",
+        "label": "verb",
+        "lemmas": [
+          "slot"
+        ],
+        "rank": 317214
+      },
+      {
+        "gloss": "The track of a deer; hence, a track of any kind.",
+        "label": "noun",
+        "lemmas": [
+          "slot"
+        ],
+        "rank": 317215
+      },
+      {
+        "gloss": "a position in a grammatical linguistic construction in which a variety of alternative units are interchangeable",
+        "label": "noun",
+        "lemmas": [
+          "slot",
+          "slots"
+        ],
+        "rank": 317216
+      },
+      {
+        "gloss": "a small slit (as for inserting a coin or depositing mail)",
+        "label": "noun",
+        "lemmas": [
+          "slot"
+        ],
+        "rank": 317217
+      },
+      {
+        "gloss": "a time assigned on a schedule or agenda",
+        "label": "noun",
+        "lemmas": [
+          "slot"
+        ],
+        "rank": 317218
+      },
+      {
+        "gloss": "a position in a hierarchy or organization",
+        "label": "noun",
+        "lemmas": [
+          "slot"
+        ],
+        "rank": 317219
+      },
+      {
+        "gloss": "the trail of an animal (especially a deer)",
+        "label": "noun",
+        "lemmas": [
+          "slot"
+        ],
+        "rank": 317220
+      },
+      {
+        "gloss": "assign a time slot",
+        "label": "verb",
+        "lemmas": [
+          "slot"
+        ],
+        "rank": 317223
+      },
+      {
+        "gloss": "A spring or mineral water; -- so called from a place of this name in Belgium.",
+        "label": "noun",
+        "lemmas": [
+          "spa"
+        ],
+        "rank": 322355
+      },
+      {
+        "gloss": "a health resort near a spring or at the seaside",
+        "label": "noun",
+        "lemmas": [
+          "spa",
+          "spaes",
+          "spas"
+        ],
+        "rank": 322356
+      },
+      {
+        "gloss": "a town in western Wisconsin on the Mississippi River",
+        "label": "noun",
+        "lemmas": [
+          "lacrosse",
+          "lacrosses"
+        ],
+        "rank": 192850
+      }
+    ]
+  }
+}

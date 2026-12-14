@@ -1,0 +1,1067 @@
+{
+  "date": "2026-12-27",
+  "seed": 20261229,
+  "puzzle": {
+    "schemaVersion": 1,
+    "id": "seed-20261229",
+    "title": "",
+    "author": "",
+    "rows": 10,
+    "cols": 10,
+    "grid": [
+      "ASAP#PUCK#",
+      "STRIKEZONE",
+      "PORCUPINES",
+      "#TOED##EWE",
+      "#SWAZI####",
+      "####UNCLE#",
+      "TSA##UNAU#",
+      "INFERRIBLE",
+      "BURGUNDIES",
+      "#GLOB#AARP"
+    ],
+    "rebus": {},
+    "clues": {
+      "across": [
+        {
+          "number": 1,
+          "text": "as soon as possible"
+        },
+        {
+          "number": 5,
+          "text": "a mischievous sprite of English folklore"
+        },
+        {
+          "number": 9,
+          "text": "(baseball) the area over home plate between a batter's knees and shoulders through which a pitch must pass in order to be called a strike"
+        },
+        {
+          "number": 12,
+          "text": "meat patties rolled in rice and simmered in a tomato sauce"
+        },
+        {
+          "number": 13,
+          "text": "having a toe or toes of a specified kind; often used in combination"
+        },
+        {
+          "number": 14,
+          "text": "a member of a people living in southern Benin and Togo and southeastern Ghana"
+        },
+        {
+          "number": 15,
+          "text": "of or relating to or characteristic of Swaziland or its people or their language"
+        },
+        {
+          "number": 17,
+          "text": "the brother of your father or mother; the husband of your aunt"
+        },
+        {
+          "number": 21,
+          "text": "an agency established in 2001 to safeguard United States transportation systems and insure safe air travel"
+        },
+        {
+          "number": 24,
+          "text": "a sloth of Central America that has two long claws on each forefoot and three long claws on each hindfoot"
+        },
+        {
+          "number": 25,
+          "text": "Inferable."
+        },
+        {
+          "number": 29,
+          "text": "Plural. a former province of eastern France that is famous for its wines"
+        },
+        {
+          "number": 30,
+          "text": "a compact mass"
+        },
+        {
+          "number": 31,
+          "text": "an association of people to promote the welfare of senior citizens"
+        }
+      ],
+      "down": [
+        {
+          "number": 1,
+          "text": "of southern Europe; similar to but smaller than the adder"
+        },
+        {
+          "number": 2,
+          "text": "Plural. A horse."
+        },
+        {
+          "number": 3,
+          "text": "a mark to indicate a direction or relation"
+        },
+        {
+          "number": 4,
+          "text": "a genus of temperate and Arctic evergreen trees (see spruce)"
+        },
+        {
+          "number": 5,
+          "text": "liveliness and energy"
+        },
+        {
+          "number": 6,
+          "text": "a type of submachine gun that is designed and manufactured in Israel"
+        },
+        {
+          "number": 7,
+          "text": "any cone-shaped artifact"
+        },
+        {
+          "number": 8,
+          "text": "of Know."
+        },
+        {
+          "number": 10,
+          "text": "fast-growing vine from eastern Asia having tuberous starchy roots and hairy trifoliate leaves and racemes of purple flowers followed by long hairy pods containing many seeds; grown for fodder and forage and root starch; widespread in the southern United States"
+        },
+        {
+          "number": 11,
+          "text": "the compass point midway between east and southeast"
+        },
+        {
+          "number": 16,
+          "text": "To put in an urn, as the ashes of the dead; hence, to bury; to intomb."
+        },
+        {
+          "number": 18,
+          "text": "One of the peculiar stinging, cells found in Coelenterata; a nematocyst; a lasso cell."
+        },
+        {
+          "number": 19,
+          "text": "See Labium."
+        },
+        {
+          "number": 20,
+          "text": "Swiss mathematician (1707-1783)"
+        },
+        {
+          "number": 21,
+          "text": "a unit of information equal to 1024 gibibytes or 2^40 (1,099,511,627,776) bytes"
+        },
+        {
+          "number": 22,
+          "text": "offering safety; well protected or concealed"
+        },
+        {
+          "number": 23,
+          "text": "a United States Air Force defense laboratory responsible for discovering and developing and integrating fighting technologies for aerospace forces"
+        },
+        {
+          "number": 26,
+          "text": "an inflated feeling of pride in your superiority to others"
+        },
+        {
+          "number": 27,
+          "text": "an unforeseen obstacle"
+        },
+        {
+          "number": 28,
+          "text": "apparent power to perceive things that are not present to the senses"
+        }
+      ]
+    }
+  },
+  "thesaurus": {
+    "senses": [
+      {
+        "gloss": "an association of people to promote the welfare of senior citizens",
+        "label": "noun",
+        "lemmas": [
+          "aarp"
+        ],
+        "rank": 761
+      },
+      {
+        "gloss": "a United States Air Force defense laboratory responsible for discovering and developing and integrating fighting technologies for aerospace forces",
+        "label": "noun",
+        "lemmas": [
+          "afrl"
+        ],
+        "rank": 7086
+      },
+      {
+        "gloss": "A missile weapon of offense, slender, pointed, and usually feathered and barbed, to be shot from a bow.",
+        "label": "noun",
+        "lemmas": [
+          "arrow"
+        ],
+        "rank": 20136
+      },
+      {
+        "gloss": "a mark to indicate a direction or relation",
+        "label": "noun",
+        "lemmas": [
+          "arrow",
+          "arrows",
+          "pointer",
+          "pointers"
+        ],
+        "rank": 20137
+      },
+      {
+        "gloss": "a projectile with a straight thin shaft and an arrowhead on one end and stabilizing vanes on the other; intended to be shot from a bow",
+        "label": "noun",
+        "lemmas": [
+          "arrow"
+        ],
+        "rank": 20138
+      },
+      {
+        "gloss": "as soon as possible",
+        "label": "adverb",
+        "lemmas": [
+          "asap"
+        ],
+        "rank": 20881
+      },
+      {
+        "gloss": "Same as Aspen.",
+        "label": "noun",
+        "lemmas": [
+          "asp"
+        ],
+        "rank": 21345
+      },
+      {
+        "gloss": "A small, hooded, poisonous serpent of Egypt and adjacent countries, whose bite is often fatal. It is the Naja haje. The name is also applied to other poisonous serpents, esp. to Vipera aspis of southern Europe. See Haje.",
+        "label": "noun",
+        "lemmas": [
+          "asp"
+        ],
+        "rank": 21346
+      },
+      {
+        "gloss": "One of several species of poplar bearing this name, especially the Populus tremula, so called from the trembling of its leaves, which move with the slightest impulse of the air.",
+        "label": "noun",
+        "lemmas": [
+          "asp"
+        ],
+        "rank": 21347
+      },
+      {
+        "gloss": "of southern Europe; similar to but smaller than the adder",
+        "label": "noun",
+        "lemmas": [
+          "asp",
+          "asps"
+        ],
+        "rank": 21348
+      },
+      {
+        "gloss": "cobra used by the Pharaohs as a symbol of their power over life and death",
+        "label": "noun",
+        "lemmas": [
+          "asp"
+        ],
+        "rank": 21349
+      },
+      {
+        "gloss": "a compact mass",
+        "label": "noun",
+        "lemmas": [
+          "ball",
+          "chunk",
+          "chunks",
+          "clod",
+          "clods",
+          "clump",
+          "glob",
+          "globes",
+          "globs",
+          "lump",
+          "lumps"
+        ],
+        "rank": 27402
+      },
+      {
+        "gloss": "a former province of eastern France that is famous for its wines",
+        "label": "noun",
+        "lemmas": [
+          "bourgogne",
+          "burgundies",
+          "burgundy"
+        ],
+        "rank": 41731
+      },
+      {
+        "gloss": "cause friction",
+        "label": "verb",
+        "lemmas": [
+          "chafe",
+          "fray",
+          "fret",
+          "rub",
+          "scratch"
+        ],
+        "rank": 57498
+      },
+      {
+        "gloss": "relatively small fast-moving sloth with two long claws on each front foot",
+        "label": "noun",
+        "lemmas": [
+          "unai",
+          "unau"
+        ],
+        "rank": 61439
+      },
+      {
+        "gloss": "a sloth of Central America that has two long claws on each forefoot and three long claws on each hindfoot",
+        "label": "noun",
+        "lemmas": [
+          "unai",
+          "unais",
+          "unau",
+          "unaus"
+        ],
+        "rank": 61440
+      },
+      {
+        "gloss": "apparent power to perceive things that are not present to the senses",
+        "label": "noun",
+        "lemmas": [
+          "clairvoyance",
+          "clairvoyances",
+          "esp",
+          "esps"
+        ],
+        "rank": 63766
+      },
+      {
+        "gloss": "fitting closely but comfortably",
+        "label": "adjective",
+        "lemmas": [
+          "close",
+          "snug"
+        ],
+        "rank": 65630
+      },
+      {
+        "gloss": "One of the peculiar stinging, cells found in Coelenterata; a nematocyst; a lasso cell.",
+        "label": "noun",
+        "lemmas": [
+          "cnida"
+        ],
+        "rank": 66327
+      },
+      {
+        "gloss": "A solid of the form described by the revolution of a right-angled triangle about one of the sides adjacent to the right angle; -- called also a right cone. More generally, any solid having a vertical point and bounded by a surface which is described by a straight line always passing through that vertical point; a solid having a circle for its base and tapering to a point or vertex.",
+        "label": "noun",
+        "lemmas": [
+          "cone"
+        ],
+        "rank": 72548
+      },
+      {
+        "gloss": "Anything shaped more or less like a mathematical cone; as, a volcanic cone, a collection of scoriae around the crater of a volcano, usually heaped up in a conical form.",
+        "label": "noun",
+        "lemmas": [
+          "cone"
+        ],
+        "rank": 72549
+      },
+      {
+        "gloss": "The fruit or strobile of the Coniferae, as of the pine, fir, cedar, and cypress. It is composed of woody scales, each one of which has one or two seeds at its base.",
+        "label": "noun",
+        "lemmas": [
+          "cone"
+        ],
+        "rank": 72550
+      },
+      {
+        "gloss": "A shell of the genus Conus, having a conical form.",
+        "label": "noun",
+        "lemmas": [
+          "cone"
+        ],
+        "rank": 72551
+      },
+      {
+        "gloss": "To render cone-shaped; to bevel like the circular segment of a cone; as, to cone the tires of car wheels.",
+        "label": "verb",
+        "lemmas": [
+          "cone"
+        ],
+        "rank": 72552
+      },
+      {
+        "gloss": "any cone-shaped artifact",
+        "label": "noun",
+        "lemmas": [
+          "cone"
+        ],
+        "rank": 72553
+      },
+      {
+        "gloss": "a shape whose base is a circle and whose sides taper up to a point",
+        "label": "noun",
+        "lemmas": [
+          "cone",
+          "conoid",
+          "conoids"
+        ],
+        "rank": 72554
+      },
+      {
+        "gloss": "cone-shaped mass of ovule- or spore-bearing scales or bracts",
+        "label": "noun",
+        "lemmas": [
+          "cone",
+          "strobile",
+          "strobiles",
+          "strobilus"
+        ],
+        "rank": 72555
+      },
+      {
+        "gloss": "a visual receptor cell in the retina that is sensitive to bright light and to color",
+        "label": "noun",
+        "lemmas": [
+          "cone"
+        ],
+        "rank": 72556
+      },
+      {
+        "gloss": "make cone-shaped",
+        "label": "verb",
+        "lemmas": [
+          "cone"
+        ],
+        "rank": 72557
+      },
+      {
+        "gloss": "enjoying or affording comforting warmth and shelter especially in a small space",
+        "label": "adjective",
+        "lemmas": [
+          "cosies",
+          "cosy",
+          "cozies",
+          "cozy",
+          "snug"
+        ],
+        "rank": 78417
+      },
+      {
+        "gloss": "a small secluded room",
+        "label": "noun",
+        "lemmas": [
+          "cubbies",
+          "cubby",
+          "cubbyhole",
+          "snug",
+          "snuggery"
+        ],
+        "rank": 83477
+      },
+      {
+        "gloss": "the compass point midway between east and southeast",
+        "label": "noun",
+        "lemmas": [
+          "ese",
+          "eses"
+        ],
+        "rank": 107928
+      },
+      {
+        "gloss": "The conscious and permanent subject of all psychical experiences, whether held to be directly known or the product of reflective thought; -- opposed to non-ego.",
+        "label": "noun",
+        "lemmas": [
+          "ego"
+        ],
+        "rank": 109591
+      },
+      {
+        "gloss": "an inflated feeling of pride in your superiority to others",
+        "label": "noun",
+        "lemmas": [
+          "ego",
+          "egos",
+          "egotism"
+        ],
+        "rank": 109592
+      },
+      {
+        "gloss": "your consciousness of your own identity",
+        "label": "noun",
+        "lemmas": [
+          "ego",
+          "self"
+        ],
+        "rank": 109593
+      },
+      {
+        "gloss": "(psychoanalysis) the conscious mind",
+        "label": "noun",
+        "lemmas": [
+          "ego"
+        ],
+        "rank": 109594
+      },
+      {
+        "gloss": "Ease; pleasure.",
+        "label": "noun",
+        "lemmas": [
+          "ese"
+        ],
+        "rank": 117156
+      },
+      {
+        "gloss": "Swiss mathematician (1707-1783)",
+        "label": "noun",
+        "lemmas": [
+          "euler"
+        ],
+        "rank": 118183
+      },
+      {
+        "gloss": "The female of the sheep, and of sheeplike animals.",
+        "label": "noun",
+        "lemmas": [
+          "ewe"
+        ],
+        "rank": 119147
+      },
+      {
+        "gloss": "a member of a people living in southern Benin and Togo and southeastern Ghana",
+        "label": "noun",
+        "lemmas": [
+          "ewe",
+          "ewes"
+        ],
+        "rank": 119148
+      },
+      {
+        "gloss": "a Kwa language spoken by the Ewe in Ghana and Togo and Benin",
+        "label": "noun",
+        "lemmas": [
+          "ewe"
+        ],
+        "rank": 119149
+      },
+      {
+        "gloss": "female sheep",
+        "label": "noun",
+        "lemmas": [
+          "ewe"
+        ],
+        "rank": 119150
+      },
+      {
+        "gloss": "a genus of temperate and Arctic evergreen trees (see spruce)",
+        "label": "noun",
+        "lemmas": [
+          "picea"
+        ],
+        "rank": 145713
+      },
+      {
+        "gloss": "liveliness and energy",
+        "label": "noun",
+        "lemmas": [
+          "ginger",
+          "pep",
+          "pepes",
+          "peppiness",
+          "peppinesses",
+          "peps"
+        ],
+        "rank": 148185
+      },
+      {
+        "gloss": "an unforeseen obstacle",
+        "label": "noun",
+        "lemmas": [
+          "hitch",
+          "rub",
+          "rubes",
+          "rubs",
+          "snag"
+        ],
+        "rank": 158108
+      },
+      {
+        "gloss": "a vulcanized rubber disk 3 inches in diameter that is used instead of a ball in ice hockey",
+        "label": "noun",
+        "lemmas": [
+          "puck"
+        ],
+        "rank": 164838
+      },
+      {
+        "gloss": "Inferable.",
+        "label": "adjective",
+        "lemmas": [
+          "inferrible"
+        ],
+        "rank": 177803
+      },
+      {
+        "gloss": "To put in an urn, as the ashes of the dead; hence, to bury; to intomb.",
+        "label": "verb",
+        "lemmas": [
+          "inurn"
+        ],
+        "rank": 182726
+      },
+      {
+        "gloss": "scrape or rub as if to relieve itching",
+        "label": "verb",
+        "lemmas": [
+          "itch",
+          "rub",
+          "scratch"
+        ],
+        "rank": 184856
+      },
+      {
+        "gloss": "of Know.",
+        "label": "verb",
+        "lemmas": [
+          "knew"
+        ],
+        "rank": 191363
+      },
+      {
+        "gloss": "of Know",
+        "label": "verb",
+        "lemmas": [
+          "knew"
+        ],
+        "rank": 191364
+      },
+      {
+        "gloss": "fast-growing vine from eastern Asia having tuberous starchy roots and hairy trifoliate leaves and racemes of purple flowers followed by long hairy pods containing many seeds; grown for fodder and forage and root starch; widespread in the southern United States",
+        "label": "noun",
+        "lemmas": [
+          "kudzu",
+          "kudzus"
+        ],
+        "rank": 192109
+      },
+      {
+        "gloss": "See Labium.",
+        "label": "noun",
+        "lemmas": [
+          "labia"
+        ],
+        "rank": 192402
+      },
+      {
+        "gloss": "of Labium",
+        "label": "noun",
+        "lemmas": [
+          "labia"
+        ],
+        "rank": 192403
+      },
+      {
+        "gloss": "A genus of coniferous trees of the northen hemisphere, including the Norway spruce and the American black and white spruces. These trees have pendent cones, which do not readily fall to pieces, in this and other respects differing from the firs.",
+        "label": "noun",
+        "lemmas": [
+          "picea"
+        ],
+        "rank": 255279
+      },
+      {
+        "gloss": "meat patties rolled in rice and simmered in a tomato sauce",
+        "label": "noun",
+        "lemmas": [
+          "porcupines"
+        ],
+        "rank": 263059
+      },
+      {
+        "gloss": "A celebrated fairy, \"the merry wanderer of the night;\" -- called also Robin Goodfellow, Friar Rush, Pug, etc.",
+        "label": "noun",
+        "lemmas": [
+          "puck"
+        ],
+        "rank": 272701
+      },
+      {
+        "gloss": "The goatsucker.",
+        "label": "noun",
+        "lemmas": [
+          "puck"
+        ],
+        "rank": 272702
+      },
+      {
+        "gloss": "a mischievous sprite of English folklore",
+        "label": "noun",
+        "lemmas": [
+          "puck",
+          "pucks"
+        ],
+        "rank": 272703
+      },
+      {
+        "gloss": "To subject (a body) to the action of something moving over its surface with pressure and friction, especially to the action of something moving back and forth; as, to rub the flesh with the hand; to rub wood with sandpaper.",
+        "label": "verb",
+        "lemmas": [
+          "rub"
+        ],
+        "rank": 294410
+      },
+      {
+        "gloss": "To move over the surface of (a body) with pressure and friction; to graze; to chafe; as, the boat rubs the ground.",
+        "label": "verb",
+        "lemmas": [
+          "rub"
+        ],
+        "rank": 294411
+      },
+      {
+        "gloss": "To cause (a body) to move with pressure and friction along a surface; as, to rub the hand over the body.",
+        "label": "verb",
+        "lemmas": [
+          "rub"
+        ],
+        "rank": 294412
+      },
+      {
+        "gloss": "To spread a substance thinly over; to smear.",
+        "label": "verb",
+        "lemmas": [
+          "rub"
+        ],
+        "rank": 294413
+      },
+      {
+        "gloss": "To scour; to burnish; to polish; to brighten; to cleanse; -- often with up or over; as, to rub up silver.",
+        "label": "verb",
+        "lemmas": [
+          "rub"
+        ],
+        "rank": 294414
+      },
+      {
+        "gloss": "To hinder; to cross; to thwart.",
+        "label": "verb",
+        "lemmas": [
+          "rub"
+        ],
+        "rank": 294415
+      },
+      {
+        "gloss": "To move along the surface of a body with pressure; to grate; as, a wheel rubs against the gatepost.",
+        "label": "verb",
+        "lemmas": [
+          "rub"
+        ],
+        "rank": 294416
+      },
+      {
+        "gloss": "To fret; to chafe; as, to rub upon a sore.",
+        "label": "verb",
+        "lemmas": [
+          "rub"
+        ],
+        "rank": 294417
+      },
+      {
+        "gloss": "To move or pass with difficulty; as, to rub through woods, as huntsmen; to rub through the world.",
+        "label": "verb",
+        "lemmas": [
+          "rub"
+        ],
+        "rank": 294418
+      },
+      {
+        "gloss": "The act of rubbing; friction.",
+        "label": "noun",
+        "lemmas": [
+          "rub"
+        ],
+        "rank": 294419
+      },
+      {
+        "gloss": "That which rubs; that which tends to hinder or obstruct motion or progress; hindrance; obstruction, an impediment; especially, a difficulty or obstruction hard to overcome; a pinch.",
+        "label": "noun",
+        "lemmas": [
+          "rub"
+        ],
+        "rank": 294420
+      },
+      {
+        "gloss": "Inequality of surface, as of the ground in the game of bowls; unevenness.",
+        "label": "noun",
+        "lemmas": [
+          "rub"
+        ],
+        "rank": 294421
+      },
+      {
+        "gloss": "Something grating to the feelings; sarcasm; joke; as, a hard rub.",
+        "label": "noun",
+        "lemmas": [
+          "rub"
+        ],
+        "rank": 294422
+      },
+      {
+        "gloss": "Imperfection; failing; fault.",
+        "label": "noun",
+        "lemmas": [
+          "rub"
+        ],
+        "rank": 294423
+      },
+      {
+        "gloss": "A chance.",
+        "label": "noun",
+        "lemmas": [
+          "rub"
+        ],
+        "rank": 294424
+      },
+      {
+        "gloss": "A stone, commonly flat, used to sharpen cutting tools; a whetstone; -- called also rubstone.",
+        "label": "noun",
+        "lemmas": [
+          "rub"
+        ],
+        "rank": 294425
+      },
+      {
+        "gloss": "the act of rubbing or wiping",
+        "label": "noun",
+        "lemmas": [
+          "rub",
+          "wipe",
+          "wipes"
+        ],
+        "rank": 294427
+      },
+      {
+        "gloss": "move over something with pressure",
+        "label": "verb",
+        "lemmas": [
+          "rub"
+        ],
+        "rank": 294428
+      },
+      {
+        "gloss": "Close and warm; as, an infant lies snug.",
+        "label": "adjective",
+        "lemmas": [
+          "snug"
+        ],
+        "rank": 319283
+      },
+      {
+        "gloss": "Close; concealed; not exposed to notice.",
+        "label": "adjective",
+        "lemmas": [
+          "snug"
+        ],
+        "rank": 319284
+      },
+      {
+        "gloss": "Compact, convenient, and comfortable; as, a snug farm, house, or property.",
+        "label": "adjective",
+        "lemmas": [
+          "snug"
+        ],
+        "rank": 319285
+      },
+      {
+        "gloss": "Same as Lug, n., 3.",
+        "label": "noun",
+        "lemmas": [
+          "snug"
+        ],
+        "rank": 319286
+      },
+      {
+        "gloss": "To lie close; to snuggle; to snudge; -- often with up, or together; as, a child snugs up to its mother.",
+        "label": "verb",
+        "lemmas": [
+          "snug"
+        ],
+        "rank": 319287
+      },
+      {
+        "gloss": "To place snugly.",
+        "label": "verb",
+        "lemmas": [
+          "snug"
+        ],
+        "rank": 319288
+      },
+      {
+        "gloss": "To rub, as twine or rope, so as to make it smooth and improve the finish.",
+        "label": "verb",
+        "lemmas": [
+          "snug"
+        ],
+        "rank": 319289
+      },
+      {
+        "gloss": "offering safety; well protected or concealed",
+        "label": "adjective",
+        "lemmas": [
+          "snug",
+          "snugs"
+        ],
+        "rank": 319290
+      },
+      {
+        "gloss": "well and tightly constructed",
+        "label": "adjective",
+        "lemmas": [
+          "snug"
+        ],
+        "rank": 319292
+      },
+      {
+        "gloss": "A horse.",
+        "label": "noun",
+        "lemmas": [
+          "stot",
+          "stots"
+        ],
+        "rank": 331914
+      },
+      {
+        "gloss": "of or relating to or characteristic of Swaziland or its people or their language",
+        "label": "adjective",
+        "lemmas": [
+          "swazi",
+          "swazis"
+        ],
+        "rank": 339794
+      },
+      {
+        "gloss": "a member of a southeast African people living in Swaziland and adjacent areas",
+        "label": "noun",
+        "lemmas": [
+          "swazi"
+        ],
+        "rank": 339795
+      },
+      {
+        "gloss": "a Bantu language closely related to Zulu, with about three million speakers",
+        "label": "noun",
+        "lemmas": [
+          "swazi"
+        ],
+        "rank": 339796
+      },
+      {
+        "gloss": "a unit of information equal to 1024 gibibytes or 2^40 (1,099,511,627,776) bytes",
+        "label": "noun",
+        "lemmas": [
+          "tb",
+          "tebibyte",
+          "tebibytes",
+          "terabyte",
+          "tib"
+        ],
+        "rank": 344769
+      },
+      {
+        "gloss": "of Toe",
+        "label": "verb",
+        "lemmas": [
+          "toed"
+        ],
+        "rank": 352377
+      },
+      {
+        "gloss": "Having (such or so many) toes; -- chiefly used in composition; as, narrow-toed, four-toed.",
+        "label": "adjective",
+        "lemmas": [
+          "toed"
+        ],
+        "rank": 352378
+      },
+      {
+        "gloss": "Having the end secured by nails driven obliquely, said of a board, plank, or joist serving as a brace, and in general of any part of a frame secured to other parts by diagonal nailing.",
+        "label": "adjective",
+        "lemmas": [
+          "toed"
+        ],
+        "rank": 352379
+      },
+      {
+        "gloss": "having a toe or toes of a specified kind; often used in combination",
+        "label": "adjective",
+        "lemmas": [
+          "toed"
+        ],
+        "rank": 352380
+      },
+      {
+        "gloss": "an agency established in 2001 to safeguard United States transportation systems and insure safe air travel",
+        "label": "noun",
+        "lemmas": [
+          "tsa",
+          "tsas"
+        ],
+        "rank": 356029
+      },
+      {
+        "gloss": "The two-toed sloth (Cholopus didactylus), native of South America. It is about two feet long. Its color is a uniform grayish brown, sometimes with a reddish tint.",
+        "label": "noun",
+        "lemmas": [
+          "unau"
+        ],
+        "rank": 362780
+      },
+      {
+        "gloss": "The brother of one's father or mother; also applied to an aunt's husband; -- the correlative of aunt in sex, and of nephew and niece in relationship.",
+        "label": "noun",
+        "lemmas": [
+          "uncle"
+        ],
+        "rank": 363282
+      },
+      {
+        "gloss": "A pawnbroker.",
+        "label": "noun",
+        "lemmas": [
+          "uncle"
+        ],
+        "rank": 363283
+      },
+      {
+        "gloss": "the brother of your father or mother; the husband of your aunt",
+        "label": "noun",
+        "lemmas": [
+          "uncle",
+          "uncles"
+        ],
+        "rank": 363284
+      },
+      {
+        "gloss": "a source of help and advice and encouragement",
+        "label": "noun",
+        "lemmas": [
+          "uncle"
+        ],
+        "rank": 363285
+      },
+      {
+        "gloss": "a type of submachine gun that is designed and manufactured in Israel",
+        "label": "noun",
+        "lemmas": [
+          "uzi",
+          "uzis"
+        ],
+        "rank": 369829
+      },
+      {
+        "gloss": "(baseball) the area over home plate between a batter's knees and shoulders through which a pitch must pass in order to be called a strike",
+        "label": "noun",
+        "lemmas": [
+          "strikezone",
+          "strikezones"
+        ],
+        "rank": 18446744073709551615
+      }
+    ]
+  }
+}

@@ -1,0 +1,1534 @@
+{
+  "date": "2026-12-31",
+  "seed": 20261231,
+  "puzzle": {
+    "schemaVersion": 1,
+    "id": "seed-20261231",
+    "title": "",
+    "author": "",
+    "rows": 10,
+    "cols": 10,
+    "grid": [
+      "PAROTID###",
+      "CLARINETS#",
+      "PERTUSARIA",
+      "SSE##EVERS",
+      "####TRENCH",
+      "HEIGHT####",
+      "ADDER##HMO",
+      "TIEREDSEAT",
+      "#TAMARILLO",
+      "###STYPSIS"
+    ],
+    "rebus": {},
+    "clues": {
+      "across": [
+        {
+          "number": 1,
+          "text": "relating to or located near the parotid gland"
+        },
+        {
+          "number": 8,
+          "text": "Plural. a single-reed instrument with a straight tube"
+        },
+        {
+          "number": 11,
+          "text": "crustose lichens that are a source of the dye archil and of litmus"
+        },
+        {
+          "number": 13,
+          "text": "the compass point midway between south and southeast"
+        },
+        {
+          "number": 14,
+          "text": "United States civil rights worker in Mississippi; was killed by a sniper (1925-1963)"
+        },
+        {
+          "number": 15,
+          "text": "a ditch dug as a fortification having a parapet of the excavated earth"
+        },
+        {
+          "number": 16,
+          "text": "the vertical dimension of extension; distance from the base of something to the top"
+        },
+        {
+          "number": 20,
+          "text": "a person who adds numbers"
+        },
+        {
+          "number": 21,
+          "text": "group insurance that entitles members to services of participating hospitals and clinics and physicians"
+        },
+        {
+          "number": 24,
+          "text": "seating that is arranged in sloping tiers so that spectators in the back can see over the heads of those in front"
+        },
+        {
+          "number": 27,
+          "text": "South American arborescent shrub having pale pink blossoms followed by egg-shaped reddish-brown edible fruit somewhat resembling a tomato"
+        },
+        {
+          "number": 28,
+          "text": "the ability to contract or draw together soft body tissues to check blood flow or restrict secretion of fluids"
+        }
+      ],
+      "down": [
+        {
+          "number": 1,
+          "text": "Plural. a person who helps in identifying or preventing or treating illness or disability"
+        },
+        {
+          "number": 2,
+          "text": "Plural. a general name for beer made with a top fermenting yeast; in some of the United States an ale is (by law) a brew of more than 4% alcohol by volume"
+        },
+        {
+          "number": 3,
+          "text": "not widely known; especially valued for its uncommonness"
+        },
+        {
+          "number": 4,
+          "text": "A morsel left at a meal; a fragment; refuse; -- commonly used in the plural."
+        },
+        {
+          "number": 5,
+          "text": "god of war and sky; counterpart of Norse Tyr"
+        },
+        {
+          "number": 6,
+          "text": "a folded section placed between the leaves of another publication"
+        },
+        {
+          "number": 7,
+          "text": "To stun or stupefy with noise; to deafen."
+        },
+        {
+          "number": 9,
+          "text": "A fish spear."
+        },
+        {
+          "number": 10,
+          "text": "an agency of the Canadian government that oversees the activities of the Criminal Intelligence Services of Canada and has the power to intrude on the privacy of suspected terrorists or spies"
+        },
+        {
+          "number": 12,
+          "text": "the residue that remains when something is burned"
+        },
+        {
+          "number": 15,
+          "text": "something that is a source of danger"
+        },
+        {
+          "number": 16,
+          "text": "headdress that protects the head from bad weather; has shaped crown and usually a brim"
+        },
+        {
+          "number": 17,
+          "text": "prepare for publication or presentation by correcting, revising, or adapting"
+        },
+        {
+          "number": 18,
+          "text": "the content of cognition; the main thing you are thinking about"
+        },
+        {
+          "number": 19,
+          "text": "Plural. anything that provides inspiration for later work"
+        },
+        {
+          "number": 21,
+          "text": "Plural. (Norse mythology) goddess of the dead and queen of the underworld"
+        },
+        {
+          "number": 22,
+          "text": "a landlocked republic in northwestern Africa; achieved independence from France in 1960; Mali was a center of West African civilization for more than 4,000 years"
+        },
+        {
+          "number": 23,
+          "text": "Plural. a member of the Siouan people inhabiting the valleys of the Platte and Missouri rivers in Nebraska"
+        },
+        {
+          "number": 25,
+          "text": "free from liquid or moisture; lacking natural or normal moisture or depleted of water; or no longer wet"
+        },
+        {
+          "number": 26,
+          "text": "a small drink"
+        }
+      ]
+    }
+  },
+  "thesaurus": {
+    "senses": [
+      {
+        "gloss": "the highest level or degree attainable; the highest stage of development",
+        "label": "noun",
+        "lemmas": [
+          "acme",
+          "acmes",
+          "elevation",
+          "height",
+          "meridian",
+          "peak",
+          "pinnacle",
+          "summit",
+          "summits",
+          "superlative",
+          "tiptop",
+          "top"
+        ],
+        "rank": 3743
+      },
+      {
+        "gloss": "One who, or that which, adds; esp., a machine for adding numbers.",
+        "label": "noun",
+        "lemmas": [
+          "adder"
+        ],
+        "rank": 4782
+      },
+      {
+        "gloss": "A serpent.",
+        "label": "noun",
+        "lemmas": [
+          "adder"
+        ],
+        "rank": 4783
+      },
+      {
+        "gloss": "A small venomous serpent of the genus Vipera. The common European adder is the Vipera (/ Pelias) berus. The puff adders of Africa are species of Clotho.",
+        "label": "noun",
+        "lemmas": [
+          "adder"
+        ],
+        "rank": 4784
+      },
+      {
+        "gloss": "In America, the term is commonly applied to several harmless snakes, as the milk adder, puffing adder, etc.",
+        "label": "noun",
+        "lemmas": [
+          "adder"
+        ],
+        "rank": 4785
+      },
+      {
+        "gloss": "Same as Sea Adder.",
+        "label": "noun",
+        "lemmas": [
+          "adder"
+        ],
+        "rank": 4786
+      },
+      {
+        "gloss": "a person who adds numbers",
+        "label": "noun",
+        "lemmas": [
+          "adder",
+          "adders"
+        ],
+        "rank": 4787
+      },
+      {
+        "gloss": "a machine that adds numbers",
+        "label": "noun",
+        "lemmas": [
+          "adder"
+        ],
+        "rank": 4788
+      },
+      {
+        "gloss": "small terrestrial viper common in northern Eurasia",
+        "label": "noun",
+        "lemmas": [
+          "adder"
+        ],
+        "rank": 4789
+      },
+      {
+        "gloss": "a general name for beer made with a top fermenting yeast; in some of the United States an ale is (by law) a brew of more than 4% alcohol by volume",
+        "label": "noun",
+        "lemmas": [
+          "ale",
+          "ales"
+        ],
+        "rank": 9136
+      },
+      {
+        "gloss": "elevation especially above sea level or above the earth's surface",
+        "label": "noun",
+        "lemmas": [
+          "altitude",
+          "altitudes",
+          "height"
+        ],
+        "rank": 11023
+      },
+      {
+        "gloss": "an approximate calculation of quantity or degree or worth",
+        "label": "noun",
+        "lemmas": [
+          "approximation",
+          "approximations",
+          "estimate",
+          "estimates",
+          "estimation",
+          "idea"
+        ],
+        "rank": 17929
+      },
+      {
+        "gloss": "A genus of trees of the Olive family, having opposite pinnate leaves, many of the species furnishing valuable timber, as the European ash (Fraxinus excelsior) and the white ash (F. Americana).",
+        "label": "noun",
+        "lemmas": [
+          "ash"
+        ],
+        "rank": 21119
+      },
+      {
+        "gloss": "The tough, elastic wood of the ash tree.",
+        "label": "noun",
+        "lemmas": [
+          "ash"
+        ],
+        "rank": 21120
+      },
+      {
+        "gloss": "sing. of Ashes.",
+        "label": "noun",
+        "lemmas": [
+          "ash"
+        ],
+        "rank": 21121
+      },
+      {
+        "gloss": "To strew or sprinkle with ashes.",
+        "label": "verb",
+        "lemmas": [
+          "ash"
+        ],
+        "rank": 21122
+      },
+      {
+        "gloss": "the residue that remains when something is burned",
+        "label": "noun",
+        "lemmas": [
+          "ash",
+          "ashs"
+        ],
+        "rank": 21123
+      },
+      {
+        "gloss": "any of various deciduous pinnate-leaved ornamental or timber trees of the genus Fraxinus",
+        "label": "noun",
+        "lemmas": [
+          "ash"
+        ],
+        "rank": 21124
+      },
+      {
+        "gloss": "strong elastic wood of any of various ash trees; used for furniture and tool handles and sporting goods such as baseball bats",
+        "label": "noun",
+        "lemmas": [
+          "ash"
+        ],
+        "rank": 21125
+      },
+      {
+        "gloss": "convert into ashes",
+        "label": "verb",
+        "lemmas": [
+          "ash"
+        ],
+        "rank": 21126
+      },
+      {
+        "gloss": "the ability to contract or draw together soft body tissues to check blood flow or restrict secretion of fluids",
+        "label": "noun",
+        "lemmas": [
+          "astringency",
+          "stypsis",
+          "stypsises"
+        ],
+        "rank": 22455
+      },
+      {
+        "gloss": "cut or eliminate",
+        "label": "verb",
+        "lemmas": [
+          "delete",
+          "edit"
+        ],
+        "rank": 38762
+      },
+      {
+        "gloss": "a person who helps in identifying or preventing or treating illness or disability",
+        "label": "noun",
+        "lemmas": [
+          "caregiver",
+          "caregivers",
+          "pcp",
+          "pcps"
+        ],
+        "rank": 53045
+      },
+      {
+        "gloss": "headdress that protects the head from bad weather; has shaped crown and usually a brim",
+        "label": "noun",
+        "lemmas": [
+          "chapeau",
+          "chapeaus",
+          "hat",
+          "hates",
+          "hats",
+          "lid"
+        ],
+        "rank": 58314
+      },
+      {
+        "gloss": "a single-reed instrument with a straight tube",
+        "label": "noun",
+        "lemmas": [
+          "clarinet",
+          "clarinets"
+        ],
+        "rank": 64020
+      },
+      {
+        "gloss": "cut and assemble the components of",
+        "label": "verb",
+        "lemmas": [
+          "cut",
+          "edit"
+        ],
+        "rank": 85000
+      },
+      {
+        "gloss": "(broadcasting) a local announcement inserted into a network program",
+        "label": "noun",
+        "lemmas": [
+          "insert"
+        ],
+        "rank": 85092
+      },
+      {
+        "gloss": "(film) a still picture that is introduced and that interrupts the action of a film",
+        "label": "noun",
+        "lemmas": [
+          "insert"
+        ],
+        "rank": 85093
+      },
+      {
+        "gloss": "To stun or stupefy with noise; to deafen.",
+        "label": "verb",
+        "lemmas": [
+          "deave"
+        ],
+        "rank": 88225
+      },
+      {
+        "gloss": "a long steep-sided depression in the ocean floor",
+        "label": "noun",
+        "lemmas": [
+          "deep",
+          "trench"
+        ],
+        "rank": 89517
+      },
+      {
+        "gloss": "cut a trench in, as for drainage",
+        "label": "verb",
+        "lemmas": [
+          "ditch",
+          "trench"
+        ],
+        "rank": 100945
+      },
+      {
+        "gloss": "Free from moisture; having little humidity or none; arid; not wet or moist; deficient in the natural or normal supply of moisture, as rain or fluid of any kind; -- said especially: (a) Of the weather: Free from rain or mist.",
+        "label": "adjective",
+        "lemmas": [
+          "dry"
+        ],
+        "rank": 105848
+      },
+      {
+        "gloss": "Of vegetable matter: Free from juices or sap; not succulent; not green; as, dry wood or hay.",
+        "label": "adjective",
+        "lemmas": [
+          "dry"
+        ],
+        "rank": 105849
+      },
+      {
+        "gloss": "Of animals: Not giving milk; as, the cow is dry.",
+        "label": "adjective",
+        "lemmas": [
+          "dry"
+        ],
+        "rank": 105850
+      },
+      {
+        "gloss": "Of persons: Thirsty; needing drink.",
+        "label": "adjective",
+        "lemmas": [
+          "dry"
+        ],
+        "rank": 105851
+      },
+      {
+        "gloss": "Of the eyes: Not shedding tears.",
+        "label": "adjective",
+        "lemmas": [
+          "dry"
+        ],
+        "rank": 105852
+      },
+      {
+        "gloss": "Of certain morbid conditions, in which there is entire or comparative absence of moisture; as, dry gangrene; dry catarrh.",
+        "label": "adjective",
+        "lemmas": [
+          "dry"
+        ],
+        "rank": 105853
+      },
+      {
+        "gloss": "Destitute of that which interests or amuses; barren; unembellished; jejune; plain.",
+        "label": "adjective",
+        "lemmas": [
+          "dry"
+        ],
+        "rank": 105854
+      },
+      {
+        "gloss": "Characterized by a quality somewhat severe, grave, or hard; hence, sharp; keen; shrewd; quaint; as, a dry tone or manner; dry wit.",
+        "label": "adjective",
+        "lemmas": [
+          "dry"
+        ],
+        "rank": 105855
+      },
+      {
+        "gloss": "Exhibiting a sharp, frigid preciseness of execution, or the want of a delicate contour in form, and of easy transition in coloring.",
+        "label": "adjective",
+        "lemmas": [
+          "dry"
+        ],
+        "rank": 105856
+      },
+      {
+        "gloss": "To make dry; to free from water, or from moisture of any kind, and by any means; to exsiccate; as, to dry the eyes; to dry one's tears; the wind dries the earth; to dry a wet cloth; to dry hay.",
+        "label": "adjective",
+        "lemmas": [
+          "dry"
+        ],
+        "rank": 105857
+      },
+      {
+        "gloss": "To grow dry; to become free from wetness, moisture, or juice; as, the road dries rapidly.",
+        "label": "verb",
+        "lemmas": [
+          "dry"
+        ],
+        "rank": 105858
+      },
+      {
+        "gloss": "To evaporate wholly; to be exhaled; -- said of moisture, or a liquid; -- sometimes with up; as, the stream dries, or dries up.",
+        "label": "verb",
+        "lemmas": [
+          "dry"
+        ],
+        "rank": 105859
+      },
+      {
+        "gloss": "To shrivel or wither; to lose vitality.",
+        "label": "verb",
+        "lemmas": [
+          "dry"
+        ],
+        "rank": 105860
+      },
+      {
+        "gloss": "free from liquid or moisture; lacking natural or normal moisture or depleted of water; or no longer wet",
+        "label": "adjective",
+        "lemmas": [
+          "dries",
+          "dry",
+          "drys"
+        ],
+        "rank": 105861
+      },
+      {
+        "gloss": "humorously sarcastic or mocking",
+        "label": "adjective",
+        "lemmas": [
+          "dry",
+          "ironic",
+          "ironical",
+          "wry"
+        ],
+        "rank": 105862
+      },
+      {
+        "gloss": "lacking moisture or volatile components",
+        "label": "adjective",
+        "lemmas": [
+          "dry"
+        ],
+        "rank": 105863
+      },
+      {
+        "gloss": "opposed to or prohibiting the production and sale of alcoholic beverages",
+        "label": "adjective",
+        "lemmas": [
+          "dry"
+        ],
+        "rank": 105864
+      },
+      {
+        "gloss": "not producing milk",
+        "label": "adjective",
+        "lemmas": [
+          "dry"
+        ],
+        "rank": 105865
+      },
+      {
+        "gloss": "(of liquor) having a low residual sugar content because of decomposition of sugar during fermentation",
+        "label": "adjective",
+        "lemmas": [
+          "dry"
+        ],
+        "rank": 105866
+      },
+      {
+        "gloss": "without a mucous or watery discharge",
+        "label": "adjective",
+        "lemmas": [
+          "dry"
+        ],
+        "rank": 105867
+      },
+      {
+        "gloss": "not shedding tears",
+        "label": "adjective",
+        "lemmas": [
+          "dry"
+        ],
+        "rank": 105868
+      },
+      {
+        "gloss": "lacking interest or stimulation; dull and lifeless",
+        "label": "adjective",
+        "lemmas": [
+          "dry",
+          "juiceless"
+        ],
+        "rank": 105869
+      },
+      {
+        "gloss": "used of solid substances in contrast with liquid ones",
+        "label": "adjective",
+        "lemmas": [
+          "dry"
+        ],
+        "rank": 105870
+      },
+      {
+        "gloss": "unproductive especially of the expected results",
+        "label": "adjective",
+        "lemmas": [
+          "dry"
+        ],
+        "rank": 105871
+      },
+      {
+        "gloss": "having no adornment or coloration",
+        "label": "adjective",
+        "lemmas": [
+          "dry"
+        ],
+        "rank": 105872
+      },
+      {
+        "gloss": "(of food) eaten without a spread or sauce or other garnish",
+        "label": "adjective",
+        "lemmas": [
+          "dry"
+        ],
+        "rank": 105873
+      },
+      {
+        "gloss": "having a large proportion of strong liquor",
+        "label": "adjective",
+        "lemmas": [
+          "dry"
+        ],
+        "rank": 105874
+      },
+      {
+        "gloss": "lacking warmth or emotional involvement",
+        "label": "adjective",
+        "lemmas": [
+          "dry"
+        ],
+        "rank": 105875
+      },
+      {
+        "gloss": "practicing complete abstinence from alcoholic beverages",
+        "label": "adjective",
+        "lemmas": [
+          "dry",
+          "teetotal"
+        ],
+        "rank": 105876
+      },
+      {
+        "gloss": "a reformer who opposes the use of intoxicating beverages",
+        "label": "noun",
+        "lemmas": [
+          "dry",
+          "prohibitionist",
+          "prohibitionists"
+        ],
+        "rank": 105877
+      },
+      {
+        "gloss": "remove the moisture from and make dry",
+        "label": "verb",
+        "lemmas": [
+          "dry"
+        ],
+        "rank": 105878
+      },
+      {
+        "gloss": "become dry or drier",
+        "label": "verb",
+        "lemmas": [
+          "dry"
+        ],
+        "rank": 105879
+      },
+      {
+        "gloss": "To superintend the publication of; to revise and prepare for publication; to select, correct, arrange, etc., the matter of, for publication; as, to edit a newspaper.",
+        "label": "verb",
+        "lemmas": [
+          "edit"
+        ],
+        "rank": 108926
+      },
+      {
+        "gloss": "prepare for publication or presentation by correcting, revising, or adapting",
+        "label": "verb",
+        "lemmas": [
+          "edit",
+          "redact"
+        ],
+        "rank": 108927
+      },
+      {
+        "gloss": "supervise the publication of",
+        "label": "verb",
+        "lemmas": [
+          "edit"
+        ],
+        "rank": 108928
+      },
+      {
+        "gloss": "place, fit, or thrust (something) into another thing",
+        "label": "verb",
+        "lemmas": [
+          "enclose",
+          "inclose",
+          "insert",
+          "introduce"
+        ],
+        "rank": 112808
+      },
+      {
+        "gloss": "impinge or infringe upon",
+        "label": "verb",
+        "lemmas": [
+          "encroach",
+          "entrench",
+          "impinge",
+          "trench"
+        ],
+        "rank": 112911
+      },
+      {
+        "gloss": "put or introduce into something",
+        "label": "verb",
+        "lemmas": [
+          "enter",
+          "infix",
+          "insert",
+          "introduce"
+        ],
+        "rank": 114490
+      },
+      {
+        "gloss": "United States civil rights worker in Mississippi; was killed by a sniper (1925-1963)",
+        "label": "noun",
+        "lemmas": [
+          "evers"
+        ],
+        "rank": 118943
+      },
+      {
+        "gloss": "a landlocked republic in northwestern Africa; achieved independence from France in 1960; Mali was a center of West African civilization for more than 4,000 years",
+        "label": "noun",
+        "lemmas": [
+          "mali"
+        ],
+        "rank": 137360
+      },
+      {
+        "gloss": "crustose lichens that are a source of the dye archil and of litmus",
+        "label": "noun",
+        "lemmas": [
+          "pertusaria"
+        ],
+        "rank": 145627
+      },
+      {
+        "gloss": "anything that provides inspiration for later work",
+        "label": "noun",
+        "lemmas": [
+          "germ",
+          "germs",
+          "seed",
+          "source"
+        ],
+        "rank": 147159
+      },
+      {
+        "gloss": "Hot.",
+        "label": "adjective",
+        "lemmas": [
+          "hat"
+        ],
+        "rank": 159263
+      },
+      {
+        "gloss": "sing. pres. of Hote to be called. Cf.",
+        "label": "verb",
+        "lemmas": [
+          "hat"
+        ],
+        "rank": 159264
+      },
+      {
+        "gloss": "A covering for the head; esp., one with a crown and brim, made of various materials, and worn by men or women for protecting the head from the sun or weather, or for ornament.",
+        "label": "noun",
+        "lemmas": [
+          "hat"
+        ],
+        "rank": 159265
+      },
+      {
+        "gloss": "an informal term for a person's role",
+        "label": "noun",
+        "lemmas": [
+          "hat"
+        ],
+        "rank": 159267
+      },
+      {
+        "gloss": "put on or wear a hat",
+        "label": "verb",
+        "lemmas": [
+          "hat"
+        ],
+        "rank": 159268
+      },
+      {
+        "gloss": "furnish with a hat",
+        "label": "verb",
+        "lemmas": [
+          "hat"
+        ],
+        "rank": 159269
+      },
+      {
+        "gloss": "group insurance that entitles members to services of participating hospitals and clinics and physicians",
+        "label": "noun",
+        "lemmas": [
+          "hmo",
+          "hmos"
+        ],
+        "rank": 160229
+      },
+      {
+        "gloss": "The condition of being high; elevated position.",
+        "label": "noun",
+        "lemmas": [
+          "height"
+        ],
+        "rank": 161170
+      },
+      {
+        "gloss": "The distance to which anything rises above its foot, above that on which in stands, above the earth, or above the level of the sea; altitude; the measure upward from a surface, as the floor or the ground, of animal, especially of a man; stature.",
+        "label": "noun",
+        "lemmas": [
+          "height"
+        ],
+        "rank": 161171
+      },
+      {
+        "gloss": "Degree of latitude either north or south.",
+        "label": "noun",
+        "lemmas": [
+          "height"
+        ],
+        "rank": 161172
+      },
+      {
+        "gloss": "That which is elevated; an eminence; a hill or mountain; as, Alpine heights.",
+        "label": "noun",
+        "lemmas": [
+          "height"
+        ],
+        "rank": 161173
+      },
+      {
+        "gloss": "Elevation in excellence of any kind, as in power, learning, arts; also, an advanced degree of social rank; preeminence or distinction in society; prominence.",
+        "label": "noun",
+        "lemmas": [
+          "height"
+        ],
+        "rank": 161174
+      },
+      {
+        "gloss": "Progress toward eminence; grade; degree.",
+        "label": "noun",
+        "lemmas": [
+          "height"
+        ],
+        "rank": 161175
+      },
+      {
+        "gloss": "Utmost degree in extent; extreme limit of energy or condition; as, the height of a fever, of passion, of madness, of folly; the height of a tempest.",
+        "label": "noun",
+        "lemmas": [
+          "height"
+        ],
+        "rank": 161176
+      },
+      {
+        "gloss": "the vertical dimension of extension; distance from the base of something to the top",
+        "label": "noun",
+        "lemmas": [
+          "height",
+          "tallness",
+          "tallnesses"
+        ],
+        "rank": 161177
+      },
+      {
+        "gloss": "(of a standing person) the distance from head to foot",
+        "label": "noun",
+        "lemmas": [
+          "height",
+          "stature"
+        ],
+        "rank": 161179
+      },
+      {
+        "gloss": "(Norse mythology) goddess of the dead and queen of the underworld",
+        "label": "noun",
+        "lemmas": [
+          "hel",
+          "hela",
+          "helas",
+          "hels"
+        ],
+        "rank": 161246
+      },
+      {
+        "gloss": "The transcript, image, or picture of a visible object, that is formed by the mind; also, a similar image of any object whatever, whether sensible or spiritual.",
+        "label": "noun",
+        "lemmas": [
+          "idea"
+        ],
+        "rank": 171084
+      },
+      {
+        "gloss": "A general notion, or a conception formed by generalization.",
+        "label": "noun",
+        "lemmas": [
+          "idea"
+        ],
+        "rank": 171085
+      },
+      {
+        "gloss": "Hence: Any object apprehended, conceived, or thought of, by the mind; a notion, conception, or thought; the real object that is conceived or thought of.",
+        "label": "noun",
+        "lemmas": [
+          "idea"
+        ],
+        "rank": 171086
+      },
+      {
+        "gloss": "A belief, option, or doctrine; a characteristic or controlling principle; as, an essential idea; the idea of development.",
+        "label": "noun",
+        "lemmas": [
+          "idea"
+        ],
+        "rank": 171087
+      },
+      {
+        "gloss": "A plan or purpose of action; intention; design.",
+        "label": "noun",
+        "lemmas": [
+          "idea"
+        ],
+        "rank": 171088
+      },
+      {
+        "gloss": "A rational conception; the complete conception of an object when thought of in all its essential elements or constituents; the necessary metaphysical or constituent attributes and relations, when conceived in the abstract.",
+        "label": "noun",
+        "lemmas": [
+          "idea"
+        ],
+        "rank": 171089
+      },
+      {
+        "gloss": "A fiction object or picture created by the imagination; the same when proposed as a pattern to be copied, or a standard to be reached; one of the archetypes or patterns of created things, conceived by the Platonists to have excited objectively from eternity in the mind of the Deity.",
+        "label": "noun",
+        "lemmas": [
+          "idea"
+        ],
+        "rank": 171090
+      },
+      {
+        "gloss": "the content of cognition; the main thing you are thinking about",
+        "label": "noun",
+        "lemmas": [
+          "idea",
+          "thought",
+          "thoughts"
+        ],
+        "rank": 171091
+      },
+      {
+        "gloss": "your intention; what you intend to do",
+        "label": "noun",
+        "lemmas": [
+          "idea",
+          "mind"
+        ],
+        "rank": 171092
+      },
+      {
+        "gloss": "a personal view",
+        "label": "noun",
+        "lemmas": [
+          "idea"
+        ],
+        "rank": 171093
+      },
+      {
+        "gloss": "(music) melodic subject of a musical composition",
+        "label": "noun",
+        "lemmas": [
+          "idea",
+          "theme"
+        ],
+        "rank": 171095
+      },
+      {
+        "gloss": "To set within something; to put or thrust in; to introduce; to cause to enter, or be included, or contained; as, to insert a scion in a stock; to insert a letter, word, or passage in a composition; to insert an advertisement in a newspaper.",
+        "label": "verb",
+        "lemmas": [
+          "insert"
+        ],
+        "rank": 179648
+      },
+      {
+        "gloss": "a folded section placed between the leaves of another publication",
+        "label": "noun",
+        "lemmas": [
+          "insert",
+          "inserts"
+        ],
+        "rank": 179649
+      },
+      {
+        "gloss": "an artifact that is inserted or is to be inserted",
+        "label": "noun",
+        "lemmas": [
+          "insert",
+          "inset"
+        ],
+        "rank": 179650
+      },
+      {
+        "gloss": "fit snugly into",
+        "label": "verb",
+        "lemmas": [
+          "insert",
+          "tuck"
+        ],
+        "rank": 179655
+      },
+      {
+        "gloss": "insert casually",
+        "label": "verb",
+        "lemmas": [
+          "insert"
+        ],
+        "rank": 179656
+      },
+      {
+        "gloss": "something that is a source of danger",
+        "label": "noun",
+        "lemmas": [
+          "menace",
+          "menaces",
+          "threat",
+          "threats"
+        ],
+        "rank": 214043
+      },
+      {
+        "gloss": "A morsel left at a meal; a fragment; refuse; -- commonly used in the plural.",
+        "label": "noun",
+        "lemmas": [
+          "ort"
+        ],
+        "rank": 239715
+      },
+      {
+        "gloss": "a member of the Siouan people inhabiting the valleys of the Platte and Missouri rivers in Nebraska",
+        "label": "noun",
+        "lemmas": [
+          "oto",
+          "otoe",
+          "otoes",
+          "otos"
+        ],
+        "rank": 240451
+      },
+      {
+        "gloss": "Situated near the ear; -- applied especially to the salivary gland near the ear.",
+        "label": "adjective",
+        "lemmas": [
+          "parotid"
+        ],
+        "rank": 246912
+      },
+      {
+        "gloss": "Of, pertaining to, or in the region of, the parotid gland.",
+        "label": "adjective",
+        "lemmas": [
+          "parotid"
+        ],
+        "rank": 246913
+      },
+      {
+        "gloss": "The parotid gland.",
+        "label": "noun",
+        "lemmas": [
+          "parotid"
+        ],
+        "rank": 246914
+      },
+      {
+        "gloss": "relating to or located near the parotid gland",
+        "label": "adjective",
+        "lemmas": [
+          "parotid",
+          "parotids"
+        ],
+        "rank": 246915
+      },
+      {
+        "gloss": "Early.",
+        "label": "adjective",
+        "lemmas": [
+          "rare"
+        ],
+        "rank": 279224
+      },
+      {
+        "gloss": "Nearly raw; partially cooked; not thoroughly cooked; underdone; as, rare beef or mutton.",
+        "label": "adjective",
+        "lemmas": [
+          "rare"
+        ],
+        "rank": 279225
+      },
+      {
+        "gloss": "Not frequent; seldom met with or occurring; unusual; as, a rare event.",
+        "label": "adjective",
+        "lemmas": [
+          "rare"
+        ],
+        "rank": 279226
+      },
+      {
+        "gloss": "Of an uncommon nature; unusually excellent; valuable to a degree seldom found.",
+        "label": "adjective",
+        "lemmas": [
+          "rare"
+        ],
+        "rank": 279227
+      },
+      {
+        "gloss": "Thinly scattered; dispersed.",
+        "label": "adjective",
+        "lemmas": [
+          "rare"
+        ],
+        "rank": 279228
+      },
+      {
+        "gloss": "Characterized by wide separation of parts; of loose texture; not thick or dense; thin; as, a rare atmosphere at high elevations.",
+        "label": "adjective",
+        "lemmas": [
+          "rare"
+        ],
+        "rank": 279229
+      },
+      {
+        "gloss": "not widely known; especially valued for its uncommonness",
+        "label": "adjective",
+        "lemmas": [
+          "rare"
+        ],
+        "rank": 279230
+      },
+      {
+        "gloss": "recurring only at long intervals",
+        "label": "adjective",
+        "lemmas": [
+          "rare"
+        ],
+        "rank": 279231
+      },
+      {
+        "gloss": "not widely distributed",
+        "label": "adjective",
+        "lemmas": [
+          "rare"
+        ],
+        "rank": 279232
+      },
+      {
+        "gloss": "having low density",
+        "label": "adjective",
+        "lemmas": [
+          "rare",
+          "rarefied",
+          "rarified"
+        ],
+        "rank": 279233
+      },
+      {
+        "gloss": "marked by an uncommon quality; especially superlative or extreme of its kind",
+        "label": "adjective",
+        "lemmas": [
+          "rare",
+          "uncommon"
+        ],
+        "rank": 279234
+      },
+      {
+        "gloss": "(of meat) cooked a short time; still red inside",
+        "label": "adjective",
+        "lemmas": [
+          "rare"
+        ],
+        "rank": 279235
+      },
+      {
+        "gloss": "a person who inspires fear or dread",
+        "label": "noun",
+        "lemmas": [
+          "scourge",
+          "terror",
+          "threat"
+        ],
+        "rank": 302024
+      },
+      {
+        "gloss": "an agency of the Canadian government that oversees the activities of the Criminal Intelligence Services of Canada and has the power to intrude on the privacy of suspected terrorists or spies",
+        "label": "noun",
+        "lemmas": [
+          "sirc"
+        ],
+        "rank": 304543
+      },
+      {
+        "gloss": "To drink or imbibe in small quantities; especially, to take in with the lips in small quantities, as a liquid; as, to sip tea.",
+        "label": "verb",
+        "lemmas": [
+          "sip"
+        ],
+        "rank": 314376
+      },
+      {
+        "gloss": "To draw into the mouth; to suck up; as, a bee sips nectar from the flowers.",
+        "label": "verb",
+        "lemmas": [
+          "sip"
+        ],
+        "rank": 314377
+      },
+      {
+        "gloss": "To taste the liquor of; to drink out of.",
+        "label": "verb",
+        "lemmas": [
+          "sip"
+        ],
+        "rank": 314378
+      },
+      {
+        "gloss": "To drink a small quantity; to take a fluid with the lips; to take a sip or sips of something.",
+        "label": "verb",
+        "lemmas": [
+          "sip"
+        ],
+        "rank": 314379
+      },
+      {
+        "gloss": "The act of sipping; the taking of a liquid with the lips.",
+        "label": "noun",
+        "lemmas": [
+          "sip"
+        ],
+        "rank": 314380
+      },
+      {
+        "gloss": "A small draught taken with the lips; a slight taste.",
+        "label": "noun",
+        "lemmas": [
+          "sip"
+        ],
+        "rank": 314381
+      },
+      {
+        "gloss": "See Seep.",
+        "label": "verb",
+        "lemmas": [
+          "sip"
+        ],
+        "rank": 314382
+      },
+      {
+        "gloss": "a small drink",
+        "label": "noun",
+        "lemmas": [
+          "sip",
+          "sipes",
+          "sips"
+        ],
+        "rank": 314383
+      },
+      {
+        "gloss": "drink in sips",
+        "label": "verb",
+        "lemmas": [
+          "sip"
+        ],
+        "rank": 314384
+      },
+      {
+        "gloss": "the compass point midway between south and southeast",
+        "label": "noun",
+        "lemmas": [
+          "sse",
+          "sses"
+        ],
+        "rank": 321608
+      },
+      {
+        "gloss": "South American arborescent shrub having pale pink blossoms followed by egg-shaped reddish-brown edible fruit somewhat resembling a tomato",
+        "label": "noun",
+        "lemmas": [
+          "tamarillo",
+          "tamarillos"
+        ],
+        "rank": 343273
+      },
+      {
+        "gloss": "The expression of an intention to inflict evil or injury on another; the declaration of an evil, loss, or pain to come; menace; threatening; denunciation.",
+        "label": "noun",
+        "lemmas": [
+          "threat"
+        ],
+        "rank": 349545
+      },
+      {
+        "gloss": "To threaten.",
+        "label": "noun",
+        "lemmas": [
+          "threat"
+        ],
+        "rank": 349546
+      },
+      {
+        "gloss": "a warning that something unpleasant is imminent",
+        "label": "noun",
+        "lemmas": [
+          "threat"
+        ],
+        "rank": 349548
+      },
+      {
+        "gloss": "declaration of an intention or a determination to inflict harm on another",
+        "label": "noun",
+        "lemmas": [
+          "threat"
+        ],
+        "rank": 349549
+      },
+      {
+        "gloss": "god of war and sky; counterpart of Norse Tyr",
+        "label": "noun",
+        "lemmas": [
+          "tiu"
+        ],
+        "rank": 352094
+      },
+      {
+        "gloss": "A fish spear.",
+        "label": "noun",
+        "lemmas": [
+          "tren",
+          "trens"
+        ],
+        "rank": 356878
+      },
+      {
+        "gloss": "To cut; to form or shape by cutting; to make by incision, hewing, or the like.",
+        "label": "verb",
+        "lemmas": [
+          "trench"
+        ],
+        "rank": 356881
+      },
+      {
+        "gloss": "To fortify by cutting a ditch, and raising a rampart or breastwork with the earth thrown out of the ditch; to intrench.",
+        "label": "verb",
+        "lemmas": [
+          "trench"
+        ],
+        "rank": 356882
+      },
+      {
+        "gloss": "To cut furrows or ditches in; as, to trench land for the purpose of draining it.",
+        "label": "verb",
+        "lemmas": [
+          "trench"
+        ],
+        "rank": 356883
+      },
+      {
+        "gloss": "To dig or cultivate very deeply, usually by digging parallel contiguous trenches in succession, filling each from the next; as, to trench a garden for certain crops.",
+        "label": "verb",
+        "lemmas": [
+          "trench"
+        ],
+        "rank": 356884
+      },
+      {
+        "gloss": "To encroach; to intrench.",
+        "label": "verb",
+        "lemmas": [
+          "trench"
+        ],
+        "rank": 356885
+      },
+      {
+        "gloss": "To have direction; to aim or tend.",
+        "label": "verb",
+        "lemmas": [
+          "trench"
+        ],
+        "rank": 356886
+      },
+      {
+        "gloss": "A long, narrow cut in the earth; a ditch; as, a trench for draining land.",
+        "label": "verb",
+        "lemmas": [
+          "trench"
+        ],
+        "rank": 356887
+      },
+      {
+        "gloss": "An alley; a narrow path or walk cut through woods, shrubbery, or the like.",
+        "label": "verb",
+        "lemmas": [
+          "trench"
+        ],
+        "rank": 356888
+      },
+      {
+        "gloss": "An excavation made during a siege, for the purpose of covering the troops as they advance toward the besieged place. The term includes the parallels and the approaches.",
+        "label": "verb",
+        "lemmas": [
+          "trench"
+        ],
+        "rank": 356889
+      },
+      {
+        "gloss": "a ditch dug as a fortification having a parapet of the excavated earth",
+        "label": "noun",
+        "lemmas": [
+          "trench",
+          "trenches"
+        ],
+        "rank": 356890
+      },
+      {
+        "gloss": "any long ditch cut in the ground",
+        "label": "noun",
+        "lemmas": [
+          "trench"
+        ],
+        "rank": 356892
+      },
+      {
+        "gloss": "fortify by surrounding with trenches",
+        "label": "verb",
+        "lemmas": [
+          "trench"
+        ],
+        "rank": 356894
+      },
+      {
+        "gloss": "cut or carve deeply into",
+        "label": "verb",
+        "lemmas": [
+          "trench"
+        ],
+        "rank": 356895
+      },
+      {
+        "gloss": "set, plant, or bury in a trench",
+        "label": "verb",
+        "lemmas": [
+          "trench"
+        ],
+        "rank": 356896
+      },
+      {
+        "gloss": "dig a trench or trenches",
+        "label": "verb",
+        "lemmas": [
+          "trench"
+        ],
+        "rank": 356898
+      },
+      {
+        "gloss": "seating that is arranged in sloping tiers so that spectators in the back can see over the heads of those in front",
+        "label": "noun",
+        "lemmas": [
+          "tieredseat",
+          "tieredseats"
+        ],
+        "rank": 18446744073709551615
+      }
+    ]
+  }
+}

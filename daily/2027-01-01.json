@@ -1,0 +1,1301 @@
+{
+  "date": "2027-01-01",
+  "seed": 20270101,
+  "puzzle": {
+    "schemaVersion": 1,
+    "id": "seed-20270101",
+    "title": "",
+    "author": "",
+    "rows": 10,
+    "cols": 10,
+    "grid": [
+      "COBS##ARCH",
+      "AHOLD#SHIA",
+      "LIMEWATERS",
+      "FOB#ILIAC#",
+      "####NURSE#",
+      "#HAYDN####",
+      "#AIOLI#LOS",
+      "BUSNETWORK",
+      "ELLI#EMCEE",
+      "ESES##DHOW"
+    ],
+    "rebus": {},
+    "clues": {
+      "across": [
+        {
+          "number": 1,
+          "text": "Plural. nut of any of several trees of the genus Corylus"
+        },
+        {
+          "number": 5,
+          "text": "(used of behavior or attitude) characteristic of those who treat others with condescension"
+        },
+        {
+          "number": 9,
+          "text": "Near the wind; as, to lay a ship ahold."
+        },
+        {
+          "number": 11,
+          "text": "one of the two main branches of orthodox Islam; mainly in Iran"
+        },
+        {
+          "number": 12,
+          "text": "Plural. solution of calcium hydroxide in water used as an antacid"
+        },
+        {
+          "number": 14,
+          "text": "a vest pocket to hold a pocket watch"
+        },
+        {
+          "number": 15,
+          "text": "of or relating to the ilium"
+        },
+        {
+          "number": 16,
+          "text": "one skilled in caring for young children or the sick (usually under the supervision of a physician)"
+        },
+        {
+          "number": 17,
+          "text": "prolific Austrian composer who influenced the classical form of the symphony (1732-1809)"
+        },
+        {
+          "number": 20,
+          "text": "garlic mayonnaise"
+        },
+        {
+          "number": 21,
+          "text": "Praise. See Loos."
+        },
+        {
+          "number": 24,
+          "text": "a network topology in which nodes are connected in a daisy chain by a linear sequence of buses."
+        },
+        {
+          "number": 26,
+          "text": "(Norse mythology) goddess of old age who defeated Thor in a wrestling match"
+        },
+        {
+          "number": 27,
+          "text": "a person who acts as host at formal occasions (makes an introductory speech and introduces other speakers)"
+        },
+        {
+          "number": 28,
+          "text": "Plural. the compass point midway between east and southeast"
+        },
+        {
+          "number": 29,
+          "text": "a lateen-rigged sailing vessel used by Arabs"
+        }
+      ],
+      "down": [
+        {
+          "number": 1,
+          "text": "young of domestic cattle"
+        },
+        {
+          "number": 2,
+          "text": "a midwestern state in north central United States in the Great Lakes region, with capital Columbus"
+        },
+        {
+          "number": 3,
+          "text": "an explosive device fused to explode under specific conditions"
+        },
+        {
+          "number": 4,
+          "text": "an inflammatory disease of connective tissue with variable features including fever and weakness and fatigability and joint pains and skin lesions on the face or neck or arms"
+        },
+        {
+          "number": 5,
+          "text": "out of bed"
+        },
+        {
+          "number": 6,
+          "text": "Plural. fertility goddess in ancient Greek mythology; wife of Cronus and mother of Zeus; identified with Roman Ops and Cybele of ancient Asia Minor"
+        },
+        {
+          "number": 7,
+          "text": "(Greek mythology) a sorceress who detained Odysseus on her island and turned his men into swine"
+        },
+        {
+          "number": 8,
+          "text": "3d pers. sing. pres. of Have."
+        },
+        {
+          "number": 10,
+          "text": "become smaller or lose substance"
+        },
+        {
+          "number": 13,
+          "text": "Alum stone."
+        },
+        {
+          "number": 17,
+          "text": "See Hals."
+        },
+        {
+          "number": 18,
+          "text": "a long narrow passage (as in a cave or woods)"
+        },
+        {
+          "number": 19,
+          "text": "Plural. The symbol under which Sakti, or the personification of the female power in nature, is worshiped. Cf. Lingam."
+        },
+        {
+          "number": 21,
+          "text": "a long narrow inlet of the sea in Scotland (especially when it is nearly landlocked)"
+        },
+        {
+          "number": 22,
+          "text": "chocolate cookie with white cream filling"
+        },
+        {
+          "number": 23,
+          "text": "having an oblique or slanting direction or position"
+        },
+        {
+          "number": 24,
+          "text": "any of numerous hairy-bodied insects including social and solitary species"
+        },
+        {
+          "number": 25,
+          "text": "a weapon that kills or injures civilian as well as military personnel (nuclear and chemical and biological weapons)"
+        }
+      ]
+    }
+  },
+  "thesaurus": {
+    "senses": [
+      {
+        "gloss": "A suffix meaning a ruler, as in monarch (a sole ruler).",
+        "label": "adjective",
+        "lemmas": [
+          "arch"
+        ],
+        "rank": 28
+      },
+      {
+        "gloss": "on the move",
+        "label": "adjective",
+        "lemmas": [
+          "about",
+          "astir"
+        ],
+        "rank": 1599
+      },
+      {
+        "gloss": "Near the wind; as, to lay a ship ahold.",
+        "label": "adverb",
+        "lemmas": [
+          "ahold"
+        ],
+        "rank": 8054
+      },
+      {
+        "gloss": "garlic mayonnaise",
+        "label": "noun",
+        "lemmas": [
+          "aioli",
+          "aiolis"
+        ],
+        "rank": 8192
+      },
+      {
+        "gloss": "A lateral division of a building, separated from the middle part, called the nave, by a row of columns or piers, which support the roof or an upper wall containing windows, called the clearstory wall.",
+        "label": "noun",
+        "lemmas": [
+          "aisle"
+        ],
+        "rank": 8509
+      },
+      {
+        "gloss": "Improperly used also for the have; -- as in the phrases, a church with three aisles, the middle aisle.",
+        "label": "noun",
+        "lemmas": [
+          "aisle"
+        ],
+        "rank": 8510
+      },
+      {
+        "gloss": "Also (perhaps from confusion with alley), a passage into which the pews of a church open.",
+        "label": "noun",
+        "lemmas": [
+          "aisle"
+        ],
+        "rank": 8511
+      },
+      {
+        "gloss": "a long narrow passage (as in a cave or woods)",
+        "label": "noun",
+        "lemmas": [
+          "aisle",
+          "aisles"
+        ],
+        "rank": 8512
+      },
+      {
+        "gloss": "passageway between seating areas as in an auditorium or passenger vehicle or between areas of shelves of goods as in stores",
+        "label": "noun",
+        "lemmas": [
+          "aisle",
+          "gangway"
+        ],
+        "rank": 8513
+      },
+      {
+        "gloss": "part of a church divided laterally from the nave proper by rows of pillars or columns",
+        "label": "noun",
+        "lemmas": [
+          "aisle"
+        ],
+        "rank": 8514
+      },
+      {
+        "gloss": "Alum stone.",
+        "label": "noun",
+        "lemmas": [
+          "alunite",
+          "alunites"
+        ],
+        "rank": 11133
+      },
+      {
+        "gloss": "form an arch or curve",
+        "label": "verb",
+        "lemmas": [
+          "arc",
+          "arch",
+          "curve"
+        ],
+        "rank": 18522
+      },
+      {
+        "gloss": "Any part of a curved line.",
+        "label": "noun",
+        "lemmas": [
+          "arch"
+        ],
+        "rank": 18569
+      },
+      {
+        "gloss": "Usually a curved member made up of separate wedge-shaped solids, with the joints between them disposed in the direction of the radii of the curve; used to support the wall or other weight above an opening. In this sense arches are segmental, round (i. e., semicircular), or pointed.",
+        "label": "noun",
+        "lemmas": [
+          "arch"
+        ],
+        "rank": 18570
+      },
+      {
+        "gloss": "A flat arch is a member constructed of stones cut into wedges or other shapes so as to support each other without rising in a curve.",
+        "label": "noun",
+        "lemmas": [
+          "arch"
+        ],
+        "rank": 18571
+      },
+      {
+        "gloss": "Any place covered by an arch; an archway; as, to pass into the arch of a bridge.",
+        "label": "noun",
+        "lemmas": [
+          "arch"
+        ],
+        "rank": 18572
+      },
+      {
+        "gloss": "Any curvature in the form of an arch; as, the arch of the aorta.",
+        "label": "noun",
+        "lemmas": [
+          "arch"
+        ],
+        "rank": 18573
+      },
+      {
+        "gloss": "To cover with an arch or arches.",
+        "label": "verb",
+        "lemmas": [
+          "arch"
+        ],
+        "rank": 18574
+      },
+      {
+        "gloss": "To form or bend into the shape of an arch.",
+        "label": "verb",
+        "lemmas": [
+          "arch"
+        ],
+        "rank": 18575
+      },
+      {
+        "gloss": "To form into an arch; to curve.",
+        "label": "verb",
+        "lemmas": [
+          "arch"
+        ],
+        "rank": 18576
+      },
+      {
+        "gloss": "Chief; eminent; greatest; principal.",
+        "label": "adjective",
+        "lemmas": [
+          "arch"
+        ],
+        "rank": 18577
+      },
+      {
+        "gloss": "Cunning or sly; sportively mischievous; roguish; as, an arch look, word, lad.",
+        "label": "adjective",
+        "lemmas": [
+          "arch"
+        ],
+        "rank": 18578
+      },
+      {
+        "gloss": "A chief.",
+        "label": "noun",
+        "lemmas": [
+          "arch"
+        ],
+        "rank": 18579
+      },
+      {
+        "gloss": "(used of behavior or attitude) characteristic of those who treat others with condescension",
+        "label": "adjective",
+        "lemmas": [
+          "arch",
+          "archs",
+          "condescending",
+          "patronising",
+          "patronizing"
+        ],
+        "rank": 18580
+      },
+      {
+        "gloss": "naughtily or annoyingly playful",
+        "label": "adjective",
+        "lemmas": [
+          "arch",
+          "impish",
+          "implike",
+          "mischievous",
+          "pixilated",
+          "prankish",
+          "puckish",
+          "wicked"
+        ],
+        "rank": 18581
+      },
+      {
+        "gloss": "a curved shape in the vertical plane that spans an opening",
+        "label": "noun",
+        "lemmas": [
+          "arch"
+        ],
+        "rank": 18582
+      },
+      {
+        "gloss": "a curved bony structure supporting or enclosing organs (especially the inner sides of the feet)",
+        "label": "noun",
+        "lemmas": [
+          "arch"
+        ],
+        "rank": 18583
+      },
+      {
+        "gloss": "a passageway under a curved masonry construction",
+        "label": "noun",
+        "lemmas": [
+          "arch",
+          "archway",
+          "archways"
+        ],
+        "rank": 18584
+      },
+      {
+        "gloss": "(architecture) a masonry construction (usually curved) for spanning an opening and supporting the weight above it",
+        "label": "noun",
+        "lemmas": [
+          "arch"
+        ],
+        "rank": 18585
+      },
+      {
+        "gloss": "A prefix signifying chief, as in archbuilder, archfiend.",
+        "label": "",
+        "lemmas": [
+          "arch"
+        ],
+        "rank": 18591
+      },
+      {
+        "gloss": "Stirring; in a state of activity or motion; out of bed.",
+        "label": "adverb",
+        "lemmas": [
+          "astir"
+        ],
+        "rank": 22344
+      },
+      {
+        "gloss": "out of bed",
+        "label": "adjective",
+        "lemmas": [
+          "astir",
+          "up"
+        ],
+        "rank": 22345
+      },
+      {
+        "gloss": "maintain (a theory, thoughts, or feelings)",
+        "label": "verb",
+        "lemmas": [
+          "bear",
+          "entertain",
+          "harbor",
+          "harbour",
+          "hold",
+          "nurse"
+        ],
+        "rank": 30870
+      },
+      {
+        "gloss": "p. p. of Be; -- used for been.",
+        "label": "verb",
+        "lemmas": [
+          "bee"
+        ],
+        "rank": 31642
+      },
+      {
+        "gloss": "An insect of the order Hymenoptera, and family Apidae (the honeybees), or family Andrenidae (the solitary bees.) See Honeybee.",
+        "label": "noun",
+        "lemmas": [
+          "bee"
+        ],
+        "rank": 31643
+      },
+      {
+        "gloss": "A neighborly gathering of people who engage in united labor for the benefit of an individual or family; as, a quilting bee; a husking bee; a raising bee.",
+        "label": "noun",
+        "lemmas": [
+          "bee"
+        ],
+        "rank": 31644
+      },
+      {
+        "gloss": "Pieces of hard wood bolted to the sides of the bowsprit, to reeve the fore-topmast stays through; -- called also bee blocks.",
+        "label": "noun",
+        "lemmas": [
+          "bee"
+        ],
+        "rank": 31645
+      },
+      {
+        "gloss": "any of numerous hairy-bodied insects including social and solitary species",
+        "label": "noun",
+        "lemmas": [
+          "bee",
+          "bees"
+        ],
+        "rank": 31646
+      },
+      {
+        "gloss": "a social gathering to carry out some communal task or to hold competitions",
+        "label": "noun",
+        "lemmas": [
+          "bee"
+        ],
+        "rank": 31647
+      },
+      {
+        "gloss": "A great noise; a hollow sound.",
+        "label": "noun",
+        "lemmas": [
+          "bomb"
+        ],
+        "rank": 39968
+      },
+      {
+        "gloss": "A shell; esp. a spherical shell, like those fired from mortars. See Shell.",
+        "label": "noun",
+        "lemmas": [
+          "bomb"
+        ],
+        "rank": 39969
+      },
+      {
+        "gloss": "A bomb ketch.",
+        "label": "noun",
+        "lemmas": [
+          "bomb"
+        ],
+        "rank": 39970
+      },
+      {
+        "gloss": "To bombard.",
+        "label": "verb",
+        "lemmas": [
+          "bomb"
+        ],
+        "rank": 39971
+      },
+      {
+        "gloss": "To sound; to boom; to make a humming or buzzing sound.",
+        "label": "verb",
+        "lemmas": [
+          "bomb"
+        ],
+        "rank": 39972
+      },
+      {
+        "gloss": "an explosive device fused to explode under specific conditions",
+        "label": "noun",
+        "lemmas": [
+          "bomb",
+          "bombes",
+          "bombs"
+        ],
+        "rank": 39973
+      },
+      {
+        "gloss": "strong sealed vessel for measuring heat of combustion",
+        "label": "noun",
+        "lemmas": [
+          "bomb"
+        ],
+        "rank": 39974
+      },
+      {
+        "gloss": "an event that fails badly or is totally ineffectual",
+        "label": "noun",
+        "lemmas": [
+          "bomb",
+          "dud",
+          "turkey"
+        ],
+        "rank": 39975
+      },
+      {
+        "gloss": "throw bombs at or attack with bombs",
+        "label": "verb",
+        "lemmas": [
+          "bomb",
+          "bombard"
+        ],
+        "rank": 39976
+      },
+      {
+        "gloss": "fail to get a passing grade",
+        "label": "verb",
+        "lemmas": [
+          "bomb",
+          "fail",
+          "flunk"
+        ],
+        "rank": 39977
+      },
+      {
+        "gloss": "give suck to",
+        "label": "verb",
+        "lemmas": [
+          "breastfeed",
+          "lactate",
+          "nurse",
+          "suck",
+          "suckle"
+        ],
+        "rank": 43520
+      },
+      {
+        "gloss": "a midwestern state in north central United States in the Great Lakes region, with capital Columbus",
+        "label": "noun",
+        "lemmas": [
+          "oh",
+          "ohio",
+          "ohios"
+        ],
+        "rank": 45816
+      },
+      {
+        "gloss": "The young of the cow, or of the Bovine family of quadrupeds. Also, the young of some other mammals, as of the elephant, rhinoceros, hippopotamus, and whale.",
+        "label": "noun",
+        "lemmas": [
+          "calf"
+        ],
+        "rank": 49515
+      },
+      {
+        "gloss": "Leather made of the skin of the calf; especially, a fine, light-colored leather used in bookbinding; as, to bind books in calf.",
+        "label": "noun",
+        "lemmas": [
+          "calf"
+        ],
+        "rank": 49516
+      },
+      {
+        "gloss": "An awkward or silly boy or young man; any silly person; a dolt.",
+        "label": "noun",
+        "lemmas": [
+          "calf"
+        ],
+        "rank": 49517
+      },
+      {
+        "gloss": "A small island near a larger; as, the Calf of Man.",
+        "label": "noun",
+        "lemmas": [
+          "calf"
+        ],
+        "rank": 49518
+      },
+      {
+        "gloss": "A small mass of ice set free from the submerged part of a glacier or berg, and rising to the surface.",
+        "label": "noun",
+        "lemmas": [
+          "calf"
+        ],
+        "rank": 49519
+      },
+      {
+        "gloss": "The fleshy hinder part of the leg below the knee.",
+        "label": "noun",
+        "lemmas": [
+          "calf"
+        ],
+        "rank": 49520
+      },
+      {
+        "gloss": "young of domestic cattle",
+        "label": "noun",
+        "lemmas": [
+          "calf",
+          "calfs"
+        ],
+        "rank": 49521
+      },
+      {
+        "gloss": "the muscular back part of the shank",
+        "label": "noun",
+        "lemmas": [
+          "calf",
+          "sura"
+        ],
+        "rank": 49522
+      },
+      {
+        "gloss": "fine leather from the skin of a calf",
+        "label": "noun",
+        "lemmas": [
+          "calf",
+          "calfskin",
+          "calfskins"
+        ],
+        "rank": 49523
+      },
+      {
+        "gloss": "young of various large placental mammals e.g. whale or giraffe or elephant or buffalo",
+        "label": "noun",
+        "lemmas": [
+          "calf"
+        ],
+        "rank": 49524
+      },
+      {
+        "gloss": "(Greek mythology) a sorceress who detained Odysseus on her island and turned his men into swine",
+        "label": "noun",
+        "lemmas": [
+          "circe"
+        ],
+        "rank": 62885
+      },
+      {
+        "gloss": "nut of any of several trees of the genus Corylus",
+        "label": "noun",
+        "lemmas": [
+          "cob",
+          "cobnut",
+          "cobs",
+          "filbert",
+          "hazelnut"
+        ],
+        "rank": 66774
+      },
+      {
+        "gloss": "act as a master of ceremonies",
+        "label": "verb",
+        "lemmas": [
+          "compere",
+          "emcee"
+        ],
+        "rank": 70823
+      },
+      {
+        "gloss": "A coasting vessel of Arabia, East Africa, and the Indian Ocean. It has generally but one mast and a lateen sail.",
+        "label": "noun",
+        "lemmas": [
+          "dhow"
+        ],
+        "rank": 94737
+      },
+      {
+        "gloss": "a lateen-rigged sailing vessel used by Arabs",
+        "label": "noun",
+        "lemmas": [
+          "dhow",
+          "dhows"
+        ],
+        "rank": 94738
+      },
+      {
+        "gloss": "an inflammatory disease of connective tissue with variable features including fever and weakness and fatigability and joint pains and skin lesions on the face or neck or arms",
+        "label": "noun",
+        "lemmas": [
+          "sle",
+          "sles"
+        ],
+        "rank": 100076
+      },
+      {
+        "gloss": "To diminish; to become less; to shrink; to waste or consume away; to become degenerate; to fall away.",
+        "label": "verb",
+        "lemmas": [
+          "dwindle"
+        ],
+        "rank": 107148
+      },
+      {
+        "gloss": "To make less; to bring low.",
+        "label": "verb",
+        "lemmas": [
+          "dwindle"
+        ],
+        "rank": 107149
+      },
+      {
+        "gloss": "To break; to disperse.",
+        "label": "verb",
+        "lemmas": [
+          "dwindle"
+        ],
+        "rank": 107150
+      },
+      {
+        "gloss": "The process of dwindling; dwindlement; decline; degeneracy.",
+        "label": "noun",
+        "lemmas": [
+          "dwindle"
+        ],
+        "rank": 107151
+      },
+      {
+        "gloss": "become smaller or lose substance",
+        "label": "verb",
+        "lemmas": [
+          "dwindle",
+          "dwindles"
+        ],
+        "rank": 107152
+      },
+      {
+        "gloss": "the compass point midway between east and southeast",
+        "label": "noun",
+        "lemmas": [
+          "ese",
+          "eses"
+        ],
+        "rank": 107928
+      },
+      {
+        "gloss": "(Norse mythology) goddess of old age who defeated Thor in a wrestling match",
+        "label": "noun",
+        "lemmas": [
+          "elli",
+          "ellies",
+          "ellis"
+        ],
+        "rank": 111134
+      },
+      {
+        "gloss": "a person who acts as host at formal occasions (makes an introductory speech and introduces other speakers)",
+        "label": "noun",
+        "lemmas": [
+          "emcee",
+          "emcees",
+          "host",
+          "mc"
+        ],
+        "rank": 111906
+      },
+      {
+        "gloss": "deceive somebody",
+        "label": "verb",
+        "lemmas": [
+          "fob",
+          "fox",
+          "trick"
+        ],
+        "rank": 131823
+      },
+      {
+        "gloss": "A little pocket for a watch.",
+        "label": "noun",
+        "lemmas": [
+          "fob"
+        ],
+        "rank": 133289
+      },
+      {
+        "gloss": "To beat; to maul.",
+        "label": "verb",
+        "lemmas": [
+          "fob"
+        ],
+        "rank": 133290
+      },
+      {
+        "gloss": "To cheat; to trick; to impose on.",
+        "label": "verb",
+        "lemmas": [
+          "fob"
+        ],
+        "rank": 133291
+      },
+      {
+        "gloss": "a vest pocket to hold a pocket watch",
+        "label": "noun",
+        "lemmas": [
+          "fob",
+          "fobes",
+          "fobs"
+        ],
+        "rank": 133292
+      },
+      {
+        "gloss": "an adornment that hangs from a watch chain",
+        "label": "noun",
+        "lemmas": [
+          "fob"
+        ],
+        "rank": 133293
+      },
+      {
+        "gloss": "short chain or ribbon attaching a pocket watch to a man's vest",
+        "label": "noun",
+        "lemmas": [
+          "fob"
+        ],
+        "rank": 133294
+      },
+      {
+        "gloss": "prolific Austrian composer who influenced the classical form of the symphony (1732-1809)",
+        "label": "noun",
+        "lemmas": [
+          "haydn",
+          "haydns"
+        ],
+        "rank": 136762
+      },
+      {
+        "gloss": "3d pers. sing. pres. of Have.",
+        "label": "verb",
+        "lemmas": [
+          "has"
+        ],
+        "rank": 159148
+      },
+      {
+        "gloss": "of Have",
+        "label": "",
+        "lemmas": [
+          "has"
+        ],
+        "rank": 159149
+      },
+      {
+        "gloss": "See Hals.",
+        "label": "noun",
+        "lemmas": [
+          "hauls"
+        ],
+        "rank": 159434
+      },
+      {
+        "gloss": "the music of Haydn",
+        "label": "noun",
+        "lemmas": [
+          "haydn"
+        ],
+        "rank": 159723
+      },
+      {
+        "gloss": "Pertaining to ancient Ilium, or Troy.",
+        "label": "adjective",
+        "lemmas": [
+          "iliac"
+        ],
+        "rank": 171695
+      },
+      {
+        "gloss": "Pertaining to, or in the region of, the ilium, or dorsal bone of the pelvis; as, the iliac artery.",
+        "label": "adjective",
+        "lemmas": [
+          "iliac"
+        ],
+        "rank": 171696
+      },
+      {
+        "gloss": "See Ileac, 1.",
+        "label": "adjective",
+        "lemmas": [
+          "iliac"
+        ],
+        "rank": 171697
+      },
+      {
+        "gloss": "of or relating to the ilium",
+        "label": "adjective",
+        "lemmas": [
+          "iliac"
+        ],
+        "rank": 171698
+      },
+      {
+        "gloss": "solution of calcium hydroxide in water used as an antacid",
+        "label": "noun",
+        "lemmas": [
+          "limewater",
+          "limewaters"
+        ],
+        "rank": 200012
+      },
+      {
+        "gloss": "A lake; a bay or arm of the sea.",
+        "label": "noun",
+        "lemmas": [
+          "loch"
+        ],
+        "rank": 202325
+      },
+      {
+        "gloss": "A kind of medicine to be taken by licking with the tongue; a lambative; a lincture.",
+        "label": "noun",
+        "lemmas": [
+          "loch"
+        ],
+        "rank": 202326
+      },
+      {
+        "gloss": "a long narrow inlet of the sea in Scotland (especially when it is nearly landlocked)",
+        "label": "noun",
+        "lemmas": [
+          "loch",
+          "loches",
+          "lochs"
+        ],
+        "rank": 202327
+      },
+      {
+        "gloss": "Scottish word for a lake",
+        "label": "noun",
+        "lemmas": [
+          "loch"
+        ],
+        "rank": 202328
+      },
+      {
+        "gloss": "Praise. See Loos.",
+        "label": "noun",
+        "lemmas": [
+          "los",
+          "loses"
+        ],
+        "rank": 203774
+      },
+      {
+        "gloss": "a woman who is the custodian of children",
+        "label": "noun",
+        "lemmas": [
+          "nannies",
+          "nanny",
+          "nannys",
+          "nurse",
+          "nursemaid",
+          "nursemaids"
+        ],
+        "rank": 226407
+      },
+      {
+        "gloss": "One who nourishes; a person who supplies food, tends, or brings up; as: (a) A woman who has the care of young children; especially, one who suckles an infant not her own. (b) A person, especially a woman, who has the care of the sick or infirm.",
+        "label": "noun",
+        "lemmas": [
+          "nurse"
+        ],
+        "rank": 233411
+      },
+      {
+        "gloss": "One who, or that which, brings up, rears, causes to grow, trains, fosters, or the like.",
+        "label": "noun",
+        "lemmas": [
+          "nurse"
+        ],
+        "rank": 233412
+      },
+      {
+        "gloss": "A lieutenant or first officer, who is the real commander when the captain is unfit for his place.",
+        "label": "noun",
+        "lemmas": [
+          "nurse"
+        ],
+        "rank": 233413
+      },
+      {
+        "gloss": "A peculiar larva of certain trematodes which produces cercariae by asexual reproduction. See Cercaria, and Redia.",
+        "label": "noun",
+        "lemmas": [
+          "nurse"
+        ],
+        "rank": 233414
+      },
+      {
+        "gloss": "Either one of the nurse sharks.",
+        "label": "noun",
+        "lemmas": [
+          "nurse"
+        ],
+        "rank": 233415
+      },
+      {
+        "gloss": "To nourish; to cherish; to foster",
+        "label": "verb",
+        "lemmas": [
+          "nurse"
+        ],
+        "rank": 233416
+      },
+      {
+        "gloss": "To nourish at the breast; to suckle; to feed and tend, as an infant.",
+        "label": "verb",
+        "lemmas": [
+          "nurse"
+        ],
+        "rank": 233417
+      },
+      {
+        "gloss": "To take care of or tend, as a sick person or an invalid; to attend upon.",
+        "label": "verb",
+        "lemmas": [
+          "nurse"
+        ],
+        "rank": 233418
+      },
+      {
+        "gloss": "To bring up; to raise, by care, from a weak or invalid condition; to foster; to cherish; -- applied to plants, animals, and to any object that needs, or thrives by, attention.",
+        "label": "verb",
+        "lemmas": [
+          "nurse"
+        ],
+        "rank": 233419
+      },
+      {
+        "gloss": "To manage with care and economy, with a view to increase; as, to nurse our national resources.",
+        "label": "verb",
+        "lemmas": [
+          "nurse"
+        ],
+        "rank": 233420
+      },
+      {
+        "gloss": "To caress; to fondle, as a nurse does.",
+        "label": "verb",
+        "lemmas": [
+          "nurse"
+        ],
+        "rank": 233421
+      },
+      {
+        "gloss": "one skilled in caring for young children or the sick (usually under the supervision of a physician)",
+        "label": "noun",
+        "lemmas": [
+          "nurse",
+          "nurses"
+        ],
+        "rank": 233422
+      },
+      {
+        "gloss": "try to cure by special care of treatment, of an illness or injury",
+        "label": "verb",
+        "lemmas": [
+          "nurse"
+        ],
+        "rank": 233424
+      },
+      {
+        "gloss": "serve as a nurse; care for sick or handicapped people",
+        "label": "verb",
+        "lemmas": [
+          "nurse"
+        ],
+        "rank": 233426
+      },
+      {
+        "gloss": "treat carefully",
+        "label": "verb",
+        "lemmas": [
+          "nurse"
+        ],
+        "rank": 233427
+      },
+      {
+        "gloss": "a river that is formed in western Pennsylvania and flows westward to become a tributary of the Mississippi River",
+        "label": "noun",
+        "lemmas": [
+          "ohio"
+        ],
+        "rank": 235884
+      },
+      {
+        "gloss": "chocolate cookie with white cream filling",
+        "label": "noun",
+        "lemmas": [
+          "oreo",
+          "oreos"
+        ],
+        "rank": 239124
+      },
+      {
+        "gloss": "fertility goddess in ancient Greek mythology; wife of Cronus and mother of Zeus; identified with Roman Ops and Cybele of ancient Asia Minor",
+        "label": "noun",
+        "lemmas": [
+          "rhea",
+          "rheas"
+        ],
+        "rank": 289573
+      },
+      {
+        "gloss": "one of the two main branches of orthodox Islam; mainly in Iran",
+        "label": "noun",
+        "lemmas": [
+          "shia",
+          "shiah",
+          "shias"
+        ],
+        "rank": 310231
+      },
+      {
+        "gloss": "Awry; obliquely; askew.",
+        "label": "adverb",
+        "lemmas": [
+          "skew"
+        ],
+        "rank": 315294
+      },
+      {
+        "gloss": "Turned or twisted to one side; situated obliquely; skewed; -- chiefly used in technical phrases.",
+        "label": "adjective",
+        "lemmas": [
+          "skew"
+        ],
+        "rank": 315295
+      },
+      {
+        "gloss": "A stone at the foot of the slope of a gable, the offset of a buttress, or the like, cut with a sloping surface and with a check to receive the coping stones and retain them in place.",
+        "label": "noun",
+        "lemmas": [
+          "skew"
+        ],
+        "rank": 315296
+      },
+      {
+        "gloss": "To walk obliquely; to go sidling; to lie or move obliquely.",
+        "label": "verb",
+        "lemmas": [
+          "skew"
+        ],
+        "rank": 315297
+      },
+      {
+        "gloss": "To start aside; to shy, as a horse.",
+        "label": "verb",
+        "lemmas": [
+          "skew"
+        ],
+        "rank": 315298
+      },
+      {
+        "gloss": "To look obliquely; to squint; hence, to look slightingly or suspiciously.",
+        "label": "verb",
+        "lemmas": [
+          "skew"
+        ],
+        "rank": 315299
+      },
+      {
+        "gloss": "To shape or form in an oblique way; to cause to take an oblique position.",
+        "label": "adverb",
+        "lemmas": [
+          "skew"
+        ],
+        "rank": 315300
+      },
+      {
+        "gloss": "To throw or hurl obliquely.",
+        "label": "adverb",
+        "lemmas": [
+          "skew"
+        ],
+        "rank": 315301
+      },
+      {
+        "gloss": "having an oblique or slanting direction or position",
+        "label": "adjective",
+        "lemmas": [
+          "skew",
+          "skewed",
+          "skews"
+        ],
+        "rank": 315302
+      },
+      {
+        "gloss": "turn or place at an angle",
+        "label": "verb",
+        "lemmas": [
+          "skew"
+        ],
+        "rank": 315303
+      },
+      {
+        "gloss": "To slay.",
+        "label": "verb",
+        "lemmas": [
+          "sle"
+        ],
+        "rank": 316353
+      },
+      {
+        "gloss": "a weapon that kills or injures civilian as well as military personnel (nuclear and chemical and biological weapons)",
+        "label": "noun",
+        "lemmas": [
+          "wmd",
+          "wmds"
+        ],
+        "rank": 375868
+      },
+      {
+        "gloss": "The symbol under which Sakti, or the personification of the female power in nature, is worshiped. Cf. Lingam.",
+        "label": "noun",
+        "lemmas": [
+          "yoni",
+          "yonis"
+        ],
+        "rank": 387406
+      },
+      {
+        "gloss": "a network topology in which nodes are connected in a daisy chain by a linear sequence of buses.",
+        "label": "noun",
+        "lemmas": [
+          "busnetwork",
+          "busnetworks"
+        ],
+        "rank": 18446744073709551615
+      }
+    ]
+  }
+}

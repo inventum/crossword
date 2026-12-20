@@ -1,0 +1,1830 @@
+{
+  "date": "2027-01-02",
+  "seed": 20270103,
+  "puzzle": {
+    "schemaVersion": 1,
+    "id": "seed-20270103",
+    "title": "",
+    "author": "",
+    "rows": 10,
+    "cols": 10,
+    "grid": [
+      "USE##ANTAE",
+      "MORTICIANS",
+      "PLAINCHANT",
+      "#ISLE##LAS",
+      "#DEERE####",
+      "####TSARS#",
+      "AGO##SUIT#",
+      "RURALAREAS",
+      "DISLOYALTY",
+      "ASOAK##SEN"
+    ],
+    "rebus": {},
+    "clues": {
+      "across": [
+        {
+          "number": 1,
+          "text": "the act of using"
+        },
+        {
+          "number": 4,
+          "text": "of Anta"
+        },
+        {
+          "number": 9,
+          "text": "Plural. one whose business is the management of funerals"
+        },
+        {
+          "number": 12,
+          "text": "(Roman Catholic Church) a liturgical chant consisting of a single, unaccompanied melodic line"
+        },
+        {
+          "number": 13,
+          "text": "a small island"
+        },
+        {
+          "number": 14,
+          "text": "of Plumula"
+        },
+        {
+          "number": 15,
+          "text": "United States industrialist who manufactured plows suitable for working the prairie soil (1804-1886)"
+        },
+        {
+          "number": 17,
+          "text": "Plural. a male monarch or emperor (especially of Russia prior to 1917)"
+        },
+        {
+          "number": 21,
+          "text": "gone by; or in the past"
+        },
+        {
+          "number": 24,
+          "text": "a set of garments (usually including a jacket and trousers or skirt) for outerwear all of the same fabric and color"
+        },
+        {
+          "number": 25,
+          "text": "Plural. an area outside of cities and towns"
+        },
+        {
+          "number": 29,
+          "text": "the quality of being disloyal"
+        },
+        {
+          "number": 30,
+          "text": "Soaking."
+        },
+        {
+          "number": 31,
+          "text": "a fractional monetary unit of Japan and Indonesia and Cambodia; equal to one hundredth of a yen or rupiah or riel"
+        }
+      ],
+      "down": [
+        {
+          "number": 1,
+          "text": "an official at a baseball game"
+        },
+        {
+          "number": 2,
+          "text": "characterized by good substantial quality"
+        },
+        {
+          "number": 3,
+          "text": "remove from memory or existence"
+        },
+        {
+          "number": 4,
+          "text": "a command that is the primary provider of air combat weapon systems to the United States Air Force; operates fighter, bomber, reconnaissance, battle-management, and rescue aircraft"
+        },
+        {
+          "number": 5,
+          "text": "an agency in the Department of Health and Human Services whose mission is to employ science in the pursuit of knowledge to improve human health; is the principal biomedical research agency of the federal government"
+        },
+        {
+          "number": 6,
+          "text": "an official language of the Republic of South Africa; closely related to Dutch and Flemish"
+        },
+        {
+          "number": 7,
+          "text": "a former copper coin of Pakistan and India"
+        },
+        {
+          "number": 8,
+          "text": "Plural. standard time in the 5th time zone west of Greenwich, reckoned at the 75th meridian; used in the eastern United States"
+        },
+        {
+          "number": 10,
+          "text": "a flat thin rectangular slab (as of fired clay or rubber or linoleum) used to cover surfaces"
+        },
+        {
+          "number": 11,
+          "text": "unable to move or resist motion"
+        },
+        {
+          "number": 16,
+          "text": "an analytic or interpretive literary composition"
+        },
+        {
+          "number": 18,
+          "text": "a sensation (as of a cold breeze or bright light) that precedes the onset of certain disorders such as a migraine attack or epileptic seizure"
+        },
+        {
+          "number": 19,
+          "text": "Plural. the basic unit of money in Cambodia; equal to 100 sen"
+        },
+        {
+          "number": 20,
+          "text": "the federal department in the United States that sets and maintains foreign policies"
+        },
+        {
+          "number": 21,
+          "text": "an agency of the Intelligence Community that conducts advanced research and development related to information technology"
+        },
+        {
+          "number": 22,
+          "text": "Plural. a user interface based on graphics (icons and pictures and menus) instead of text; uses a mouse as well as a keyboard as an input device"
+        },
+        {
+          "number": 23,
+          "text": "(of quantities) imprecise but fairly close to correct"
+        },
+        {
+          "number": 26,
+          "text": "a flat wing-shaped process or winglike part of an organism"
+        },
+        {
+          "number": 27,
+          "text": "Alt. of Loki"
+        },
+        {
+          "number": 28,
+          "text": "A prefix meaning with, along with, together, at the same time. Syn- becomes sym- before p, b, and m, and syl- before l."
+        }
+      ]
+    }
+  },
+  "thesaurus": {
+    "senses": [
+      {
+        "gloss": "of Plumula",
+        "label": "noun",
+        "lemmas": [
+          "las",
+          "lases"
+        ],
+        "rank": 117
+      },
+      {
+        "gloss": "a command that is the primary provider of air combat weapon systems to the United States Air Force; operates fighter, bomber, reconnaissance, battle-management, and rescue aircraft",
+        "label": "noun",
+        "lemmas": [
+          "acc",
+          "accs"
+        ],
+        "rank": 2484
+      },
+      {
+        "gloss": "be agreeable or acceptable to",
+        "label": "verb",
+        "lemmas": [
+          "accommodate",
+          "fit",
+          "suit"
+        ],
+        "rank": 2836
+      },
+      {
+        "gloss": "an agency of the Intelligence Community that conducts advanced research and development related to information technology",
+        "label": "noun",
+        "lemmas": [
+          "arda"
+        ],
+        "rank": 5953
+      },
+      {
+        "gloss": "an official language of the Republic of South Africa; closely related to Dutch and Flemish",
+        "label": "noun",
+        "lemmas": [
+          "afrikaans",
+          "taal"
+        ],
+        "rank": 7079
+      },
+      {
+        "gloss": "Past; gone by; since; as, ten years ago; gone long ago.",
+        "label": "adjective",
+        "lemmas": [
+          "ago"
+        ],
+        "rank": 7753
+      },
+      {
+        "gloss": "gone by; or in the past",
+        "label": "adjective",
+        "lemmas": [
+          "ago",
+          "agone"
+        ],
+        "rank": 7754
+      },
+      {
+        "gloss": "in the past",
+        "label": "adverb",
+        "lemmas": [
+          "ago"
+        ],
+        "rank": 7755
+      },
+      {
+        "gloss": "a distinctive but intangible quality surrounding a person or thing",
+        "label": "noun",
+        "lemmas": [
+          "air",
+          "atmosphere",
+          "aura"
+        ],
+        "rank": 8216
+      },
+      {
+        "gloss": "a state in the southeastern United States on the Gulf of Mexico; one of the Confederate states during the American Civil War",
+        "label": "noun",
+        "lemmas": [
+          "al",
+          "ala",
+          "alabama",
+          "alabamas"
+        ],
+        "rank": 8590
+      },
+      {
+        "gloss": "A winglike organ, or part.",
+        "label": "noun",
+        "lemmas": [
+          "ala"
+        ],
+        "rank": 8644
+      },
+      {
+        "gloss": "a flat wing-shaped process or winglike part of an organism",
+        "label": "noun",
+        "lemmas": [
+          "ala"
+        ],
+        "rank": 8645
+      },
+      {
+        "gloss": "a wing of an insect",
+        "label": "noun",
+        "lemmas": [
+          "ala"
+        ],
+        "rank": 8646
+      },
+      {
+        "gloss": "An East Indian money of account, the sixteenth of a rupee, or about 2/ cents.",
+        "label": "noun",
+        "lemmas": [
+          "anna"
+        ],
+        "rank": 14501
+      },
+      {
+        "gloss": "a former copper coin of Pakistan and India",
+        "label": "noun",
+        "lemmas": [
+          "anna",
+          "annaes",
+          "annas"
+        ],
+        "rank": 14502
+      },
+      {
+        "gloss": "of Anta",
+        "label": "noun",
+        "lemmas": [
+          "antae"
+        ],
+        "rank": 15093
+      },
+      {
+        "gloss": "put into service; make work or employ for a particular purpose or for its inherent or natural purpose",
+        "label": "verb",
+        "lemmas": [
+          "apply",
+          "employ",
+          "use",
+          "utilise",
+          "utilize"
+        ],
+        "rank": 17556
+      },
+      {
+        "gloss": "avail oneself to",
+        "label": "verb",
+        "lemmas": [
+          "apply",
+          "practice",
+          "use"
+        ],
+        "rank": 17562
+      },
+      {
+        "gloss": "Soaking.",
+        "label": "adjective",
+        "lemmas": [
+          "asoak"
+        ],
+        "rank": 21340
+      },
+      {
+        "gloss": "make an effort or attempt",
+        "label": "verb",
+        "lemmas": [
+          "assay",
+          "attempt",
+          "essay",
+          "seek",
+          "try"
+        ],
+        "rank": 21680
+      },
+      {
+        "gloss": "Any subtile, invisible emanation, effluvium, or exhalation from a substance, as the aroma of flowers, the odor of the blood, a supposed fertilizing emanation from the pollen of flowers, etc.",
+        "label": "noun",
+        "lemmas": [
+          "aura"
+        ],
+        "rank": 24188
+      },
+      {
+        "gloss": "The peculiar sensation, as of a light vapor, or cold air, rising from the trunk or limbs towards the head, a premonitory symptom of epilepsy or hysterics.",
+        "label": "noun",
+        "lemmas": [
+          "aura"
+        ],
+        "rank": 24189
+      },
+      {
+        "gloss": "a sensation (as of a cold breeze or bright light) that precedes the onset of certain disorders such as a migraine attack or epileptic seizure",
+        "label": "noun",
+        "lemmas": [
+          "aura",
+          "auras"
+        ],
+        "rank": 24190
+      },
+      {
+        "gloss": "an indication of radiant light drawn around the head of a saint",
+        "label": "noun",
+        "lemmas": [
+          "aura",
+          "aureole",
+          "gloriole",
+          "glorioles",
+          "glory",
+          "halo",
+          "haloes",
+          "nimbus"
+        ],
+        "rank": 24191
+      },
+      {
+        "gloss": "enhance the appearance of",
+        "label": "verb",
+        "lemmas": [
+          "become",
+          "suit"
+        ],
+        "rank": 31365
+      },
+      {
+        "gloss": "accord or comport with",
+        "label": "verb",
+        "lemmas": [
+          "befit",
+          "beseem",
+          "suit"
+        ],
+        "rank": 31838
+      },
+      {
+        "gloss": "a politically organized body of people under a single government",
+        "label": "noun",
+        "lemmas": [
+          "commonwealth",
+          "country",
+          "countrys",
+          "land",
+          "nation",
+          "state"
+        ],
+        "rank": 39489
+      },
+      {
+        "gloss": "a comprehensive term for any proceeding in a court of law whereby an individual seeks a legal remedy",
+        "label": "noun",
+        "lemmas": [
+          "case",
+          "causa",
+          "causas",
+          "cause",
+          "lawsuit",
+          "lawsuits",
+          "suit"
+        ],
+        "rank": 54116
+      },
+      {
+        "gloss": "use up (resources or materials)",
+        "label": "verb",
+        "lemmas": [
+          "consume",
+          "deplete",
+          "eat",
+          "exhaust",
+          "expend",
+          "use"
+        ],
+        "rank": 74686
+      },
+      {
+        "gloss": "(economics) the utilization of economic goods to satisfy needs or in manufacturing",
+        "label": "noun",
+        "lemmas": [
+          "consumption",
+          "usance",
+          "use"
+        ],
+        "rank": 74724
+      },
+      {
+        "gloss": "the territory occupied by a nation",
+        "label": "noun",
+        "lemmas": [
+          "country",
+          "land",
+          "state"
+        ],
+        "rank": 79216
+      },
+      {
+        "gloss": "a man's courting of a woman; seeking the affections of a woman (usually with the hope of marriage)",
+        "label": "noun",
+        "lemmas": [
+          "courting",
+          "courtings",
+          "courtship",
+          "courtships",
+          "suit",
+          "wooing",
+          "wooings"
+        ],
+        "rank": 79518
+      },
+      {
+        "gloss": "a male monarch or emperor (especially of Russia prior to 1917)",
+        "label": "noun",
+        "lemmas": [
+          "czar",
+          "czars",
+          "tsar",
+          "tsars",
+          "tzar",
+          "tzars"
+        ],
+        "rank": 85937
+      },
+      {
+        "gloss": "United States industrialist who manufactured plows suitable for working the prairie soil (1804-1886)",
+        "label": "noun",
+        "lemmas": [
+          "deere",
+          "deerees"
+        ],
+        "rank": 89615
+      },
+      {
+        "gloss": "wipe out digitally or magnetically recorded information",
+        "label": "verb",
+        "lemmas": [
+          "delete",
+          "erase"
+        ],
+        "rank": 90630
+      },
+      {
+        "gloss": "the federal department in the United States that sets and maintains foreign policies",
+        "label": "noun",
+        "lemmas": [
+          "dos",
+          "state",
+          "states"
+        ],
+        "rank": 92145
+      },
+      {
+        "gloss": "Want of loyalty; lack of fidelity; violation of allegiance.",
+        "label": "noun",
+        "lemmas": [
+          "disloyalty"
+        ],
+        "rank": 99198
+      },
+      {
+        "gloss": "the quality of being disloyal",
+        "label": "noun",
+        "lemmas": [
+          "disloyalties",
+          "disloyalty"
+        ],
+        "rank": 99199
+      },
+      {
+        "gloss": "standard time in the 5th time zone west of Greenwich, reckoned at the 75th meridian; used in the eastern United States",
+        "label": "noun",
+        "lemmas": [
+          "est",
+          "estes",
+          "ests"
+        ],
+        "rank": 108016
+      },
+      {
+        "gloss": "remove by or as if by rubbing or erasing",
+        "label": "verb",
+        "lemmas": [
+          "efface",
+          "erase"
+        ],
+        "rank": 109212
+      },
+      {
+        "gloss": "the act of using",
+        "label": "noun",
+        "lemmas": [
+          "employment",
+          "exercise",
+          "usage",
+          "usages",
+          "use",
+          "usees",
+          "uses",
+          "utilisation",
+          "utilisations",
+          "utilization",
+          "utilizations"
+        ],
+        "rank": 112360
+      },
+      {
+        "gloss": "(law) the exercise of the legal right to enjoy the benefits of owning property",
+        "label": "noun",
+        "lemmas": [
+          "enjoyment",
+          "use"
+        ],
+        "rank": 114022
+      },
+      {
+        "gloss": "To rub or scrape out, as letters or characters written, engraved, or painted; to efface; to expunge; to cross out; as, to erase a word or a name.",
+        "label": "verb",
+        "lemmas": [
+          "erase"
+        ],
+        "rank": 116346
+      },
+      {
+        "gloss": "Fig.: To obliterate; to expunge; to blot out; -- used of ideas in the mind or memory.",
+        "label": "verb",
+        "lemmas": [
+          "erase"
+        ],
+        "rank": 116347
+      },
+      {
+        "gloss": "remove from memory or existence",
+        "label": "verb",
+        "lemmas": [
+          "erase"
+        ],
+        "rank": 116348
+      },
+      {
+        "gloss": "An effort made, or exertion of body or mind, for the performance of anything; a trial; attempt; as, to make an essay to benefit a friend.",
+        "label": "noun",
+        "lemmas": [
+          "essay"
+        ],
+        "rank": 117314
+      },
+      {
+        "gloss": "A composition treating of any particular subject; -- usually shorter and less methodical than a formal, finished treatise; as, an essay on the life and writings of Homer; an essay on fossils, or on commerce.",
+        "label": "noun",
+        "lemmas": [
+          "essay"
+        ],
+        "rank": 117315
+      },
+      {
+        "gloss": "An assay. See Assay, n.",
+        "label": "noun",
+        "lemmas": [
+          "essay"
+        ],
+        "rank": 117316
+      },
+      {
+        "gloss": "To exert one's power or faculties upon; to make an effort to perform; to attempt; to endeavor; to make experiment or trial of; to try.",
+        "label": "noun",
+        "lemmas": [
+          "essay"
+        ],
+        "rank": 117317
+      },
+      {
+        "gloss": "To test the value and purity of (metals); to assay. See Assay.",
+        "label": "noun",
+        "lemmas": [
+          "essay"
+        ],
+        "rank": 117318
+      },
+      {
+        "gloss": "an analytic or interpretive literary composition",
+        "label": "noun",
+        "lemmas": [
+          "essay"
+        ],
+        "rank": 117319
+      },
+      {
+        "gloss": "a tentative attempt",
+        "label": "noun",
+        "lemmas": [
+          "essay"
+        ],
+        "rank": 117320
+      },
+      {
+        "gloss": "put to the test, as for its quality, or give experimental use to",
+        "label": "verb",
+        "lemmas": [
+          "essay",
+          "examine",
+          "prove",
+          "test",
+          "try"
+        ],
+        "rank": 117322
+      },
+      {
+        "gloss": "indicate through a symbol, formula, etc.",
+        "label": "verb",
+        "lemmas": [
+          "express",
+          "state"
+        ],
+        "rank": 121252
+      },
+      {
+        "gloss": "not soft or yielding to pressure",
+        "label": "adjective",
+        "lemmas": [
+          "firm",
+          "solid"
+        ],
+        "rank": 129837
+      },
+      {
+        "gloss": "what something is used for",
+        "label": "noun",
+        "lemmas": [
+          "function",
+          "purpose",
+          "role",
+          "use"
+        ],
+        "rank": 139188
+      },
+      {
+        "gloss": "one whose business is the management of funerals",
+        "label": "noun",
+        "lemmas": [
+          "mortician",
+          "morticians",
+          "undertaker",
+          "undertakers"
+        ],
+        "rank": 139313
+      },
+      {
+        "gloss": "a user interface based on graphics (icons and pictures and menus) instead of text; uses a mouse as well as a keyboard as an input device",
+        "label": "noun",
+        "lemmas": [
+          "gui",
+          "guis"
+        ],
+        "rank": 152501
+      },
+      {
+        "gloss": "(psychology) an automatic pattern of behavior in reaction to a specific situation; may be inherited or acquired through frequent repetition",
+        "label": "noun",
+        "lemmas": [
+          "habit",
+          "use"
+        ],
+        "rank": 156338
+      },
+      {
+        "gloss": "take or consume (regularly or habitually)",
+        "label": "verb",
+        "lemmas": [
+          "habituate",
+          "use"
+        ],
+        "rank": 156380
+      },
+      {
+        "gloss": "providing abundant nourishment",
+        "label": "adjective",
+        "lemmas": [
+          "hearty",
+          "satisfying",
+          "solid",
+          "square",
+          "substantial"
+        ],
+        "rank": 160513
+      },
+      {
+        "gloss": "having only a limited ability to react chemically; chemically inactive",
+        "label": "adjective",
+        "lemmas": [
+          "indifferent",
+          "inert",
+          "neutral"
+        ],
+        "rank": 176521
+      },
+      {
+        "gloss": "Destitute of the power of moving itself, or of active resistance to motion; as, matter is inert.",
+        "label": "adjective",
+        "lemmas": [
+          "inert"
+        ],
+        "rank": 177358
+      },
+      {
+        "gloss": "Indisposed to move or act; very slow to act; sluggish; dull; inactive; indolent; lifeless.",
+        "label": "adjective",
+        "lemmas": [
+          "inert"
+        ],
+        "rank": 177359
+      },
+      {
+        "gloss": "Not having or manifesting active properties; not affecting other substances when brought in contact with them; powerless for an expected or desired effect.",
+        "label": "adjective",
+        "lemmas": [
+          "inert"
+        ],
+        "rank": 177360
+      },
+      {
+        "gloss": "unable to move or resist motion",
+        "label": "adjective",
+        "lemmas": [
+          "inert"
+        ],
+        "rank": 177361
+      },
+      {
+        "gloss": "slow and apathetic",
+        "label": "adjective",
+        "lemmas": [
+          "inert",
+          "sluggish",
+          "soggy",
+          "torpid"
+        ],
+        "rank": 177363
+      },
+      {
+        "gloss": "See Aisle.",
+        "label": "noun",
+        "lemmas": [
+          "isle"
+        ],
+        "rank": 184383
+      },
+      {
+        "gloss": "An island.",
+        "label": "noun",
+        "lemmas": [
+          "isle"
+        ],
+        "rank": 184384
+      },
+      {
+        "gloss": "A spot within another of a different color, as upon the wings of some insects.",
+        "label": "noun",
+        "lemmas": [
+          "isle"
+        ],
+        "rank": 184385
+      },
+      {
+        "gloss": "To cause to become an island, or like an island; to surround or encompass; to island.",
+        "label": "verb",
+        "lemmas": [
+          "isle"
+        ],
+        "rank": 184386
+      },
+      {
+        "gloss": "a small island",
+        "label": "noun",
+        "lemmas": [
+          "isle",
+          "isles",
+          "islet",
+          "islets"
+        ],
+        "rank": 184387
+      },
+      {
+        "gloss": "A lace. See Lace.",
+        "label": "noun",
+        "lemmas": [
+          "las"
+        ],
+        "rank": 194703
+      },
+      {
+        "gloss": "Less.",
+        "label": "adjective",
+        "lemmas": [
+          "las"
+        ],
+        "rank": 194704
+      },
+      {
+        "gloss": "Alt. of Loki",
+        "label": "noun",
+        "lemmas": [
+          "lok"
+        ],
+        "rank": 202828
+      },
+      {
+        "gloss": "exerting shrewd or devious influence especially for one's own advantage",
+        "label": "noun",
+        "lemmas": [
+          "manipulation",
+          "manipulations",
+          "use"
+        ],
+        "rank": 209132
+      },
+      {
+        "gloss": "an agency in the Department of Health and Human Services whose mission is to employ science in the pursuit of knowledge to improve human health; is the principal biomedical research agency of the federal government",
+        "label": "noun",
+        "lemmas": [
+          "nih"
+        ],
+        "rank": 226955
+      },
+      {
+        "gloss": "(Roman Catholic Church) a liturgical chant consisting of a single, unaccompanied melodic line",
+        "label": "noun",
+        "lemmas": [
+          "plainchant",
+          "plainchants",
+          "plainsong",
+          "plainsongs"
+        ],
+        "rank": 258116
+      },
+      {
+        "gloss": "put before",
+        "label": "verb",
+        "lemmas": [
+          "posit",
+          "state",
+          "submit"
+        ],
+        "rank": 263535
+      },
+      {
+        "gloss": "the territory occupied by one of the constituent administrative districts of a nation",
+        "label": "noun",
+        "lemmas": [
+          "province",
+          "provinces",
+          "state"
+        ],
+        "rank": 271564
+      },
+      {
+        "gloss": "the basic unit of money in Cambodia; equal to 100 sen",
+        "label": "noun",
+        "lemmas": [
+          "riel",
+          "riels"
+        ],
+        "rank": 290547
+      },
+      {
+        "gloss": "a thin flat slab of fired clay used for roofing",
+        "label": "noun",
+        "lemmas": [
+          "tile"
+        ],
+        "rank": 293006
+      },
+      {
+        "gloss": "express in words",
+        "label": "verb",
+        "lemmas": [
+          "say",
+          "state",
+          "tell"
+        ],
+        "rank": 299840
+      },
+      {
+        "gloss": "of the same color throughout",
+        "label": "adjective",
+        "lemmas": [
+          "solid"
+        ],
+        "rank": 305311
+      },
+      {
+        "gloss": "A Japanese coin, worth about one half of a cent.",
+        "label": "noun",
+        "lemmas": [
+          "sen"
+        ],
+        "rank": 306252
+      },
+      {
+        "gloss": "Since.",
+        "label": "adverb",
+        "lemmas": [
+          "sen"
+        ],
+        "rank": 306253
+      },
+      {
+        "gloss": "a fractional monetary unit of Japan and Indonesia and Cambodia; equal to one hundredth of a yen or rupiah or riel",
+        "label": "noun",
+        "lemmas": [
+          "sen",
+          "senes"
+        ],
+        "rank": 306254
+      },
+      {
+        "gloss": "Having the constituent parts so compact, or so firmly adhering, as to resist the impression or penetration of other bodies; having a fixed form; hard; firm; compact; -- opposed to fluid and liquid or to plastic, like clay, or to incompact, like sand.",
+        "label": "adjective",
+        "lemmas": [
+          "solid"
+        ],
+        "rank": 320489
+      },
+      {
+        "gloss": "Not hollow; full of matter; as, a solid globe or cone, as distinguished from a hollow one; not spongy; dense; hence, sometimes, heavy.",
+        "label": "adjective",
+        "lemmas": [
+          "solid"
+        ],
+        "rank": 320490
+      },
+      {
+        "gloss": "Having all the geometrical dimensions; cubic; as, a solid foot contains 1,728 solid inches.",
+        "label": "adjective",
+        "lemmas": [
+          "solid"
+        ],
+        "rank": 320491
+      },
+      {
+        "gloss": "Firm; compact; strong; stable; unyielding; as, a solid pier; a solid pile; a solid wall.",
+        "label": "adjective",
+        "lemmas": [
+          "solid"
+        ],
+        "rank": 320492
+      },
+      {
+        "gloss": "Applied to a compound word whose parts are closely united and form an unbroken word; -- opposed to hyphened.",
+        "label": "adjective",
+        "lemmas": [
+          "solid"
+        ],
+        "rank": 320493
+      },
+      {
+        "gloss": "Fig.: Worthy of credit, trust, or esteem; substantial, as opposed to frivolous or fallacious; weighty; firm; strong; valid; just; genuine.",
+        "label": "adjective",
+        "lemmas": [
+          "solid"
+        ],
+        "rank": 320494
+      },
+      {
+        "gloss": "Sound; not weakly; as, a solid constitution of body.",
+        "label": "adjective",
+        "lemmas": [
+          "solid"
+        ],
+        "rank": 320495
+      },
+      {
+        "gloss": "Of a fleshy, uniform, undivided substance, as a bulb or root; not spongy or hollow within, as a stem.",
+        "label": "adjective",
+        "lemmas": [
+          "solid"
+        ],
+        "rank": 320496
+      },
+      {
+        "gloss": "Impenetrable; resisting or excluding any other material particle or atom from any given portion of space; -- applied to the supposed ultimate particles of matter.",
+        "label": "adjective",
+        "lemmas": [
+          "solid"
+        ],
+        "rank": 320497
+      },
+      {
+        "gloss": "Not having the lines separated by leads; not open.",
+        "label": "adjective",
+        "lemmas": [
+          "solid"
+        ],
+        "rank": 320498
+      },
+      {
+        "gloss": "United; without division; unanimous; as, the delegation is solid for a candidate.",
+        "label": "adjective",
+        "lemmas": [
+          "solid"
+        ],
+        "rank": 320499
+      },
+      {
+        "gloss": "A substance that is held in a fixed form by cohesion among its particles; a substance not fluid.",
+        "label": "noun",
+        "lemmas": [
+          "solid"
+        ],
+        "rank": 320500
+      },
+      {
+        "gloss": "A magnitude which has length, breadth, and thickness; a part of space bounded on all sides.",
+        "label": "noun",
+        "lemmas": [
+          "solid"
+        ],
+        "rank": 320501
+      },
+      {
+        "gloss": "characterized by good substantial quality",
+        "label": "adjective",
+        "lemmas": [
+          "solid",
+          "solids"
+        ],
+        "rank": 320502
+      },
+      {
+        "gloss": "of definite shape and volume; firm; neither liquid nor gaseous",
+        "label": "adjective",
+        "lemmas": [
+          "solid"
+        ],
+        "rank": 320503
+      },
+      {
+        "gloss": "entirely of one substance with no holes inside",
+        "label": "adjective",
+        "lemmas": [
+          "solid"
+        ],
+        "rank": 320504
+      },
+      {
+        "gloss": "of one substance or character throughout",
+        "label": "adjective",
+        "lemmas": [
+          "solid"
+        ],
+        "rank": 320505
+      },
+      {
+        "gloss": "uninterrupted in space; having no gaps or breaks",
+        "label": "adjective",
+        "lemmas": [
+          "solid"
+        ],
+        "rank": 320506
+      },
+      {
+        "gloss": "of good quality and condition; solidly built",
+        "label": "adjective",
+        "lemmas": [
+          "solid",
+          "strong",
+          "substantial"
+        ],
+        "rank": 320508
+      },
+      {
+        "gloss": "having length, breadth and thickness",
+        "label": "adjective",
+        "lemmas": [
+          "solid"
+        ],
+        "rank": 320510
+      },
+      {
+        "gloss": "impenetrable for the eye",
+        "label": "adjective",
+        "lemmas": [
+          "solid"
+        ],
+        "rank": 320511
+      },
+      {
+        "gloss": "financially dependable",
+        "label": "adjective",
+        "lemmas": [
+          "solid"
+        ],
+        "rank": 320512
+      },
+      {
+        "gloss": "of a substantial character and not frivolous or superficial",
+        "label": "adjective",
+        "lemmas": [
+          "solid"
+        ],
+        "rank": 320513
+      },
+      {
+        "gloss": "meriting respect or esteem",
+        "label": "adjective",
+        "lemmas": [
+          "solid",
+          "upstanding"
+        ],
+        "rank": 320514
+      },
+      {
+        "gloss": "acting together as a single undiversified whole",
+        "label": "adjective",
+        "lemmas": [
+          "solid",
+          "unanimous",
+          "whole"
+        ],
+        "rank": 320516
+      },
+      {
+        "gloss": "matter that is solid at room temperature and pressure",
+        "label": "noun",
+        "lemmas": [
+          "solid"
+        ],
+        "rank": 320517
+      },
+      {
+        "gloss": "the state in which a substance has no tendency to flow under moderate stress; resists forces (such as compression) that tend to deform it; and retains a definite size and shape",
+        "label": "noun",
+        "lemmas": [
+          "solid",
+          "solidness",
+          "solidnesses"
+        ],
+        "rank": 320518
+      },
+      {
+        "gloss": "a three-dimensional object, structurally rigid, usually resistant to changes of shape or volume",
+        "label": "noun",
+        "lemmas": [
+          "solid"
+        ],
+        "rank": 320519
+      },
+      {
+        "gloss": "The circumstances or condition of a being or thing at any given time.",
+        "label": "noun",
+        "lemmas": [
+          "state"
+        ],
+        "rank": 328746
+      },
+      {
+        "gloss": "Rank; condition; quality; as, the state of honor.",
+        "label": "noun",
+        "lemmas": [
+          "state"
+        ],
+        "rank": 328747
+      },
+      {
+        "gloss": "Condition of prosperity or grandeur; wealthy or prosperous circumstances; social importance.",
+        "label": "noun",
+        "lemmas": [
+          "state"
+        ],
+        "rank": 328748
+      },
+      {
+        "gloss": "Appearance of grandeur or dignity; pomp.",
+        "label": "noun",
+        "lemmas": [
+          "state"
+        ],
+        "rank": 328749
+      },
+      {
+        "gloss": "A chair with a canopy above it, often standing on a dais; a seat of dignity; also, the canopy itself.",
+        "label": "noun",
+        "lemmas": [
+          "state"
+        ],
+        "rank": 328750
+      },
+      {
+        "gloss": "Estate, possession.",
+        "label": "noun",
+        "lemmas": [
+          "state"
+        ],
+        "rank": 328751
+      },
+      {
+        "gloss": "A person of high rank.",
+        "label": "noun",
+        "lemmas": [
+          "state"
+        ],
+        "rank": 328752
+      },
+      {
+        "gloss": "Any body of men united by profession, or constituting a community of a particular character; as, the civil and ecclesiastical states, or the lords spiritual and temporal and the commons, in Great Britain. Cf. Estate, n., 6.",
+        "label": "noun",
+        "lemmas": [
+          "state"
+        ],
+        "rank": 328753
+      },
+      {
+        "gloss": "The principal persons in a government.",
+        "label": "noun",
+        "lemmas": [
+          "state"
+        ],
+        "rank": 328754
+      },
+      {
+        "gloss": "The bodies that constitute the legislature of a country; as, the States-general of Holland.",
+        "label": "noun",
+        "lemmas": [
+          "state"
+        ],
+        "rank": 328755
+      },
+      {
+        "gloss": "A form of government which is not monarchial, as a republic.",
+        "label": "noun",
+        "lemmas": [
+          "state"
+        ],
+        "rank": 328756
+      },
+      {
+        "gloss": "A political body, or body politic; the whole body of people who are united one government, whatever may be the form of the government; a nation.",
+        "label": "noun",
+        "lemmas": [
+          "state"
+        ],
+        "rank": 328757
+      },
+      {
+        "gloss": "In the United States, one of the commonwealth, or bodies politic, the people of which make up the body of the nation, and which, under the national constitution, stands in certain specified relations with the national government, and are invested, as commonwealth, with full power in their several spheres over all matters not expressly inhibited.",
+        "label": "noun",
+        "lemmas": [
+          "state"
+        ],
+        "rank": 328758
+      },
+      {
+        "gloss": "Highest and stationary condition, as that of maturity between growth and decline, or as that of crisis between the increase and the abating of a disease; height; acme.",
+        "label": "noun",
+        "lemmas": [
+          "state"
+        ],
+        "rank": 328759
+      },
+      {
+        "gloss": "Stately.",
+        "label": "adjective",
+        "lemmas": [
+          "state"
+        ],
+        "rank": 328760
+      },
+      {
+        "gloss": "Belonging to the state, or body politic; public.",
+        "label": "adjective",
+        "lemmas": [
+          "state"
+        ],
+        "rank": 328761
+      },
+      {
+        "gloss": "To set; to settle; to establish.",
+        "label": "verb",
+        "lemmas": [
+          "state"
+        ],
+        "rank": 328762
+      },
+      {
+        "gloss": "To express the particulars of; to set down in detail or in gross; to represent fully in words; to narrate; to recite; as, to state the facts of a case, one's opinion, etc.",
+        "label": "verb",
+        "lemmas": [
+          "state"
+        ],
+        "rank": 328763
+      },
+      {
+        "gloss": "A statement; also, a document containing a statement.",
+        "label": "noun",
+        "lemmas": [
+          "state"
+        ],
+        "rank": 328764
+      },
+      {
+        "gloss": "the way something is with respect to its main attributes",
+        "label": "noun",
+        "lemmas": [
+          "state"
+        ],
+        "rank": 328767
+      },
+      {
+        "gloss": "the group of people comprising the government of a sovereign state",
+        "label": "noun",
+        "lemmas": [
+          "state"
+        ],
+        "rank": 328768
+      },
+      {
+        "gloss": "(chemistry) the three traditional states of matter are solids (fixed shape and volume) and liquids (fixed volume and shaped by the container) and gases (filling the container)",
+        "label": "noun",
+        "lemmas": [
+          "state"
+        ],
+        "rank": 328770
+      },
+      {
+        "gloss": "a state of depression or agitation",
+        "label": "noun",
+        "lemmas": [
+          "state"
+        ],
+        "rank": 328771
+      },
+      {
+        "gloss": "The act of following or pursuing, as game; pursuit.",
+        "label": "noun",
+        "lemmas": [
+          "suit"
+        ],
+        "rank": 336691
+      },
+      {
+        "gloss": "The act of suing; the process by which one endeavors to gain an end or an object; an attempt to attain a certain result; pursuit; endeavor.",
+        "label": "noun",
+        "lemmas": [
+          "suit"
+        ],
+        "rank": 336692
+      },
+      {
+        "gloss": "The act of wooing in love; the solicitation of a woman in marriage; courtship.",
+        "label": "noun",
+        "lemmas": [
+          "suit"
+        ],
+        "rank": 336693
+      },
+      {
+        "gloss": "The attempt to gain an end by legal process; an action or process for the recovery of a right or claim; legal application to a court for justice; prosecution of right before any tribunal; as, a civil suit; a criminal suit; a suit in chancery.",
+        "label": "noun",
+        "lemmas": [
+          "suit"
+        ],
+        "rank": 336694
+      },
+      {
+        "gloss": "That which follows as a retinue; a company of attendants or followers; the assembly of persons who attend upon a prince, magistrate, or other person of distinction; -- often written suite, and pronounced sw/t.",
+        "label": "noun",
+        "lemmas": [
+          "suit"
+        ],
+        "rank": 336695
+      },
+      {
+        "gloss": "Things that follow in a series or succession; the individual objects, collectively considered, which constitute a series, as of rooms, buildings, compositions, etc.; -- often written suite, and pronounced sw/t.",
+        "label": "noun",
+        "lemmas": [
+          "suit"
+        ],
+        "rank": 336696
+      },
+      {
+        "gloss": "A number of things used together, and generally necessary to be united in order to answer their purpose; a number of things ordinarily classed or used together; a set; as, a suit of curtains; a suit of armor; a suit of clothes.",
+        "label": "noun",
+        "lemmas": [
+          "suit"
+        ],
+        "rank": 336697
+      },
+      {
+        "gloss": "One of the four sets of cards which constitute a pack; -- each set consisting of thirteen cards bearing a particular emblem, as hearts, spades, cubs, or diamonds.",
+        "label": "noun",
+        "lemmas": [
+          "suit"
+        ],
+        "rank": 336698
+      },
+      {
+        "gloss": "Regular order; succession.",
+        "label": "noun",
+        "lemmas": [
+          "suit"
+        ],
+        "rank": 336699
+      },
+      {
+        "gloss": "To fit; to adapt; to make proper or suitable; as, to suit the action to the word.",
+        "label": "verb",
+        "lemmas": [
+          "suit"
+        ],
+        "rank": 336700
+      },
+      {
+        "gloss": "To be fitted to; to accord with; to become; to befit.",
+        "label": "verb",
+        "lemmas": [
+          "suit"
+        ],
+        "rank": 336701
+      },
+      {
+        "gloss": "To dress; to clothe.",
+        "label": "verb",
+        "lemmas": [
+          "suit"
+        ],
+        "rank": 336702
+      },
+      {
+        "gloss": "To please; to make content; as, he is well suited with his place; to suit one's taste.",
+        "label": "verb",
+        "lemmas": [
+          "suit"
+        ],
+        "rank": 336703
+      },
+      {
+        "gloss": "To agree; to accord; to be fitted; to correspond; -- usually followed by with or to.",
+        "label": "verb",
+        "lemmas": [
+          "suit"
+        ],
+        "rank": 336704
+      },
+      {
+        "gloss": "a set of garments (usually including a jacket and trousers or skirt) for outerwear all of the same fabric and color",
+        "label": "noun",
+        "lemmas": [
+          "suit",
+          "suites",
+          "suits"
+        ],
+        "rank": 336705
+      },
+      {
+        "gloss": "(slang) a businessman dressed in a business suit",
+        "label": "noun",
+        "lemmas": [
+          "suit"
+        ],
+        "rank": 336707
+      },
+      {
+        "gloss": "a petition or appeal made to a person of superior status or rank",
+        "label": "noun",
+        "lemmas": [
+          "suit"
+        ],
+        "rank": 336709
+      },
+      {
+        "gloss": "playing card in any of four sets of 13 cards in a pack; each set has its own symbol and color",
+        "label": "noun",
+        "lemmas": [
+          "suit"
+        ],
+        "rank": 336710
+      },
+      {
+        "gloss": "be agreeable or acceptable",
+        "label": "verb",
+        "lemmas": [
+          "suit"
+        ],
+        "rank": 336712
+      },
+      {
+        "gloss": "A prefix meaning with, along with, together, at the same time. Syn- becomes sym- before p, b, and m, and syl- before l.",
+        "label": "",
+        "lemmas": [
+          "syn"
+        ],
+        "rank": 341180
+      },
+      {
+        "gloss": "To protect from the intrusion of the uninitiated; as, to tile a Masonic lodge.",
+        "label": "verb",
+        "lemmas": [
+          "tile"
+        ],
+        "rank": 351012
+      },
+      {
+        "gloss": "A plate, or thin piece, of baked clay, used for covering the roofs of buildings, for floors, for drains, and often for ornamental mantel works.",
+        "label": "noun",
+        "lemmas": [
+          "tile"
+        ],
+        "rank": 351013
+      },
+      {
+        "gloss": "A small slab of marble or other material used for flooring.",
+        "label": "noun",
+        "lemmas": [
+          "tile"
+        ],
+        "rank": 351014
+      },
+      {
+        "gloss": "A plate of metal used for roofing.",
+        "label": "noun",
+        "lemmas": [
+          "tile"
+        ],
+        "rank": 351015
+      },
+      {
+        "gloss": "A small, flat piece of dried earth or earthenware, used to cover vessels in which metals are fused.",
+        "label": "noun",
+        "lemmas": [
+          "tile"
+        ],
+        "rank": 351016
+      },
+      {
+        "gloss": "A draintile.",
+        "label": "noun",
+        "lemmas": [
+          "tile"
+        ],
+        "rank": 351017
+      },
+      {
+        "gloss": "A stiff hat.",
+        "label": "noun",
+        "lemmas": [
+          "tile"
+        ],
+        "rank": 351018
+      },
+      {
+        "gloss": "To cover with tiles; as, to tile a house.",
+        "label": "verb",
+        "lemmas": [
+          "tile"
+        ],
+        "rank": 351019
+      },
+      {
+        "gloss": "Fig.: To cover, as if with tiles.",
+        "label": "verb",
+        "lemmas": [
+          "tile"
+        ],
+        "rank": 351020
+      },
+      {
+        "gloss": "a flat thin rectangular slab (as of fired clay or rubber or linoleum) used to cover surfaces",
+        "label": "noun",
+        "lemmas": [
+          "tile",
+          "tiles"
+        ],
+        "rank": 351021
+      },
+      {
+        "gloss": "game equipment consisting of a flat thin piece marked with characters and used in board games like Mah-Jong, Scrabble, etc.",
+        "label": "noun",
+        "lemmas": [
+          "tile"
+        ],
+        "rank": 351023
+      },
+      {
+        "gloss": "cover with tiles",
+        "label": "verb",
+        "lemmas": [
+          "tile"
+        ],
+        "rank": 351024
+      },
+      {
+        "gloss": "an official at a baseball game",
+        "label": "noun",
+        "lemmas": [
+          "ump",
+          "umpire",
+          "umpires",
+          "umps"
+        ],
+        "rank": 362441
+      },
+      {
+        "gloss": "The act of employing anything, or of applying it to one's service; the state of being so employed or applied; application; employment; conversion to some purpose; as, the use of a pen in writing; his machines are in general use.",
+        "label": "verb",
+        "lemmas": [
+          "use"
+        ],
+        "rank": 369416
+      },
+      {
+        "gloss": "Occasion or need to employ; necessity; as, to have no further use for a book.",
+        "label": "verb",
+        "lemmas": [
+          "use"
+        ],
+        "rank": 369417
+      },
+      {
+        "gloss": "Yielding of service; advantage derived; capability of being used; usefulness; utility.",
+        "label": "verb",
+        "lemmas": [
+          "use"
+        ],
+        "rank": 369418
+      },
+      {
+        "gloss": "Continued or repeated practice; customary employment; usage; custom; manner; habit.",
+        "label": "verb",
+        "lemmas": [
+          "use"
+        ],
+        "rank": 369419
+      },
+      {
+        "gloss": "Common occurrence; ordinary experience.",
+        "label": "verb",
+        "lemmas": [
+          "use"
+        ],
+        "rank": 369420
+      },
+      {
+        "gloss": "The special form of ritual adopted for use in any diocese; as, the Sarum, or Canterbury, use; the Hereford use; the York use; the Roman use; etc.",
+        "label": "verb",
+        "lemmas": [
+          "use"
+        ],
+        "rank": 369421
+      },
+      {
+        "gloss": "The premium paid for the possession and employment of borrowed money; interest; usury.",
+        "label": "verb",
+        "lemmas": [
+          "use"
+        ],
+        "rank": 369422
+      },
+      {
+        "gloss": "The benefit or profit of lands and tenements. Use imports a trust and confidence reposed in a man for the holding of lands. He to whose use or benefit the trust is intended shall enjoy the profits. An estate is granted and limited to A for the use of B.",
+        "label": "verb",
+        "lemmas": [
+          "use"
+        ],
+        "rank": 369423
+      },
+      {
+        "gloss": "A stab of iron welded to the side of a forging, as a shaft, near the end, and afterward drawn down, by hammering, so as to lengthen the forging.",
+        "label": "verb",
+        "lemmas": [
+          "use"
+        ],
+        "rank": 369424
+      },
+      {
+        "gloss": "To make use of; to convert to one's service; to avail one's self of; to employ; to put a purpose; as, to use a plow; to use a chair; to use time; to use flour for food; to use water for irrigation.",
+        "label": "verb",
+        "lemmas": [
+          "use"
+        ],
+        "rank": 369425
+      },
+      {
+        "gloss": "To behave toward; to act with regard to; to treat; as, to use a beast cruelly.",
+        "label": "verb",
+        "lemmas": [
+          "use"
+        ],
+        "rank": 369426
+      },
+      {
+        "gloss": "To practice customarily; to make a practice of; as, to use diligence in business.",
+        "label": "verb",
+        "lemmas": [
+          "use"
+        ],
+        "rank": 369427
+      },
+      {
+        "gloss": "To accustom; to habituate; to render familiar by practice; to inure; -- employed chiefly in the passive participle; as, men used to cold and hunger; soldiers used to hardships and danger.",
+        "label": "verb",
+        "lemmas": [
+          "use"
+        ],
+        "rank": 369428
+      },
+      {
+        "gloss": "To be wont or accustomed; to be in the habit or practice; as, he used to ride daily; -- now disused in the present tense, perhaps because of the similarity in sound, between \"use to,\" and \"used to.\"",
+        "label": "verb",
+        "lemmas": [
+          "use"
+        ],
+        "rank": 369429
+      },
+      {
+        "gloss": "To be accustomed to go; to frequent; to inhabit; to dwell; -- sometimes followed by of.",
+        "label": "verb",
+        "lemmas": [
+          "use"
+        ],
+        "rank": 369430
+      },
+      {
+        "gloss": "a particular service",
+        "label": "noun",
+        "lemmas": [
+          "use"
+        ],
+        "rank": 369433
+      },
+      {
+        "gloss": "seek or achieve an end by using to one's advantage",
+        "label": "verb",
+        "lemmas": [
+          "use"
+        ],
+        "rank": 369440
+      },
+      {
+        "gloss": "habitually do something or be in a certain state or place (use only in the past tense)",
+        "label": "verb",
+        "lemmas": [
+          "use"
+        ],
+        "rank": 369442
+      },
+      {
+        "gloss": "an area outside of cities and towns",
+        "label": "noun",
+        "lemmas": [
+          "ruralarea",
+          "ruralareas"
+        ],
+        "rank": 18446744073709551615
+      }
+    ]
+  }
+}

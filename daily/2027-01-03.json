@@ -1,0 +1,1128 @@
+{
+  "date": "2027-01-03",
+  "seed": 20270104,
+  "puzzle": {
+    "schemaVersion": 1,
+    "id": "seed-20270104",
+    "title": "",
+    "author": "",
+    "rows": 10,
+    "cols": 10,
+    "grid": [
+      "DISESTEEM#",
+      "OCHNACEAE#",
+      "SENTIENTS#",
+      "SCORN#####",
+      "#ARETHUSA#",
+      "#PRESENTS#",
+      "#####ABOVE",
+      "#ETIOLOGIC",
+      "#RENDERING",
+      "#NAKEDNESS"
+    ],
+    "rebus": {},
+    "clues": {
+      "across": [
+        {
+          "number": 1,
+          "text": "the state in which esteem has been lost"
+        },
+        {
+          "number": 10,
+          "text": "family of tropical evergreen trees and shrubs with thick shining parallel-veined leaves"
+        },
+        {
+          "number": 11,
+          "text": "Plural. endowed with feeling and unstructured consciousness"
+        },
+        {
+          "number": 12,
+          "text": "lack of respect accompanied by a feeling of intense dislike"
+        },
+        {
+          "number": 13,
+          "text": "any of several bog orchids of the genus Arethusa having 1 or 2 showy flowers"
+        },
+        {
+          "number": 18,
+          "text": "Plural. temporal sense; intermediate between past and future; now existing or happening or in consideration"
+        },
+        {
+          "number": 19,
+          "text": "appearing earlier in the same text"
+        },
+        {
+          "number": 21,
+          "text": "of or relating to the philosophical study of causation"
+        },
+        {
+          "number": 25,
+          "text": "a performance of a musical composition or a dramatic role etc."
+        },
+        {
+          "number": 26,
+          "text": "the state of being without clothing or covering of any kind"
+        }
+      ],
+      "down": [
+        {
+          "number": 1,
+          "text": "sleep in a convenient place"
+        },
+        {
+          "number": 2,
+          "text": "a mass of ice and snow that permanently covers a large area of land (e.g., the polar regions or a mountain peak)"
+        },
+        {
+          "number": 3,
+          "text": "obtain or seek to obtain by cadging or wheedling"
+        },
+        {
+          "number": 4,
+          "text": "the principal dish of a meal"
+        },
+        {
+          "number": 5,
+          "text": "Plural. a person who has died and has been declared a saint by canonization"
+        },
+        {
+          "number": 6,
+          "text": "a heavy colorless highly toxic liquid used as a solvent to clean electronic components and for dry cleaning and as a fumigant; causes cancer and liver and lung damage"
+        },
+        {
+          "number": 7,
+          "text": "even"
+        },
+        {
+          "number": 8,
+          "text": "take in solid food"
+        },
+        {
+          "number": 9,
+          "text": "See Meso-."
+        },
+        {
+          "number": 14,
+          "text": "freed from illness or injury"
+        },
+        {
+          "number": 15,
+          "text": "not yet brought into existence"
+        },
+        {
+          "number": 16,
+          "text": "a cheap cigar"
+        },
+        {
+          "number": 17,
+          "text": "(literally ‘possessing horses’ in Sanskrit) in Hinduism the twin chariot warriors conveying Surya"
+        },
+        {
+          "number": 20,
+          "text": "Plural. a graphical recording of the cardiac cycle produced by an electrocardiograph"
+        },
+        {
+          "number": 21,
+          "text": "bulky greyish-brown eagle with a short wedge-shaped white tail; of Europe and Greenland"
+        },
+        {
+          "number": 22,
+          "text": "a beverage made by steeping tea leaves in water"
+        },
+        {
+          "number": 23,
+          "text": "a liquid used for printing or writing or drawing"
+        },
+        {
+          "number": 24,
+          "text": "a lyric poem with complex stanza forms"
+        }
+      ]
+    }
+  },
+  "thesaurus": {
+    "senses": [
+      {
+        "gloss": "In or to a higher place; higher than; on or over the upper surface; over; -- opposed to below or beneath.",
+        "label": "preposition",
+        "lemmas": [
+          "above"
+        ],
+        "rank": 1613
+      },
+      {
+        "gloss": "Figuratively, higher than; superior to in any respect; surpassing; beyond; higher in measure or degree than; as, things above comprehension; above mean actions; conduct above reproach.",
+        "label": "preposition",
+        "lemmas": [
+          "above"
+        ],
+        "rank": 1614
+      },
+      {
+        "gloss": "Surpassing in number or quantity; more than; as, above a hundred. (Passing into the adverbial sense. See Above, adv., 4.)",
+        "label": "preposition",
+        "lemmas": [
+          "above"
+        ],
+        "rank": 1615
+      },
+      {
+        "gloss": "In a higher place; overhead; into or from heaven; as, the clouds above.",
+        "label": "adverb",
+        "lemmas": [
+          "above"
+        ],
+        "rank": 1616
+      },
+      {
+        "gloss": "Earlier in order; higher in the same page; hence, in a foregoing page.",
+        "label": "adverb",
+        "lemmas": [
+          "above"
+        ],
+        "rank": 1617
+      },
+      {
+        "gloss": "Higher in rank or power; as, he appealed to the court above.",
+        "label": "adverb",
+        "lemmas": [
+          "above"
+        ],
+        "rank": 1618
+      },
+      {
+        "gloss": "More than; as, above five hundred were present.",
+        "label": "adverb",
+        "lemmas": [
+          "above"
+        ],
+        "rank": 1619
+      },
+      {
+        "gloss": "appearing earlier in the same text",
+        "label": "adjective",
+        "lemmas": [
+          "above",
+          "aboves"
+        ],
+        "rank": 1620
+      },
+      {
+        "gloss": "an earlier section of a written text",
+        "label": "noun",
+        "lemmas": [
+          "above"
+        ],
+        "rank": 1621
+      },
+      {
+        "gloss": "(in writing) at an earlier place",
+        "label": "adverb",
+        "lemmas": [
+          "above",
+          "supra"
+        ],
+        "rank": 1622
+      },
+      {
+        "gloss": "in or to a place that is higher",
+        "label": "adverb",
+        "lemmas": [
+          "above"
+        ],
+        "rank": 1623
+      },
+      {
+        "gloss": "the right to enter",
+        "label": "noun",
+        "lemmas": [
+          "access",
+          "accesses",
+          "accession",
+          "admission",
+          "admittance",
+          "admittances",
+          "entree"
+        ],
+        "rank": 2661
+      },
+      {
+        "gloss": "of or relating to the philosophical study of causation",
+        "label": "adjective",
+        "lemmas": [
+          "aetiologic",
+          "aetiological",
+          "etiologic",
+          "etiological"
+        ],
+        "rank": 6543
+      },
+      {
+        "gloss": "relating to the etiology of a disease",
+        "label": "adjective",
+        "lemmas": [
+          "aetiologic",
+          "aetiological",
+          "etiologic",
+          "etiological"
+        ],
+        "rank": 6544
+      },
+      {
+        "gloss": "a light midafternoon meal of tea and sandwiches or cakes",
+        "label": "noun",
+        "lemmas": [
+          "tea",
+          "teatime",
+          "teatimes"
+        ],
+        "rank": 7175
+      },
+      {
+        "gloss": "endowed with feeling and unstructured consciousness",
+        "label": "adjective",
+        "lemmas": [
+          "animate",
+          "sentient",
+          "sentients"
+        ],
+        "rank": 14346
+      },
+      {
+        "gloss": "any of several bog orchids of the genus Arethusa having 1 or 2 showy flowers",
+        "label": "noun",
+        "lemmas": [
+          "arethusa",
+          "arethusas"
+        ],
+        "rank": 19110
+      },
+      {
+        "gloss": "(literally ‘possessing horses’ in Sanskrit) in Hinduism the twin chariot warriors conveying Surya",
+        "label": "noun",
+        "lemmas": [
+          "asvins"
+        ],
+        "rank": 22575
+      },
+      {
+        "gloss": "a bleak and desolate atmosphere",
+        "label": "noun",
+        "lemmas": [
+          "bareness",
+          "barenesses",
+          "bleakness",
+          "bleaknesses",
+          "desolation",
+          "nakedness"
+        ],
+        "rank": 28658
+      },
+      {
+        "gloss": "obtain or seek to obtain by cadging or wheedling",
+        "label": "verb",
+        "lemmas": [
+          "cadge",
+          "schnorr",
+          "scrounge",
+          "shnorr"
+        ],
+        "rank": 48882
+      },
+      {
+        "gloss": "a tropical evergreen shrub or small tree extensively cultivated in e.g. China and Japan and India; source of tea leaves",
+        "label": "noun",
+        "lemmas": [
+          "tea"
+        ],
+        "rank": 50309
+      },
+      {
+        "gloss": "a graphical recording of the cardiac cycle produced by an electrocardiograph",
+        "label": "noun",
+        "lemmas": [
+          "cardiogram",
+          "cardiograms",
+          "ecg",
+          "ecgs",
+          "ekg",
+          "ekgs",
+          "electrocardiogram"
+        ],
+        "rank": 52917
+      },
+      {
+        "gloss": "use up (resources or materials)",
+        "label": "verb",
+        "lemmas": [
+          "consume",
+          "deplete",
+          "eat",
+          "exhaust",
+          "expend",
+          "use"
+        ],
+        "rank": 74686
+      },
+      {
+        "gloss": "look down on with disdain",
+        "label": "verb",
+        "lemmas": [
+          "contemn",
+          "despise",
+          "disdain",
+          "scorn"
+        ],
+        "rank": 74836
+      },
+      {
+        "gloss": "lack of respect accompanied by a feeling of intense dislike",
+        "label": "noun",
+        "lemmas": [
+          "contempt",
+          "contempts",
+          "despite",
+          "despites",
+          "disdain",
+          "disdains",
+          "scorn",
+          "scorns"
+        ],
+        "rank": 74902
+      },
+      {
+        "gloss": "open disrespect for a person or thing",
+        "label": "noun",
+        "lemmas": [
+          "contempt",
+          "scorn"
+        ],
+        "rank": 74904
+      },
+      {
+        "gloss": "cause to deteriorate due to the action of water, air, or an acid",
+        "label": "verb",
+        "lemmas": [
+          "corrode",
+          "eat",
+          "rust"
+        ],
+        "rank": 77854
+      },
+      {
+        "gloss": "sleep in a convenient place",
+        "label": "verb",
+        "lemmas": [
+          "crash",
+          "doss"
+        ],
+        "rank": 80592
+      },
+      {
+        "gloss": "freed from illness or injury",
+        "label": "adjective",
+        "lemmas": [
+          "cured",
+          "healed",
+          "recovered"
+        ],
+        "rank": 84342
+      },
+      {
+        "gloss": "reject with contempt",
+        "label": "verb",
+        "lemmas": [
+          "disdain",
+          "reject",
+          "scorn",
+          "spurn",
+          "spurns"
+        ],
+        "rank": 98450
+      },
+      {
+        "gloss": "Want of esteem; low estimation, inclining to dislike; disfavor; disrepute.",
+        "label": "noun",
+        "lemmas": [
+          "disesteem"
+        ],
+        "rank": 98621
+      },
+      {
+        "gloss": "To feel an absence of esteem for; to regard with disfavor or slight contempt; to slight.",
+        "label": "verb",
+        "lemmas": [
+          "disesteem"
+        ],
+        "rank": 98622
+      },
+      {
+        "gloss": "To deprive of esteem; to bring into disrepute; to cause to be regarded with disfavor.",
+        "label": "verb",
+        "lemmas": [
+          "disesteem"
+        ],
+        "rank": 98623
+      },
+      {
+        "gloss": "the state in which esteem has been lost",
+        "label": "noun",
+        "lemmas": [
+          "disesteem",
+          "disesteems"
+        ],
+        "rank": 98624
+      },
+      {
+        "gloss": "have little or no respect for; hold in contempt",
+        "label": "verb",
+        "lemmas": [
+          "disesteem",
+          "disrespect"
+        ],
+        "rank": 98625
+      },
+      {
+        "gloss": "A contraction for even. See Even.",
+        "label": "adverb",
+        "lemmas": [
+          "een"
+        ],
+        "rank": 107406
+      },
+      {
+        "gloss": "even",
+        "label": "adverb",
+        "lemmas": [
+          "een",
+          "eens"
+        ],
+        "rank": 107407
+      },
+      {
+        "gloss": "of Eat",
+        "label": "",
+        "lemmas": [
+          "eat"
+        ],
+        "rank": 108076
+      },
+      {
+        "gloss": "To chew and swallow as food; to devour; -- said especially of food not liquid; as, to eat bread.",
+        "label": "verb",
+        "lemmas": [
+          "eat"
+        ],
+        "rank": 108077
+      },
+      {
+        "gloss": "To corrode, as metal, by rust; to consume the flesh, as a cancer; to waste or wear away; to destroy gradually; to cause to disappear.",
+        "label": "verb",
+        "lemmas": [
+          "eat"
+        ],
+        "rank": 108078
+      },
+      {
+        "gloss": "To take food; to feed; especially, to take solid, in distinction from liquid, food; to board.",
+        "label": "verb",
+        "lemmas": [
+          "eat"
+        ],
+        "rank": 108079
+      },
+      {
+        "gloss": "To taste or relish; as, it eats like tender beef.",
+        "label": "verb",
+        "lemmas": [
+          "eat"
+        ],
+        "rank": 108080
+      },
+      {
+        "gloss": "To make one's way slowly.",
+        "label": "verb",
+        "lemmas": [
+          "eat"
+        ],
+        "rank": 108081
+      },
+      {
+        "gloss": "take in solid food",
+        "label": "verb",
+        "lemmas": [
+          "eat"
+        ],
+        "rank": 108082
+      },
+      {
+        "gloss": "eat a meal; take a meal",
+        "label": "verb",
+        "lemmas": [
+          "eat"
+        ],
+        "rank": 108083
+      },
+      {
+        "gloss": "take in food; used of animals only",
+        "label": "verb",
+        "lemmas": [
+          "eat",
+          "feed"
+        ],
+        "rank": 108084
+      },
+      {
+        "gloss": "worry or cause anxiety in a persistent way",
+        "label": "verb",
+        "lemmas": [
+          "eat"
+        ],
+        "rank": 108085
+      },
+      {
+        "gloss": "The old plural of Eye.",
+        "label": "noun",
+        "lemmas": [
+          "een"
+        ],
+        "rank": 109193
+      },
+      {
+        "gloss": "something that provides access (to get in or get out)",
+        "label": "noun",
+        "lemmas": [
+          "entrance",
+          "entrances",
+          "entranceway",
+          "entranceways",
+          "entree",
+          "entry",
+          "entryway",
+          "entryways"
+        ],
+        "rank": 114829
+      },
+      {
+        "gloss": "A coming in, or entrance; hence, freedom of access; permission or right to enter; as, to have the entree of a house.",
+        "label": "noun",
+        "lemmas": [
+          "entree"
+        ],
+        "rank": 114881
+      },
+      {
+        "gloss": "In French usage, a dish served at the beginning of dinner to give zest to the appetite; in English usage, a side dish, served with a joint, or between the courses, as a cutlet, scalloped oysters, etc.",
+        "label": "noun",
+        "lemmas": [
+          "entree"
+        ],
+        "rank": 114882
+      },
+      {
+        "gloss": "the principal dish of a meal",
+        "label": "noun",
+        "lemmas": [
+          "entree",
+          "entrees"
+        ],
+        "rank": 114883
+      },
+      {
+        "gloss": "an entrance, especially a theatrical entrance onto a stage or as if onto a stage",
+        "label": "noun",
+        "lemmas": [
+          "entree"
+        ],
+        "rank": 114886
+      },
+      {
+        "gloss": "Alt. of Erne",
+        "label": "noun",
+        "lemmas": [
+          "ern"
+        ],
+        "rank": 116621
+      },
+      {
+        "gloss": "To stir with strong emotion; to grieve; to mourn. [Corrupted into yearn in modern editions of Shakespeare.]",
+        "label": "verb",
+        "lemmas": [
+          "ern"
+        ],
+        "rank": 116622
+      },
+      {
+        "gloss": "bulky greyish-brown eagle with a short wedge-shaped white tail; of Europe and Greenland",
+        "label": "noun",
+        "lemmas": [
+          "ern",
+          "erne",
+          "ernes",
+          "erns"
+        ],
+        "rank": 116623
+      },
+      {
+        "gloss": "family of tropical evergreen trees and shrubs with thick shining parallel-veined leaves",
+        "label": "noun",
+        "lemmas": [
+          "ochnaceae"
+        ],
+        "rank": 124492
+      },
+      {
+        "gloss": "of Heal",
+        "label": "verb",
+        "lemmas": [
+          "healed"
+        ],
+        "rank": 160203
+      },
+      {
+        "gloss": "a mass of ice and snow that permanently covers a large area of land (e.g., the polar regions or a mountain peak)",
+        "label": "noun",
+        "lemmas": [
+          "icecap",
+          "icecaps"
+        ],
+        "rank": 170777
+      },
+      {
+        "gloss": "The step, or socket, in which the lower end of a millstone spindle runs.",
+        "label": "noun",
+        "lemmas": [
+          "ink"
+        ],
+        "rank": 178946
+      },
+      {
+        "gloss": "A fluid, or a viscous material or preparation of various kinds (commonly black or colored), used in writing or printing.",
+        "label": "noun",
+        "lemmas": [
+          "ink"
+        ],
+        "rank": 178947
+      },
+      {
+        "gloss": "A pigment. See India ink, under India.",
+        "label": "noun",
+        "lemmas": [
+          "ink"
+        ],
+        "rank": 178948
+      },
+      {
+        "gloss": "To put ink upon; to supply with ink; to blacken, color, or daub with ink.",
+        "label": "verb",
+        "lemmas": [
+          "ink"
+        ],
+        "rank": 178949
+      },
+      {
+        "gloss": "a liquid used for printing or writing or drawing",
+        "label": "noun",
+        "lemmas": [
+          "ink",
+          "inks"
+        ],
+        "rank": 178950
+      },
+      {
+        "gloss": "dark protective fluid ejected into the water by cuttlefish and other cephalopods",
+        "label": "noun",
+        "lemmas": [
+          "ink"
+        ],
+        "rank": 178951
+      },
+      {
+        "gloss": "append one's signature to",
+        "label": "verb",
+        "lemmas": [
+          "ink"
+        ],
+        "rank": 178952
+      },
+      {
+        "gloss": "mark, coat, cover, or stain with ink",
+        "label": "verb",
+        "lemmas": [
+          "ink"
+        ],
+        "rank": 178953
+      },
+      {
+        "gloss": "fill with ink",
+        "label": "verb",
+        "lemmas": [
+          "ink"
+        ],
+        "rank": 178954
+      },
+      {
+        "gloss": "a written communication in a second language having the same meaning as the written communication in a first language",
+        "label": "noun",
+        "lemmas": [
+          "rendering",
+          "translation",
+          "translations",
+          "version"
+        ],
+        "rank": 181332
+      },
+      {
+        "gloss": "the act of interpreting something as expressed in an artistic performance",
+        "label": "noun",
+        "lemmas": [
+          "interpretation",
+          "rendering",
+          "rendition"
+        ],
+        "rank": 181803
+      },
+      {
+        "gloss": "an explanation of something that is not immediately obvious",
+        "label": "noun",
+        "lemmas": [
+          "interpretation",
+          "interpreting",
+          "rendering",
+          "rendition"
+        ],
+        "rank": 181805
+      },
+      {
+        "gloss": "See Meso-.",
+        "label": "",
+        "lemmas": [
+          "mes"
+        ],
+        "rank": 214848
+      },
+      {
+        "gloss": "A combining form denoting in the middle, intermediate;",
+        "label": "",
+        "lemmas": [
+          "mes"
+        ],
+        "rank": 214849
+      },
+      {
+        "gloss": "denoting a type of hydrocarbons which are regarded as methenyl derivatives. Also used adjectively.",
+        "label": "",
+        "lemmas": [
+          "mes"
+        ],
+        "rank": 214850
+      },
+      {
+        "gloss": "The condition of being naked.",
+        "label": "noun",
+        "lemmas": [
+          "nakedness"
+        ],
+        "rank": 226265
+      },
+      {
+        "gloss": "The privy parts; the genitals.",
+        "label": "noun",
+        "lemmas": [
+          "nakedness"
+        ],
+        "rank": 226266
+      },
+      {
+        "gloss": "the state of being without clothing or covering of any kind",
+        "label": "noun",
+        "lemmas": [
+          "nakedness",
+          "nakednesses",
+          "nudeness",
+          "nudenesses",
+          "nudity"
+        ],
+        "rank": 226267
+      },
+      {
+        "gloss": "characterized by an attitude of ready accessibility (especially about one's actions or purposes); without concealment; not secretive",
+        "label": "noun",
+        "lemmas": [
+          "nakedness",
+          "openness"
+        ],
+        "rank": 226269
+      },
+      {
+        "gloss": "A short poetical composition proper to be set to music or sung; a lyric poem; esp., now, a poem characterized by sustained noble sentiment and appropriate dignity of style.",
+        "label": "noun",
+        "lemmas": [
+          "ode"
+        ],
+        "rank": 235236
+      },
+      {
+        "gloss": "a lyric poem with complex stanza forms",
+        "label": "noun",
+        "lemmas": [
+          "ode",
+          "odes"
+        ],
+        "rank": 235237
+      },
+      {
+        "gloss": "temporal sense; intermediate between past and future; now existing or happening or in consideration",
+        "label": "adjective",
+        "lemmas": [
+          "present",
+          "presentes",
+          "presents"
+        ],
+        "rank": 266889
+      },
+      {
+        "gloss": "of Render",
+        "label": "verb",
+        "lemmas": [
+          "rendering"
+        ],
+        "rank": 285539
+      },
+      {
+        "gloss": "The act of one who renders, or that which is rendered.",
+        "label": "noun",
+        "lemmas": [
+          "rendering"
+        ],
+        "rank": 285540
+      },
+      {
+        "gloss": "A version; translation; as, the rendering of the Hebrew text.",
+        "label": "noun",
+        "lemmas": [
+          "rendering"
+        ],
+        "rank": 285541
+      },
+      {
+        "gloss": "In art, the presentation, expression, or interpretation of an idea, theme, or part.",
+        "label": "noun",
+        "lemmas": [
+          "rendering"
+        ],
+        "rank": 285542
+      },
+      {
+        "gloss": "The act of laying the first coat of plaster on brickwork or stonework.",
+        "label": "noun",
+        "lemmas": [
+          "rendering"
+        ],
+        "rank": 285543
+      },
+      {
+        "gloss": "The coat of plaster thus laid on.",
+        "label": "noun",
+        "lemmas": [
+          "rendering"
+        ],
+        "rank": 285544
+      },
+      {
+        "gloss": "The process of trying out or extracting lard, tallow, etc., from animal fat.",
+        "label": "noun",
+        "lemmas": [
+          "rendering"
+        ],
+        "rank": 285545
+      },
+      {
+        "gloss": "a performance of a musical composition or a dramatic role etc.",
+        "label": "noun",
+        "lemmas": [
+          "rendering",
+          "renderings",
+          "rendition",
+          "renditions"
+        ],
+        "rank": 285546
+      },
+      {
+        "gloss": "a coat of stucco applied to a masonry wall",
+        "label": "noun",
+        "lemmas": [
+          "rendering"
+        ],
+        "rank": 285550
+      },
+      {
+        "gloss": "perspective drawing of an architect's design",
+        "label": "noun",
+        "lemmas": [
+          "rendering"
+        ],
+        "rank": 285551
+      },
+      {
+        "gloss": "giving in acknowledgment of obligation",
+        "label": "noun",
+        "lemmas": [
+          "rendering"
+        ],
+        "rank": 285552
+      },
+      {
+        "gloss": "a person who has died and has been declared a saint by canonization",
+        "label": "noun",
+        "lemmas": [
+          "saint",
+          "saintes",
+          "saints"
+        ],
+        "rank": 296972
+      },
+      {
+        "gloss": "Extreme and lofty contempt; haughty disregard; that disdain which springs from the opinion of the utter meanness and unworthiness of an object.",
+        "label": "noun",
+        "lemmas": [
+          "scorn"
+        ],
+        "rank": 301811
+      },
+      {
+        "gloss": "An act or expression of extreme contempt.",
+        "label": "noun",
+        "lemmas": [
+          "scorn"
+        ],
+        "rank": 301812
+      },
+      {
+        "gloss": "An object of extreme disdain, contempt, or derision.",
+        "label": "noun",
+        "lemmas": [
+          "scorn"
+        ],
+        "rank": 301813
+      },
+      {
+        "gloss": "To hold in extreme contempt; to reject as unworthy of regard; to despise; to contemn; to disdain.",
+        "label": "noun",
+        "lemmas": [
+          "scorn"
+        ],
+        "rank": 301814
+      },
+      {
+        "gloss": "To treat with extreme contempt; to make the object of insult; to mock; to scoff at; to deride.",
+        "label": "noun",
+        "lemmas": [
+          "scorn"
+        ],
+        "rank": 301815
+      },
+      {
+        "gloss": "To scoff; to mock; to show contumely, derision, or reproach; to act disdainfully.",
+        "label": "verb",
+        "lemmas": [
+          "scorn"
+        ],
+        "rank": 301816
+      },
+      {
+        "gloss": "a cheap cigar",
+        "label": "noun",
+        "lemmas": [
+          "stogie",
+          "stogies",
+          "stogy"
+        ],
+        "rank": 331260
+      },
+      {
+        "gloss": "a heavy colorless highly toxic liquid used as a solvent to clean electronic components and for dry cleaning and as a fumigant; causes cancer and liver and lung damage",
+        "label": "noun",
+        "lemmas": [
+          "tce",
+          "trichloroethane",
+          "trichloroethylene"
+        ],
+        "rank": 344776
+      },
+      {
+        "gloss": "The prepared leaves of a shrub, or small tree (Thea, / Camellia, Chinensis). The shrub is a native of China, but has been introduced to some extent into some other countries.",
+        "label": "noun",
+        "lemmas": [
+          "tea"
+        ],
+        "rank": 344794
+      },
+      {
+        "gloss": "A decoction or infusion of tea leaves in boiling water; as, tea is a common beverage.",
+        "label": "noun",
+        "lemmas": [
+          "tea"
+        ],
+        "rank": 344795
+      },
+      {
+        "gloss": "Any infusion or decoction, especially when made of the dried leaves of plants; as, sage tea; chamomile tea; catnip tea.",
+        "label": "noun",
+        "lemmas": [
+          "tea"
+        ],
+        "rank": 344796
+      },
+      {
+        "gloss": "The evening meal, at which tea is usually served; supper.",
+        "label": "noun",
+        "lemmas": [
+          "tea"
+        ],
+        "rank": 344797
+      },
+      {
+        "gloss": "To take or drink tea.",
+        "label": "verb",
+        "lemmas": [
+          "tea"
+        ],
+        "rank": 344798
+      },
+      {
+        "gloss": "a beverage made by steeping tea leaves in water",
+        "label": "noun",
+        "lemmas": [
+          "tea",
+          "teas"
+        ],
+        "rank": 344799
+      },
+      {
+        "gloss": "dried leaves of the tea shrub; used to make tea",
+        "label": "noun",
+        "lemmas": [
+          "tea"
+        ],
+        "rank": 344802
+      },
+      {
+        "gloss": "Not born; no yet brought into life; being still to appear; future.",
+        "label": "adjective",
+        "lemmas": [
+          "unborn"
+        ],
+        "rank": 363001
+      },
+      {
+        "gloss": "not yet brought into existence",
+        "label": "adjective",
+        "lemmas": [
+          "unborn"
+        ],
+        "rank": 363002
+      }
+    ]
+  }
+}

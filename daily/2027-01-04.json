@@ -1,0 +1,1655 @@
+{
+  "date": "2027-01-04",
+  "seed": 20270105,
+  "puzzle": {
+    "schemaVersion": 1,
+    "id": "seed-20270105",
+    "title": "",
+    "author": "",
+    "rows": 10,
+    "cols": 10,
+    "grid": [
+      "ASHLARS###",
+      "SOUVLAKIA#",
+      "CANISDINGO",
+      "HRT##INCUR",
+      "####LATHER",
+      "ABORAL####",
+      "GASUP##TOM",
+      "ALLIUMCEPA",
+      "#MONTERREY",
+      "###SAMOANS"
+    ],
+    "rebus": {},
+    "clues": {
+      "across": [
+        {
+          "number": 1,
+          "text": "Plural. a rectangular block of hewn stone used for building purposes"
+        },
+        {
+          "number": 8,
+          "text": "made of lamb"
+        },
+        {
+          "number": 11,
+          "text": "wolflike yellowish-brown wild dog of Australia"
+        },
+        {
+          "number": 13,
+          "text": "hormones (estrogen and progestin) are given to postmenopausal women; believed to protect them from heart disease and osteoporosis"
+        },
+        {
+          "number": 14,
+          "text": "make oneself subject to; bring upon oneself; become liable to"
+        },
+        {
+          "number": 15,
+          "text": "the froth produced by soaps or detergents"
+        },
+        {
+          "number": 16,
+          "text": "opposite to or away from the mouth"
+        },
+        {
+          "number": 20,
+          "text": "fill with gasoline"
+        },
+        {
+          "number": 21,
+          "text": "(ethnic slur) offensive and derogatory name for a Black man who is abjectly servile and deferential to Whites"
+        },
+        {
+          "number": 24,
+          "text": "bulbous plant having hollow leaves cultivated worldwide for its rounded edible bulb"
+        },
+        {
+          "number": 27,
+          "text": "an industrial city in northeastern Mexico"
+        },
+        {
+          "number": 28,
+          "text": "Plural. of or relating to Samoa or its people or language or culture"
+        }
+      ],
+      "down": [
+        {
+          "number": 1,
+          "text": "United States writer (born in Poland) who wrote in Yiddish (1880-1957)"
+        },
+        {
+          "number": 2,
+          "text": "the act of rising upward into the air"
+        },
+        {
+          "number": 3,
+          "text": "Englishman and Pre-Raphaelite painter (1827-1910)"
+        },
+        {
+          "number": 4,
+          "text": "being six more than fifty"
+        },
+        {
+          "number": 5,
+          "text": "thickening of tissue in the motor tracts of the lateral columns and anterior horns of the spinal cord; results in progressive muscle atrophy that starts in the limbs"
+        },
+        {
+          "number": 6,
+          "text": "relating to or near the radius"
+        },
+        {
+          "number": 7,
+          "text": "lacking funds"
+        },
+        {
+          "number": 9,
+          "text": "a unit of length equal to one twelfth of a foot"
+        },
+        {
+          "number": 10,
+          "text": "a fit of shivering or shaking"
+        },
+        {
+          "number": 12,
+          "text": "Canadian hockey player (born 1948)"
+        },
+        {
+          "number": 15,
+          "text": "a land imagined by Jonathan Swift where impractical projects were pursued and practical projects neglected"
+        },
+        {
+          "number": 16,
+          "text": "title for a civil or military leader (especially in Turkey)"
+        },
+        {
+          "number": 17,
+          "text": "any of various aromatic resinous substances used for healing and soothing"
+        },
+        {
+          "number": 18,
+          "text": "the capital and largest city of Norway; the country's main port; located at the head of a fjord on Norway's southern coast"
+        },
+        {
+          "number": 19,
+          "text": "Plural. an irrecoverable state of devastation and destruction"
+        },
+        {
+          "number": 21,
+          "text": "a three-tone Chadic language"
+        },
+        {
+          "number": 22,
+          "text": "affording unobstructed entrance and exit; not shut or closed"
+        },
+        {
+          "number": 23,
+          "text": "United States baseball player (born in 1931)"
+        },
+        {
+          "number": 25,
+          "text": "the 13th letter of the Hebrew alphabet"
+        },
+        {
+          "number": 26,
+          "text": "electronic equipment that provides visual images of varying electrical quantities"
+        }
+      ]
+    }
+  },
+  "thesaurus": {
+    "senses": [
+      {
+        "gloss": "being six more than fifty",
+        "label": "adjective",
+        "lemmas": [
+          "lvi"
+        ],
+        "rank": 545
+      },
+      {
+        "gloss": "Situated opposite to, or away from, the mouth.",
+        "label": "adjective",
+        "lemmas": [
+          "aboral"
+        ],
+        "rank": 1510
+      },
+      {
+        "gloss": "opposite to or away from the mouth",
+        "label": "adjective",
+        "lemmas": [
+          "aboral"
+        ],
+        "rank": 1511
+      },
+      {
+        "gloss": "Alt. of Agha",
+        "label": "noun",
+        "lemmas": [
+          "aga"
+        ],
+        "rank": 7201
+      },
+      {
+        "gloss": "title for a civil or military leader (especially in Turkey)",
+        "label": "noun",
+        "lemmas": [
+          "aga",
+          "agas",
+          "agha",
+          "aghas"
+        ],
+        "rank": 7202
+      },
+      {
+        "gloss": "An acute fever.",
+        "label": "noun",
+        "lemmas": [
+          "ague"
+        ],
+        "rank": 8004
+      },
+      {
+        "gloss": "An intermittent fever, attended by alternate cold and hot fits.",
+        "label": "noun",
+        "lemmas": [
+          "ague"
+        ],
+        "rank": 8005
+      },
+      {
+        "gloss": "The cold fit or rigor of the intermittent fever; as, fever and ague.",
+        "label": "noun",
+        "lemmas": [
+          "ague"
+        ],
+        "rank": 8006
+      },
+      {
+        "gloss": "A chill, or state of shaking, as with cold.",
+        "label": "noun",
+        "lemmas": [
+          "ague"
+        ],
+        "rank": 8007
+      },
+      {
+        "gloss": "To strike with an ague, or with a cold fit.",
+        "label": "verb",
+        "lemmas": [
+          "ague"
+        ],
+        "rank": 8008
+      },
+      {
+        "gloss": "a fit of shivering or shaking",
+        "label": "noun",
+        "lemmas": [
+          "ague",
+          "agues"
+        ],
+        "rank": 8009
+      },
+      {
+        "gloss": "successive stages of chills and fever that is a symptom of malaria",
+        "label": "noun",
+        "lemmas": [
+          "ague"
+        ],
+        "rank": 8010
+      },
+      {
+        "gloss": "Also.",
+        "label": "adverb",
+        "lemmas": [
+          "als"
+        ],
+        "rank": 10837
+      },
+      {
+        "gloss": "As.",
+        "label": "adverb",
+        "lemmas": [
+          "als"
+        ],
+        "rank": 10838
+      },
+      {
+        "gloss": "thickening of tissue in the motor tracts of the lateral columns and anterior horns of the spinal cord; results in progressive muscle atrophy that starts in the limbs",
+        "label": "noun",
+        "lemmas": [
+          "als"
+        ],
+        "rank": 10839
+      },
+      {
+        "gloss": "United States writer (born in Poland) who wrote in Yiddish (1880-1957)",
+        "label": "noun",
+        "lemmas": [
+          "asch",
+          "asches"
+        ],
+        "rank": 21019
+      },
+      {
+        "gloss": "a rectangular block of hewn stone used for building purposes",
+        "label": "noun",
+        "lemmas": [
+          "ashlar",
+          "ashlars"
+        ],
+        "rank": 21179
+      },
+      {
+        "gloss": "not defended or capable of being defended",
+        "label": "adjective",
+        "lemmas": [
+          "assailable",
+          "open",
+          "undefendable",
+          "undefended"
+        ],
+        "rank": 21598
+      },
+      {
+        "gloss": "An aromatic plant of the genus Melissa.",
+        "label": "noun",
+        "lemmas": [
+          "balm"
+        ],
+        "rank": 27587
+      },
+      {
+        "gloss": "The resinous and aromatic exudation of certain trees or shrubs.",
+        "label": "noun",
+        "lemmas": [
+          "balm"
+        ],
+        "rank": 27588
+      },
+      {
+        "gloss": "Any fragrant ointment.",
+        "label": "noun",
+        "lemmas": [
+          "balm"
+        ],
+        "rank": 27589
+      },
+      {
+        "gloss": "Anything that heals or that mitigates pain.",
+        "label": "noun",
+        "lemmas": [
+          "balm"
+        ],
+        "rank": 27590
+      },
+      {
+        "gloss": "To anoint with balm, or with anything medicinal. Hence: To soothe; to mitigate.",
+        "label": "verb",
+        "lemmas": [
+          "balm"
+        ],
+        "rank": 27591
+      },
+      {
+        "gloss": "any of various aromatic resinous substances used for healing and soothing",
+        "label": "noun",
+        "lemmas": [
+          "balm",
+          "balms"
+        ],
+        "rank": 27592
+      },
+      {
+        "gloss": "semisolid preparation (usually containing a medicine) applied externally as a remedy or for soothing an irritation",
+        "label": "noun",
+        "lemmas": [
+          "balm",
+          "ointment",
+          "ointments",
+          "salve",
+          "salves",
+          "unction",
+          "unguent",
+          "unguents"
+        ],
+        "rank": 27593
+      },
+      {
+        "gloss": "Canadian hockey player (born 1948)",
+        "label": "noun",
+        "lemmas": [
+          "orr",
+          "orrs"
+        ],
+        "rank": 39304
+      },
+      {
+        "gloss": "lacking funds",
+        "label": "adjective",
+        "lemmas": [
+          "broke",
+          "bust",
+          "bustes",
+          "busts",
+          "skint"
+        ],
+        "rank": 44816
+      },
+      {
+        "gloss": "openly straightforward and direct without reserve or secretiveness",
+        "label": "adjective",
+        "lemmas": [
+          "candid",
+          "open"
+        ],
+        "rank": 50825
+      },
+      {
+        "gloss": "possibly accepting or permitting",
+        "label": "adjective",
+        "lemmas": [
+          "capable",
+          "open",
+          "subject",
+          "subjects"
+        ],
+        "rank": 51559
+      },
+      {
+        "gloss": "the capital and largest city of Norway; the country's main port; located at the head of a fjord on Norway's southern coast",
+        "label": "noun",
+        "lemmas": [
+          "christiania",
+          "christianias",
+          "oslo",
+          "oslos"
+        ],
+        "rank": 51914
+      },
+      {
+        "gloss": "electronic equipment that provides visual images of varying electrical quantities",
+        "label": "noun",
+        "lemmas": [
+          "cro",
+          "cros",
+          "oscilloscope",
+          "oscilloscopes",
+          "scope"
+        ],
+        "rank": 55333
+      },
+      {
+        "gloss": "affording free passage or view",
+        "label": "adjective",
+        "lemmas": [
+          "clear",
+          "open"
+        ],
+        "rank": 64658
+      },
+      {
+        "gloss": "a clear or unobstructed space or expanse of land or water",
+        "label": "noun",
+        "lemmas": [
+          "clear",
+          "open"
+        ],
+        "rank": 64674
+      },
+      {
+        "gloss": "a unit of measurement for advertising space",
+        "label": "noun",
+        "lemmas": [
+          "inch"
+        ],
+        "rank": 68965
+      },
+      {
+        "gloss": "advance slowly, as if by inches",
+        "label": "verb",
+        "lemmas": [
+          "edge",
+          "inch"
+        ],
+        "rank": 108839
+      },
+      {
+        "gloss": "with no protection or shield",
+        "label": "adjective",
+        "lemmas": [
+          "exposed",
+          "open"
+        ],
+        "rank": 121172
+      },
+      {
+        "gloss": "receive a specified treatment (abstract)",
+        "label": "verb",
+        "lemmas": [
+          "find",
+          "get",
+          "incur",
+          "obtain",
+          "receive"
+        ],
+        "rank": 129212
+      },
+      {
+        "gloss": "beat severely with a whip or rod",
+        "label": "verb",
+        "lemmas": [
+          "flog",
+          "lash",
+          "lather",
+          "slash",
+          "strap",
+          "trounce",
+          "welt",
+          "whip"
+        ],
+        "rank": 132156
+      },
+      {
+        "gloss": "agitation resulting from active worry",
+        "label": "noun",
+        "lemmas": [
+          "fret",
+          "frets",
+          "lather",
+          "stew",
+          "stews",
+          "sweat",
+          "swither",
+          "swithers"
+        ],
+        "rank": 137566
+      },
+      {
+        "gloss": "male turkey",
+        "label": "noun",
+        "lemmas": [
+          "gobbler",
+          "tom"
+        ],
+        "rank": 150306
+      },
+      {
+        "gloss": "fly by means of a hang glider",
+        "label": "verb",
+        "lemmas": [
+          "soar"
+        ],
+        "rank": 158092
+      },
+      {
+        "gloss": "Englishman and Pre-Raphaelite painter (1827-1910)",
+        "label": "noun",
+        "lemmas": [
+          "hunt",
+          "hunts"
+        ],
+        "rank": 165380
+      },
+      {
+        "gloss": "hormones (estrogen and progestin) are given to postmenopausal women; believed to protect them from heart disease and osteoporosis",
+        "label": "noun",
+        "lemmas": [
+          "hrt",
+          "hrts"
+        ],
+        "rank": 166760
+      },
+      {
+        "gloss": "pursue or chase relentlessly",
+        "label": "verb",
+        "lemmas": [
+          "hound",
+          "hunt",
+          "trace"
+        ],
+        "rank": 167581
+      },
+      {
+        "gloss": "To search for or follow after, as game or wild animals; to chase; to pursue for the purpose of catching or killing; to follow with dogs or guns for sport or exercise; as, to hunt a deer.",
+        "label": "verb",
+        "lemmas": [
+          "hunt"
+        ],
+        "rank": 168752
+      },
+      {
+        "gloss": "To search diligently after; to seek; to pursue; to follow; -- often with out or up; as, to hunt up the facts; to hunt out evidence.",
+        "label": "verb",
+        "lemmas": [
+          "hunt"
+        ],
+        "rank": 168753
+      },
+      {
+        "gloss": "To drive; to chase; -- with down, from, away, etc.; as, to hunt down a criminal; he was hunted from the parish.",
+        "label": "verb",
+        "lemmas": [
+          "hunt"
+        ],
+        "rank": 168754
+      },
+      {
+        "gloss": "To use or manage in the chase, as hounds.",
+        "label": "verb",
+        "lemmas": [
+          "hunt"
+        ],
+        "rank": 168755
+      },
+      {
+        "gloss": "To use or traverse in pursuit of game; as, he hunts the woods, or the country.",
+        "label": "verb",
+        "lemmas": [
+          "hunt"
+        ],
+        "rank": 168756
+      },
+      {
+        "gloss": "To follow the chase; to go out in pursuit of game; to course with hounds.",
+        "label": "verb",
+        "lemmas": [
+          "hunt"
+        ],
+        "rank": 168757
+      },
+      {
+        "gloss": "To seek; to pursue; to search; -- with for or after.",
+        "label": "verb",
+        "lemmas": [
+          "hunt"
+        ],
+        "rank": 168758
+      },
+      {
+        "gloss": "The act or practice of chasing wild animals; chase; pursuit; search.",
+        "label": "noun",
+        "lemmas": [
+          "hunt"
+        ],
+        "rank": 168759
+      },
+      {
+        "gloss": "The game secured in the hunt.",
+        "label": "noun",
+        "lemmas": [
+          "hunt"
+        ],
+        "rank": 168760
+      },
+      {
+        "gloss": "A pack of hounds.",
+        "label": "noun",
+        "lemmas": [
+          "hunt"
+        ],
+        "rank": 168761
+      },
+      {
+        "gloss": "An association of huntsmen.",
+        "label": "noun",
+        "lemmas": [
+          "hunt"
+        ],
+        "rank": 168762
+      },
+      {
+        "gloss": "A district of country hunted over.",
+        "label": "noun",
+        "lemmas": [
+          "hunt"
+        ],
+        "rank": 168763
+      },
+      {
+        "gloss": "United States architect (1827-1895)",
+        "label": "noun",
+        "lemmas": [
+          "hunt"
+        ],
+        "rank": 168765
+      },
+      {
+        "gloss": "British writer who defended the Romanticism of Keats and Shelley (1784-1859)",
+        "label": "noun",
+        "lemmas": [
+          "hunt"
+        ],
+        "rank": 168766
+      },
+      {
+        "gloss": "an association of huntsmen who hunt for sport",
+        "label": "noun",
+        "lemmas": [
+          "hunt"
+        ],
+        "rank": 168767
+      },
+      {
+        "gloss": "an instance of searching for something",
+        "label": "noun",
+        "lemmas": [
+          "hunt"
+        ],
+        "rank": 168768
+      },
+      {
+        "gloss": "the activity of looking thoroughly in order to find something or someone",
+        "label": "noun",
+        "lemmas": [
+          "hunt",
+          "hunting",
+          "search",
+          "searches",
+          "searchs"
+        ],
+        "rank": 168769
+      },
+      {
+        "gloss": "the work of finding and killing or capturing animals for food or pelts",
+        "label": "noun",
+        "lemmas": [
+          "hunt",
+          "hunting"
+        ],
+        "rank": 168770
+      },
+      {
+        "gloss": "the pursuit and killing or capture of wild animals regarded as a sport",
+        "label": "noun",
+        "lemmas": [
+          "hunt",
+          "hunting",
+          "huntings"
+        ],
+        "rank": 168771
+      },
+      {
+        "gloss": "pursue for food or sport (as of wild animals)",
+        "label": "verb",
+        "lemmas": [
+          "hunt",
+          "run"
+        ],
+        "rank": 168772
+      },
+      {
+        "gloss": "chase away, with as with force",
+        "label": "verb",
+        "lemmas": [
+          "hunt"
+        ],
+        "rank": 168774
+      },
+      {
+        "gloss": "yaw back and forth about a flight path",
+        "label": "verb",
+        "lemmas": [
+          "hunt"
+        ],
+        "rank": 168775
+      },
+      {
+        "gloss": "oscillate about a desired speed, position, or state to an undesirable extent",
+        "label": "verb",
+        "lemmas": [
+          "hunt"
+        ],
+        "rank": 168776
+      },
+      {
+        "gloss": "seek, search for",
+        "label": "verb",
+        "lemmas": [
+          "hunt"
+        ],
+        "rank": 168777
+      },
+      {
+        "gloss": "search (an area) for prey",
+        "label": "verb",
+        "lemmas": [
+          "hunt"
+        ],
+        "rank": 168778
+      },
+      {
+        "gloss": "a unit of length equal to one twelfth of a foot",
+        "label": "noun",
+        "lemmas": [
+          "in",
+          "inch",
+          "inches",
+          "inchs"
+        ],
+        "rank": 174210
+      },
+      {
+        "gloss": "An island; -- often used in the names of small islands off the coast of Scotland, as in Inchcolm, Inchkeith, etc.",
+        "label": "noun",
+        "lemmas": [
+          "inch"
+        ],
+        "rank": 174943
+      },
+      {
+        "gloss": "A measure of length, the twelfth part of a foot, commonly subdivided into halves, quarters, eights, sixteenths, etc., as among mechanics. It was also formerly divided into twelve parts, called lines, and originally into three parts, called barleycorns, its length supposed to have been determined from three grains of barley placed end to end lengthwise. It is also sometimes called a prime ('), composed of twelve seconds (''), as in the duodecimal system of arithmetic.",
+        "label": "noun",
+        "lemmas": [
+          "inch"
+        ],
+        "rank": 174944
+      },
+      {
+        "gloss": "A small distance or degree, whether of time or space; hence, a critical moment.",
+        "label": "noun",
+        "lemmas": [
+          "inch"
+        ],
+        "rank": 174945
+      },
+      {
+        "gloss": "To drive by inches, or small degrees.",
+        "label": "verb",
+        "lemmas": [
+          "inch"
+        ],
+        "rank": 174946
+      },
+      {
+        "gloss": "To deal out by inches; to give sparingly.",
+        "label": "verb",
+        "lemmas": [
+          "inch"
+        ],
+        "rank": 174947
+      },
+      {
+        "gloss": "To advance or retire by inches or small degrees; to move slowly.",
+        "label": "verb",
+        "lemmas": [
+          "inch"
+        ],
+        "rank": 174948
+      },
+      {
+        "gloss": "Measurement an inch in any dimension, whether length, breadth, or thickness; -- used in composition; as, a two-inch cable; a four-inch plank.",
+        "label": "adjective",
+        "lemmas": [
+          "inch"
+        ],
+        "rank": 174949
+      },
+      {
+        "gloss": "To meet or fall in with, as something inconvenient, harmful, or onerous; to put one's self in the way of; to expose one's self to; to become liable or subject to; to bring down upon one's self; to encounter; to contract; as, to incur debt, danger, displeasure/ penalty, responsibility, etc.",
+        "label": "verb",
+        "lemmas": [
+          "incur"
+        ],
+        "rank": 175892
+      },
+      {
+        "gloss": "To render liable or subject to; to occasion.",
+        "label": "verb",
+        "lemmas": [
+          "incur"
+        ],
+        "rank": 175893
+      },
+      {
+        "gloss": "To pass; to enter.",
+        "label": "verb",
+        "lemmas": [
+          "incur"
+        ],
+        "rank": 175894
+      },
+      {
+        "gloss": "make oneself subject to; bring upon oneself; become liable to",
+        "label": "verb",
+        "lemmas": [
+          "incur"
+        ],
+        "rank": 175895
+      },
+      {
+        "gloss": "a land imagined by Jonathan Swift where impractical projects were pursued and practical projects neglected",
+        "label": "noun",
+        "lemmas": [
+          "laputa"
+        ],
+        "rank": 194426
+      },
+      {
+        "gloss": "Foam or froth made by soap moistened with water.",
+        "label": "noun",
+        "lemmas": [
+          "lather"
+        ],
+        "rank": 195070
+      },
+      {
+        "gloss": "Foam from profuse sweating, as of a horse.",
+        "label": "noun",
+        "lemmas": [
+          "lather"
+        ],
+        "rank": 195071
+      },
+      {
+        "gloss": "To spread over with lather; as, to lather the face.",
+        "label": "noun",
+        "lemmas": [
+          "lather"
+        ],
+        "rank": 195072
+      },
+      {
+        "gloss": "To form lather, or a froth like lather; to accumulate foam from profuse sweating, as a horse.",
+        "label": "verb",
+        "lemmas": [
+          "lather"
+        ],
+        "rank": 195073
+      },
+      {
+        "gloss": "To beat severely with a thong, strap, or the like; to flog.",
+        "label": "verb",
+        "lemmas": [
+          "lather"
+        ],
+        "rank": 195074
+      },
+      {
+        "gloss": "the froth produced by soaps or detergents",
+        "label": "noun",
+        "lemmas": [
+          "lather",
+          "lathers",
+          "soapsuds",
+          "suds",
+          "sudses"
+        ],
+        "rank": 195075
+      },
+      {
+        "gloss": "a workman who puts up laths",
+        "label": "noun",
+        "lemmas": [
+          "lather"
+        ],
+        "rank": 195077
+      },
+      {
+        "gloss": "the foam resulting from excessive sweating (as on a horse)",
+        "label": "noun",
+        "lemmas": [
+          "lather"
+        ],
+        "rank": 195078
+      },
+      {
+        "gloss": "form a lather",
+        "label": "verb",
+        "lemmas": [
+          "lather"
+        ],
+        "rank": 195080
+      },
+      {
+        "gloss": "exude sweat or lather",
+        "label": "verb",
+        "lemmas": [
+          "lather"
+        ],
+        "rank": 195081
+      },
+      {
+        "gloss": "rub soap all over, usually with the purpose of cleaning",
+        "label": "verb",
+        "lemmas": [
+          "lather",
+          "soap"
+        ],
+        "rank": 195082
+      },
+      {
+        "gloss": "(of textures) full of small openings or gaps",
+        "label": "adjective",
+        "lemmas": [
+          "loose",
+          "open"
+        ],
+        "rank": 203464
+      },
+      {
+        "gloss": "United States baseball player (born in 1931)",
+        "label": "noun",
+        "lemmas": [
+          "mays"
+        ],
+        "rank": 212268
+      },
+      {
+        "gloss": "the 13th letter of the Hebrew alphabet",
+        "label": "noun",
+        "lemmas": [
+          "mem",
+          "memes",
+          "mems"
+        ],
+        "rank": 213887
+      },
+      {
+        "gloss": "an industrial city in northeastern Mexico",
+        "label": "noun",
+        "lemmas": [
+          "monterrey"
+        ],
+        "rank": 221392
+      },
+      {
+        "gloss": "Free of access; not shut up; not closed; affording unobstructed ingress or egress; not impeding or preventing passage; not locked up or covered over; -- applied to passageways; as, an open door, window, road, etc.; also, to inclosed structures or objects; as, open houses, boxes, baskets, bottles, etc.; also, to means of communication or approach by water or land; as, an open harbor or roadstead.",
+        "label": "adjective",
+        "lemmas": [
+          "open"
+        ],
+        "rank": 237372
+      },
+      {
+        "gloss": "Free to be used, enjoyed, visited, or the like; not private; public; unrestricted in use; as, an open library, museum, court, or other assembly; liable to the approach, trespass, or attack of any one; unprotected; exposed.",
+        "label": "adjective",
+        "lemmas": [
+          "open"
+        ],
+        "rank": 237373
+      },
+      {
+        "gloss": "Free or cleared of obstruction to progress or to view; accessible; as, an open tract; the open sea.",
+        "label": "adjective",
+        "lemmas": [
+          "open"
+        ],
+        "rank": 237374
+      },
+      {
+        "gloss": "Not drawn together, closed, or contracted; extended; expanded; as, an open hand; open arms; an open flower; an open prospect.",
+        "label": "adjective",
+        "lemmas": [
+          "open"
+        ],
+        "rank": 237375
+      },
+      {
+        "gloss": "Without reserve or false pretense; sincere; characterized by sincerity; unfeigned; frank; also, generous; liberal; bounteous; -- applied to personal appearance, or character, and to the expression of thought and feeling, etc.",
+        "label": "adjective",
+        "lemmas": [
+          "open"
+        ],
+        "rank": 237376
+      },
+      {
+        "gloss": "Not concealed or secret; not hidden or disguised; exposed to view or to knowledge; revealed; apparent; as, open schemes or plans; open shame or guilt.",
+        "label": "adjective",
+        "lemmas": [
+          "open"
+        ],
+        "rank": 237377
+      },
+      {
+        "gloss": "Not of a quality to prevent communication, as by closing water ways, blocking roads, etc.; hence, not frosty or inclement; mild; -- used of the weather or the climate; as, an open season; an open winter.",
+        "label": "adjective",
+        "lemmas": [
+          "open"
+        ],
+        "rank": 237378
+      },
+      {
+        "gloss": "Not settled or adjusted; not decided or determined; not closed or withdrawn from consideration; as, an open account; an open question; to keep an offer or opportunity open.",
+        "label": "adjective",
+        "lemmas": [
+          "open"
+        ],
+        "rank": 237379
+      },
+      {
+        "gloss": "Free; disengaged; unappropriated; as, to keep a day open for any purpose; to be open for an engagement.",
+        "label": "adjective",
+        "lemmas": [
+          "open"
+        ],
+        "rank": 237380
+      },
+      {
+        "gloss": "Uttered with a relatively wide opening of the articulating organs; -- said of vowels; as, the an far is open as compared with the a in say.",
+        "label": "adjective",
+        "lemmas": [
+          "open"
+        ],
+        "rank": 237381
+      },
+      {
+        "gloss": "Uttered, as a consonant, with the oral passage simply narrowed without closure, as in uttering s.",
+        "label": "adjective",
+        "lemmas": [
+          "open"
+        ],
+        "rank": 237382
+      },
+      {
+        "gloss": "Not closed or stopped with the finger; -- said of the string of an instrument, as of a violin, when it is allowed to vibrate throughout its whole length.",
+        "label": "adjective",
+        "lemmas": [
+          "open"
+        ],
+        "rank": 237383
+      },
+      {
+        "gloss": "Produced by an open string; as, an open tone.",
+        "label": "adjective",
+        "lemmas": [
+          "open"
+        ],
+        "rank": 237384
+      },
+      {
+        "gloss": "Open or unobstructed space; clear land, without trees or obstructions; open ocean; open water.",
+        "label": "noun",
+        "lemmas": [
+          "open"
+        ],
+        "rank": 237385
+      },
+      {
+        "gloss": "To make or set open; to render free of access; to unclose; to unbar; to unlock; to remove any fastening or covering from; as, to open a door; to open a box; to open a room; to open a letter.",
+        "label": "verb",
+        "lemmas": [
+          "open"
+        ],
+        "rank": 237386
+      },
+      {
+        "gloss": "To spread; to expand; as, to open the hand.",
+        "label": "verb",
+        "lemmas": [
+          "open"
+        ],
+        "rank": 237387
+      },
+      {
+        "gloss": "To disclose; to reveal; to interpret; to explain.",
+        "label": "verb",
+        "lemmas": [
+          "open"
+        ],
+        "rank": 237388
+      },
+      {
+        "gloss": "To make known; to discover; also, to render available or accessible for settlements, trade, etc.",
+        "label": "verb",
+        "lemmas": [
+          "open"
+        ],
+        "rank": 237389
+      },
+      {
+        "gloss": "To enter upon; to begin; as, to open a discussion; to open fire upon an enemy; to open trade, or correspondence; to open a case in court, or a meeting.",
+        "label": "verb",
+        "lemmas": [
+          "open"
+        ],
+        "rank": 237390
+      },
+      {
+        "gloss": "To loosen or make less compact; as, to open matted cotton by separating the fibers.",
+        "label": "verb",
+        "lemmas": [
+          "open"
+        ],
+        "rank": 237391
+      },
+      {
+        "gloss": "To unclose; to form a hole, breach, or gap; to be unclosed; to be parted.",
+        "label": "verb",
+        "lemmas": [
+          "open"
+        ],
+        "rank": 237392
+      },
+      {
+        "gloss": "To expand; to spread out; to be disclosed; as, the harbor opened to our view.",
+        "label": "verb",
+        "lemmas": [
+          "open"
+        ],
+        "rank": 237393
+      },
+      {
+        "gloss": "To begin; to commence; as, the stock opened at par; the battery opened upon the enemy.",
+        "label": "verb",
+        "lemmas": [
+          "open"
+        ],
+        "rank": 237394
+      },
+      {
+        "gloss": "To bark on scent or view of the game.",
+        "label": "verb",
+        "lemmas": [
+          "open"
+        ],
+        "rank": 237395
+      },
+      {
+        "gloss": "affording unobstructed entrance and exit; not shut or closed",
+        "label": "adjective",
+        "lemmas": [
+          "open",
+          "opens",
+          "unfastened"
+        ],
+        "rank": 237396
+      },
+      {
+        "gloss": "affording free passage or access",
+        "label": "adjective",
+        "lemmas": [
+          "open"
+        ],
+        "rank": 237397
+      },
+      {
+        "gloss": "open to or in view of all",
+        "label": "adjective",
+        "lemmas": [
+          "open"
+        ],
+        "rank": 237399
+      },
+      {
+        "gloss": "used of mouth or eyes",
+        "label": "adjective",
+        "lemmas": [
+          "open",
+          "opened"
+        ],
+        "rank": 237400
+      },
+      {
+        "gloss": "not having been filled",
+        "label": "adjective",
+        "lemmas": [
+          "open"
+        ],
+        "rank": 237401
+      },
+      {
+        "gloss": "accessible to all",
+        "label": "adjective",
+        "lemmas": [
+          "open"
+        ],
+        "rank": 237402
+      },
+      {
+        "gloss": "having no protecting cover or enclosure",
+        "label": "adjective",
+        "lemmas": [
+          "open"
+        ],
+        "rank": 237405
+      },
+      {
+        "gloss": "(set theory) of an interval that contains neither of its endpoints",
+        "label": "adjective",
+        "lemmas": [
+          "open"
+        ],
+        "rank": 237406
+      },
+      {
+        "gloss": "not brought to a conclusion; subject to further thought",
+        "label": "adjective",
+        "lemmas": [
+          "open",
+          "undecided",
+          "undetermined",
+          "unresolved"
+        ],
+        "rank": 237407
+      },
+      {
+        "gloss": "not sealed or having been unsealed",
+        "label": "adjective",
+        "lemmas": [
+          "open",
+          "opened"
+        ],
+        "rank": 237408
+      },
+      {
+        "gloss": "without undue constriction as from e.g. tenseness or inhibition",
+        "label": "adjective",
+        "lemmas": [
+          "open"
+        ],
+        "rank": 237409
+      },
+      {
+        "gloss": "ready or willing to receive favorably",
+        "label": "adjective",
+        "lemmas": [
+          "open",
+          "receptive"
+        ],
+        "rank": 237410
+      },
+      {
+        "gloss": "open and observable; not secret or hidden",
+        "label": "adjective",
+        "lemmas": [
+          "open",
+          "overt"
+        ],
+        "rank": 237411
+      },
+      {
+        "gloss": "not requiring union membership",
+        "label": "adjective",
+        "lemmas": [
+          "open"
+        ],
+        "rank": 237412
+      },
+      {
+        "gloss": "ready for business",
+        "label": "adjective",
+        "lemmas": [
+          "open"
+        ],
+        "rank": 237416
+      },
+      {
+        "gloss": "where the air is unconfined",
+        "label": "noun",
+        "lemmas": [
+          "open",
+          "outdoors"
+        ],
+        "rank": 237418
+      },
+      {
+        "gloss": "a tournament in which both professionals and amateurs may play",
+        "label": "noun",
+        "lemmas": [
+          "open"
+        ],
+        "rank": 237419
+      },
+      {
+        "gloss": "information that has become public",
+        "label": "noun",
+        "lemmas": [
+          "open",
+          "surface"
+        ],
+        "rank": 237420
+      },
+      {
+        "gloss": "cause to open or to become open",
+        "label": "verb",
+        "lemmas": [
+          "open"
+        ],
+        "rank": 237421
+      },
+      {
+        "gloss": "start to operate or function or cause to start operating or functioning",
+        "label": "verb",
+        "lemmas": [
+          "open"
+        ],
+        "rank": 237422
+      },
+      {
+        "gloss": "become open",
+        "label": "verb",
+        "lemmas": [
+          "open"
+        ],
+        "rank": 237423
+      },
+      {
+        "gloss": "begin or set in action, of meetings, speeches, recitals, etc.",
+        "label": "verb",
+        "lemmas": [
+          "open"
+        ],
+        "rank": 237424
+      },
+      {
+        "gloss": "spread out or open from a closed or folded state",
+        "label": "verb",
+        "lemmas": [
+          "open",
+          "spread",
+          "unfold"
+        ],
+        "rank": 237425
+      },
+      {
+        "gloss": "make available",
+        "label": "verb",
+        "lemmas": [
+          "open"
+        ],
+        "rank": 237426
+      },
+      {
+        "gloss": "become available",
+        "label": "verb",
+        "lemmas": [
+          "open"
+        ],
+        "rank": 237427
+      },
+      {
+        "gloss": "have an opening or passage or outlet",
+        "label": "verb",
+        "lemmas": [
+          "open"
+        ],
+        "rank": 237428
+      },
+      {
+        "gloss": "make the opening move",
+        "label": "verb",
+        "lemmas": [
+          "open"
+        ],
+        "rank": 237429
+      },
+      {
+        "gloss": "display the contents of a file or start an application as on a computer",
+        "label": "verb",
+        "lemmas": [
+          "open"
+        ],
+        "rank": 237430
+      },
+      {
+        "gloss": "a three-tone Chadic language",
+        "label": "noun",
+        "lemmas": [
+          "pidlimdi",
+          "tera",
+          "yamaltu"
+        ],
+        "rank": 255651
+      },
+      {
+        "gloss": "Of or pertaining to a radius or ray; consisting of, or like, radii or rays; radiated; as, (Bot.) radial projections; (Zool.) radial vessels or canals; (Anat.) the radial artery.",
+        "label": "adjective",
+        "lemmas": [
+          "radial"
+        ],
+        "rank": 277551
+      },
+      {
+        "gloss": "relating to or near the radius",
+        "label": "adjective",
+        "lemmas": [
+          "radial",
+          "radials"
+        ],
+        "rank": 277552
+      },
+      {
+        "gloss": "relating to or moving along or having the direction of a radius",
+        "label": "adjective",
+        "lemmas": [
+          "radial"
+        ],
+        "rank": 277553
+      },
+      {
+        "gloss": "issuing in rays from a common center; relating to rays of light",
+        "label": "adjective",
+        "lemmas": [
+          "radial"
+        ],
+        "rank": 277554
+      },
+      {
+        "gloss": "arranged like rays or radii; radiating from a common center",
+        "label": "adjective",
+        "lemmas": [
+          "radial",
+          "radiate",
+          "radiates",
+          "stellate"
+        ],
+        "rank": 277555
+      },
+      {
+        "gloss": "pneumatic tire that has radial-ply casing",
+        "label": "noun",
+        "lemmas": [
+          "radial"
+        ],
+        "rank": 277556
+      },
+      {
+        "gloss": "an irrecoverable state of devastation and destruction",
+        "label": "noun",
+        "lemmas": [
+          "ruin",
+          "ruination",
+          "ruinations",
+          "ruines",
+          "ruins"
+        ],
+        "rank": 294949
+      },
+      {
+        "gloss": "fly a plane without an engine",
+        "label": "verb",
+        "lemmas": [
+          "sailplane",
+          "soar"
+        ],
+        "rank": 296955
+      },
+      {
+        "gloss": "of or relating to Samoa or its people or language or culture",
+        "label": "adjective",
+        "lemmas": [
+          "samoan",
+          "samoans"
+        ],
+        "rank": 297963
+      },
+      {
+        "gloss": "To fly aloft, as a bird; to mount upward on wings, or as on wings.",
+        "label": "verb",
+        "lemmas": [
+          "soar"
+        ],
+        "rank": 319442
+      },
+      {
+        "gloss": "Fig.: To rise in thought, spirits, or imagination; to be exalted in mood.",
+        "label": "verb",
+        "lemmas": [
+          "soar"
+        ],
+        "rank": 319443
+      },
+      {
+        "gloss": "The act of soaring; upward flight.",
+        "label": "noun",
+        "lemmas": [
+          "soar"
+        ],
+        "rank": 319444
+      },
+      {
+        "gloss": "See 3d Sore.",
+        "label": "adjective",
+        "lemmas": [
+          "soar"
+        ],
+        "rank": 319445
+      },
+      {
+        "gloss": "See Sore, reddish brown.",
+        "label": "adjective",
+        "lemmas": [
+          "soar"
+        ],
+        "rank": 319446
+      },
+      {
+        "gloss": "the act of rising upward into the air",
+        "label": "noun",
+        "lemmas": [
+          "soar",
+          "soares",
+          "soars",
+          "zoom"
+        ],
+        "rank": 319447
+      },
+      {
+        "gloss": "rise rapidly",
+        "label": "verb",
+        "lemmas": [
+          "soar",
+          "surge",
+          "zoom"
+        ],
+        "rank": 319448
+      },
+      {
+        "gloss": "fly upwards or high in the sky",
+        "label": "verb",
+        "lemmas": [
+          "soar"
+        ],
+        "rank": 319450
+      },
+      {
+        "gloss": "go or move upward",
+        "label": "verb",
+        "lemmas": [
+          "soar"
+        ],
+        "rank": 319451
+      },
+      {
+        "gloss": "made of lamb",
+        "label": "noun",
+        "lemmas": [
+          "souvlaki",
+          "souvlakia",
+          "souvlakias",
+          "souvlakis"
+        ],
+        "rank": 322241
+      },
+      {
+        "gloss": "The knave of trumps at gleek.",
+        "label": "noun",
+        "lemmas": [
+          "tom"
+        ],
+        "rank": 352682
+      },
+      {
+        "gloss": "(ethnic slur) offensive and derogatory name for a Black man who is abjectly servile and deferential to Whites",
+        "label": "noun",
+        "lemmas": [
+          "tom",
+          "tomes",
+          "toms"
+        ],
+        "rank": 352683
+      },
+      {
+        "gloss": "male cat",
+        "label": "noun",
+        "lemmas": [
+          "tom",
+          "tomcat",
+          "tomcats"
+        ],
+        "rank": 352684
+      }
+    ]
+  }
+}

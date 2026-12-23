@@ -1,0 +1,1680 @@
+{
+  "date": "2027-01-05",
+  "seed": 20270106,
+  "puzzle": {
+    "schemaVersion": 1,
+    "id": "seed-20270106",
+    "title": "",
+    "author": "",
+    "rows": 10,
+    "cols": 10,
+    "grid": [
+      "WHIT#OYERS",
+      "RANI#FOLIO",
+      "YOUTHFULLY",
+      "#MILO##SEA",
+      "#ATEAM####",
+      "####XRAYS#",
+      "VIA##IRON#",
+      "AMBASSADOR",
+      "SPLAY#CEBU",
+      "ASEAN#ELSE"
+    ],
+    "rebus": {},
+    "clues": {
+      "across": [
+        {
+          "number": 1,
+          "text": "a tiny or scarcely detectable amount"
+        },
+        {
+          "number": 5,
+          "text": "Plural. A hearing or an inspection, as of a deed, bond, etc., as when a defendant in court prays oyer of a writing."
+        },
+        {
+          "number": 10,
+          "text": "(the feminine of raja) a Hindu princess or the wife of a raja"
+        },
+        {
+          "number": 11,
+          "text": "the system of numbering pages"
+        },
+        {
+          "number": 12,
+          "text": "in a youthful manner"
+        },
+        {
+          "number": 14,
+          "text": "small drought-resistant sorghums having large yellow or whitish grains"
+        },
+        {
+          "number": 15,
+          "text": "a division of an ocean or a large body of salt water partially enclosed by land"
+        },
+        {
+          "number": 16,
+          "text": "a group of elite soldiers or a leadership group of advisors or workers in an organization"
+        },
+        {
+          "number": 18,
+          "text": "Plural. electromagnetic radiation of short wavelength produced when high-speed electrons strike a solid target"
+        },
+        {
+          "number": 22,
+          "text": "A road way."
+        },
+        {
+          "number": 25,
+          "text": "extremely robust"
+        },
+        {
+          "number": 26,
+          "text": "a diplomat of the highest rank; accredited as representative from one country to another"
+        },
+        {
+          "number": 30,
+          "text": "turned outward in an ungainly manner"
+        },
+        {
+          "number": 31,
+          "text": "an important seaport on the island of Cebu in the Philippines"
+        },
+        {
+          "number": 32,
+          "text": "an association of nations dedicated to economic and political cooperation in southeastern Asia and who joined with the United States to fight against global terrorism"
+        },
+        {
+          "number": 33,
+          "text": "Other; one or something beside; as, Who else is coming? What else shall I give? Do you expect anything else?"
+        }
+      ],
+      "down": [
+        {
+          "number": 1,
+          "text": "humorously sarcastic or mocking"
+        },
+        {
+          "number": 2,
+          "text": "leafless East Indian vine; its sour milky juice formerly used to make an intoxicating drink"
+        },
+        {
+          "number": 3,
+          "text": "a member of a people inhabiting the Arctic (northern Canada or Greenland or Alaska or eastern Siberia); the Algonquians called them Eskimo (‘eaters of raw flesh’) but they call themselves the Inuit (‘the people’)"
+        },
+        {
+          "number": 4,
+          "text": "a heading that names a statute or legislative bill; may give a brief summary of the matters it deals with"
+        },
+        {
+          "number": 5,
+          "text": "not in operation or operational"
+        },
+        {
+          "number": 6,
+          "text": "The pronoun of the second person, in the nominative, dative, and objective case, indicating the person or persons addressed. See the Note under Ye."
+        },
+        {
+          "number": 7,
+          "text": "Plural. an extension at the end and at right angles to the main building"
+        },
+        {
+          "number": 8,
+          "text": "cause annoyance in; disturb, especially by minor irritations"
+        },
+        {
+          "number": 9,
+          "text": "erect bushy hairy annual herb having trifoliate leaves and purple to pink flowers; extensively cultivated for food and forage and soil improvement but especially for its nutritious oil-rich seeds; native to Asia"
+        },
+        {
+          "number": 13,
+          "text": "something intended to deceive; deliberate trickery intended to gain an advantage"
+        },
+        {
+          "number": 17,
+          "text": "Plural. the use of nuclear magnetic resonance of protons to produce proton density images"
+        },
+        {
+          "number": 19,
+          "text": "To tear up by the roots; to draw away."
+        },
+        {
+          "number": 20,
+          "text": "a songlike cry in which the voice fluctuates rapidly between the normal voice and falsetto"
+        },
+        {
+          "number": 21,
+          "text": "Plural. a person regarded as arrogant and annoying"
+        },
+        {
+          "number": 22,
+          "text": "of Vas"
+        },
+        {
+          "number": 23,
+          "text": "Plural. (folklore) fairies that are somewhat mischievous"
+        },
+        {
+          "number": 24,
+          "text": "(usually followed by ‘to’) having the necessary means or skill or know-how or authority to do something"
+        },
+        {
+          "number": 27,
+          "text": "an aneurysm of the abdominal aorta associated with old age and hypertension"
+        },
+        {
+          "number": 28,
+          "text": "A prefix meaning with, along with, together, at the same time. Syn- becomes sym- before p, b, and m, and syl- before l."
+        },
+        {
+          "number": 29,
+          "text": "European strong-scented perennial herb with grey-green bitter-tasting leaves; an irritant similar to poison ivy"
+        }
+      ]
+    }
+  },
+  "thesaurus": {
+    "senses": [
+      {
+        "gloss": "An adjective suffix now usually in a passive sense; able to be; fit to be; expressing capacity or worthiness in a passive sense; as, movable, able to be moved; amendable, able to be amended; blamable, fit to be blamed; salable.",
+        "label": "",
+        "lemmas": [
+          "able"
+        ],
+        "rank": 20
+      },
+      {
+        "gloss": "an aneurysm of the abdominal aorta associated with old age and hypertension",
+        "label": "noun",
+        "lemmas": [
+          "aaa",
+          "aaas"
+        ],
+        "rank": 733
+      },
+      {
+        "gloss": "Fit; adapted; suitable.",
+        "label": "adjective",
+        "lemmas": [
+          "able"
+        ],
+        "rank": 1344
+      },
+      {
+        "gloss": "Having sufficient power, strength, force, skill, means, or resources of any kind to accomplish the object; possessed of qualifications rendering competent for some end; competent; qualified; capable; as, an able workman, soldier, seaman, a man able to work; a mind able to reason; a person able to be generous; able to endure pain; able to play on a piano.",
+        "label": "adjective",
+        "lemmas": [
+          "able"
+        ],
+        "rank": 1345
+      },
+      {
+        "gloss": "Specially: Having intellectual qualifications, or strong mental powers; showing ability or skill; talented; clever; powerful; as, the ablest man in the senate; an able speech.",
+        "label": "adjective",
+        "lemmas": [
+          "able"
+        ],
+        "rank": 1346
+      },
+      {
+        "gloss": "Legally qualified; possessed of legal competence; as, able to inherit or devise property.",
+        "label": "adjective",
+        "lemmas": [
+          "able"
+        ],
+        "rank": 1347
+      },
+      {
+        "gloss": "To make able; to enable; to strengthen.",
+        "label": "adjective",
+        "lemmas": [
+          "able"
+        ],
+        "rank": 1348
+      },
+      {
+        "gloss": "To vouch for.",
+        "label": "adjective",
+        "lemmas": [
+          "able"
+        ],
+        "rank": 1349
+      },
+      {
+        "gloss": "(usually followed by ‘to’) having the necessary means or skill or know-how or authority to do something",
+        "label": "adjective",
+        "lemmas": [
+          "able"
+        ],
+        "rank": 1350
+      },
+      {
+        "gloss": "have the skills and qualifications to do things well",
+        "label": "adjective",
+        "lemmas": [
+          "able",
+          "capable"
+        ],
+        "rank": 1351
+      },
+      {
+        "gloss": "having inherent physical or mental ability or capacity",
+        "label": "adjective",
+        "lemmas": [
+          "able"
+        ],
+        "rank": 1352
+      },
+      {
+        "gloss": "having a strong healthy body",
+        "label": "adjective",
+        "lemmas": [
+          "able"
+        ],
+        "rank": 1353
+      },
+      {
+        "gloss": "Alt. of Embassador",
+        "label": "noun",
+        "lemmas": [
+          "ambassador"
+        ],
+        "rank": 11388
+      },
+      {
+        "gloss": "a diplomat of the highest rank; accredited as representative from one country to another",
+        "label": "noun",
+        "lemmas": [
+          "ambassador",
+          "ambassadors",
+          "embassador"
+        ],
+        "rank": 11389
+      },
+      {
+        "gloss": "an informal representative",
+        "label": "noun",
+        "lemmas": [
+          "ambassador"
+        ],
+        "rank": 11390
+      },
+      {
+        "gloss": "cause annoyance in; disturb, especially by minor irritations",
+        "label": "verb",
+        "lemmas": [
+          "annoy",
+          "annoyes",
+          "annoys",
+          "bother",
+          "chafe",
+          "devil",
+          "gravel",
+          "irritate",
+          "irritates",
+          "nark",
+          "nettle",
+          "rag",
+          "rile",
+          "vex"
+        ],
+        "rank": 14677
+      },
+      {
+        "gloss": "To tear up by the roots; to draw away.",
+        "label": "verb",
+        "lemmas": [
+          "arace"
+        ],
+        "rank": 18251
+      },
+      {
+        "gloss": "an association of nations dedicated to economic and political cooperation in southeastern Asia and who joined with the United States to fight against global terrorism",
+        "label": "noun",
+        "lemmas": [
+          "asean"
+        ],
+        "rank": 21106
+      },
+      {
+        "gloss": "a heavy ductile magnetic metallic element; is silver-white in pure form but readily rusts; used in construction and tools and armament; plays a role in the transport of oxygen by the blood",
+        "label": "noun",
+        "lemmas": [
+          "fe",
+          "iron"
+        ],
+        "rank": 23084
+      },
+      {
+        "gloss": "from a particular thing or place or position (‘forth’ is obsolete)",
+        "label": "adverb",
+        "lemmas": [
+          "away",
+          "forth",
+          "off"
+        ],
+        "rank": 25434
+      },
+      {
+        "gloss": "at a distance in space or time",
+        "label": "adverb",
+        "lemmas": [
+          "away",
+          "off"
+        ],
+        "rank": 25438
+      },
+      {
+        "gloss": "implement used to brand live stock",
+        "label": "noun",
+        "lemmas": [
+          "iron"
+        ],
+        "rank": 42808
+      },
+      {
+        "gloss": "(folklore) fairies that are somewhat mischievous",
+        "label": "noun",
+        "lemmas": [
+          "brownie",
+          "elf",
+          "gremlin",
+          "gremlins",
+          "hob",
+          "imp",
+          "imps",
+          "pixie",
+          "pixy"
+        ],
+        "rank": 45276
+      },
+      {
+        "gloss": "kill intentionally and with premeditation",
+        "label": "verb",
+        "lemmas": [
+          "dispatch",
+          "hit",
+          "murder",
+          "off",
+          "remove",
+          "slay"
+        ],
+        "rank": 46690
+      },
+      {
+        "gloss": "(of events) no longer planned or scheduled",
+        "label": "adjective",
+        "lemmas": [
+          "cancelled",
+          "off"
+        ],
+        "rank": 50759
+      },
+      {
+        "gloss": "extremely robust",
+        "label": "adjective",
+        "lemmas": [
+          "iron",
+          "irones"
+        ],
+        "rank": 54480
+      },
+      {
+        "gloss": "an important seaport on the island of Cebu in the Philippines",
+        "label": "noun",
+        "lemmas": [
+          "cebu"
+        ],
+        "rank": 55925
+      },
+      {
+        "gloss": "one of the Visayan islands of the central Philippines; important for its fine harbor",
+        "label": "noun",
+        "lemmas": [
+          "cebu"
+        ],
+        "rank": 55926
+      },
+      {
+        "gloss": "the status of being a champion",
+        "label": "noun",
+        "lemmas": [
+          "championship",
+          "championships",
+          "title"
+        ],
+        "rank": 57969
+      },
+      {
+        "gloss": "an informal right to something",
+        "label": "noun",
+        "lemmas": [
+          "claim",
+          "title"
+        ],
+        "rank": 63743
+      },
+      {
+        "gloss": "an established or recognized right",
+        "label": "noun",
+        "lemmas": [
+          "claim",
+          "title"
+        ],
+        "rank": 63744
+      },
+      {
+        "gloss": "a legal document signed and sealed and delivered to effect a transfer of property and to show the legal right to possess it",
+        "label": "noun",
+        "lemmas": [
+          "deed",
+          "title"
+        ],
+        "rank": 89467
+      },
+      {
+        "gloss": "sing by changing register; sing by yodeling",
+        "label": "verb",
+        "lemmas": [
+          "descant",
+          "warble",
+          "yodel"
+        ],
+        "rank": 93018
+      },
+      {
+        "gloss": "move out of position",
+        "label": "verb",
+        "lemmas": [
+          "dislocate",
+          "luxate",
+          "slip",
+          "splay"
+        ],
+        "rank": 99168
+      },
+      {
+        "gloss": "humorously sarcastic or mocking",
+        "label": "adjective",
+        "lemmas": [
+          "dry",
+          "ironic",
+          "ironical",
+          "wry"
+        ],
+        "rank": 105862
+      },
+      {
+        "gloss": "something intended to deceive; deliberate trickery intended to gain an advantage",
+        "label": "noun",
+        "lemmas": [
+          "duperies",
+          "dupery",
+          "fraud",
+          "fraudulence",
+          "hoax",
+          "hoaxes",
+          "humbug"
+        ],
+        "rank": 106728
+      },
+      {
+        "gloss": "an extension at the end and at right angles to the main building",
+        "label": "noun",
+        "lemmas": [
+          "ell",
+          "ells"
+        ],
+        "rank": 111120
+      },
+      {
+        "gloss": "Other; one or something beside; as, Who else is coming? What else shall I give? Do you expect anything else?",
+        "label": "adjective",
+        "lemmas": [
+          "else"
+        ],
+        "rank": 111277
+      },
+      {
+        "gloss": "Besides; except that mentioned; in addition; as, nowhere else; no one else.",
+        "label": "adverb",
+        "lemmas": [
+          "else"
+        ],
+        "rank": 111278
+      },
+      {
+        "gloss": "Otherwise; in the other, or the contrary, case; if the facts were different.",
+        "label": "adverb",
+        "lemmas": [
+          "else"
+        ],
+        "rank": 111279
+      },
+      {
+        "gloss": "give a title to",
+        "label": "verb",
+        "lemmas": [
+          "entitle",
+          "title"
+        ],
+        "rank": 114696
+      },
+      {
+        "gloss": "a member of a people inhabiting the Arctic (northern Canada or Greenland or Alaska or eastern Siberia); the Algonquians called them Eskimo (‘eaters of raw flesh’) but they call themselves the Inuit (‘the people’)",
+        "label": "noun",
+        "lemmas": [
+          "eskimo",
+          "esquimau",
+          "inuit",
+          "inuits"
+        ],
+        "rank": 117176
+      },
+      {
+        "gloss": "To put a serial number on each folio or page of (a book); to page.",
+        "label": "verb",
+        "lemmas": [
+          "folio"
+        ],
+        "rank": 133512
+      },
+      {
+        "gloss": "Formed of sheets each folded once, making two leaves, or four pages; as, a folio volume. See Folio, n., 3.",
+        "label": "adjective",
+        "lemmas": [
+          "folio"
+        ],
+        "rank": 133513
+      },
+      {
+        "gloss": "A leaf of a book or manuscript.",
+        "label": "noun",
+        "lemmas": [
+          "folio"
+        ],
+        "rank": 133620
+      },
+      {
+        "gloss": "A sheet of paper once folded.",
+        "label": "noun",
+        "lemmas": [
+          "folio"
+        ],
+        "rank": 133621
+      },
+      {
+        "gloss": "A book made of sheets of paper each folded once (four pages to the sheet); hence, a book of the largest kind. See Note under Paper.",
+        "label": "noun",
+        "lemmas": [
+          "folio"
+        ],
+        "rank": 133622
+      },
+      {
+        "gloss": "The page number. The even folios are on the left-hand pages and the odd folios on the right-hand.",
+        "label": "noun",
+        "lemmas": [
+          "folio"
+        ],
+        "rank": 133623
+      },
+      {
+        "gloss": "A page of a book; (Bookkeeping) a page in an account book; sometimes, two opposite pages bearing the same serial number.",
+        "label": "noun",
+        "lemmas": [
+          "folio"
+        ],
+        "rank": 133624
+      },
+      {
+        "gloss": "A leaf containing a certain number of words, hence, a certain number of words in a writing, as in England, in law proceedings 72, and in chancery, 90; in New York, 100 words.",
+        "label": "noun",
+        "lemmas": [
+          "folio"
+        ],
+        "rank": 133625
+      },
+      {
+        "gloss": "the system of numbering pages",
+        "label": "noun",
+        "lemmas": [
+          "folio",
+          "pagination",
+          "paginations",
+          "paging"
+        ],
+        "rank": 133626
+      },
+      {
+        "gloss": "a sheet of any written or printed material (especially in a manuscript or book)",
+        "label": "noun",
+        "lemmas": [
+          "folio",
+          "leaf"
+        ],
+        "rank": 133627
+      },
+      {
+        "gloss": "a book (or manuscript) consisting of large sheets of paper folded in the middle to make two leaves or four pages",
+        "label": "noun",
+        "lemmas": [
+          "folio"
+        ],
+        "rank": 133628
+      },
+      {
+        "gloss": "an identifying appellation signifying status or function: e.g. ‘Mr.’ or ‘General’",
+        "label": "noun",
+        "lemmas": [
+          "title"
+        ],
+        "rank": 135234
+      },
+      {
+        "gloss": "erect bushy hairy annual herb having trifoliate leaves and purple to pink flowers; extensively cultivated for food and forage and soil improvement but especially for its nutritious oil-rich seeds; native to Asia",
+        "label": "noun",
+        "lemmas": [
+          "soja",
+          "sojas",
+          "soy",
+          "soya",
+          "soyas",
+          "soybean"
+        ],
+        "rank": 149828
+      },
+      {
+        "gloss": "leafless East Indian vine; its sour milky juice formerly used to make an intoxicating drink",
+        "label": "noun",
+        "lemmas": [
+          "haoma",
+          "soma"
+        ],
+        "rank": 158241
+      },
+      {
+        "gloss": "European strong-scented perennial herb with grey-green bitter-tasting leaves; an irritant similar to poison ivy",
+        "label": "noun",
+        "lemmas": [
+          "rue",
+          "rues"
+        ],
+        "rank": 162341
+      },
+      {
+        "gloss": "A deception for mockery or mischief; a deceptive trick or story; a practical joke.",
+        "label": "noun",
+        "lemmas": [
+          "hoax"
+        ],
+        "rank": 164724
+      },
+      {
+        "gloss": "To deceive by a story or a trick, for sport or mischief; to impose upon sportively.",
+        "label": "verb",
+        "lemmas": [
+          "hoax"
+        ],
+        "rank": 164725
+      },
+      {
+        "gloss": "subject to a playful hoax or joke",
+        "label": "verb",
+        "lemmas": [
+          "hoax"
+        ],
+        "rank": 164727
+      },
+      {
+        "gloss": "a tiny or scarcely detectable amount",
+        "label": "noun",
+        "lemmas": [
+          "iota",
+          "iotas",
+          "scintilla",
+          "scintillas",
+          "shred",
+          "shreds",
+          "smidge",
+          "smidgen",
+          "smidgens",
+          "smidgeon",
+          "smidgeons",
+          "smidges",
+          "smidgin",
+          "smidgins",
+          "tittle",
+          "tittles",
+          "whit",
+          "whits"
+        ],
+        "rank": 183442
+      },
+      {
+        "gloss": "The most common and most useful metallic element, being of almost universal occurrence, usually in the form of an oxide (as hematite, magnetite, etc.), or a hydrous oxide (as limonite, turgite, etc.). It is reduced on an enormous scale in three principal forms; viz., cast iron, steel, and wrought iron. Iron usually appears dark brown, from oxidation or impurity, but when pure, or on a fresh surface, is a gray or white metal. It is easily oxidized (rusted) by moisture, and is attacked by many corrosive agents. Symbol Fe (Latin Ferrum). Atomic weight 55.9. Specific gravity, pure iron, 7.86; cast iron, 7.1. In magnetic properties, it is superior to all other substances.",
+        "label": "noun",
+        "lemmas": [
+          "iron"
+        ],
+        "rank": 183687
+      },
+      {
+        "gloss": "An instrument or utensil made of iron; -- chiefly in composition; as, a flatiron, a smoothing iron, etc.",
+        "label": "noun",
+        "lemmas": [
+          "iron"
+        ],
+        "rank": 183688
+      },
+      {
+        "gloss": "Fetters; chains; handcuffs; manacles.",
+        "label": "noun",
+        "lemmas": [
+          "iron"
+        ],
+        "rank": 183689
+      },
+      {
+        "gloss": "Strength; power; firmness; inflexibility; as, to rule with a rod of iron.",
+        "label": "noun",
+        "lemmas": [
+          "iron"
+        ],
+        "rank": 183690
+      },
+      {
+        "gloss": "Of, or made of iron; consisting of iron; as, an iron bar, dust.",
+        "label": "noun",
+        "lemmas": [
+          "iron"
+        ],
+        "rank": 183691
+      },
+      {
+        "gloss": "Resembling iron in color; as, iron blackness.",
+        "label": "noun",
+        "lemmas": [
+          "iron"
+        ],
+        "rank": 183692
+      },
+      {
+        "gloss": "Like iron in hardness, strength, impenetrability, power of endurance, insensibility, etc.;",
+        "label": "noun",
+        "lemmas": [
+          "iron"
+        ],
+        "rank": 183693
+      },
+      {
+        "gloss": "Rude; hard; harsh; severe.",
+        "label": "noun",
+        "lemmas": [
+          "iron"
+        ],
+        "rank": 183694
+      },
+      {
+        "gloss": "Firm; robust; enduring; as, an iron constitution.",
+        "label": "noun",
+        "lemmas": [
+          "iron"
+        ],
+        "rank": 183695
+      },
+      {
+        "gloss": "Inflexible; unrelenting; as, an iron will.",
+        "label": "noun",
+        "lemmas": [
+          "iron"
+        ],
+        "rank": 183696
+      },
+      {
+        "gloss": "Not to be broken; holding or binding fast; tenacious.",
+        "label": "noun",
+        "lemmas": [
+          "iron"
+        ],
+        "rank": 183697
+      },
+      {
+        "gloss": "To smooth with an instrument of iron; especially, to smooth, as cloth, with a heated flatiron; -- sometimes used with out.",
+        "label": "verb",
+        "lemmas": [
+          "iron"
+        ],
+        "rank": 183698
+      },
+      {
+        "gloss": "To shackle with irons; to fetter or handcuff.",
+        "label": "verb",
+        "lemmas": [
+          "iron"
+        ],
+        "rank": 183699
+      },
+      {
+        "gloss": "To furnish or arm with iron; as, to iron a wagon.",
+        "label": "verb",
+        "lemmas": [
+          "iron"
+        ],
+        "rank": 183700
+      },
+      {
+        "gloss": "a golf club that has a relatively narrow metal head",
+        "label": "noun",
+        "lemmas": [
+          "iron"
+        ],
+        "rank": 183703
+      },
+      {
+        "gloss": "home appliance consisting of a flat metal base that is heated and used to smooth cloth",
+        "label": "noun",
+        "lemmas": [
+          "iron"
+        ],
+        "rank": 183705
+      },
+      {
+        "gloss": "press and smooth with a heated iron",
+        "label": "verb",
+        "lemmas": [
+          "iron",
+          "press"
+        ],
+        "rank": 183706
+      },
+      {
+        "gloss": "the use of nuclear magnetic resonance of protons to produce proton density images",
+        "label": "noun",
+        "lemmas": [
+          "mri",
+          "mris"
+        ],
+        "rank": 206913
+      },
+      {
+        "gloss": "small drought-resistant sorghums having large yellow or whitish grains",
+        "label": "noun",
+        "lemmas": [
+          "milo",
+          "milos"
+        ],
+        "rank": 217309
+      },
+      {
+        "gloss": "anything apparently limitless in quantity or volume",
+        "label": "noun",
+        "lemmas": [
+          "ocean",
+          "sea"
+        ],
+        "rank": 234887
+      },
+      {
+        "gloss": "In a general sense, denoting from or away from; as:",
+        "label": "adverb",
+        "lemmas": [
+          "off"
+        ],
+        "rank": 235467
+      },
+      {
+        "gloss": "Denoting distance or separation; as, the house is a mile off.",
+        "label": "adverb",
+        "lemmas": [
+          "off"
+        ],
+        "rank": 235468
+      },
+      {
+        "gloss": "Denoting the action of removing or separating; separation; as, to take off the hat or cloak; to cut off, to pare off, to clip off, to peel off, to tear off, to march off, to fly off, and the like.",
+        "label": "adverb",
+        "lemmas": [
+          "off"
+        ],
+        "rank": 235469
+      },
+      {
+        "gloss": "Denoting a leaving, abandonment, departure, abatement, interruption, or remission; as, the fever goes off; the pain goes off; the game is off; all bets are off.",
+        "label": "adverb",
+        "lemmas": [
+          "off"
+        ],
+        "rank": 235470
+      },
+      {
+        "gloss": "Denoting a different direction; not on or towards: away; as, to look off.",
+        "label": "adverb",
+        "lemmas": [
+          "off"
+        ],
+        "rank": 235471
+      },
+      {
+        "gloss": "Denoting opposition or negation.",
+        "label": "adverb",
+        "lemmas": [
+          "off"
+        ],
+        "rank": 235472
+      },
+      {
+        "gloss": "Away; begone; -- a command to depart.",
+        "label": "interjection",
+        "lemmas": [
+          "off"
+        ],
+        "rank": 235473
+      },
+      {
+        "gloss": "Not on; away from; as, to be off one's legs or off the bed; two miles off the shore.",
+        "label": "preposition",
+        "lemmas": [
+          "off"
+        ],
+        "rank": 235474
+      },
+      {
+        "gloss": "On the farther side; most distant; on the side of an animal or a team farthest from the driver when he is on foot; in the United States, the right side; as, the off horse or ox in a team, in distinction from the nigh or near horse or ox; the off leg.",
+        "label": "adjective",
+        "lemmas": [
+          "off"
+        ],
+        "rank": 235475
+      },
+      {
+        "gloss": "Designating a time when one is not strictly attentive to business or affairs, or is absent from his post, and, hence, a time when affairs are not urgent; as, he took an off day for fishing: an off year in politics.",
+        "label": "adjective",
+        "lemmas": [
+          "off"
+        ],
+        "rank": 235476
+      },
+      {
+        "gloss": "The side of the field that is on the right of the wicket keeper.",
+        "label": "noun",
+        "lemmas": [
+          "off"
+        ],
+        "rank": 235477
+      },
+      {
+        "gloss": "not in operation or operational",
+        "label": "adjective",
+        "lemmas": [
+          "off",
+          "offs"
+        ],
+        "rank": 235478
+      },
+      {
+        "gloss": "below a satisfactory level",
+        "label": "adjective",
+        "lemmas": [
+          "off"
+        ],
+        "rank": 235479
+      },
+      {
+        "gloss": "in an unpalatable state",
+        "label": "adjective",
+        "lemmas": [
+          "off",
+          "sour",
+          "turned"
+        ],
+        "rank": 235481
+      },
+      {
+        "gloss": "not performing or scheduled for duties",
+        "label": "adjective",
+        "lemmas": [
+          "off"
+        ],
+        "rank": 235482
+      },
+      {
+        "gloss": "no longer on or in contact or attached",
+        "label": "adverb",
+        "lemmas": [
+          "off"
+        ],
+        "rank": 235485
+      },
+      {
+        "gloss": "A hearing or an inspection, as of a deed, bond, etc., as when a defendant in court prays oyer of a writing.",
+        "label": "noun",
+        "lemmas": [
+          "oyer",
+          "oyers"
+        ],
+        "rank": 243218
+      },
+      {
+        "gloss": "a person regarded as arrogant and annoying",
+        "label": "noun",
+        "lemmas": [
+          "prig",
+          "prigs",
+          "snob",
+          "snobs",
+          "snoot",
+          "snoots",
+          "snot",
+          "snots"
+        ],
+        "rank": 267905
+      },
+      {
+        "gloss": "(the feminine of raja) a Hindu princess or the wife of a raja",
+        "label": "noun",
+        "lemmas": [
+          "ranee",
+          "ranees",
+          "rani",
+          "ranis"
+        ],
+        "rank": 278813
+      },
+      {
+        "gloss": "A queen or princess; the wife of a rajah.",
+        "label": "noun",
+        "lemmas": [
+          "rani"
+        ],
+        "rank": 278896
+      },
+      {
+        "gloss": "sadness associated with some wrong done or some disappointment",
+        "label": "noun",
+        "lemmas": [
+          "regret",
+          "rue",
+          "ruefulness",
+          "ruefulnesses",
+          "sorrow"
+        ],
+        "rank": 284022
+      },
+      {
+        "gloss": "feel remorse for; feel sorry for; be contrite about",
+        "label": "verb",
+        "lemmas": [
+          "regret",
+          "repent",
+          "rue"
+        ],
+        "rank": 284023
+      },
+      {
+        "gloss": "To render turbid or muddy; to stir up; to roil.",
+        "label": "verb",
+        "lemmas": [
+          "rile"
+        ],
+        "rank": 290958
+      },
+      {
+        "gloss": "To stir up in feelings; to make angry; to vex.",
+        "label": "verb",
+        "lemmas": [
+          "rile"
+        ],
+        "rank": 290959
+      },
+      {
+        "gloss": "make turbid by stirring up the sediments of",
+        "label": "verb",
+        "lemmas": [
+          "rile",
+          "roil"
+        ],
+        "rank": 290961
+      },
+      {
+        "gloss": "turn outward",
+        "label": "verb",
+        "lemmas": [
+          "rotate",
+          "splay"
+        ],
+        "rank": 293606
+      },
+      {
+        "gloss": "a heading that names a statute or legislative bill; may give a brief summary of the matters it deals with",
+        "label": "noun",
+        "lemmas": [
+          "rubric",
+          "title",
+          "titles"
+        ],
+        "rank": 294586
+      },
+      {
+        "gloss": "A perennial suffrutescent plant (Ruta graveolens), having a strong, heavy odor and a bitter taste; herb of grace. It is used in medicine.",
+        "label": "noun",
+        "lemmas": [
+          "rue"
+        ],
+        "rank": 294773
+      },
+      {
+        "gloss": "Fig.: Bitterness; disappointment; grief; regret.",
+        "label": "noun",
+        "lemmas": [
+          "rue"
+        ],
+        "rank": 294774
+      },
+      {
+        "gloss": "To lament; to regret extremely; to grieve for or over.",
+        "label": "verb",
+        "lemmas": [
+          "rue"
+        ],
+        "rank": 294775
+      },
+      {
+        "gloss": "To cause to grieve; to afflict.",
+        "label": "verb",
+        "lemmas": [
+          "rue"
+        ],
+        "rank": 294776
+      },
+      {
+        "gloss": "To repent of, and withdraw from, as a bargain; to get released from.",
+        "label": "verb",
+        "lemmas": [
+          "rue"
+        ],
+        "rank": 294777
+      },
+      {
+        "gloss": "To have compassion.",
+        "label": "verb",
+        "lemmas": [
+          "rue"
+        ],
+        "rank": 294778
+      },
+      {
+        "gloss": "To feel sorrow and regret; to repent.",
+        "label": "verb",
+        "lemmas": [
+          "rue"
+        ],
+        "rank": 294779
+      },
+      {
+        "gloss": "Sorrow; repetance.",
+        "label": "verb",
+        "lemmas": [
+          "rue"
+        ],
+        "rank": 294780
+      },
+      {
+        "gloss": "leaves sometimes used for flavoring fruit or claret cup but should be used with great caution: can cause irritation like poison ivy",
+        "label": "noun",
+        "lemmas": [
+          "rue"
+        ],
+        "rank": 294782
+      },
+      {
+        "gloss": "(French) a street or road in France",
+        "label": "noun",
+        "lemmas": [
+          "rue"
+        ],
+        "rank": 294784
+      },
+      {
+        "gloss": "One of the larger bodies of salt water, less than an ocean, found on the earth's surface; a body of salt water of second rank, generally forming part of, or connecting with, an ocean or a larger sea; as, the Mediterranean Sea; the Sea of Marmora; the North Sea; the Carribean Sea.",
+        "label": "noun",
+        "lemmas": [
+          "sea"
+        ],
+        "rank": 303103
+      },
+      {
+        "gloss": "An inland body of water, esp. if large or if salt or brackish; as, the Caspian Sea; the Sea of Aral; sometimes, a small fresh-water lake; as, the Sea of Galilee.",
+        "label": "noun",
+        "lemmas": [
+          "sea"
+        ],
+        "rank": 303104
+      },
+      {
+        "gloss": "The ocean; the whole body of the salt water which covers a large part of the globe.",
+        "label": "noun",
+        "lemmas": [
+          "sea"
+        ],
+        "rank": 303105
+      },
+      {
+        "gloss": "The swell of the ocean or other body of water in a high wind; motion of the water's surface; also, a single wave; a billow; as, there was a high sea after the storm; the vessel shipped a sea.",
+        "label": "noun",
+        "lemmas": [
+          "sea"
+        ],
+        "rank": 303106
+      },
+      {
+        "gloss": "A great brazen laver in the temple at Jerusalem; -- so called from its size.",
+        "label": "noun",
+        "lemmas": [
+          "sea"
+        ],
+        "rank": 303107
+      },
+      {
+        "gloss": "Fig.: Anything resembling the sea in vastness; as, a sea of glory.",
+        "label": "noun",
+        "lemmas": [
+          "sea"
+        ],
+        "rank": 303108
+      },
+      {
+        "gloss": "a division of an ocean or a large body of salt water partially enclosed by land",
+        "label": "noun",
+        "lemmas": [
+          "sea",
+          "seas"
+        ],
+        "rank": 303109
+      },
+      {
+        "gloss": "turbulent water with swells of considerable size",
+        "label": "noun",
+        "lemmas": [
+          "sea"
+        ],
+        "rank": 303111
+      },
+      {
+        "gloss": "the most highly proteinaceous vegetable known; the fruit of the soybean plant is used in a variety of foods and as fodder (especially as a replacement for animal protein)",
+        "label": "noun",
+        "lemmas": [
+          "soy",
+          "soya",
+          "soybean"
+        ],
+        "rank": 322327
+      },
+      {
+        "gloss": "To display; to spread.",
+        "label": "verb",
+        "lemmas": [
+          "splay"
+        ],
+        "rank": 325011
+      },
+      {
+        "gloss": "To dislocate, as a shoulder bone.",
+        "label": "verb",
+        "lemmas": [
+          "splay"
+        ],
+        "rank": 325012
+      },
+      {
+        "gloss": "To spay; to castrate.",
+        "label": "verb",
+        "lemmas": [
+          "splay"
+        ],
+        "rank": 325013
+      },
+      {
+        "gloss": "To turn on one side; to render oblique; to slope or slant, as the side of a door, window, etc.",
+        "label": "verb",
+        "lemmas": [
+          "splay"
+        ],
+        "rank": 325014
+      },
+      {
+        "gloss": "Displayed; spread out; turned outward; hence, flat; ungainly; as, splay shoulders.",
+        "label": "adjective",
+        "lemmas": [
+          "splay"
+        ],
+        "rank": 325015
+      },
+      {
+        "gloss": "A slope or bevel, especially of the sides of a door or window, by which the opening is made larged at one face of the wall than at the other, or larger at each of the faces than it is between them.",
+        "label": "adjective",
+        "lemmas": [
+          "splay"
+        ],
+        "rank": 325016
+      },
+      {
+        "gloss": "turned outward in an ungainly manner",
+        "label": "adjective",
+        "lemmas": [
+          "splay",
+          "splays"
+        ],
+        "rank": 325017
+      },
+      {
+        "gloss": "an outward bevel around a door or window that makes it seem larger",
+        "label": "noun",
+        "lemmas": [
+          "splay"
+        ],
+        "rank": 325018
+      },
+      {
+        "gloss": "spread open or apart",
+        "label": "verb",
+        "lemmas": [
+          "splay"
+        ],
+        "rank": 325019
+      },
+      {
+        "gloss": "designate by an identifying term",
+        "label": "verb",
+        "lemmas": [
+          "style",
+          "title"
+        ],
+        "rank": 334357
+      },
+      {
+        "gloss": "A prefix meaning with, along with, together, at the same time. Syn- becomes sym- before p, b, and m, and syl- before l.",
+        "label": "",
+        "lemmas": [
+          "syn"
+        ],
+        "rank": 341180
+      },
+      {
+        "gloss": "An inscription put over or upon anything as a name by which it is known.",
+        "label": "noun",
+        "lemmas": [
+          "title"
+        ],
+        "rank": 351986
+      },
+      {
+        "gloss": "The inscription in the beginning of a book, usually containing the subject of the work, the author's and publisher's names, the date, etc.",
+        "label": "noun",
+        "lemmas": [
+          "title"
+        ],
+        "rank": 351987
+      },
+      {
+        "gloss": "The panel for the name, between the bands of the back of a book.",
+        "label": "noun",
+        "lemmas": [
+          "title"
+        ],
+        "rank": 351988
+      },
+      {
+        "gloss": "A section or division of a subject, as of a law, a book, specif. (Roman & Canon Laws), a chapter or division of a law book.",
+        "label": "noun",
+        "lemmas": [
+          "title"
+        ],
+        "rank": 351989
+      },
+      {
+        "gloss": "An appellation of dignity, distinction, or preeminence (hereditary or acquired), given to persons, as duke marquis, honorable, esquire, etc.",
+        "label": "noun",
+        "lemmas": [
+          "title"
+        ],
+        "rank": 351990
+      },
+      {
+        "gloss": "A name; an appellation; a designation.",
+        "label": "noun",
+        "lemmas": [
+          "title"
+        ],
+        "rank": 351991
+      },
+      {
+        "gloss": "That which constitutes a just cause of exclusive possession; that which is the foundation of ownership of property, real or personal; a right; as, a good title to an estate, or an imperfect title.",
+        "label": "noun",
+        "lemmas": [
+          "title"
+        ],
+        "rank": 351992
+      },
+      {
+        "gloss": "The instrument which is evidence of a right.",
+        "label": "noun",
+        "lemmas": [
+          "title"
+        ],
+        "rank": 351993
+      },
+      {
+        "gloss": "That by which a beneficiary holds a benefice.",
+        "label": "noun",
+        "lemmas": [
+          "title"
+        ],
+        "rank": 351994
+      },
+      {
+        "gloss": "A church to which a priest was ordained, and where he was to reside.",
+        "label": "noun",
+        "lemmas": [
+          "title"
+        ],
+        "rank": 351995
+      },
+      {
+        "gloss": "To call by a title; to name; to entitle.",
+        "label": "noun",
+        "lemmas": [
+          "title"
+        ],
+        "rank": 351996
+      },
+      {
+        "gloss": "the name of a work of art or literary composition etc.",
+        "label": "noun",
+        "lemmas": [
+          "title"
+        ],
+        "rank": 351998
+      },
+      {
+        "gloss": "a general or descriptive heading for a section of a written work",
+        "label": "noun",
+        "lemmas": [
+          "title"
+        ],
+        "rank": 351999
+      },
+      {
+        "gloss": "(usually plural) written material introduced into a movie or TV show to give credits or represent dialogue or explain an action",
+        "label": "noun",
+        "lemmas": [
+          "title"
+        ],
+        "rank": 352004
+      },
+      {
+        "gloss": "an appellation signifying nobility",
+        "label": "noun",
+        "lemmas": [
+          "title"
+        ],
+        "rank": 352005
+      },
+      {
+        "gloss": "of Vas",
+        "label": "noun",
+        "lemmas": [
+          "vasa"
+        ],
+        "rank": 371013
+      },
+      {
+        "gloss": "A road way.",
+        "label": "noun",
+        "lemmas": [
+          "via",
+          "vias"
+        ],
+        "rank": 373052
+      },
+      {
+        "gloss": "By the way of; as, to send a letter via Queenstown to London.",
+        "label": "preposition",
+        "lemmas": [
+          "via"
+        ],
+        "rank": 373053
+      },
+      {
+        "gloss": "The smallest part or particle imaginable; a bit; a jot; an iota; -- generally used in an adverbial phrase in a negative sentence.",
+        "label": "noun",
+        "lemmas": [
+          "whit"
+        ],
+        "rank": 381169
+      },
+      {
+        "gloss": "To cover.",
+        "label": "verb",
+        "lemmas": [
+          "wry"
+        ],
+        "rank": 385935
+      },
+      {
+        "gloss": "Turned to one side; twisted; distorted; as, a wry mouth.",
+        "label": "adjective",
+        "lemmas": [
+          "wry"
+        ],
+        "rank": 385936
+      },
+      {
+        "gloss": "Hence, deviating from the right direction; misdirected; out of place; as, wry words.",
+        "label": "adjective",
+        "lemmas": [
+          "wry"
+        ],
+        "rank": 385937
+      },
+      {
+        "gloss": "Wrested; perverted.",
+        "label": "adjective",
+        "lemmas": [
+          "wry"
+        ],
+        "rank": 385938
+      },
+      {
+        "gloss": "To twist; to writhe; to bend or wind.",
+        "label": "verb",
+        "lemmas": [
+          "wry"
+        ],
+        "rank": 385939
+      },
+      {
+        "gloss": "To deviate from the right way; to go away or astray; to turn side; to swerve.",
+        "label": "verb",
+        "lemmas": [
+          "wry"
+        ],
+        "rank": 385940
+      },
+      {
+        "gloss": "To twist; to distort; to writhe; to wrest; to vex.",
+        "label": "adjective",
+        "lemmas": [
+          "wry"
+        ],
+        "rank": 385941
+      },
+      {
+        "gloss": "bent to one side",
+        "label": "adjective",
+        "lemmas": [
+          "wry"
+        ],
+        "rank": 385943
+      },
+      {
+        "gloss": "Alt. of Yodle",
+        "label": "verb",
+        "lemmas": [
+          "yodel"
+        ],
+        "rank": 387308
+      },
+      {
+        "gloss": "Alt. of Yodle",
+        "label": "noun",
+        "lemmas": [
+          "yodel"
+        ],
+        "rank": 387309
+      },
+      {
+        "gloss": "a songlike cry in which the voice fluctuates rapidly between the normal voice and falsetto",
+        "label": "noun",
+        "lemmas": [
+          "yodel",
+          "yodels"
+        ],
+        "rank": 387310
+      },
+      {
+        "gloss": "The pronoun of the second person, in the nominative, dative, and objective case, indicating the person or persons addressed. See the Note under Ye.",
+        "label": "pronoun",
+        "lemmas": [
+          "you"
+        ],
+        "rank": 387433
+      },
+      {
+        "gloss": "in a youthful manner",
+        "label": "adverb",
+        "lemmas": [
+          "youthfully"
+        ],
+        "rank": 387518
+      },
+      {
+        "gloss": "a group of elite soldiers or a leadership group of advisors or workers in an organization",
+        "label": "noun",
+        "lemmas": [
+          "ateam",
+          "ateams"
+        ],
+        "rank": 18446744073709551615
+      },
+      {
+        "gloss": "electromagnetic radiation of short wavelength produced when high-speed electrons strike a solid target",
+        "label": "noun",
+        "lemmas": [
+          "xray",
+          "xrays"
+        ],
+        "rank": 18446744073709551615
+      }
+    ]
+  }
+}

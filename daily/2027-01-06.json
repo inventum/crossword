@@ -1,0 +1,1512 @@
+{
+  "date": "2027-01-06",
+  "seed": 20270107,
+  "puzzle": {
+    "schemaVersion": 1,
+    "id": "seed-20270107",
+    "title": "",
+    "author": "",
+    "rows": 10,
+    "cols": 10,
+    "grid": [
+      "#MIS#UMP##",
+      "OCCULTARTS",
+      "DIAPHANOUS",
+      "DALEA#IOTA",
+      "####SNAFU#",
+      "#MATAI####",
+      "APAR#HERBS",
+      "PERISOREUS",
+      "EGOMANIACS",
+      "##NSW#ELK#"
+    ],
+    "rebus": {},
+    "clues": {
+      "across": [
+        {
+          "number": 1,
+          "text": "Wrong; amiss."
+        },
+        {
+          "number": 4,
+          "text": "an official at a baseball game"
+        },
+        {
+          "number": 7,
+          "text": "supernatural practices and techniques"
+        },
+        {
+          "number": 11,
+          "text": "so thin as to transmit light"
+        },
+        {
+          "number": 12,
+          "text": "indigo bush"
+        },
+        {
+          "number": 13,
+          "text": "a tiny or scarcely detectable amount"
+        },
+        {
+          "number": 14,
+          "text": "snarled or stalled in complete confusion"
+        },
+        {
+          "number": 16,
+          "text": "conifer of Australia and New Zealand"
+        },
+        {
+          "number": 19,
+          "text": "South American armadillo with three bands of bony plates"
+        },
+        {
+          "number": 20,
+          "text": "Plural. a plant lacking a permanent woody stem; many are flowering garden plants or potherbs; some having medicinal properties; some are pests"
+        },
+        {
+          "number": 25,
+          "text": "Canada jays"
+        },
+        {
+          "number": 27,
+          "text": "Plural. an abnormally egotistical person"
+        },
+        {
+          "number": 28,
+          "text": "the agency that provides units to conduct unconventional and counter-guerilla warfare"
+        },
+        {
+          "number": 29,
+          "text": "large northern deer with enormous flattened antlers in the male; called ‘elk’ in Europe and ‘moose’ in North America"
+        }
+      ],
+      "down": [
+        {
+          "number": 1,
+          "text": "an agency of the United States Marine Corps that provides responsive and broad intelligence support for the worldwide Marine Corps organization"
+        },
+        {
+          "number": 2,
+          "text": "Alt. of ical"
+        },
+        {
+          "number": 3,
+          "text": "A super."
+        },
+        {
+          "number": 4,
+          "text": "a reptile genus of Iguanidae, containing the side-blotched lizards (Uta)"
+        },
+        {
+          "number": 5,
+          "text": "an irrational but irresistible motive for a belief or action"
+        },
+        {
+          "number": 6,
+          "text": "(used in combination or as a suffix) able to withstand"
+        },
+        {
+          "number": 7,
+          "text": "not divisible by two"
+        },
+        {
+          "number": 8,
+          "text": "the sacred city of Lamaism; known as the Forbidden City for its former inaccessibility and hostility to strangers"
+        },
+        {
+          "number": 9,
+          "text": "South African prelate and leader of the antiapartheid struggle (born in 1931)"
+        },
+        {
+          "number": 10,
+          "text": "an independent government agency responsible for the Social Security system"
+        },
+        {
+          "number": 15,
+          "text": "a constitutional monarchy occupying the Japanese Archipelago; a world leader in electronics and automobile manufacture and ship building"
+        },
+        {
+          "number": 16,
+          "text": "a set of standards adopted by the moving pictures experts group for the compression of digital video and audio data or a file of data compressed according to those standards"
+        },
+        {
+          "number": 17,
+          "text": "United States professional baseball player who hit more home runs than Babe Ruth (born in 1934)"
+        },
+        {
+          "number": 18,
+          "text": "Plural. thin and fit"
+        },
+        {
+          "number": 19,
+          "text": "any of various primates with short tails or no tail at all"
+        },
+        {
+          "number": 21,
+          "text": "a member of an Iroquoian people formerly living on the south shore of Lake Erie in northern Ohio and northwest Pennsylvania and western New York"
+        },
+        {
+          "number": 22,
+          "text": "being or occurring in fact or actuality; having verified existence; not illusory"
+        },
+        {
+          "number": 23,
+          "text": "United States author whose novels drew on her experiences as a missionary in China (1892-1973)"
+        },
+        {
+          "number": 24,
+          "text": "an independent federal agency that administers compulsory military service"
+        },
+        {
+          "number": 26,
+          "text": "a condensed but memorable saying embodying some important fact of experience that is taken as true by many people"
+        }
+      ]
+    }
+  },
+  "thesaurus": {
+    "senses": [
+      {
+        "gloss": "Alt. of ical",
+        "label": "adjective",
+        "lemmas": [
+          "ical"
+        ],
+        "rank": 87
+      },
+      {
+        "gloss": "See Stratographic.",
+        "label": "adjective",
+        "lemmas": [
+          "ical"
+        ],
+        "rank": 88
+      },
+      {
+        "gloss": "United States professional baseball player who hit more home runs than Babe Ruth (born in 1934)",
+        "label": "noun",
+        "lemmas": [
+          "aaron",
+          "aarons"
+        ],
+        "rank": 751
+      },
+      {
+        "gloss": "(Old Testament) elder brother of Moses and first high priest of the Israelites; created the golden calf",
+        "label": "noun",
+        "lemmas": [
+          "aaron"
+        ],
+        "rank": 752
+      },
+      {
+        "gloss": "being or reflecting the essential or genuine character of something",
+        "label": "adjective",
+        "lemmas": [
+          "actual",
+          "genuine",
+          "literal",
+          "literals",
+          "real"
+        ],
+        "rank": 4448
+      },
+      {
+        "gloss": "a condensed but memorable saying embodying some important fact of experience that is taken as true by many people",
+        "label": "noun",
+        "lemmas": [
+          "adage",
+          "adages",
+          "byword",
+          "bywords",
+          "proverb",
+          "saw",
+          "saws"
+        ],
+        "rank": 4643
+      },
+      {
+        "gloss": "large northern deer with enormous flattened antlers in the male; called ‘elk’ in Europe and ‘moose’ in North America",
+        "label": "noun",
+        "lemmas": [
+          "elk",
+          "elkes",
+          "elks",
+          "moose",
+          "mooses"
+        ],
+        "rank": 8974
+      },
+      {
+        "gloss": "large North American deer with large much-branched antlers in the male",
+        "label": "noun",
+        "lemmas": [
+          "elk",
+          "wapiti",
+          "wapitis"
+        ],
+        "rank": 11833
+      },
+      {
+        "gloss": "common deer of temperate Europe and Asia",
+        "label": "noun",
+        "lemmas": [
+          "elk",
+          "wapiti"
+        ],
+        "rank": 11834
+      },
+      {
+        "gloss": "person who resembles a nonhuman primate",
+        "label": "noun",
+        "lemmas": [
+          "anthropoid",
+          "ape"
+        ],
+        "rank": 15495
+      },
+      {
+        "gloss": "Alt. of Apara",
+        "label": "noun",
+        "lemmas": [
+          "apar"
+        ],
+        "rank": 16462
+      },
+      {
+        "gloss": "South American armadillo with three bands of bony plates",
+        "label": "noun",
+        "lemmas": [
+          "apar"
+        ],
+        "rank": 16463
+      },
+      {
+        "gloss": "A quadrumanous mammal, esp. of the family Simiadae, having teeth of the same number and form as in man, and possessing neither a tail nor cheek pouches. The name is applied esp. to species of the genus Hylobates, and is sometimes used as a general term for all Quadrumana. The higher forms, the gorilla, chimpanzee, and ourang, are often called anthropoid apes or man apes.",
+        "label": "noun",
+        "lemmas": [
+          "ape"
+        ],
+        "rank": 16511
+      },
+      {
+        "gloss": "One who imitates servilely (in allusion to the manners of the ape); a mimic.",
+        "label": "noun",
+        "lemmas": [
+          "ape"
+        ],
+        "rank": 16512
+      },
+      {
+        "gloss": "A dupe.",
+        "label": "noun",
+        "lemmas": [
+          "ape"
+        ],
+        "rank": 16513
+      },
+      {
+        "gloss": "To mimic, as an ape imitates human actions; to imitate or follow servilely or irrationally.",
+        "label": "verb",
+        "lemmas": [
+          "ape"
+        ],
+        "rank": 16514
+      },
+      {
+        "gloss": "any of various primates with short tails or no tail at all",
+        "label": "noun",
+        "lemmas": [
+          "ape",
+          "apes"
+        ],
+        "rank": 16515
+      },
+      {
+        "gloss": "someone who copies the words or behavior of another",
+        "label": "noun",
+        "lemmas": [
+          "ape",
+          "aper",
+          "apers",
+          "copycat",
+          "copycats",
+          "emulator",
+          "emulators",
+          "imitator"
+        ],
+        "rank": 16516
+      },
+      {
+        "gloss": "imitate uncritically and in every aspect",
+        "label": "verb",
+        "lemmas": [
+          "ape"
+        ],
+        "rank": 16518
+      },
+      {
+        "gloss": "represent in or produce a caricature of",
+        "label": "verb",
+        "lemmas": [
+          "ape",
+          "caricature"
+        ],
+        "rank": 16519
+      },
+      {
+        "gloss": "very short skirt worn by ballerinas",
+        "label": "noun",
+        "lemmas": [
+          "tutu"
+        ],
+        "rank": 27489
+      },
+      {
+        "gloss": "conifer of Australia and New Zealand",
+        "label": "noun",
+        "lemmas": [
+          "matai",
+          "matais"
+        ],
+        "rank": 36646
+      },
+      {
+        "gloss": "Lye or suds in which cloth is soaked in the operation of bleaching, or in which clothes are washed.",
+        "label": "noun",
+        "lemmas": [
+          "buck"
+        ],
+        "rank": 45750
+      },
+      {
+        "gloss": "The cloth or clothes soaked or washed.",
+        "label": "noun",
+        "lemmas": [
+          "buck"
+        ],
+        "rank": 45751
+      },
+      {
+        "gloss": "To soak, steep, or boil, in lye or suds; -- a process in bleaching.",
+        "label": "verb",
+        "lemmas": [
+          "buck"
+        ],
+        "rank": 45752
+      },
+      {
+        "gloss": "To wash (clothes) in lye or suds, or, in later usage, by beating them on stones in running water.",
+        "label": "verb",
+        "lemmas": [
+          "buck"
+        ],
+        "rank": 45753
+      },
+      {
+        "gloss": "To break up or pulverize, as ores.",
+        "label": "verb",
+        "lemmas": [
+          "buck"
+        ],
+        "rank": 45754
+      },
+      {
+        "gloss": "The male of deer, especially fallow deer and antelopes, or of goats, sheep, hares, and rabbits.",
+        "label": "noun",
+        "lemmas": [
+          "buck"
+        ],
+        "rank": 45755
+      },
+      {
+        "gloss": "A gay, dashing young fellow; a fop; a dandy.",
+        "label": "noun",
+        "lemmas": [
+          "buck"
+        ],
+        "rank": 45756
+      },
+      {
+        "gloss": "A male Indian or negro.",
+        "label": "noun",
+        "lemmas": [
+          "buck"
+        ],
+        "rank": 45757
+      },
+      {
+        "gloss": "To copulate, as bucks and does.",
+        "label": "verb",
+        "lemmas": [
+          "buck"
+        ],
+        "rank": 45758
+      },
+      {
+        "gloss": "To spring with quick plunging leaps, descending with the fore legs rigid and the head held as low down as possible; -- said of a vicious horse or mule.",
+        "label": "verb",
+        "lemmas": [
+          "buck"
+        ],
+        "rank": 45759
+      },
+      {
+        "gloss": "To subject to a mode of punishment which consists in tying the wrists together, passing the arms over the bent knees, and putting a stick across the arms and in the angle formed by the knees.",
+        "label": "verb",
+        "lemmas": [
+          "buck"
+        ],
+        "rank": 45760
+      },
+      {
+        "gloss": "To throw by bucking. See Buck, v. i., 2.",
+        "label": "verb",
+        "lemmas": [
+          "buck"
+        ],
+        "rank": 45761
+      },
+      {
+        "gloss": "A frame on which firewood is sawed; a sawhorse; a sawbuck.",
+        "label": "noun",
+        "lemmas": [
+          "buck"
+        ],
+        "rank": 45762
+      },
+      {
+        "gloss": "The beech tree.",
+        "label": "noun",
+        "lemmas": [
+          "buck"
+        ],
+        "rank": 45763
+      },
+      {
+        "gloss": "United States author whose novels drew on her experiences as a missionary in China (1892-1973)",
+        "label": "noun",
+        "lemmas": [
+          "buck",
+          "bucks"
+        ],
+        "rank": 45764
+      },
+      {
+        "gloss": "a gymnastic horse without pommels and with one end elongated; used lengthwise for vaulting",
+        "label": "noun",
+        "lemmas": [
+          "buck"
+        ],
+        "rank": 45765
+      },
+      {
+        "gloss": "a piece of paper money worth one dollar",
+        "label": "noun",
+        "lemmas": [
+          "buck",
+          "clam",
+          "dollar"
+        ],
+        "rank": 45766
+      },
+      {
+        "gloss": "a framework for holding wood that is being sawed",
+        "label": "noun",
+        "lemmas": [
+          "buck",
+          "horse",
+          "sawbuck",
+          "sawbucks",
+          "sawhorse",
+          "sawhorses"
+        ],
+        "rank": 45767
+      },
+      {
+        "gloss": "mature male of various mammals (especially deer or antelope)",
+        "label": "noun",
+        "lemmas": [
+          "buck"
+        ],
+        "rank": 45768
+      },
+      {
+        "gloss": "to strive with determination",
+        "label": "verb",
+        "lemmas": [
+          "buck"
+        ],
+        "rank": 45769
+      },
+      {
+        "gloss": "resist",
+        "label": "verb",
+        "lemmas": [
+          "buck"
+        ],
+        "rank": 45770
+      },
+      {
+        "gloss": "move quickly and violently",
+        "label": "verb",
+        "lemmas": [
+          "buck",
+          "charge",
+          "shoot",
+          "tear"
+        ],
+        "rank": 45771
+      },
+      {
+        "gloss": "jump vertically, with legs stiff and back arched",
+        "label": "verb",
+        "lemmas": [
+          "buck",
+          "hitch",
+          "jerk"
+        ],
+        "rank": 45772
+      },
+      {
+        "gloss": "an irrational but irresistible motive for a belief or action",
+        "label": "noun",
+        "lemmas": [
+          "cacoethes",
+          "mania",
+          "manias",
+          "passion"
+        ],
+        "rank": 48756
+      },
+      {
+        "gloss": "the sacred city of Lamaism; known as the Forbidden City for its former inaccessibility and hostility to strangers",
+        "label": "noun",
+        "lemmas": [
+          "lassa",
+          "lhasa",
+          "lhasas"
+        ],
+        "rank": 51966
+      },
+      {
+        "gloss": "so thin as to transmit light",
+        "label": "adjective",
+        "lemmas": [
+          "cobwebby",
+          "diaphanous",
+          "filmy",
+          "gauzy",
+          "gossamer",
+          "sheer",
+          "transparent",
+          "vaporous",
+          "vapourous"
+        ],
+        "rank": 66858
+      },
+      {
+        "gloss": "any factual evidence that helps to establish the truth of something",
+        "label": "noun",
+        "lemmas": [
+          "proof"
+        ],
+        "rank": 67559
+      },
+      {
+        "gloss": "beyond or deviating from the usual or expected",
+        "label": "adjective",
+        "lemmas": [
+          "curious",
+          "funny",
+          "odd",
+          "peculiar",
+          "peculiars",
+          "queer",
+          "queers",
+          "rum",
+          "rummy",
+          "rums",
+          "singular"
+        ],
+        "rank": 84400
+      },
+      {
+        "gloss": "indigo bush",
+        "label": "noun",
+        "lemmas": [
+          "dalea"
+        ],
+        "rank": 86377
+      },
+      {
+        "gloss": "South African prelate and leader of the antiapartheid struggle (born in 1931)",
+        "label": "noun",
+        "lemmas": [
+          "tutu",
+          "tutus"
+        ],
+        "rank": 93444
+      },
+      {
+        "gloss": "Allowing light to pass through, as porcelain; translucent or transparent; pellucid; clear.",
+        "label": "adjective",
+        "lemmas": [
+          "diaphanous"
+        ],
+        "rank": 95120
+      },
+      {
+        "gloss": "an abnormally egotistical person",
+        "label": "noun",
+        "lemmas": [
+          "egomaniac",
+          "egomaniacs"
+        ],
+        "rank": 109616
+      },
+      {
+        "gloss": "A large deer, of several species. The European elk (Alces machlis or Cervus alces) is closely allied to the American moose. The American elk, or wapiti (Cervus Canadensis), is closely related to the European stag. See Moose, and Wapiti.",
+        "label": "noun",
+        "lemmas": [
+          "elk"
+        ],
+        "rank": 111105
+      },
+      {
+        "gloss": "Alt. of Elke",
+        "label": "noun",
+        "lemmas": [
+          "elk"
+        ],
+        "rank": 111106
+      },
+      {
+        "gloss": "a member of an Iroquoian people formerly living on the south shore of Lake Erie in northern Ohio and northwest Pennsylvania and western New York",
+        "label": "noun",
+        "lemmas": [
+          "erie",
+          "eries"
+        ],
+        "rank": 116529
+      },
+      {
+        "gloss": "the 4th largest of the Great Lakes; it is linked to the Hudson River by the New York State Barge Canal",
+        "label": "noun",
+        "lemmas": [
+          "erie"
+        ],
+        "rank": 116530
+      },
+      {
+        "gloss": "a port city on Lake Erie in northwestern Pennsylvania",
+        "label": "noun",
+        "lemmas": [
+          "erie"
+        ],
+        "rank": 116531
+      },
+      {
+        "gloss": "being or occurring in fact or actuality; having verified existence; not illusory",
+        "label": "adjective",
+        "lemmas": [
+          "existent",
+          "real",
+          "reales",
+          "reals"
+        ],
+        "rank": 120368
+      },
+      {
+        "gloss": "snarled or stalled in complete confusion",
+        "label": "adjective",
+        "lemmas": [
+          "snafu",
+          "snafus"
+        ],
+        "rank": 138665
+      },
+      {
+        "gloss": "Canada jays",
+        "label": "noun",
+        "lemmas": [
+          "perisoreus"
+        ],
+        "rank": 145618
+      },
+      {
+        "gloss": "a reptile genus of Iguanidae, containing the side-blotched lizards (Uta)",
+        "label": "noun",
+        "lemmas": [
+          "uta"
+        ],
+        "rank": 146618
+      },
+      {
+        "gloss": "a plant lacking a permanent woody stem; many are flowering garden plants or potherbs; some having medicinal properties; some are pests",
+        "label": "noun",
+        "lemmas": [
+          "herb",
+          "herbs"
+        ],
+        "rank": 162334
+      },
+      {
+        "gloss": "Relating to the patriarch Abraham.",
+        "label": "adjective",
+        "lemmas": [
+          "ical"
+        ],
+        "rank": 170747
+      },
+      {
+        "gloss": "Of or pertaining to the Brahmans or to their doctrines and worship.",
+        "label": "adjective",
+        "lemmas": [
+          "ical"
+        ],
+        "rank": 170748
+      },
+      {
+        "gloss": "The ninth letter of the Greek alphabet (/) corresponding with the English i.",
+        "label": "noun",
+        "lemmas": [
+          "iota"
+        ],
+        "rank": 183440
+      },
+      {
+        "gloss": "A very small quantity or degree; a jot; a particle.",
+        "label": "noun",
+        "lemmas": [
+          "iota"
+        ],
+        "rank": 183441
+      },
+      {
+        "gloss": "a tiny or scarcely detectable amount",
+        "label": "noun",
+        "lemmas": [
+          "iota",
+          "iotas",
+          "scintilla",
+          "scintillas",
+          "shred",
+          "shreds",
+          "smidge",
+          "smidgen",
+          "smidgens",
+          "smidgeon",
+          "smidgeons",
+          "smidges",
+          "smidgin",
+          "smidgins",
+          "tittle",
+          "tittles",
+          "whit",
+          "whits"
+        ],
+        "rank": 183442
+      },
+      {
+        "gloss": "the 9th letter of the Greek alphabet",
+        "label": "noun",
+        "lemmas": [
+          "iota"
+        ],
+        "rank": 183443
+      },
+      {
+        "gloss": "a constitutional monarchy occupying the Japanese Archipelago; a world leader in electronics and automobile manufacture and ship building",
+        "label": "noun",
+        "lemmas": [
+          "japan",
+          "nihon",
+          "nippon",
+          "nippons"
+        ],
+        "rank": 185856
+      },
+      {
+        "gloss": "not used up",
+        "label": "adjective",
+        "lemmas": [
+          "left",
+          "leftover",
+          "odd",
+          "remaining",
+          "unexpended"
+        ],
+        "rank": 196789
+      },
+      {
+        "gloss": "a breed of terrier having a long heavy coat raised in Tibet as watchdogs",
+        "label": "noun",
+        "lemmas": [
+          "lhasa"
+        ],
+        "rank": 198499
+      },
+      {
+        "gloss": "Violent derangement of mind; madness; insanity. Cf. Delirium.",
+        "label": "noun",
+        "lemmas": [
+          "mania"
+        ],
+        "rank": 208971
+      },
+      {
+        "gloss": "Excessive or unreasonable desire; insane passion affecting one or many people; as, the tulip mania.",
+        "label": "noun",
+        "lemmas": [
+          "mania"
+        ],
+        "rank": 208972
+      },
+      {
+        "gloss": "a mood disorder; an affective disorder in which the victim tends to respond excessively and sometimes violently",
+        "label": "noun",
+        "lemmas": [
+          "mania"
+        ],
+        "rank": 208974
+      },
+      {
+        "gloss": "an agency of the United States Marine Corps that provides responsive and broad intelligence support for the worldwide Marine Corps organization",
+        "label": "noun",
+        "lemmas": [
+          "mcia"
+        ],
+        "rank": 210063
+      },
+      {
+        "gloss": "having substance or capable of being treated as fact; not imaginary",
+        "label": "adjective",
+        "lemmas": [
+          "material",
+          "real",
+          "substantial"
+        ],
+        "rank": 211558
+      },
+      {
+        "gloss": "Wrong; amiss.",
+        "label": "adjective",
+        "lemmas": [
+          "mis"
+        ],
+        "rank": 218156
+      },
+      {
+        "gloss": "A prefix used adjectively and adverbially in the sense of amiss, wrong, ill, wrongly, unsuitably; as, misdeed, mislead, mischief, miscreant.",
+        "label": "",
+        "lemmas": [
+          "mis"
+        ],
+        "rank": 218157
+      },
+      {
+        "gloss": "used to give emphasis",
+        "label": "adverb",
+        "lemmas": [
+          "most",
+          "precious",
+          "preciously",
+          "rattling",
+          "real",
+          "really",
+          "very"
+        ],
+        "rank": 222477
+      },
+      {
+        "gloss": "a set of standards adopted by the moving pictures experts group for the compression of digital video and audio data or a file of data compressed according to those standards",
+        "label": "noun",
+        "lemmas": [
+          "mpeg",
+          "mpegs"
+        ],
+        "rank": 223508
+      },
+      {
+        "gloss": "the agency that provides units to conduct unconventional and counter-guerilla warfare",
+        "label": "noun",
+        "lemmas": [
+          "nsw"
+        ],
+        "rank": 227373
+      },
+      {
+        "gloss": "Not paired with another, or remaining over after a pairing; without a mate; unmatched; single; as, an odd shoe; an odd glove.",
+        "label": "adjective",
+        "lemmas": [
+          "odd"
+        ],
+        "rank": 235184
+      },
+      {
+        "gloss": "Not divisible by 2 without a remainder; not capable of being evenly paired, one unit with another; as, 1, 3, 7, 9, 11, etc., are odd numbers.",
+        "label": "adjective",
+        "lemmas": [
+          "odd"
+        ],
+        "rank": 235185
+      },
+      {
+        "gloss": "Left over after a definite round number has been taken or mentioned; indefinitely, but not greatly, exceeding a specified number; extra.",
+        "label": "adjective",
+        "lemmas": [
+          "odd"
+        ],
+        "rank": 235186
+      },
+      {
+        "gloss": "Remaining over; unconnected; detached; fragmentary; hence, occasional; inconsiderable; as, odd jobs; odd minutes; odd trifles.",
+        "label": "adjective",
+        "lemmas": [
+          "odd"
+        ],
+        "rank": 235187
+      },
+      {
+        "gloss": "Different from what is usual or common; unusual; singular; peculiar; unique; strange.",
+        "label": "adjective",
+        "lemmas": [
+          "odd"
+        ],
+        "rank": 235188
+      },
+      {
+        "gloss": "not divisible by two",
+        "label": "adjective",
+        "lemmas": [
+          "odd",
+          "uneven"
+        ],
+        "rank": 235189
+      },
+      {
+        "gloss": "not easily explained",
+        "label": "adjective",
+        "lemmas": [
+          "odd"
+        ],
+        "rank": 235190
+      },
+      {
+        "gloss": "an indefinite quantity more than that specified",
+        "label": "adjective",
+        "lemmas": [
+          "odd"
+        ],
+        "rank": 235191
+      },
+      {
+        "gloss": "of the remaining member of a pair",
+        "label": "adjective",
+        "lemmas": [
+          "odd",
+          "unmatched",
+          "unmated",
+          "unpaired"
+        ],
+        "rank": 235193
+      },
+      {
+        "gloss": "a power tool for cutting wood",
+        "label": "noun",
+        "lemmas": [
+          "saw"
+        ],
+        "rank": 264914
+      },
+      {
+        "gloss": "Any effort, process, or operation designed to establish or discover a fact or truth; an act of testing; a test; a trial.",
+        "label": "noun",
+        "lemmas": [
+          "proof"
+        ],
+        "rank": 270215
+      },
+      {
+        "gloss": "That degree of evidence which convinces the mind of any truth or fact, and produces belief; a test by facts or arguments that induce, or tend to induce, certainty of the judgment; conclusive evidence; demonstration.",
+        "label": "noun",
+        "lemmas": [
+          "proof"
+        ],
+        "rank": 270216
+      },
+      {
+        "gloss": "The quality or state of having been proved or tried; firmness or hardness that resists impression, or does not yield to force; impenetrability of physical bodies.",
+        "label": "noun",
+        "lemmas": [
+          "proof"
+        ],
+        "rank": 270217
+      },
+      {
+        "gloss": "Firmness of mind; stability not to be shaken.",
+        "label": "noun",
+        "lemmas": [
+          "proof"
+        ],
+        "rank": 270218
+      },
+      {
+        "gloss": "A trial impression, as from type, taken for correction or examination; -- called also proof sheet.",
+        "label": "noun",
+        "lemmas": [
+          "proof"
+        ],
+        "rank": 270219
+      },
+      {
+        "gloss": "A process for testing the accuracy of an operation performed. Cf. Prove, v. t., 5.",
+        "label": "noun",
+        "lemmas": [
+          "proof"
+        ],
+        "rank": 270220
+      },
+      {
+        "gloss": "Armor of excellent or tried quality, and deemed impenetrable; properly, armor of proof.",
+        "label": "verb",
+        "lemmas": [
+          "proof"
+        ],
+        "rank": 270221
+      },
+      {
+        "gloss": "Used in proving or testing; as, a proof load, or proof charge.",
+        "label": "adjective",
+        "lemmas": [
+          "proof"
+        ],
+        "rank": 270222
+      },
+      {
+        "gloss": "Firm or successful in resisting; as, proof against harm; waterproof; bombproof.",
+        "label": "adjective",
+        "lemmas": [
+          "proof"
+        ],
+        "rank": 270223
+      },
+      {
+        "gloss": "Being of a certain standard as to strength; -- said of alcoholic liquors.",
+        "label": "adjective",
+        "lemmas": [
+          "proof"
+        ],
+        "rank": 270224
+      },
+      {
+        "gloss": "(used in combination or as a suffix) able to withstand",
+        "label": "adjective",
+        "lemmas": [
+          "proof",
+          "proofs"
+        ],
+        "rank": 270225
+      },
+      {
+        "gloss": "a formal series of statements showing that if one thing is true something else necessarily follows from it",
+        "label": "noun",
+        "lemmas": [
+          "proof"
+        ],
+        "rank": 270227
+      },
+      {
+        "gloss": "a measure of alcoholic strength expressed as an integer twice the percentage of alcohol present (by volume)",
+        "label": "noun",
+        "lemmas": [
+          "proof"
+        ],
+        "rank": 270228
+      },
+      {
+        "gloss": "(printing) an impression made to check for errors",
+        "label": "noun",
+        "lemmas": [
+          "proof"
+        ],
+        "rank": 270229
+      },
+      {
+        "gloss": "a trial photographic print from a negative",
+        "label": "noun",
+        "lemmas": [
+          "proof"
+        ],
+        "rank": 270230
+      },
+      {
+        "gloss": "the act of validating; finding or testing the truth of something",
+        "label": "noun",
+        "lemmas": [
+          "proof",
+          "substantiation",
+          "validation",
+          "validations"
+        ],
+        "rank": 270231
+      },
+      {
+        "gloss": "make or take a proof of, such as a photographic negative, an etching, or typeset",
+        "label": "verb",
+        "lemmas": [
+          "proof"
+        ],
+        "rank": 270232
+      },
+      {
+        "gloss": "knead to reach proper lightness",
+        "label": "verb",
+        "lemmas": [
+          "proof"
+        ],
+        "rank": 270233
+      },
+      {
+        "gloss": "read for errors",
+        "label": "verb",
+        "lemmas": [
+          "proof",
+          "proofread"
+        ],
+        "rank": 270234
+      },
+      {
+        "gloss": "activate by mixing with water and sometimes sugar or milk",
+        "label": "verb",
+        "lemmas": [
+          "proof"
+        ],
+        "rank": 270235
+      },
+      {
+        "gloss": "make resistant (to harm)",
+        "label": "verb",
+        "lemmas": [
+          "proof"
+        ],
+        "rank": 270236
+      },
+      {
+        "gloss": "A small Spanish silver coin; also, a denomination of money of account, formerly the unit of the Spanish monetary system.",
+        "label": "noun",
+        "lemmas": [
+          "real"
+        ],
+        "rank": 280408
+      },
+      {
+        "gloss": "Royal; regal; kingly.",
+        "label": "adjective",
+        "lemmas": [
+          "real"
+        ],
+        "rank": 280409
+      },
+      {
+        "gloss": "Actually being or existing; not fictitious or imaginary; as, a description of real life.",
+        "label": "adjective",
+        "lemmas": [
+          "real"
+        ],
+        "rank": 280410
+      },
+      {
+        "gloss": "True; genuine; not artificial, counterfeit, or factitious; often opposed to ostensible; as, the real reason; real Madeira wine; real ginger.",
+        "label": "adjective",
+        "lemmas": [
+          "real"
+        ],
+        "rank": 280411
+      },
+      {
+        "gloss": "Relating to things, not to persons.",
+        "label": "adjective",
+        "lemmas": [
+          "real"
+        ],
+        "rank": 280412
+      },
+      {
+        "gloss": "Having an assignable arithmetical or numerical value or meaning; not imaginary.",
+        "label": "adjective",
+        "lemmas": [
+          "real"
+        ],
+        "rank": 280413
+      },
+      {
+        "gloss": "Pertaining to things fixed, permanent, or immovable, as to lands and tenements; as, real property, in distinction from personal or movable property.",
+        "label": "adjective",
+        "lemmas": [
+          "real"
+        ],
+        "rank": 280414
+      },
+      {
+        "gloss": "A realist.",
+        "label": "noun",
+        "lemmas": [
+          "real"
+        ],
+        "rank": 280415
+      },
+      {
+        "gloss": "no less than what is stated; worthy of the name",
+        "label": "adjective",
+        "lemmas": [
+          "real"
+        ],
+        "rank": 280417
+      },
+      {
+        "gloss": "not to be taken lightly",
+        "label": "adjective",
+        "lemmas": [
+          "real"
+        ],
+        "rank": 280418
+      },
+      {
+        "gloss": "capable of being treated as fact",
+        "label": "adjective",
+        "lemmas": [
+          "real",
+          "tangible"
+        ],
+        "rank": 280419
+      },
+      {
+        "gloss": "of, relating to, or representing an amount that is corrected for inflation",
+        "label": "adjective",
+        "lemmas": [
+          "real"
+        ],
+        "rank": 280421
+      },
+      {
+        "gloss": "(of property) fixed or immovable",
+        "label": "adjective",
+        "lemmas": [
+          "real"
+        ],
+        "rank": 280423
+      },
+      {
+        "gloss": "coinciding with reality",
+        "label": "adjective",
+        "lemmas": [
+          "real",
+          "veridical"
+        ],
+        "rank": 280424
+      },
+      {
+        "gloss": "any rational or irrational number",
+        "label": "noun",
+        "lemmas": [
+          "real"
+        ],
+        "rank": 280425
+      },
+      {
+        "gloss": "the basic unit of money in Brazil; equal to 100 centavos",
+        "label": "noun",
+        "lemmas": [
+          "real"
+        ],
+        "rank": 280426
+      },
+      {
+        "gloss": "an old small silver Spanish coin",
+        "label": "noun",
+        "lemmas": [
+          "real"
+        ],
+        "rank": 280427
+      },
+      {
+        "gloss": "imp. of See.",
+        "label": "verb",
+        "lemmas": [
+          "saw"
+        ],
+        "rank": 299680
+      },
+      {
+        "gloss": "Something said; speech; discourse.",
+        "label": "verb",
+        "lemmas": [
+          "saw"
+        ],
+        "rank": 299681
+      },
+      {
+        "gloss": "A saying; a proverb; a maxim.",
+        "label": "verb",
+        "lemmas": [
+          "saw"
+        ],
+        "rank": 299682
+      },
+      {
+        "gloss": "Dictate; command; decree.",
+        "label": "verb",
+        "lemmas": [
+          "saw"
+        ],
+        "rank": 299683
+      },
+      {
+        "gloss": "An instrument for cutting or dividing substances, as wood, iron, etc., consisting of a thin blade, or plate, of steel, with a series of sharp teeth on the edge, which remove successive portions of the material by cutting and tearing.",
+        "label": "noun",
+        "lemmas": [
+          "saw"
+        ],
+        "rank": 299684
+      },
+      {
+        "gloss": "To cut with a saw; to separate with a saw; as, to saw timber or marble.",
+        "label": "verb",
+        "lemmas": [
+          "saw"
+        ],
+        "rank": 299685
+      },
+      {
+        "gloss": "To form by cutting with a saw; as, to saw boards or planks, that is, to saw logs or timber into boards or planks; to saw shingles; to saw out a panel.",
+        "label": "verb",
+        "lemmas": [
+          "saw"
+        ],
+        "rank": 299686
+      },
+      {
+        "gloss": "Also used figuratively; as, to saw the air.",
+        "label": "verb",
+        "lemmas": [
+          "saw"
+        ],
+        "rank": 299687
+      },
+      {
+        "gloss": "To use a saw; to practice sawing; as, a man saws well.",
+        "label": "verb",
+        "lemmas": [
+          "saw"
+        ],
+        "rank": 299688
+      },
+      {
+        "gloss": "To cut, as a saw; as, the saw or mill saws fast.",
+        "label": "verb",
+        "lemmas": [
+          "saw"
+        ],
+        "rank": 299689
+      },
+      {
+        "gloss": "To be cut with a saw; as, the timber saws smoothly.",
+        "label": "verb",
+        "lemmas": [
+          "saw"
+        ],
+        "rank": 299690
+      },
+      {
+        "gloss": "of See",
+        "label": "verb",
+        "lemmas": [
+          "saw"
+        ],
+        "rank": 299691
+      },
+      {
+        "gloss": "hand tool having a toothed blade for cutting",
+        "label": "noun",
+        "lemmas": [
+          "saw"
+        ],
+        "rank": 299693
+      },
+      {
+        "gloss": "cut with a saw",
+        "label": "verb",
+        "lemmas": [
+          "saw"
+        ],
+        "rank": 299695
+      },
+      {
+        "gloss": "an independent federal agency that administers compulsory military service",
+        "label": "noun",
+        "lemmas": [
+          "sss"
+        ],
+        "rank": 305166
+      },
+      {
+        "gloss": "an acronym often used by soldiers in World War II: situation normal all fucked up",
+        "label": "noun",
+        "lemmas": [
+          "snafu"
+        ],
+        "rank": 318441
+      },
+      {
+        "gloss": "cause to be in a state of complete confusion",
+        "label": "verb",
+        "lemmas": [
+          "snafu"
+        ],
+        "rank": 318442
+      },
+      {
+        "gloss": "an independent government agency responsible for the Social Security system",
+        "label": "noun",
+        "lemmas": [
+          "ssa",
+          "ssaes",
+          "ssas"
+        ],
+        "rank": 319604
+      },
+      {
+        "gloss": "thin and fit",
+        "label": "adjective",
+        "lemmas": [
+          "spare",
+          "trim",
+          "trimes",
+          "trims"
+        ],
+        "rank": 322735
+      },
+      {
+        "gloss": "A super.",
+        "label": "noun",
+        "lemmas": [
+          "supe"
+        ],
+        "rank": 337464
+      },
+      {
+        "gloss": "an official at a baseball game",
+        "label": "noun",
+        "lemmas": [
+          "ump",
+          "umpire",
+          "umpires",
+          "umps"
+        ],
+        "rank": 362441
+      }
+    ]
+  }
+}

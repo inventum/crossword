@@ -1,0 +1,1324 @@
+{
+  "date": "2027-01-07",
+  "seed": 20270109,
+  "puzzle": {
+    "schemaVersion": 1,
+    "id": "seed-20270109",
+    "title": "",
+    "author": "",
+    "rows": 10,
+    "cols": 10,
+    "grid": [
+      "##GANESHA#",
+      "CELLOPHANE",
+      "PRAIRIEDOG",
+      "AIRER##JAG",
+      "#CYNIC####",
+      "####SPAWN#",
+      "LAB##SHOOT",
+      "THYSANURAN",
+      "DATAFORMAT",
+      "#BELTWAY##"
+    ],
+    "rebus": {},
+    "clues": {
+      "across": [
+        {
+          "number": 1,
+          "text": "Hindu god of wisdom or prophecy; the god who removes obstacles"
+        },
+        {
+          "number": 8,
+          "text": "a transparent paperlike product that is impervious to moisture and used to wrap candy or cigarettes etc."
+        },
+        {
+          "number": 11,
+          "text": "any of several rodents of North American prairies living in large complex burrows having a barking cry"
+        },
+        {
+          "number": 12,
+          "text": "One who exposes to the air."
+        },
+        {
+          "number": 13,
+          "text": "a sharp projection on an edge or surface"
+        },
+        {
+          "number": 14,
+          "text": "a member of a group of ancient Greek philosophers who advocated the doctrine that virtue is the only good and that the essence of virtue is self-control"
+        },
+        {
+          "number": 16,
+          "text": "the mass of eggs deposited by fish or amphibians or molluscs"
+        },
+        {
+          "number": 20,
+          "text": "a workplace for the conduct of scientific research"
+        },
+        {
+          "number": 23,
+          "text": "a new branch"
+        },
+        {
+          "number": 25,
+          "text": "One of the Thysanura. Also used adjectively."
+        },
+        {
+          "number": 28,
+          "text": "the organization of information according to preset specifications (usually for computer processing)"
+        },
+        {
+          "number": 29,
+          "text": "a highway that encircles an urban area so that traffic does not have to pass through the center"
+        }
+      ],
+      "down": [
+        {
+          "number": 1,
+          "text": "shining intensely"
+        },
+        {
+          "number": 2,
+          "text": "not contained in or deriving from the essential nature of something"
+        },
+        {
+          "number": 3,
+          "text": "United States writer (1870-1902)"
+        },
+        {
+          "number": 4,
+          "text": "a self-report personality inventory based on Hans Eysenck's factor analysis of personality which assumes three basic factors (the two most important being extraversion to introversion and neuroticism)"
+        },
+        {
+          "number": 5,
+          "text": "This or that female; the woman understood or referred to; the animal of the female sex, or object personified as feminine, which was spoken of."
+        },
+        {
+          "number": 6,
+          "text": "the fifth pillar of Islam is a pilgrimage to Mecca during the month of Dhu al-Hijja; at least once in a lifetime a Muslim is expected to make a religious journey to Mecca and the Kaaba"
+        },
+        {
+          "number": 7,
+          "text": "small buffalo of the Celebes having small straight horns"
+        },
+        {
+          "number": 8,
+          "text": "an accountant who has passed certain examinations and met all other statutory and licensing requirements of a United States state to be certified by that state"
+        },
+        {
+          "number": 9,
+          "text": "A recompense formerly given by a murderer to the relatives of the murdered person."
+        },
+        {
+          "number": 10,
+          "text": "animal reproductive body consisting of an ovum or embryo together with nutritive and protective envelopes; especially the thin-shelled reproductive body laid by e.g. female birds"
+        },
+        {
+          "number": 15,
+          "text": "English writer of novels about moral dilemmas in academe (1905-1980)"
+        },
+        {
+          "number": 17,
+          "text": "(Zoroastrianism) title for benevolent deities"
+        },
+        {
+          "number": 18,
+          "text": "infested with or damaged (as if eaten) by worms"
+        },
+        {
+          "number": 19,
+          "text": "an agency in the Department of Commerce that maps the oceans and conserves their living resources; predicts changes to the earth's environment; provides weather reports and forecasts floods and hurricanes and other natural disasters related to weather"
+        },
+        {
+          "number": 20,
+          "text": "a company that is organized to give its owners limited liability"
+        },
+        {
+          "number": 21,
+          "text": "according to the Old Testament he was a pagan king of Israel and husband of Jezebel (9th century BC)"
+        },
+        {
+          "number": 22,
+          "text": "a sequence of 8 bits (enough to represent one character of alphanumeric data) processed as a single unit of information"
+        },
+        {
+          "number": 24,
+          "text": "explosive consisting of a yellow crystalline compound that is a flammable toxic derivative of toluene"
+        },
+        {
+          "number": 26,
+          "text": "An East Indian timber tree (Shorea robusta), much used for building purposes. It is of a light brown color, close-grained, heavy, and durable."
+        },
+        {
+          "number": 27,
+          "text": "(nautical, aeronautical) situated at or toward the stern or tail"
+        }
+      ]
+    }
+  },
+  "thesaurus": {
+    "senses": [
+      {
+        "gloss": "at or near or toward the stern of a ship or tail of an airplane",
+        "label": "adverb",
+        "lemmas": [
+          "abaft",
+          "aft",
+          "astern"
+        ],
+        "rank": 809
+      },
+      {
+        "gloss": "Near or towards the stern of a vessel; astern; abaft.",
+        "label": "adverb",
+        "lemmas": [
+          "aft"
+        ],
+        "rank": 7105
+      },
+      {
+        "gloss": "(nautical, aeronautical) situated at or toward the stern or tail",
+        "label": "adjective",
+        "lemmas": [
+          "aft"
+        ],
+        "rank": 7106
+      },
+      {
+        "gloss": "according to the Old Testament he was a pagan king of Israel and husband of Jezebel (9th century BC)",
+        "label": "noun",
+        "lemmas": [
+          "ahab",
+          "ahabs"
+        ],
+        "rank": 8028
+      },
+      {
+        "gloss": "(Zoroastrianism) title for benevolent deities",
+        "label": "noun",
+        "lemmas": [
+          "ahura"
+        ],
+        "rank": 8068
+      },
+      {
+        "gloss": "One who exposes to the air.",
+        "label": "noun",
+        "lemmas": [
+          "airer",
+          "airers"
+        ],
+        "rank": 8413
+      },
+      {
+        "gloss": "A frame on which clothes are aired or dried.",
+        "label": "noun",
+        "lemmas": [
+          "airer"
+        ],
+        "rank": 8414
+      },
+      {
+        "gloss": "Not belonging to the same country, land, or government, or to the citizens or subjects thereof; foreign; as, alien subjects, enemies, property, shores.",
+        "label": "adjective",
+        "lemmas": [
+          "alien"
+        ],
+        "rank": 9546
+      },
+      {
+        "gloss": "Wholly different in nature; foreign; adverse; inconsistent (with); incongruous; -- followed by from or sometimes by to; as, principles alien from our religion.",
+        "label": "adjective",
+        "lemmas": [
+          "alien"
+        ],
+        "rank": 9547
+      },
+      {
+        "gloss": "A foreigner; one owing allegiance, or belonging, to another country; a foreign-born resident of a country in which he does not possess the privileges of a citizen. Hence, a stranger. See Alienage.",
+        "label": "noun",
+        "lemmas": [
+          "alien"
+        ],
+        "rank": 9548
+      },
+      {
+        "gloss": "One excluded from certain privileges; one alienated or estranged; as, aliens from God's mercies.",
+        "label": "noun",
+        "lemmas": [
+          "alien"
+        ],
+        "rank": 9549
+      },
+      {
+        "gloss": "To alienate; to estrange; to transfer, as property or ownership.",
+        "label": "verb",
+        "lemmas": [
+          "alien"
+        ],
+        "rank": 9550
+      },
+      {
+        "gloss": "not contained in or deriving from the essential nature of something",
+        "label": "adjective",
+        "lemmas": [
+          "alien",
+          "aliens",
+          "foreign"
+        ],
+        "rank": 9551
+      },
+      {
+        "gloss": "being or from or characteristic of another place or part of the world",
+        "label": "adjective",
+        "lemmas": [
+          "alien",
+          "exotic",
+          "exotics"
+        ],
+        "rank": 9552
+      },
+      {
+        "gloss": "a person who comes from a foreign country; someone who does not owe allegiance to your country",
+        "label": "noun",
+        "lemmas": [
+          "alien",
+          "foreigner",
+          "foreigners",
+          "noncitizen",
+          "noncitizens",
+          "outlander",
+          "outlanders"
+        ],
+        "rank": 9553
+      },
+      {
+        "gloss": "anyone who does not belong in the environment in which they are found",
+        "label": "noun",
+        "lemmas": [
+          "alien",
+          "stranger",
+          "strangers",
+          "unknown"
+        ],
+        "rank": 9554
+      },
+      {
+        "gloss": "a form of life assumed to exist outside the Earth or its atmosphere",
+        "label": "noun",
+        "lemmas": [
+          "alien",
+          "extraterrestrial"
+        ],
+        "rank": 9555
+      },
+      {
+        "gloss": "transfer property or ownership",
+        "label": "verb",
+        "lemmas": [
+          "alien",
+          "alienate"
+        ],
+        "rank": 9556
+      },
+      {
+        "gloss": "A small wild ox of Celebes (Anoa depressicornis), allied to the buffalo, but having long nearly straight horns.",
+        "label": "noun",
+        "lemmas": [
+          "anoa"
+        ],
+        "rank": 14800
+      },
+      {
+        "gloss": "small buffalo of the Celebes having small straight horns",
+        "label": "noun",
+        "lemmas": [
+          "anoa",
+          "anoas"
+        ],
+        "rank": 14801
+      },
+      {
+        "gloss": "one of the two male reproductive glands that produce spermatozoa and secrete androgens",
+        "label": "noun",
+        "lemmas": [
+          "ball",
+          "ballock",
+          "ballocks",
+          "bollock",
+          "egg",
+          "nut",
+          "orchis",
+          "testicle",
+          "testicles",
+          "testis"
+        ],
+        "rank": 27400
+      },
+      {
+        "gloss": "a highway that encircles an urban area so that traffic does not have to pass through the center",
+        "label": "noun",
+        "lemmas": [
+          "beltway",
+          "beltways",
+          "bypass",
+          "bypasses",
+          "ringway"
+        ],
+        "rank": 32773
+      },
+      {
+        "gloss": "United States writer (1870-1902)",
+        "label": "noun",
+        "lemmas": [
+          "norris"
+        ],
+        "rank": 33155
+      },
+      {
+        "gloss": "fire a shot; release",
+        "label": "verb",
+        "lemmas": [
+          "blast",
+          "shoot"
+        ],
+        "rank": 37279
+      },
+      {
+        "gloss": "shining intensely",
+        "label": "adjective",
+        "lemmas": [
+          "blazing",
+          "blinding",
+          "dazzling",
+          "fulgent",
+          "glaring",
+          "glary"
+        ],
+        "rank": 37430
+      },
+      {
+        "gloss": "produce buds, branches, or germinate",
+        "label": "verb",
+        "lemmas": [
+          "bourgeon",
+          "germinate",
+          "pullulate",
+          "shoot",
+          "sprout",
+          "spud"
+        ],
+        "rank": 41730
+      },
+      {
+        "gloss": "call forth",
+        "label": "verb",
+        "lemmas": [
+          "breed",
+          "engender",
+          "engenders",
+          "spawn"
+        ],
+        "rank": 43697
+      },
+      {
+        "gloss": "move quickly and violently",
+        "label": "verb",
+        "lemmas": [
+          "buck",
+          "charge",
+          "shoot",
+          "tear"
+        ],
+        "rank": 45771
+      },
+      {
+        "gloss": "a sequence of 8 bits (enough to represent one character of alphanumeric data) processed as a single unit of information",
+        "label": "noun",
+        "lemmas": [
+          "byte",
+          "bytes"
+        ],
+        "rank": 48369
+      },
+      {
+        "gloss": "a transparent paperlike product that is impervious to moisture and used to wrap candy or cigarettes etc.",
+        "label": "noun",
+        "lemmas": [
+          "cellophane",
+          "cellophanes"
+        ],
+        "rank": 56196
+      },
+      {
+        "gloss": "an accountant who has passed certain examinations and met all other statutory and licensing requirements of a United States state to be certified by that state",
+        "label": "noun",
+        "lemmas": [
+          "cpa",
+          "cpas"
+        ],
+        "rank": 57198
+      },
+      {
+        "gloss": "totally submissive",
+        "label": "adjective",
+        "lemmas": [
+          "cringing",
+          "groveling",
+          "grovelling",
+          "wormlike",
+          "wormy"
+        ],
+        "rank": 81705
+      },
+      {
+        "gloss": "Alt. of Cynical",
+        "label": "adjective",
+        "lemmas": [
+          "cynic"
+        ],
+        "rank": 85629
+      },
+      {
+        "gloss": "One of a sect or school of philosophers founded by Antisthenes, and of whom Diogenes was a disciple. The first Cynics were noted for austere lives and their scorn for social customs and current philosophical opinions. Hence the term Cynic symbolized, in the popular judgment, moroseness, and contempt for the views of others.",
+        "label": "noun",
+        "lemmas": [
+          "cynic"
+        ],
+        "rank": 85630
+      },
+      {
+        "gloss": "One who holds views resembling those of the Cynics; a snarler; a misanthrope; particularly, a person who believes that human conduct is directed, either consciously or unconsciously, wholly by self-interest or self-indulgence, and that appearances to the contrary are superficial and untrustworthy.",
+        "label": "noun",
+        "lemmas": [
+          "cynic"
+        ],
+        "rank": 85631
+      },
+      {
+        "gloss": "a member of a group of ancient Greek philosophers who advocated the doctrine that virtue is the only good and that the essence of virtue is self-control",
+        "label": "noun",
+        "lemmas": [
+          "cynic",
+          "cynics"
+        ],
+        "rank": 85632
+      },
+      {
+        "gloss": "someone who is critical of the motives of others",
+        "label": "noun",
+        "lemmas": [
+          "cynic",
+          "faultfinder",
+          "faultfinders"
+        ],
+        "rank": 85633
+      },
+      {
+        "gloss": "a flap along the edge of a garment; used in medieval clothing",
+        "label": "noun",
+        "lemmas": [
+          "dag",
+          "jag"
+        ],
+        "rank": 86190
+      },
+      {
+        "gloss": "run or move very quickly or hastily",
+        "label": "verb",
+        "lemmas": [
+          "dart",
+          "dash",
+          "flash",
+          "scoot",
+          "scud",
+          "shoot"
+        ],
+        "rank": 87146
+      },
+      {
+        "gloss": "spend frivolously and unwisely",
+        "label": "verb",
+        "lemmas": [
+          "dissipate",
+          "fool",
+          "fritter",
+          "shoot"
+        ],
+        "rank": 100205
+      },
+      {
+        "gloss": "The oval or roundish body laid by domestic poultry and other birds, tortoises, etc. It consists of a yolk, usually surrounded by the \"white\" or albumen, and inclosed in a shell or strong membrane.",
+        "label": "noun",
+        "lemmas": [
+          "egg"
+        ],
+        "rank": 109511
+      },
+      {
+        "gloss": "A simple cell, from the development of which the young of animals are formed; ovum; germ cell.",
+        "label": "noun",
+        "lemmas": [
+          "egg"
+        ],
+        "rank": 109512
+      },
+      {
+        "gloss": "Anything resembling an egg in form.",
+        "label": "noun",
+        "lemmas": [
+          "egg"
+        ],
+        "rank": 109513
+      },
+      {
+        "gloss": "To urge on; to instigate; to incite/",
+        "label": "verb",
+        "lemmas": [
+          "egg"
+        ],
+        "rank": 109514
+      },
+      {
+        "gloss": "animal reproductive body consisting of an ovum or embryo together with nutritive and protective envelopes; especially the thin-shelled reproductive body laid by e.g. female birds",
+        "label": "noun",
+        "lemmas": [
+          "egg"
+        ],
+        "rank": 109515
+      },
+      {
+        "gloss": "oval reproductive body of a fowl (especially a hen) used as food",
+        "label": "noun",
+        "lemmas": [
+          "egg",
+          "eggs",
+          "eggses"
+        ],
+        "rank": 109516
+      },
+      {
+        "gloss": "throw eggs at",
+        "label": "verb",
+        "lemmas": [
+          "egg"
+        ],
+        "rank": 109518
+      },
+      {
+        "gloss": "coat with beaten egg",
+        "label": "verb",
+        "lemmas": [
+          "egg"
+        ],
+        "rank": 109519
+      },
+      {
+        "gloss": "a self-report personality inventory based on Hans Eysenck's factor analysis of personality which assumes three basic factors (the two most important being extraversion to introversion and neuroticism)",
+        "label": "noun",
+        "lemmas": [
+          "epi",
+          "epis"
+        ],
+        "rank": 115292
+      },
+      {
+        "gloss": "A prefix, meaning upon, beside, among, on the outside, above, over. It becomes ep-before a vowel, as in epoch, and eph-before a Greek aspirate, as in ephemeral.",
+        "label": "",
+        "lemmas": [
+          "epi"
+        ],
+        "rank": 115293
+      },
+      {
+        "gloss": "A recompense formerly given by a murderer to the relatives of the murdered person.",
+        "label": "noun",
+        "lemmas": [
+          "eric",
+          "erics"
+        ],
+        "rank": 116506
+      },
+      {
+        "gloss": "make a film or photograph of something",
+        "label": "verb",
+        "lemmas": [
+          "film",
+          "shoot",
+          "take"
+        ],
+        "rank": 128959
+      },
+      {
+        "gloss": "Hindu god of wisdom or prophecy; the god who removes obstacles",
+        "label": "noun",
+        "lemmas": [
+          "ganapati",
+          "ganesa",
+          "ganesh",
+          "ganesha"
+        ],
+        "rank": 140927
+      },
+      {
+        "gloss": "Of a dazzling luster; glaring; bright; shining; smooth.",
+        "label": "adjective",
+        "lemmas": [
+          "glary"
+        ],
+        "rank": 148848
+      },
+      {
+        "gloss": "The pilgrimage to Mecca, performed by Mohammedans.",
+        "label": "noun",
+        "lemmas": [
+          "hadj"
+        ],
+        "rank": 156528
+      },
+      {
+        "gloss": "the fifth pillar of Islam is a pilgrimage to Mecca during the month of Dhu al-Hijja; at least once in a lifetime a Muslim is expected to make a religious journey to Mecca and the Kaaba",
+        "label": "noun",
+        "lemmas": [
+          "hadj",
+          "hadjes",
+          "hadjs",
+          "haj",
+          "hajes",
+          "hajj",
+          "hajjes"
+        ],
+        "rank": 156529
+      },
+      {
+        "gloss": "hit with a missile from a weapon",
+        "label": "verb",
+        "lemmas": [
+          "hit",
+          "pip",
+          "shoot"
+        ],
+        "rank": 164511
+      },
+      {
+        "gloss": "give an injection to",
+        "label": "verb",
+        "lemmas": [
+          "inject",
+          "shoot"
+        ],
+        "rank": 178871
+      },
+      {
+        "gloss": "force or drive (a fluid or gas) into by piercing",
+        "label": "verb",
+        "lemmas": [
+          "inject",
+          "shoot"
+        ],
+        "rank": 178873
+      },
+      {
+        "gloss": "A notch; a cleft; a barb; a ragged or sharp protuberance; a denticulation.",
+        "label": "noun",
+        "lemmas": [
+          "jag"
+        ],
+        "rank": 185452
+      },
+      {
+        "gloss": "A part broken off; a fragment.",
+        "label": "noun",
+        "lemmas": [
+          "jag"
+        ],
+        "rank": 185453
+      },
+      {
+        "gloss": "A cleft or division.",
+        "label": "noun",
+        "lemmas": [
+          "jag"
+        ],
+        "rank": 185454
+      },
+      {
+        "gloss": "To cut into notches or teeth like those of a saw; to notch.",
+        "label": "verb",
+        "lemmas": [
+          "jag"
+        ],
+        "rank": 185455
+      },
+      {
+        "gloss": "A small load, as of hay or grain in the straw, or of ore.",
+        "label": "noun",
+        "lemmas": [
+          "jag"
+        ],
+        "rank": 185456
+      },
+      {
+        "gloss": "To carry, as a load; as, to jag hay, etc.",
+        "label": "verb",
+        "lemmas": [
+          "jag"
+        ],
+        "rank": 185457
+      },
+      {
+        "gloss": "a sharp projection on an edge or surface",
+        "label": "noun",
+        "lemmas": [
+          "jag",
+          "jags"
+        ],
+        "rank": 185458
+      },
+      {
+        "gloss": "a slit in a garment that exposes material of a different color underneath; used in Renaissance clothing",
+        "label": "noun",
+        "lemmas": [
+          "jag"
+        ],
+        "rank": 185459
+      },
+      {
+        "gloss": "a bout of drinking or drug taking",
+        "label": "noun",
+        "lemmas": [
+          "jag"
+        ],
+        "rank": 185461
+      },
+      {
+        "gloss": "cut teeth into; make a jagged cutting edge",
+        "label": "verb",
+        "lemmas": [
+          "jag"
+        ],
+        "rank": 185462
+      },
+      {
+        "gloss": "To prate; to gossip; to babble; to blab.",
+        "label": "verb",
+        "lemmas": [
+          "lab"
+        ],
+        "rank": 192353
+      },
+      {
+        "gloss": "A telltale; a prater; a blabber.",
+        "label": "noun",
+        "lemmas": [
+          "lab"
+        ],
+        "rank": 192354
+      },
+      {
+        "gloss": "a workplace for the conduct of scientific research",
+        "label": "noun",
+        "lemmas": [
+          "lab",
+          "laboratory",
+          "laboratorys",
+          "labs"
+        ],
+        "rank": 192355
+      },
+      {
+        "gloss": "a company that is organized to give its owners limited liability",
+        "label": "noun",
+        "lemmas": [
+          "ld",
+          "ltd",
+          "ltds"
+        ],
+        "rank": 195921
+      },
+      {
+        "gloss": "an agency in the Department of Commerce that maps the oceans and conserves their living resources; predicts changes to the earth's environment; provides weather reports and forecasts floods and hurricanes and other natural disasters related to weather",
+        "label": "noun",
+        "lemmas": [
+          "noaa"
+        ],
+        "rank": 226965
+      },
+      {
+        "gloss": "record on photographic film",
+        "label": "verb",
+        "lemmas": [
+          "photograph",
+          "shoot",
+          "snap"
+        ],
+        "rank": 254513
+      },
+      {
+        "gloss": "kill by firing a missile",
+        "label": "verb",
+        "lemmas": [
+          "pip",
+          "shoot"
+        ],
+        "rank": 257023
+      },
+      {
+        "gloss": "An East Indian timber tree (Shorea robusta), much used for building purposes. It is of a light brown color, close-grained, heavy, and durable.",
+        "label": "noun",
+        "lemmas": [
+          "sal",
+          "sals"
+        ],
+        "rank": 297148
+      },
+      {
+        "gloss": "Salt.",
+        "label": "noun",
+        "lemmas": [
+          "sal"
+        ],
+        "rank": 297149
+      },
+      {
+        "gloss": "This or that female; the woman understood or referred to; the animal of the female sex, or object personified as feminine, which was spoken of.",
+        "label": "pronoun",
+        "lemmas": [
+          "she"
+        ],
+        "rank": 309629
+      },
+      {
+        "gloss": "A woman; a female; -- used substantively.",
+        "label": "pronoun",
+        "lemmas": [
+          "she"
+        ],
+        "rank": 309630
+      },
+      {
+        "gloss": "An inclined plane, either artificial or natural, down which timber, coal, etc., are caused to slide; also, a narrow passage, either natural or artificial, in a stream, where the water rushes rapidly; esp., a channel, having a swift current, connecting the ends of a bend in the stream, so as to shorten the course.",
+        "label": "noun",
+        "lemmas": [
+          "shoot"
+        ],
+        "rank": 311022
+      },
+      {
+        "gloss": "To let fly, or cause to be driven, with force, as an arrow or a bullet; -- followed by a word denoting the missile, as an object.",
+        "label": "verb",
+        "lemmas": [
+          "shoot"
+        ],
+        "rank": 311023
+      },
+      {
+        "gloss": "To discharge, causing a missile to be driven forth; -- followed by a word denoting the weapon or instrument, as an object; -- often with off; as, to shoot a gun.",
+        "label": "verb",
+        "lemmas": [
+          "shoot"
+        ],
+        "rank": 311024
+      },
+      {
+        "gloss": "To strike with anything shot; to hit with a missile; often, to kill or wound with a firearm; -- followed by a word denoting the person or thing hit, as an object.",
+        "label": "verb",
+        "lemmas": [
+          "shoot"
+        ],
+        "rank": 311025
+      },
+      {
+        "gloss": "To send out or forth, especially with a rapid or sudden motion; to cast with the hand; to hurl; to discharge; to emit.",
+        "label": "verb",
+        "lemmas": [
+          "shoot"
+        ],
+        "rank": 311026
+      },
+      {
+        "gloss": "To push or thrust forward; to project; to protrude; -- often with out; as, a plant shoots out a bud.",
+        "label": "verb",
+        "lemmas": [
+          "shoot"
+        ],
+        "rank": 311027
+      },
+      {
+        "gloss": "To plane straight; to fit by planing.",
+        "label": "verb",
+        "lemmas": [
+          "shoot"
+        ],
+        "rank": 311028
+      },
+      {
+        "gloss": "To pass rapidly through, over, or under; as, to shoot a rapid or a bridge; to shoot a sand bar.",
+        "label": "verb",
+        "lemmas": [
+          "shoot"
+        ],
+        "rank": 311029
+      },
+      {
+        "gloss": "To variegate as if by sprinkling or intermingling; to color in spots or patches.",
+        "label": "verb",
+        "lemmas": [
+          "shoot"
+        ],
+        "rank": 311030
+      },
+      {
+        "gloss": "To cause an engine or weapon to discharge a missile; -- said of a person or an agent; as, they shot at a target; he shoots better than he rides.",
+        "label": "verb",
+        "lemmas": [
+          "shoot"
+        ],
+        "rank": 311031
+      },
+      {
+        "gloss": "To discharge a missile; -- said of an engine or instrument; as, the gun shoots well.",
+        "label": "verb",
+        "lemmas": [
+          "shoot"
+        ],
+        "rank": 311032
+      },
+      {
+        "gloss": "To be shot or propelled forcibly; -- said of a missile; to be emitted or driven; to move or extend swiftly, as if propelled; as, a shooting star.",
+        "label": "verb",
+        "lemmas": [
+          "shoot"
+        ],
+        "rank": 311033
+      },
+      {
+        "gloss": "To penetrate, as a missile; to dart with a piercing sensation; as, shooting pains.",
+        "label": "verb",
+        "lemmas": [
+          "shoot"
+        ],
+        "rank": 311034
+      },
+      {
+        "gloss": "To feel a quick, darting pain; to throb in pain.",
+        "label": "verb",
+        "lemmas": [
+          "shoot"
+        ],
+        "rank": 311035
+      },
+      {
+        "gloss": "To germinate; to bud; to sprout.",
+        "label": "verb",
+        "lemmas": [
+          "shoot"
+        ],
+        "rank": 311036
+      },
+      {
+        "gloss": "To grow; to advance; as, to shoot up rapidly.",
+        "label": "verb",
+        "lemmas": [
+          "shoot"
+        ],
+        "rank": 311037
+      },
+      {
+        "gloss": "To change form suddenly; especially, to solidify.",
+        "label": "verb",
+        "lemmas": [
+          "shoot"
+        ],
+        "rank": 311038
+      },
+      {
+        "gloss": "To protrude; to jut; to project; to extend; as, the land shoots into a promontory.",
+        "label": "verb",
+        "lemmas": [
+          "shoot"
+        ],
+        "rank": 311039
+      },
+      {
+        "gloss": "To move ahead by force of momentum, as a sailing vessel when the helm is put hard alee.",
+        "label": "verb",
+        "lemmas": [
+          "shoot"
+        ],
+        "rank": 311040
+      },
+      {
+        "gloss": "The act of shooting; the discharge of a missile; a shot; as, the shoot of a shuttle.",
+        "label": "noun",
+        "lemmas": [
+          "shoot"
+        ],
+        "rank": 311041
+      },
+      {
+        "gloss": "A young branch or growth.",
+        "label": "noun",
+        "lemmas": [
+          "shoot"
+        ],
+        "rank": 311042
+      },
+      {
+        "gloss": "A rush of water; a rapid.",
+        "label": "noun",
+        "lemmas": [
+          "shoot"
+        ],
+        "rank": 311043
+      },
+      {
+        "gloss": "A vein of ore running in the same general direction as the lode.",
+        "label": "noun",
+        "lemmas": [
+          "shoot"
+        ],
+        "rank": 311044
+      },
+      {
+        "gloss": "A weft thread shot through the shed by the shuttle; a pick.",
+        "label": "noun",
+        "lemmas": [
+          "shoot"
+        ],
+        "rank": 311045
+      },
+      {
+        "gloss": "A shoat; a young hog.",
+        "label": "noun",
+        "lemmas": [
+          "shoot"
+        ],
+        "rank": 311046
+      },
+      {
+        "gloss": "a new branch",
+        "label": "noun",
+        "lemmas": [
+          "shoot",
+          "shoots"
+        ],
+        "rank": 311047
+      },
+      {
+        "gloss": "the act of shooting at targets",
+        "label": "noun",
+        "lemmas": [
+          "shoot"
+        ],
+        "rank": 311048
+      },
+      {
+        "gloss": "send forth suddenly, intensely, swiftly",
+        "label": "verb",
+        "lemmas": [
+          "shoot"
+        ],
+        "rank": 311053
+      },
+      {
+        "gloss": "throw or propel in a specific direction or towards a specific objective",
+        "label": "verb",
+        "lemmas": [
+          "shoot"
+        ],
+        "rank": 311056
+      },
+      {
+        "gloss": "emit (as light, flame, or fumes) suddenly and forcefully",
+        "label": "verb",
+        "lemmas": [
+          "shoot"
+        ],
+        "rank": 311058
+      },
+      {
+        "gloss": "cause a sharp and sudden pain in",
+        "label": "verb",
+        "lemmas": [
+          "shoot"
+        ],
+        "rank": 311059
+      },
+      {
+        "gloss": "variegate by interweaving weft threads of different colors",
+        "label": "verb",
+        "lemmas": [
+          "shoot"
+        ],
+        "rank": 311061
+      },
+      {
+        "gloss": "throw dice, as in a crap game",
+        "label": "verb",
+        "lemmas": [
+          "shoot"
+        ],
+        "rank": 311062
+      },
+      {
+        "gloss": "score",
+        "label": "verb",
+        "lemmas": [
+          "shoot"
+        ],
+        "rank": 311064
+      },
+      {
+        "gloss": "utter fast and forcefully",
+        "label": "verb",
+        "lemmas": [
+          "shoot"
+        ],
+        "rank": 311065
+      },
+      {
+        "gloss": "measure the altitude of by using a sextant",
+        "label": "verb",
+        "lemmas": [
+          "shoot"
+        ],
+        "rank": 311066
+      },
+      {
+        "gloss": "To produce or deposit (eggs), as fishes or frogs do.",
+        "label": "verb",
+        "lemmas": [
+          "spawn"
+        ],
+        "rank": 323044
+      },
+      {
+        "gloss": "To bring forth; to generate; -- used in contempt.",
+        "label": "verb",
+        "lemmas": [
+          "spawn"
+        ],
+        "rank": 323045
+      },
+      {
+        "gloss": "To deposit eggs, as fish or frogs do.",
+        "label": "verb",
+        "lemmas": [
+          "spawn"
+        ],
+        "rank": 323046
+      },
+      {
+        "gloss": "To issue, as offspring; -- used contemptuously.",
+        "label": "verb",
+        "lemmas": [
+          "spawn"
+        ],
+        "rank": 323047
+      },
+      {
+        "gloss": "The ova, or eggs, of fishes, oysters, and other aquatic animals.",
+        "label": "verb",
+        "lemmas": [
+          "spawn"
+        ],
+        "rank": 323048
+      },
+      {
+        "gloss": "Any product or offspring; -- used contemptuously.",
+        "label": "verb",
+        "lemmas": [
+          "spawn"
+        ],
+        "rank": 323049
+      },
+      {
+        "gloss": "The buds or branches produced from underground stems.",
+        "label": "verb",
+        "lemmas": [
+          "spawn"
+        ],
+        "rank": 323050
+      },
+      {
+        "gloss": "The white fibrous matter forming the matrix from which fungi.",
+        "label": "verb",
+        "lemmas": [
+          "spawn"
+        ],
+        "rank": 323051
+      },
+      {
+        "gloss": "the mass of eggs deposited by fish or amphibians or molluscs",
+        "label": "noun",
+        "lemmas": [
+          "spawn",
+          "spawns"
+        ],
+        "rank": 323052
+      },
+      {
+        "gloss": "lay spawn",
+        "label": "verb",
+        "lemmas": [
+          "spawn"
+        ],
+        "rank": 323054
+      },
+      {
+        "gloss": "One of the Thysanura. Also used adjectively.",
+        "label": "noun",
+        "lemmas": [
+          "thysanuran",
+          "thysanurans"
+        ],
+        "rank": 350476
+      },
+      {
+        "gloss": "explosive consisting of a yellow crystalline compound that is a flammable toxic derivative of toluene",
+        "label": "noun",
+        "lemmas": [
+          "tnt",
+          "tnts",
+          "trinitrotoluene"
+        ],
+        "rank": 352119
+      },
+      {
+        "gloss": "infested with or damaged (as if eaten) by worms",
+        "label": "adjective",
+        "lemmas": [
+          "vermiculate",
+          "wormy"
+        ],
+        "rank": 372378
+      },
+      {
+        "gloss": "Containing a worm; abounding with worms.",
+        "label": "adjective",
+        "lemmas": [
+          "wormy"
+        ],
+        "rank": 385169
+      },
+      {
+        "gloss": "Like or pertaining to a worm; earthy; groveling.",
+        "label": "adjective",
+        "lemmas": [
+          "wormy"
+        ],
+        "rank": 385170
+      },
+      {
+        "gloss": "any of several rodents of North American prairies living in large complex burrows having a barking cry",
+        "label": "noun",
+        "lemmas": [
+          "prairiedog",
+          "prairiedogs"
+        ],
+        "rank": 18446744073709551615
+      }
+    ]
+  }
+}

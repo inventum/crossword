@@ -1,0 +1,752 @@
+{
+  "date": "2027-01-08",
+  "seed": 20270110,
+  "puzzle": {
+    "schemaVersion": 1,
+    "id": "seed-20270110",
+    "title": "",
+    "author": "",
+    "rows": 10,
+    "cols": 10,
+    "grid": [
+      "LOGOGRAMS#",
+      "IVYLEAGUE#",
+      "CONESTOGA#",
+      "ELUATE####",
+      "#ORT#SSES#",
+      "#SAEK#AXE#",
+      "####UNLADE",
+      "#AIRDROMES",
+      "#AMAZEMENT",
+      "#MONUMENTS"
+    ],
+    "rebus": {},
+    "clues": {
+      "across": [
+        {
+          "number": 1,
+          "text": "Plural. a single written symbol that represents an entire word or phrase without indicating its pronunciation"
+        },
+        {
+          "number": 10,
+          "text": "a league of universities and colleges in the northeastern United States that have a reputation for scholastic achievement and social prestige"
+        },
+        {
+          "number": 11,
+          "text": "a large wagon with broad wheels and an arched canvas top; used by the United States pioneers to cross the prairies in the 19th century"
+        },
+        {
+          "number": 12,
+          "text": "a liquid solution that results from elution"
+        },
+        {
+          "number": 13,
+          "text": "A morsel left at a meal; a fragment; refuse; -- commonly used in the plural."
+        },
+        {
+          "number": 14,
+          "text": "Plural. the compass point midway between south and southeast"
+        },
+        {
+          "number": 18,
+          "text": "a branch of the Tai languages, spoken in a central area, near Viet Nam border; Khammouan Province, Upper Nam Noy and Nam Pheo areas; Bolikhamxai Province, Khamkeut district, Na Kadok village"
+        },
+        {
+          "number": 20,
+          "text": "an edge tool with a heavy bladed head mounted across a handle"
+        },
+        {
+          "number": 21,
+          "text": "remove the load from (a container or vehicle)"
+        },
+        {
+          "number": 24,
+          "text": "Plural. an airfield equipped with control tower and hangars as well as accommodations for passengers and cargo"
+        },
+        {
+          "number": 27,
+          "text": "the feeling that accompanies something extremely surprising"
+        },
+        {
+          "number": 28,
+          "text": "Plural. a structure erected to commemorate persons or events"
+        }
+      ],
+      "down": [
+        {
+          "number": 1,
+          "text": "pl. of Louse."
+        },
+        {
+          "number": 2,
+          "text": "Plural. a convex molding having a cross section in the form of a quarter of a circle or of an ellipse"
+        },
+        {
+          "number": 3,
+          "text": "genus of Old World tropical herbs: velvet plants"
+        },
+        {
+          "number": 4,
+          "text": "A salt of oleic acid. Some oleates, as the oleate of mercury, are used in medicine by way of inunction."
+        },
+        {
+          "number": 5,
+          "text": "A guest."
+        },
+        {
+          "number": 6,
+          "text": "a local tax on property"
+        },
+        {
+          "number": 7,
+          "text": "gone by; or in the past"
+        },
+        {
+          "number": 8,
+          "text": "the quantity that can be held in a mug"
+        },
+        {
+          "number": 9,
+          "text": "a division of an ocean or a large body of salt water partially enclosed by land"
+        },
+        {
+          "number": 15,
+          "text": "woman whose dancing beguiled Herod into giving her the head of John the Baptist"
+        },
+        {
+          "number": 16,
+          "text": "a detailed inspection of your conscience (as done daily by Jesuits)"
+        },
+        {
+          "number": 17,
+          "text": "Sitting; inactive; quiet."
+        },
+        {
+          "number": 19,
+          "text": "fast-growing vine from eastern Asia having tuberous starchy roots and hairy trifoliate leaves and racemes of purple flowers followed by long hairy pods containing many seeds; grown for fodder and forage and root starch; widespread in the southern United States"
+        },
+        {
+          "number": 22,
+          "text": "a recurring sleep state during which rapid eye movements do not occur and dreaming does not occur; accounts for about 75% of normal sleep time"
+        },
+        {
+          "number": 23,
+          "text": "Plural. standard time in the 5th time zone west of Greenwich, reckoned at the 75th meridian; used in the eastern United States"
+        },
+        {
+          "number": 24,
+          "text": "A Dutch and German measure of liquids, varying in different cities, being at Amsterdam about 41 wine gallons, at Antwerp 36 1/2, at Hamburg 38 1/4."
+        },
+        {
+          "number": 25,
+          "text": "the United Nations agency concerned with international maritime activities"
+        },
+        {
+          "number": 26,
+          "text": "imp. of Run."
+        }
+      ]
+    }
+  },
+  "thesaurus": {
+    "senses": [
+      {
+        "gloss": "A Dutch and German measure of liquids, varying in different cities, being at Amsterdam about 41 wine gallons, at Antwerp 36 1/2, at Hamburg 38 1/4.",
+        "label": "noun",
+        "lemmas": [
+          "aam",
+          "aames"
+        ],
+        "rank": 742
+      },
+      {
+        "gloss": "an airfield equipped with control tower and hangars as well as accommodations for passengers and cargo",
+        "label": "noun",
+        "lemmas": [
+          "aerodrome",
+          "aerodromes",
+          "airdrome",
+          "airdromes",
+          "airport",
+          "airports",
+          "drome",
+          "dromes"
+        ],
+        "rank": 6382
+      },
+      {
+        "gloss": "Past; gone by; since; as, ten years ago; gone long ago.",
+        "label": "adjective",
+        "lemmas": [
+          "ago"
+        ],
+        "rank": 7753
+      },
+      {
+        "gloss": "gone by; or in the past",
+        "label": "adjective",
+        "lemmas": [
+          "ago",
+          "agone"
+        ],
+        "rank": 7754
+      },
+      {
+        "gloss": "in the past",
+        "label": "adverb",
+        "lemmas": [
+          "ago"
+        ],
+        "rank": 7755
+      },
+      {
+        "gloss": "The condition of being amazed; bewilderment [Obs.]; overwhelming wonder, as from surprise, sudden fear, horror, or admiration.",
+        "label": "noun",
+        "lemmas": [
+          "amazement"
+        ],
+        "rank": 11357
+      },
+      {
+        "gloss": "Frenzy; madness.",
+        "label": "noun",
+        "lemmas": [
+          "amazement"
+        ],
+        "rank": 11358
+      },
+      {
+        "gloss": "the feeling that accompanies something extremely surprising",
+        "label": "noun",
+        "lemmas": [
+          "amazement",
+          "amazements",
+          "astonishment",
+          "astonishments"
+        ],
+        "rank": 11359
+      },
+      {
+        "gloss": "an edge tool with a heavy bladed head mounted across a handle",
+        "label": "noun",
+        "lemmas": [
+          "ax",
+          "axe"
+        ],
+        "rank": 25572
+      },
+      {
+        "gloss": "chop or split with an ax",
+        "label": "verb",
+        "lemmas": [
+          "ax",
+          "axe"
+        ],
+        "rank": 25573
+      },
+      {
+        "gloss": "terminate",
+        "label": "verb",
+        "lemmas": [
+          "ax",
+          "axe"
+        ],
+        "rank": 25574
+      },
+      {
+        "gloss": "A tool or instrument of steel, or of iron with a steel edge or blade, for felling trees, chopping and splitting wood, hewing timber, etc. It is wielded by a wooden helve or handle, so fixed in a socket or eye as to be in the same plane with the blade. The broadax, or carpenter's ax, is an ax for hewing timber, made heavier than the chopping ax, and with a broader and thinner blade and a shorter handle.",
+        "label": "noun",
+        "lemmas": [
+          "axe"
+        ],
+        "rank": 25578
+      },
+      {
+        "gloss": "Alt. of Axeman",
+        "label": "",
+        "lemmas": [
+          "axe"
+        ],
+        "rank": 25579
+      },
+      {
+        "gloss": "a person who is gullible and easy to take advantage of",
+        "label": "noun",
+        "lemmas": [
+          "chump",
+          "chumps",
+          "fool",
+          "gull",
+          "gulls",
+          "mark",
+          "mug",
+          "patsies",
+          "patsy",
+          "patsys",
+          "sucker",
+          "suckers"
+        ],
+        "rank": 62322
+      },
+      {
+        "gloss": "a large wagon with broad wheels and an arched canvas top; used by the United States pioneers to cross the prairies in the 19th century",
+        "label": "noun",
+        "lemmas": [
+          "conestoga",
+          "conestogas"
+        ],
+        "rank": 72580
+      },
+      {
+        "gloss": "the human face (‘kisser’ and ‘smiler’ and ‘mug’ are informal terms for ‘face’ and ‘phiz’ is British)",
+        "label": "noun",
+        "lemmas": [
+          "countenance",
+          "kisser",
+          "mug",
+          "phiz",
+          "physiognomy",
+          "smiler",
+          "visage",
+          "visages"
+        ],
+        "rank": 78815
+      },
+      {
+        "gloss": "standard time in the 5th time zone west of Greenwich, reckoned at the 75th meridian; used in the eastern United States",
+        "label": "noun",
+        "lemmas": [
+          "est",
+          "estes",
+          "ests"
+        ],
+        "rank": 108016
+      },
+      {
+        "gloss": "a liquid solution that results from elution",
+        "label": "noun",
+        "lemmas": [
+          "eluate",
+          "eluates"
+        ],
+        "rank": 111288
+      },
+      {
+        "gloss": "Examination; inquiry.",
+        "label": "adjective",
+        "lemmas": [
+          "examen"
+        ],
+        "rank": 119308
+      },
+      {
+        "gloss": "a detailed inspection of your conscience (as done daily by Jesuits)",
+        "label": "noun",
+        "lemmas": [
+          "examen",
+          "examens",
+          "examination"
+        ],
+        "rank": 119309
+      },
+      {
+        "gloss": "a critical study (as of a writer's work)",
+        "label": "noun",
+        "lemmas": [
+          "examen"
+        ],
+        "rank": 119310
+      },
+      {
+        "gloss": "genus of Old World tropical herbs: velvet plants",
+        "label": "noun",
+        "lemmas": [
+          "gynura"
+        ],
+        "rank": 144623
+      },
+      {
+        "gloss": "A guest.",
+        "label": "noun",
+        "lemmas": [
+          "gest",
+          "gestes",
+          "gests"
+        ],
+        "rank": 147321
+      },
+      {
+        "gloss": "Something done or achieved; a deed or an action; an adventure.",
+        "label": "noun",
+        "lemmas": [
+          "gest"
+        ],
+        "rank": 147322
+      },
+      {
+        "gloss": "An action represented in sports, plays, or on the stage; show; ceremony.",
+        "label": "noun",
+        "lemmas": [
+          "gest"
+        ],
+        "rank": 147323
+      },
+      {
+        "gloss": "A tale of achievements or adventures; a stock story.",
+        "label": "noun",
+        "lemmas": [
+          "gest"
+        ],
+        "rank": 147324
+      },
+      {
+        "gloss": "Gesture; bearing; deportment.",
+        "label": "noun",
+        "lemmas": [
+          "gest"
+        ],
+        "rank": 147325
+      },
+      {
+        "gloss": "A stage in traveling; a stop for rest or lodging in a journey or progress; a rest.",
+        "label": "noun",
+        "lemmas": [
+          "gest"
+        ],
+        "rank": 147326
+      },
+      {
+        "gloss": "A roll recting the several stages arranged for a royal progress. Many of them are extant in the herald's office.",
+        "label": "noun",
+        "lemmas": [
+          "gest"
+        ],
+        "rank": 147327
+      },
+      {
+        "gloss": "the United Nations agency concerned with international maritime activities",
+        "label": "noun",
+        "lemmas": [
+          "imo"
+        ],
+        "rank": 172797
+      },
+      {
+        "gloss": "fast-growing vine from eastern Asia having tuberous starchy roots and hairy trifoliate leaves and racemes of purple flowers followed by long hairy pods containing many seeds; grown for fodder and forage and root starch; widespread in the southern United States",
+        "label": "noun",
+        "lemmas": [
+          "kudzu",
+          "kudzus"
+        ],
+        "rank": 192109
+      },
+      {
+        "gloss": "pl. of Louse.",
+        "label": "noun",
+        "lemmas": [
+          "lice",
+          "lices"
+        ],
+        "rank": 198781
+      },
+      {
+        "gloss": "of Louse",
+        "label": "noun",
+        "lemmas": [
+          "lice"
+        ],
+        "rank": 198782
+      },
+      {
+        "gloss": "a single written symbol that represents an entire word or phrase without indicating its pronunciation",
+        "label": "noun",
+        "lemmas": [
+          "logogram",
+          "logograms",
+          "logograph",
+          "logographs"
+        ],
+        "rank": 202761
+      },
+      {
+        "gloss": "a structure erected to commemorate persons or events",
+        "label": "noun",
+        "lemmas": [
+          "memorial",
+          "monument",
+          "monuments"
+        ],
+        "rank": 213974
+      },
+      {
+        "gloss": "A kind of earthen or metal drinking cup, with a handle, -- usually cylindrical and without a lip.",
+        "label": "noun",
+        "lemmas": [
+          "mug"
+        ],
+        "rank": 223841
+      },
+      {
+        "gloss": "The face or mouth.",
+        "label": "noun",
+        "lemmas": [
+          "mug"
+        ],
+        "rank": 223842
+      },
+      {
+        "gloss": "the quantity that can be held in a mug",
+        "label": "noun",
+        "lemmas": [
+          "mug",
+          "mugful",
+          "mugfuls",
+          "mugs"
+        ],
+        "rank": 223843
+      },
+      {
+        "gloss": "with handle and usually cylindrical",
+        "label": "noun",
+        "lemmas": [
+          "mug"
+        ],
+        "rank": 223846
+      },
+      {
+        "gloss": "rob at gunpoint or with the threat of violence",
+        "label": "verb",
+        "lemmas": [
+          "mug"
+        ],
+        "rank": 223847
+      },
+      {
+        "gloss": "To stare awkwardly",
+        "label": "verb",
+        "lemmas": [
+          "mug"
+        ],
+        "rank": 223848
+      },
+      {
+        "gloss": "a recurring sleep state during which rapid eye movements do not occur and dreaming does not occur; accounts for about 75% of normal sleep time",
+        "label": "noun",
+        "lemmas": [
+          "nrem"
+        ],
+        "rank": 231643
+      },
+      {
+        "gloss": "anything apparently limitless in quantity or volume",
+        "label": "noun",
+        "lemmas": [
+          "ocean",
+          "sea"
+        ],
+        "rank": 234887
+      },
+      {
+        "gloss": "remove the load from (a container or vehicle)",
+        "label": "verb",
+        "lemmas": [
+          "offload",
+          "unlade",
+          "unload"
+        ],
+        "rank": 235761
+      },
+      {
+        "gloss": "A salt of oleic acid. Some oleates, as the oleate of mercury, are used in medicine by way of inunction.",
+        "label": "noun",
+        "lemmas": [
+          "oleate",
+          "oleates"
+        ],
+        "rank": 236294
+      },
+      {
+        "gloss": "A morsel left at a meal; a fragment; refuse; -- commonly used in the plural.",
+        "label": "noun",
+        "lemmas": [
+          "ort"
+        ],
+        "rank": 239715
+      },
+      {
+        "gloss": "a convex molding having a cross section in the form of a quarter of a circle or of an ellipse",
+        "label": "noun",
+        "lemmas": [
+          "ovolo",
+          "ovolos",
+          "thumb"
+        ],
+        "rank": 242825
+      },
+      {
+        "gloss": "imp. of Run.",
+        "label": "verb",
+        "lemmas": [
+          "ran",
+          "rans"
+        ],
+        "rank": 278718
+      },
+      {
+        "gloss": "Open robbery.",
+        "label": "noun",
+        "lemmas": [
+          "ran"
+        ],
+        "rank": 278719
+      },
+      {
+        "gloss": "Yarns coiled on a spun-yarn winch.",
+        "label": "noun",
+        "lemmas": [
+          "ran"
+        ],
+        "rank": 278720
+      },
+      {
+        "gloss": "of Run",
+        "label": "verb",
+        "lemmas": [
+          "ran"
+        ],
+        "rank": 278721
+      },
+      {
+        "gloss": "a local tax on property",
+        "label": "noun",
+        "lemmas": [
+          "rates"
+        ],
+        "rank": 279500
+      },
+      {
+        "gloss": "a branch of the Tai languages, spoken in a central area, near Viet Nam border; Khammouan Province, Upper Nam Noy and Nam Pheo areas; Bolikhamxai Province, Khamkeut district, Na Kadok village",
+        "label": "noun",
+        "lemmas": [
+          "saek"
+        ],
+        "rank": 296623
+      },
+      {
+        "gloss": "woman whose dancing beguiled Herod into giving her the head of John the Baptist",
+        "label": "noun",
+        "lemmas": [
+          "salome"
+        ],
+        "rank": 297538
+      },
+      {
+        "gloss": "One of the larger bodies of salt water, less than an ocean, found on the earth's surface; a body of salt water of second rank, generally forming part of, or connecting with, an ocean or a larger sea; as, the Mediterranean Sea; the Sea of Marmora; the North Sea; the Carribean Sea.",
+        "label": "noun",
+        "lemmas": [
+          "sea"
+        ],
+        "rank": 303103
+      },
+      {
+        "gloss": "An inland body of water, esp. if large or if salt or brackish; as, the Caspian Sea; the Sea of Aral; sometimes, a small fresh-water lake; as, the Sea of Galilee.",
+        "label": "noun",
+        "lemmas": [
+          "sea"
+        ],
+        "rank": 303104
+      },
+      {
+        "gloss": "The ocean; the whole body of the salt water which covers a large part of the globe.",
+        "label": "noun",
+        "lemmas": [
+          "sea"
+        ],
+        "rank": 303105
+      },
+      {
+        "gloss": "The swell of the ocean or other body of water in a high wind; motion of the water's surface; also, a single wave; a billow; as, there was a high sea after the storm; the vessel shipped a sea.",
+        "label": "noun",
+        "lemmas": [
+          "sea"
+        ],
+        "rank": 303106
+      },
+      {
+        "gloss": "A great brazen laver in the temple at Jerusalem; -- so called from its size.",
+        "label": "noun",
+        "lemmas": [
+          "sea"
+        ],
+        "rank": 303107
+      },
+      {
+        "gloss": "Fig.: Anything resembling the sea in vastness; as, a sea of glory.",
+        "label": "noun",
+        "lemmas": [
+          "sea"
+        ],
+        "rank": 303108
+      },
+      {
+        "gloss": "a division of an ocean or a large body of salt water partially enclosed by land",
+        "label": "noun",
+        "lemmas": [
+          "sea",
+          "seas"
+        ],
+        "rank": 303109
+      },
+      {
+        "gloss": "turbulent water with swells of considerable size",
+        "label": "noun",
+        "lemmas": [
+          "sea"
+        ],
+        "rank": 303111
+      },
+      {
+        "gloss": "Sitting; inactive; quiet.",
+        "label": "adjective",
+        "lemmas": [
+          "sedent"
+        ],
+        "rank": 304575
+      },
+      {
+        "gloss": "the compass point midway between south and southeast",
+        "label": "noun",
+        "lemmas": [
+          "sse",
+          "sses"
+        ],
+        "rank": 321608
+      },
+      {
+        "gloss": "To take the load from; to take out the cargo of; as, to unlade a ship or a wagon.",
+        "label": "verb",
+        "lemmas": [
+          "unlade"
+        ],
+        "rank": 366182
+      },
+      {
+        "gloss": "To unload; to remove, or to have removed, as a load or a burden; to discharge.",
+        "label": "verb",
+        "lemmas": [
+          "unlade"
+        ],
+        "rank": 366183
+      },
+      {
+        "gloss": "a league of universities and colleges in the northeastern United States that have a reputation for scholastic achievement and social prestige",
+        "label": "noun",
+        "lemmas": [
+          "ivyleague",
+          "ivyleagues"
+        ],
+        "rank": 18446744073709551615
+      }
+    ]
+  }
+}

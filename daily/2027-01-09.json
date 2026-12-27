@@ -1,0 +1,1534 @@
+{
+  "date": "2027-01-09",
+  "seed": 20270111,
+  "puzzle": {
+    "schemaVersion": 1,
+    "id": "seed-20270111",
+    "title": "",
+    "author": "",
+    "rows": 10,
+    "cols": 10,
+    "grid": [
+      "#BULLFIGHT",
+      "#ALOEACEAE",
+      "#CIGARETTE",
+      "#OTISES###",
+      "#NINE#KEN#",
+      "#SSE#BANE#",
+      "###SCATTS#",
+      "LOOSENERS#",
+      "ALDERTREE#",
+      "MASSEUSES#"
+    ],
+    "rebus": {},
+    "clues": {
+      "across": [
+        {
+          "number": 1,
+          "text": "a Spanish or Portuguese or Latin American spectacle; a matador baits and (usually) kills a bull in an arena before many spectators"
+        },
+        {
+          "number": 10,
+          "text": "one of many families or subfamilies into which some classification systems subdivide the Liliaceae but not widely accepted"
+        },
+        {
+          "number": 11,
+          "text": "finely ground tobacco wrapped in paper; for smoking"
+        },
+        {
+          "number": 12,
+          "text": "Plural. United States inventor who manufactured the first elevator with a safety device (1811-1861)"
+        },
+        {
+          "number": 13,
+          "text": "being one more than eight"
+        },
+        {
+          "number": 14,
+          "text": "range of what one can know or understand"
+        },
+        {
+          "number": 17,
+          "text": "the compass point midway between south and southeast"
+        },
+        {
+          "number": 18,
+          "text": "something causing misery or death"
+        },
+        {
+          "number": 19,
+          "text": "Plural. Tribute."
+        },
+        {
+          "number": 21,
+          "text": "Plural. One who, or that which, loosens."
+        },
+        {
+          "number": 24,
+          "text": "north temperate shrubs or trees having toothed leaves and conelike fruit; bark is used in tanning and dyeing and the wood is rot-resistant"
+        },
+        {
+          "number": 25,
+          "text": "Plural. a female massager"
+        }
+      ],
+      "down": [
+        {
+          "number": 1,
+          "text": "Plural. English scientist and Franciscan monk who stressed the importance of experimentation; first showed that air is required for combustion and first used lenses to correct vision (1220-1292)"
+        },
+        {
+          "number": 2,
+          "text": "inflammation of the gums"
+        },
+        {
+          "number": 3,
+          "text": "Plural. a dull and listless state resulting from weariness"
+        },
+        {
+          "number": 4,
+          "text": "property that is leased or rented out or let"
+        },
+        {
+          "number": 5,
+          "text": "an agenda of things to do"
+        },
+        {
+          "number": 6,
+          "text": "Plural. someone who engages in ice skating"
+        },
+        {
+          "number": 7,
+          "text": "a return on a shot that seemed impossible to reach and would normally have resulted in a point for the opponent"
+        },
+        {
+          "number": 8,
+          "text": "headdress that protects the head from bad weather; has shaped crown and usually a brim"
+        },
+        {
+          "number": 9,
+          "text": "the starting place for each hole on a golf course"
+        },
+        {
+          "number": 15,
+          "text": "the principal dish of a meal"
+        },
+        {
+          "number": 16,
+          "text": "Plural. a strip of land projecting into a body of water"
+        },
+        {
+          "number": 18,
+          "text": "of or relating to the African people who speak one of the Bantoid languages or to their culture"
+        },
+        {
+          "number": 20,
+          "text": "the fleshy, waxy covering at the base of the upper beak of some birds"
+        },
+        {
+          "number": 21,
+          "text": "a rapid escape (as by criminals)"
+        },
+        {
+          "number": 22,
+          "text": "leaf or strip from a leaf of the talipot palm used in India for writing paper"
+        },
+        {
+          "number": 23,
+          "text": "A corruption of God's; -- formerly used in oaths and ejaculatory phrases."
+        }
+      ]
+    }
+  },
+  "thesaurus": {
+    "senses": [
+      {
+        "gloss": "being one more than eight",
+        "label": "adjective",
+        "lemmas": [
+          "ix",
+          "nine",
+          "nines"
+        ],
+        "rank": 609
+      },
+      {
+        "gloss": "the cardinal number that is the sum of eight and one",
+        "label": "noun",
+        "lemmas": [
+          "ennead",
+          "enneads",
+          "ix",
+          "nine",
+          "niner",
+          "niners"
+        ],
+        "rank": 610
+      },
+      {
+        "gloss": "the right to enter",
+        "label": "noun",
+        "lemmas": [
+          "access",
+          "accesses",
+          "accession",
+          "admission",
+          "admittance",
+          "admittances",
+          "entree"
+        ],
+        "rank": 2661
+      },
+      {
+        "gloss": "come into the possession of something concrete or abstract",
+        "label": "verb",
+        "lemmas": [
+          "acquire",
+          "get"
+        ],
+        "rank": 3895
+      },
+      {
+        "gloss": "come to have or undergo a change of (physical features and attributes)",
+        "label": "verb",
+        "lemmas": [
+          "acquire",
+          "develop",
+          "get",
+          "grow",
+          "produce"
+        ],
+        "rank": 3897
+      },
+      {
+        "gloss": "move into a desired direction of discourse",
+        "label": "verb",
+        "lemmas": [
+          "aim",
+          "drive",
+          "get"
+        ],
+        "rank": 8175
+      },
+      {
+        "gloss": "one of many families or subfamilies into which some classification systems subdivide the Liliaceae but not widely accepted",
+        "label": "noun",
+        "lemmas": [
+          "aloeaceae"
+        ],
+        "rank": 10590
+      },
+      {
+        "gloss": "be a mystery or bewildering to",
+        "label": "verb",
+        "lemmas": [
+          "amaze",
+          "baffle",
+          "beat",
+          "bewilder",
+          "dumbfound",
+          "flummox",
+          "get",
+          "gravel",
+          "mystify",
+          "nonplus",
+          "nonpluses",
+          "perplex",
+          "pose",
+          "puzzle",
+          "stick",
+          "stupefy",
+          "vex"
+        ],
+        "rank": 11351
+      },
+      {
+        "gloss": "attract and fix",
+        "label": "verb",
+        "lemmas": [
+          "arrest",
+          "catch",
+          "get"
+        ],
+        "rank": 20042
+      },
+      {
+        "gloss": "reach a destination; arrive by movement or progress",
+        "label": "verb",
+        "lemmas": [
+          "arrive",
+          "arrives",
+          "come",
+          "get"
+        ],
+        "rank": 20100
+      },
+      {
+        "gloss": "English scientist and Franciscan monk who stressed the importance of experimentation; first showed that air is required for combustion and first used lenses to correct vision (1220-1292)",
+        "label": "noun",
+        "lemmas": [
+          "bacon",
+          "bacons"
+        ],
+        "rank": 26596
+      },
+      {
+        "gloss": "a team of professional baseball players who play and travel together",
+        "label": "noun",
+        "lemmas": [
+          "club",
+          "clubes",
+          "clubs",
+          "nine"
+        ],
+        "rank": 27414
+      },
+      {
+        "gloss": "That which destroys life, esp. poison of a deadly quality.",
+        "label": "noun",
+        "lemmas": [
+          "bane"
+        ],
+        "rank": 27912
+      },
+      {
+        "gloss": "Destruction; death.",
+        "label": "noun",
+        "lemmas": [
+          "bane"
+        ],
+        "rank": 27913
+      },
+      {
+        "gloss": "Any cause of ruin, or lasting injury; harm; woe.",
+        "label": "noun",
+        "lemmas": [
+          "bane"
+        ],
+        "rank": 27914
+      },
+      {
+        "gloss": "A disease in sheep, commonly termed the rot.",
+        "label": "noun",
+        "lemmas": [
+          "bane"
+        ],
+        "rank": 27915
+      },
+      {
+        "gloss": "To be the bane of; to ruin.",
+        "label": "verb",
+        "lemmas": [
+          "bane"
+        ],
+        "rank": 27916
+      },
+      {
+        "gloss": "something causing misery or death",
+        "label": "noun",
+        "lemmas": [
+          "bane",
+          "curse",
+          "nemesis",
+          "scourge"
+        ],
+        "rank": 27917
+      },
+      {
+        "gloss": "a family of languages widely spoken in the southern half of the African continent",
+        "label": "noun",
+        "lemmas": [
+          "bantu"
+        ],
+        "rank": 28228
+      },
+      {
+        "gloss": "of or relating to the African people who speak one of the Bantoid languages or to their culture",
+        "label": "adjective",
+        "lemmas": [
+          "bantu",
+          "bantus"
+        ],
+        "rank": 28229
+      },
+      {
+        "gloss": "a member of any of a large number of linguistically related peoples of Central and South Africa",
+        "label": "noun",
+        "lemmas": [
+          "bantu"
+        ],
+        "rank": 28230
+      },
+      {
+        "gloss": "enter or assume a certain state or condition",
+        "label": "verb",
+        "lemmas": [
+          "become",
+          "get",
+          "go"
+        ],
+        "rank": 31362
+      },
+      {
+        "gloss": "make (offspring) by reproduction",
+        "label": "verb",
+        "lemmas": [
+          "beget",
+          "engender",
+          "father",
+          "generate",
+          "get",
+          "mother",
+          "sire"
+        ],
+        "rank": 31925
+      },
+      {
+        "gloss": "take the first step or steps in carrying out an action",
+        "label": "verb",
+        "lemmas": [
+          "begin",
+          "commence",
+          "get",
+          "start"
+        ],
+        "rank": 31987
+      },
+      {
+        "gloss": "a state in east central United States; a border state during the American Civil War; famous for breeding race horses",
+        "label": "noun",
+        "lemmas": [
+          "ken",
+          "kentucky",
+          "kentuckys",
+          "ky"
+        ],
+        "rank": 38824
+      },
+      {
+        "gloss": "flee; take to one's heels; cut and run",
+        "label": "verb",
+        "lemmas": [
+          "bunk",
+          "escape",
+          "lam",
+          "run",
+          "scarper",
+          "scat"
+        ],
+        "rank": 43325
+      },
+      {
+        "gloss": "go or come after and bring or take back",
+        "label": "verb",
+        "lemmas": [
+          "bring",
+          "convey",
+          "fetch",
+          "get"
+        ],
+        "rank": 44301
+      },
+      {
+        "gloss": "leave immediately; used usually in the imperative form",
+        "label": "verb",
+        "lemmas": [
+          "get",
+          "scram"
+        ],
+        "rank": 46161
+      },
+      {
+        "gloss": "Alt. of Bullfighting",
+        "label": "noun",
+        "lemmas": [
+          "bullfight"
+        ],
+        "rank": 46514
+      },
+      {
+        "gloss": "a Spanish or Portuguese or Latin American spectacle; a matador baits and (usually) kills a bull in an arena before many spectators",
+        "label": "noun",
+        "lemmas": [
+          "bullfight",
+          "bullfights",
+          "corrida",
+          "corridas"
+        ],
+        "rank": 46515
+      },
+      {
+        "gloss": "finely ground tobacco wrapped in paper; for smoking",
+        "label": "noun",
+        "lemmas": [
+          "butt",
+          "cigaret",
+          "cigarets",
+          "cigarette",
+          "cigarettes",
+          "fag"
+        ],
+        "rank": 47892
+      },
+      {
+        "gloss": "a strip of land projecting into a body of water",
+        "label": "noun",
+        "lemmas": [
+          "cape",
+          "ness",
+          "nesses"
+        ],
+        "rank": 51624
+      },
+      {
+        "gloss": "succeed in catching or seizing, especially after a chase",
+        "label": "verb",
+        "lemmas": [
+          "capture",
+          "catch",
+          "get"
+        ],
+        "rank": 52386
+      },
+      {
+        "gloss": "reach with a blow or hit in a particular spot",
+        "label": "verb",
+        "lemmas": [
+          "catch",
+          "get"
+        ],
+        "rank": 55023
+      },
+      {
+        "gloss": "grasp with the mind or develop an understanding of",
+        "label": "verb",
+        "lemmas": [
+          "catch",
+          "get"
+        ],
+        "rank": 55038
+      },
+      {
+        "gloss": "perceive by hearing",
+        "label": "verb",
+        "lemmas": [
+          "catch",
+          "get"
+        ],
+        "rank": 55041
+      },
+      {
+        "gloss": "suffer from the receipt of",
+        "label": "verb",
+        "lemmas": [
+          "catch",
+          "get"
+        ],
+        "rank": 55042
+      },
+      {
+        "gloss": "apprehend and reproduce accurately",
+        "label": "verb",
+        "lemmas": [
+          "catch",
+          "get"
+        ],
+        "rank": 55044
+      },
+      {
+        "gloss": "cause to do; cause to act in a specified manner",
+        "label": "verb",
+        "lemmas": [
+          "cause",
+          "get",
+          "have",
+          "induce",
+          "make",
+          "stimulate"
+        ],
+        "rank": 55611
+      },
+      {
+        "gloss": "The soft naked sheath at the base of the beak of birds of prey, parrots, and some other birds. See Beak.",
+        "label": "noun",
+        "lemmas": [
+          "cere"
+        ],
+        "rank": 56959
+      },
+      {
+        "gloss": "To wax; to cover or close with wax.",
+        "label": "verb",
+        "lemmas": [
+          "cere"
+        ],
+        "rank": 56960
+      },
+      {
+        "gloss": "the fleshy, waxy covering at the base of the upper beak of some birds",
+        "label": "noun",
+        "lemmas": [
+          "cere"
+        ],
+        "rank": 56961
+      },
+      {
+        "gloss": "wrap up in a cerecloth",
+        "label": "verb",
+        "lemmas": [
+          "cere"
+        ],
+        "rank": 56962
+      },
+      {
+        "gloss": "headdress that protects the head from bad weather; has shaped crown and usually a brim",
+        "label": "noun",
+        "lemmas": [
+          "chapeau",
+          "chapeaus",
+          "hat",
+          "hates",
+          "hats",
+          "lid"
+        ],
+        "rank": 58314
+      },
+      {
+        "gloss": "hold under a lease or rental agreement; of goods and services",
+        "label": "verb",
+        "lemmas": [
+          "charter",
+          "hire",
+          "lease",
+          "rent"
+        ],
+        "rank": 58951
+      },
+      {
+        "gloss": "engage for service under a term of contract",
+        "label": "verb",
+        "lemmas": [
+          "charter",
+          "engage",
+          "hire",
+          "lease",
+          "rent",
+          "take"
+        ],
+        "rank": 58953
+      },
+      {
+        "gloss": "A little cigar; a little fine tobacco rolled in paper for smoking.",
+        "label": "noun",
+        "lemmas": [
+          "cigarette"
+        ],
+        "rank": 62618
+      },
+      {
+        "gloss": "range of what one can know or understand",
+        "label": "noun",
+        "lemmas": [
+          "cognizance",
+          "ken",
+          "kens"
+        ],
+        "rank": 67643
+      },
+      {
+        "gloss": "proceed or get along",
+        "label": "verb",
+        "lemmas": [
+          "come",
+          "do",
+          "fare"
+        ],
+        "rank": 69231
+      },
+      {
+        "gloss": "be stricken by an illness, fall victim to an illness",
+        "label": "verb",
+        "lemmas": [
+          "contract",
+          "get",
+          "take"
+        ],
+        "rank": 75280
+      },
+      {
+        "gloss": "earn or achieve a base by being walked by the pitcher",
+        "label": "verb",
+        "lemmas": [
+          "draw",
+          "get"
+        ],
+        "rank": 104408
+      },
+      {
+        "gloss": "United States inventor who manufactured the first elevator with a safety device (1811-1861)",
+        "label": "noun",
+        "lemmas": [
+          "otis",
+          "otises"
+        ],
+        "rank": 111053
+      },
+      {
+        "gloss": "something that provides access (to get in or get out)",
+        "label": "noun",
+        "lemmas": [
+          "entrance",
+          "entrances",
+          "entranceway",
+          "entranceways",
+          "entree",
+          "entry",
+          "entryway",
+          "entryways"
+        ],
+        "rank": 114829
+      },
+      {
+        "gloss": "A coming in, or entrance; hence, freedom of access; permission or right to enter; as, to have the entree of a house.",
+        "label": "noun",
+        "lemmas": [
+          "entree"
+        ],
+        "rank": 114881
+      },
+      {
+        "gloss": "In French usage, a dish served at the beginning of dinner to give zest to the appetite; in English usage, a side dish, served with a joint, or between the courses, as a cutlet, scalloped oysters, etc.",
+        "label": "noun",
+        "lemmas": [
+          "entree"
+        ],
+        "rank": 114882
+      },
+      {
+        "gloss": "the principal dish of a meal",
+        "label": "noun",
+        "lemmas": [
+          "entree",
+          "entrees"
+        ],
+        "rank": 114883
+      },
+      {
+        "gloss": "an entrance, especially a theatrical entrance onto a stage or as if onto a stage",
+        "label": "noun",
+        "lemmas": [
+          "entree"
+        ],
+        "rank": 114886
+      },
+      {
+        "gloss": "go through (mental or physical states or experiences)",
+        "label": "verb",
+        "lemmas": [
+          "experience",
+          "get",
+          "have",
+          "receive"
+        ],
+        "rank": 120822
+      },
+      {
+        "gloss": "To go; to pass; to journey; to travel.",
+        "label": "noun",
+        "lemmas": [
+          "fare"
+        ],
+        "rank": 125301
+      },
+      {
+        "gloss": "To be in any state, or pass through any experience, good or bad; to be attended with any circummstances or train of events, fortunate or unfortunate; as, he fared well, or ill.",
+        "label": "noun",
+        "lemmas": [
+          "fare"
+        ],
+        "rank": 125302
+      },
+      {
+        "gloss": "To be treated or entertained at table, or with bodily or social comforts; to live.",
+        "label": "noun",
+        "lemmas": [
+          "fare"
+        ],
+        "rank": 125303
+      },
+      {
+        "gloss": "To happen well, or ill; -- used impersonally; as, we shall see how it will fare with him.",
+        "label": "noun",
+        "lemmas": [
+          "fare"
+        ],
+        "rank": 125304
+      },
+      {
+        "gloss": "To behave; to conduct one's self.",
+        "label": "noun",
+        "lemmas": [
+          "fare"
+        ],
+        "rank": 125305
+      },
+      {
+        "gloss": "A journey; a passage.",
+        "label": "verb",
+        "lemmas": [
+          "fare"
+        ],
+        "rank": 125306
+      },
+      {
+        "gloss": "The price of passage or going; the sum paid or due for conveying a person by land or water; as, the fare for crossing a river; the fare in a coach or by railway.",
+        "label": "verb",
+        "lemmas": [
+          "fare"
+        ],
+        "rank": 125307
+      },
+      {
+        "gloss": "Ado; bustle; business.",
+        "label": "verb",
+        "lemmas": [
+          "fare"
+        ],
+        "rank": 125308
+      },
+      {
+        "gloss": "Condition or state of things; fortune; hap; cheer.",
+        "label": "verb",
+        "lemmas": [
+          "fare"
+        ],
+        "rank": 125309
+      },
+      {
+        "gloss": "Food; provisions for the table; entertainment; as, coarse fare; delicious fare.",
+        "label": "verb",
+        "lemmas": [
+          "fare"
+        ],
+        "rank": 125310
+      },
+      {
+        "gloss": "The person or persons conveyed in a vehicle; as, a full fare of passengers.",
+        "label": "verb",
+        "lemmas": [
+          "fare"
+        ],
+        "rank": 125311
+      },
+      {
+        "gloss": "The catch of fish on a fishing vessel.",
+        "label": "verb",
+        "lemmas": [
+          "fare"
+        ],
+        "rank": 125312
+      },
+      {
+        "gloss": "an agenda of things to do",
+        "label": "noun",
+        "lemmas": [
+          "fare",
+          "menu"
+        ],
+        "rank": 125313
+      },
+      {
+        "gloss": "the sum charged for riding in a public conveyance",
+        "label": "noun",
+        "lemmas": [
+          "fare",
+          "transportation"
+        ],
+        "rank": 125314
+      },
+      {
+        "gloss": "a paying (taxi) passenger",
+        "label": "noun",
+        "lemmas": [
+          "fare"
+        ],
+        "rank": 125315
+      },
+      {
+        "gloss": "the food and drink that are regularly served or consumed",
+        "label": "noun",
+        "lemmas": [
+          "fare"
+        ],
+        "rank": 125316
+      },
+      {
+        "gloss": "eat well",
+        "label": "verb",
+        "lemmas": [
+          "fare"
+        ],
+        "rank": 125318
+      },
+      {
+        "gloss": "receive a specified treatment (abstract)",
+        "label": "verb",
+        "lemmas": [
+          "find",
+          "get",
+          "incur",
+          "obtain",
+          "receive"
+        ],
+        "rank": 129212
+      },
+      {
+        "gloss": "take vengeance on or get even",
+        "label": "verb",
+        "lemmas": [
+          "fix",
+          "get"
+        ],
+        "rank": 130464
+      },
+      {
+        "gloss": "give a thrashing to; beat hard",
+        "label": "verb",
+        "lemmas": [
+          "flail",
+          "lam",
+          "thrash",
+          "thresh"
+        ],
+        "rank": 130741
+      },
+      {
+        "gloss": "support holding a football on end and above the ground preparatory to the kickoff",
+        "label": "noun",
+        "lemmas": [
+          "tee"
+        ],
+        "rank": 134049
+      },
+      {
+        "gloss": "Jet, the mineral.",
+        "label": "noun",
+        "lemmas": [
+          "get"
+        ],
+        "rank": 147378
+      },
+      {
+        "gloss": "Fashion; manner; custom.",
+        "label": "noun",
+        "lemmas": [
+          "get"
+        ],
+        "rank": 147379
+      },
+      {
+        "gloss": "Artifice; contrivance.",
+        "label": "noun",
+        "lemmas": [
+          "get"
+        ],
+        "rank": 147380
+      },
+      {
+        "gloss": "To procure; to obtain; to gain possession of; to acquire; to earn; to obtain as a price or reward; to come by; to win, by almost any means; as, to get favor by kindness; to get wealth by industry and economy; to get land by purchase, etc.",
+        "label": "verb",
+        "lemmas": [
+          "get"
+        ],
+        "rank": 147381
+      },
+      {
+        "gloss": "Hence, with have and had, to come into or be in possession of; to have.",
+        "label": "verb",
+        "lemmas": [
+          "get"
+        ],
+        "rank": 147382
+      },
+      {
+        "gloss": "To beget; to procreate; to generate.",
+        "label": "verb",
+        "lemmas": [
+          "get"
+        ],
+        "rank": 147383
+      },
+      {
+        "gloss": "To obtain mental possession of; to learn; to commit to memory; to memorize; as to get a lesson; also with out; as, to get out one's Greek lesson.",
+        "label": "verb",
+        "lemmas": [
+          "get"
+        ],
+        "rank": 147384
+      },
+      {
+        "gloss": "To prevail on; to induce; to persuade.",
+        "label": "verb",
+        "lemmas": [
+          "get"
+        ],
+        "rank": 147385
+      },
+      {
+        "gloss": "To procure to be, or to cause to be in any state or condition; -- with a following participle.",
+        "label": "verb",
+        "lemmas": [
+          "get"
+        ],
+        "rank": 147386
+      },
+      {
+        "gloss": "To betake; to remove; -- in a reflexive use.",
+        "label": "verb",
+        "lemmas": [
+          "get"
+        ],
+        "rank": 147387
+      },
+      {
+        "gloss": "To make acquisition; to gain; to profit; to receive accessions; to be increased.",
+        "label": "verb",
+        "lemmas": [
+          "get"
+        ],
+        "rank": 147388
+      },
+      {
+        "gloss": "To arrive at, or bring one's self into, a state, condition, or position; to come to be; to become; -- with a following adjective or past participle belonging to the subject of the verb; as, to get sober; to get awake; to get beaten; to get elected.",
+        "label": "verb",
+        "lemmas": [
+          "get"
+        ],
+        "rank": 147389
+      },
+      {
+        "gloss": "Offspring; progeny; as, the get of a stallion.",
+        "label": "noun",
+        "lemmas": [
+          "get"
+        ],
+        "rank": 147390
+      },
+      {
+        "gloss": "a return on a shot that seemed impossible to reach and would normally have resulted in a point for the opponent",
+        "label": "noun",
+        "lemmas": [
+          "get",
+          "getes",
+          "gets"
+        ],
+        "rank": 147391
+      },
+      {
+        "gloss": "cause to move; cause to be in a certain position or condition",
+        "label": "verb",
+        "lemmas": [
+          "get",
+          "have",
+          "let"
+        ],
+        "rank": 147394
+      },
+      {
+        "gloss": "achieve a point or goal",
+        "label": "verb",
+        "lemmas": [
+          "get",
+          "have",
+          "make"
+        ],
+        "rank": 147400
+      },
+      {
+        "gloss": "communicate with a place or person; establish communication with, as if by telephone",
+        "label": "verb",
+        "lemmas": [
+          "get"
+        ],
+        "rank": 147405
+      },
+      {
+        "gloss": "give certain properties to something",
+        "label": "verb",
+        "lemmas": [
+          "get",
+          "make"
+        ],
+        "rank": 147406
+      },
+      {
+        "gloss": "reach by calculation",
+        "label": "verb",
+        "lemmas": [
+          "get"
+        ],
+        "rank": 147411
+      },
+      {
+        "gloss": "acquire as a result of some effort or action",
+        "label": "verb",
+        "lemmas": [
+          "get"
+        ],
+        "rank": 147412
+      },
+      {
+        "gloss": "purchase",
+        "label": "verb",
+        "lemmas": [
+          "get"
+        ],
+        "rank": 147413
+      },
+      {
+        "gloss": "receive as a retribution or punishment",
+        "label": "verb",
+        "lemmas": [
+          "get",
+          "receive"
+        ],
+        "rank": 147416
+      },
+      {
+        "gloss": "reach and board",
+        "label": "verb",
+        "lemmas": [
+          "get"
+        ],
+        "rank": 147418
+      },
+      {
+        "gloss": "irritate",
+        "label": "verb",
+        "lemmas": [
+          "get"
+        ],
+        "rank": 147419
+      },
+      {
+        "gloss": "evoke an emotional response",
+        "label": "verb",
+        "lemmas": [
+          "get"
+        ],
+        "rank": 147420
+      },
+      {
+        "gloss": "overcome or destroy",
+        "label": "verb",
+        "lemmas": [
+          "get"
+        ],
+        "rank": 147423
+      },
+      {
+        "gloss": "undergo (as of injuries and illnesses)",
+        "label": "verb",
+        "lemmas": [
+          "get",
+          "have",
+          "suffer",
+          "sustain"
+        ],
+        "rank": 147426
+      },
+      {
+        "gloss": "a rapid escape (as by criminals)",
+        "label": "noun",
+        "lemmas": [
+          "getaway",
+          "lam",
+          "lams"
+        ],
+        "rank": 147580
+      },
+      {
+        "gloss": "inflammation of the gums",
+        "label": "noun",
+        "lemmas": [
+          "gingivitis",
+          "gingivitises",
+          "ulitis"
+        ],
+        "rank": 148214
+      },
+      {
+        "gloss": "a short peg put into the ground to hold a golf ball off the ground",
+        "label": "noun",
+        "lemmas": [
+          "tee"
+        ],
+        "rank": 150745
+      },
+      {
+        "gloss": "Hot.",
+        "label": "adjective",
+        "lemmas": [
+          "hat"
+        ],
+        "rank": 159263
+      },
+      {
+        "gloss": "sing. pres. of Hote to be called. Cf.",
+        "label": "verb",
+        "lemmas": [
+          "hat"
+        ],
+        "rank": 159264
+      },
+      {
+        "gloss": "A covering for the head; esp., one with a crown and brim, made of various materials, and worn by men or women for protecting the head from the sun or weather, or for ornament.",
+        "label": "noun",
+        "lemmas": [
+          "hat"
+        ],
+        "rank": 159265
+      },
+      {
+        "gloss": "an informal term for a person's role",
+        "label": "noun",
+        "lemmas": [
+          "hat"
+        ],
+        "rank": 159267
+      },
+      {
+        "gloss": "put on or wear a hat",
+        "label": "verb",
+        "lemmas": [
+          "hat"
+        ],
+        "rank": 159268
+      },
+      {
+        "gloss": "furnish with a hat",
+        "label": "verb",
+        "lemmas": [
+          "hat"
+        ],
+        "rank": 159269
+      },
+      {
+        "gloss": "A house; esp., one which is a resort for thieves.",
+        "label": "noun",
+        "lemmas": [
+          "ken"
+        ],
+        "rank": 189714
+      },
+      {
+        "gloss": "To know; to understand; to take cognizance of.",
+        "label": "verb",
+        "lemmas": [
+          "ken"
+        ],
+        "rank": 189715
+      },
+      {
+        "gloss": "To recognize; to descry; to discern.",
+        "label": "verb",
+        "lemmas": [
+          "ken"
+        ],
+        "rank": 189716
+      },
+      {
+        "gloss": "To look around.",
+        "label": "verb",
+        "lemmas": [
+          "ken"
+        ],
+        "rank": 189717
+      },
+      {
+        "gloss": "Cognizance; view; especially, reach of sight or knowledge.",
+        "label": "noun",
+        "lemmas": [
+          "ken"
+        ],
+        "rank": 189718
+      },
+      {
+        "gloss": "the range of vision",
+        "label": "noun",
+        "lemmas": [
+          "ken",
+          "sight"
+        ],
+        "rank": 189720
+      },
+      {
+        "gloss": "To beat soundly; to thrash.",
+        "label": "verb",
+        "lemmas": [
+          "lam"
+        ],
+        "rank": 193398
+      },
+      {
+        "gloss": "To gather what harvesters have left behind; to glean.",
+        "label": "verb",
+        "lemmas": [
+          "lease"
+        ],
+        "rank": 196386
+      },
+      {
+        "gloss": "To grant to another by lease the possession of, as of lands, tenements, and hereditaments; to let; to demise; as, a landowner leases a farm to a tenant; -- sometimes with out.",
+        "label": "verb",
+        "lemmas": [
+          "lease"
+        ],
+        "rank": 196387
+      },
+      {
+        "gloss": "To hold under a lease; to take lease of; as, a tenant leases his land from the owner.",
+        "label": "verb",
+        "lemmas": [
+          "lease"
+        ],
+        "rank": 196388
+      },
+      {
+        "gloss": "A demise or letting of lands, tenements, or hereditaments to another for life, for a term of years, or at will, or for any less interest than that which the lessor has in the property, usually for a specified rent or compensation.",
+        "label": "verb",
+        "lemmas": [
+          "lease"
+        ],
+        "rank": 196389
+      },
+      {
+        "gloss": "The contract for such letting.",
+        "label": "verb",
+        "lemmas": [
+          "lease"
+        ],
+        "rank": 196390
+      },
+      {
+        "gloss": "Any tenure by grant or permission; the time for which such a tenure holds good; allotted time.",
+        "label": "verb",
+        "lemmas": [
+          "lease"
+        ],
+        "rank": 196391
+      },
+      {
+        "gloss": "property that is leased or rented out or let",
+        "label": "noun",
+        "lemmas": [
+          "lease",
+          "leases",
+          "letting",
+          "lettings",
+          "rental"
+        ],
+        "rank": 196392
+      },
+      {
+        "gloss": "a contract granting use or occupation of property during a specified time for a specified payment",
+        "label": "noun",
+        "lemmas": [
+          "lease"
+        ],
+        "rank": 196393
+      },
+      {
+        "gloss": "the period of time during which a contract conveying property to a person is in effect",
+        "label": "noun",
+        "lemmas": [
+          "lease"
+        ],
+        "rank": 196394
+      },
+      {
+        "gloss": "let for money",
+        "label": "verb",
+        "lemmas": [
+          "lease",
+          "rent"
+        ],
+        "rank": 196395
+      },
+      {
+        "gloss": "grant use or occupation of under a term of contract",
+        "label": "verb",
+        "lemmas": [
+          "lease",
+          "let",
+          "rent"
+        ],
+        "rank": 196397
+      },
+      {
+        "gloss": "a dull and listless state resulting from weariness",
+        "label": "noun",
+        "lemmas": [
+          "logginess",
+          "loginess",
+          "loginesses"
+        ],
+        "rank": 202687
+      },
+      {
+        "gloss": "One who, or that which, loosens.",
+        "label": "noun",
+        "lemmas": [
+          "loosener",
+          "looseners"
+        ],
+        "rank": 203512
+      },
+      {
+        "gloss": "a female massager",
+        "label": "noun",
+        "lemmas": [
+          "masseuse",
+          "masseuses"
+        ],
+        "rank": 211147
+      },
+      {
+        "gloss": "Eight and one more; one less than ten; as, nine miles.",
+        "label": "adjective",
+        "lemmas": [
+          "nine"
+        ],
+        "rank": 230214
+      },
+      {
+        "gloss": "The number greater than eight by a unit; nine units or objects.",
+        "label": "noun",
+        "lemmas": [
+          "nine"
+        ],
+        "rank": 230215
+      },
+      {
+        "gloss": "A symbol representing nine units, as 9 or ix.",
+        "label": "noun",
+        "lemmas": [
+          "nine"
+        ],
+        "rank": 230216
+      },
+      {
+        "gloss": "one of four playing cards in a deck with nine pips on the face",
+        "label": "noun",
+        "lemmas": [
+          "nine"
+        ],
+        "rank": 230220
+      },
+      {
+        "gloss": "A corruption of God's; -- formerly used in oaths and ejaculatory phrases.",
+        "label": "interjection",
+        "lemmas": [
+          "ods"
+        ],
+        "rank": 235349
+      },
+      {
+        "gloss": "leaf or strip from a leaf of the talipot palm used in India for writing paper",
+        "label": "noun",
+        "lemmas": [
+          "ola",
+          "olas",
+          "olla",
+          "ollas"
+        ],
+        "rank": 236070
+      },
+      {
+        "gloss": "Tribute.",
+        "label": "noun",
+        "lemmas": [
+          "scatt",
+          "scatts"
+        ],
+        "rank": 300578
+      },
+      {
+        "gloss": "the compass point midway between south and southeast",
+        "label": "noun",
+        "lemmas": [
+          "sse",
+          "sses"
+        ],
+        "rank": 321608
+      },
+      {
+        "gloss": "The mark aimed at in curling and in quoits.",
+        "label": "noun",
+        "lemmas": [
+          "tee"
+        ],
+        "rank": 345194
+      },
+      {
+        "gloss": "The nodule of earth from which the ball is struck in golf.",
+        "label": "noun",
+        "lemmas": [
+          "tee"
+        ],
+        "rank": 345195
+      },
+      {
+        "gloss": "A short piece of pipe having a lateral outlet, used to connect a line of pipe with a pipe at a right angle with the line; -- so called because it resembles the letter T in shape.",
+        "label": "noun",
+        "lemmas": [
+          "tee"
+        ],
+        "rank": 345196
+      },
+      {
+        "gloss": "the starting place for each hole on a golf course",
+        "label": "noun",
+        "lemmas": [
+          "tee",
+          "tees"
+        ],
+        "rank": 345197
+      },
+      {
+        "gloss": "place on a tee",
+        "label": "verb",
+        "lemmas": [
+          "tee"
+        ],
+        "rank": 345200
+      },
+      {
+        "gloss": "connect with a tee",
+        "label": "verb",
+        "lemmas": [
+          "tee"
+        ],
+        "rank": 345201
+      },
+      {
+        "gloss": "north temperate shrubs or trees having toothed leaves and conelike fruit; bark is used in tanning and dyeing and the wood is rot-resistant",
+        "label": "noun",
+        "lemmas": [
+          "aldertree",
+          "aldertrees"
+        ],
+        "rank": 18446744073709551615
+      },
+      {
+        "gloss": "someone who engages in ice skating",
+        "label": "noun",
+        "lemmas": [
+          "iceskater",
+          "iceskaters"
+        ],
+        "rank": 18446744073709551615
+      }
+    ]
+  }
+}

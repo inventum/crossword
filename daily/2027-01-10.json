@@ -1,0 +1,1355 @@
+{
+  "date": "2027-01-10",
+  "seed": 20270112,
+  "puzzle": {
+    "schemaVersion": 1,
+    "id": "seed-20270112",
+    "title": "",
+    "author": "",
+    "rows": 10,
+    "cols": 10,
+    "grid": [
+      "DUCT#APUS#",
+      "UNNUMBERED",
+      "ECONOMISTS",
+      "#UTES##ASL",
+      "#TESTY####",
+      "####EOLIC#",
+      "LUG##DAME#",
+      "ISOLEEGADI",
+      "VERDOLAGAS",
+      "#DELS#NERO"
+    ],
+    "rebus": {},
+    "clues": {
+      "across": [
+        {
+          "number": 1,
+          "text": "a bodily passage or tube lined with epithelial cells and conveying a secretion or other substance"
+        },
+        {
+          "number": 5,
+          "text": "a constellation in the polar region of the Southern Hemisphere near Octans"
+        },
+        {
+          "number": 9,
+          "text": "too numerous to be counted"
+        },
+        {
+          "number": 12,
+          "text": "Plural. an expert in the science of economics"
+        },
+        {
+          "number": 13,
+          "text": "An extensive tribe of North American Indians of the Shoshone stock, inhabiting Colorado, Utah, New Mexico, Arizona, and adjacent regions. They are subdivided into several subordinate tribes, some of which are among the most degraded of North American Indians."
+        },
+        {
+          "number": 14,
+          "text": "the sign language used in the United States"
+        },
+        {
+          "number": 15,
+          "text": "easily irritated or annoyed"
+        },
+        {
+          "number": 17,
+          "text": "the dialect of Ancient Greek spoken in Thessaly and Boeotia and Aeolis"
+        },
+        {
+          "number": 21,
+          "text": "ancient Celtic god"
+        },
+        {
+          "number": 24,
+          "text": "informal terms for a (young) woman"
+        },
+        {
+          "number": 25,
+          "text": "a group of islands off the west coast of Sicily in the Mediterranean"
+        },
+        {
+          "number": 29,
+          "text": "weedy trailing mat-forming herb with bright yellow flowers cultivated for its edible mildly acid leaves eaten raw or cooked especially in Indian and Greek and Middle Eastern cuisine; cosmopolitan"
+        },
+        {
+          "number": 30,
+          "text": "Plural. a Mid-Atlantic state; one of the original 13 colonies, with capital Dover"
+        },
+        {
+          "number": 31,
+          "text": "Roman Emperor notorious for his monstrous vice and fantastic luxury (was said to have started a fire that destroyed much of Rome in 64) but the Roman Empire remained prosperous during his rule (37-68)"
+        }
+      ],
+      "down": [
+        {
+          "number": 1,
+          "text": "owed and payable immediately or on demand"
+        },
+        {
+          "number": 2,
+          "text": "not trimmed"
+        },
+        {
+          "number": 3,
+          "text": "a United States bill worth 100 dollars"
+        },
+        {
+          "number": 4,
+          "text": "Plural. a large cask especially one holding a volume equivalent to 2 butts or 252 gals"
+        },
+        {
+          "number": 5,
+          "text": "a defensive missile designed to shoot down incoming intercontinental ballistic missiles"
+        },
+        {
+          "number": 6,
+          "text": "United States architect (born in China in 1917)"
+        },
+        {
+          "number": 7,
+          "text": "Either one of the Bears. See the Phrases below."
+        },
+        {
+          "number": 8,
+          "text": "Plural. evil Egyptian god with the head of a beast that has high square ears and a long snout; brother and murderer of Osiris"
+        },
+        {
+          "number": 10,
+          "text": "imp. of Mote."
+        },
+        {
+          "number": 11,
+          "text": "a generic name for digital lines that are provided by telephone companies to their local subscribers and that carry data at high speeds"
+        },
+        {
+          "number": 16,
+          "text": "a songlike cry in which the voice fluctuates rapidly between the normal voice and falsetto"
+        },
+        {
+          "number": 18,
+          "text": "goods (or wreckage) on the sea bed that is attached to a buoy so that it can be recovered"
+        },
+        {
+          "number": 19,
+          "text": "an iconic mental representation"
+        },
+        {
+          "number": 20,
+          "text": "any of numerous trees of the family Cupressaceae that resemble cedars"
+        },
+        {
+          "number": 21,
+          "text": "being four more than fifty"
+        },
+        {
+          "number": 22,
+          "text": "employed in accomplishing something"
+        },
+        {
+          "number": 23,
+          "text": "Vice President of the United States under Bill Clinton (born in 1948)"
+        },
+        {
+          "number": 26,
+          "text": "a lipoprotein that transports cholesterol in the blood; composed of moderate amount of protein and a large amount of cholesterol; high levels are thought to be associated with increased risk of coronary heart disease and atherosclerosis"
+        },
+        {
+          "number": 27,
+          "text": "(Greek mythology) the winged goddess of the dawn in ancient mythology; daughter of Hyperion; identified with Roman Aurora"
+        },
+        {
+          "number": 28,
+          "text": "Alt. of Is-"
+        }
+      ]
+    }
+  },
+  "thesaurus": {
+    "senses": [
+      {
+        "gloss": "being four more than fifty",
+        "label": "adjective",
+        "lemmas": [
+          "liv"
+        ],
+        "rank": 542
+      },
+      {
+        "gloss": "a defensive missile designed to shoot down incoming intercontinental ballistic missiles",
+        "label": "noun",
+        "lemmas": [
+          "abm",
+          "abms"
+        ],
+        "rank": 1396
+      },
+      {
+        "gloss": "the dialect of Ancient Greek spoken in Thessaly and Boeotia and Aeolis",
+        "label": "noun",
+        "lemmas": [
+          "aeolic",
+          "eolic"
+        ],
+        "rank": 6291
+      },
+      {
+        "gloss": "Vice President of the United States under Bill Clinton (born in 1948)",
+        "label": "noun",
+        "lemmas": [
+          "gore",
+          "gores"
+        ],
+        "rank": 8597
+      },
+      {
+        "gloss": "the sign language used in the United States",
+        "label": "noun",
+        "lemmas": [
+          "asl",
+          "asls"
+        ],
+        "rank": 11928
+      },
+      {
+        "gloss": "A genus of fresh-water phyllopod crustaceans. See Phyllopod.",
+        "label": "noun",
+        "lemmas": [
+          "apus"
+        ],
+        "rank": 18064
+      },
+      {
+        "gloss": "a constellation in the polar region of the Southern Hemisphere near Octans",
+        "label": "noun",
+        "lemmas": [
+          "apus"
+        ],
+        "rank": 18065
+      },
+      {
+        "gloss": "type genus",
+        "label": "noun",
+        "lemmas": [
+          "apus"
+        ],
+        "rank": 18066
+      },
+      {
+        "gloss": "capable of being assigned or credited to",
+        "label": "adjective",
+        "lemmas": [
+          "ascribable",
+          "due",
+          "imputable",
+          "referable"
+        ],
+        "rank": 21089
+      },
+      {
+        "gloss": "a lipoprotein that transports cholesterol in the blood; composed of moderate amount of protein and a large amount of cholesterol; high levels are thought to be associated with increased risk of coronary heart disease and atherosclerosis",
+        "label": "noun",
+        "lemmas": [
+          "ldl",
+          "ldls"
+        ],
+        "rank": 33918
+      },
+      {
+        "gloss": "informal terms for a (young) woman",
+        "label": "noun",
+        "lemmas": [
+          "bird",
+          "chick",
+          "dame",
+          "doll",
+          "skirt",
+          "wench",
+          "wenches",
+          "wenchs"
+        ],
+        "rank": 35753
+      },
+      {
+        "gloss": "obstruct",
+        "label": "verb",
+        "lemmas": [
+          "block",
+          "lug",
+          "stuff"
+        ],
+        "rank": 38001
+      },
+      {
+        "gloss": "the shedding of blood resulting in murder",
+        "label": "noun",
+        "lemmas": [
+          "bloodshed",
+          "bloodsheds",
+          "gore"
+        ],
+        "rank": 38233
+      },
+      {
+        "gloss": "a bodily passage or tube lined with epithelial cells and conveying a secretion or other substance",
+        "label": "noun",
+        "lemmas": [
+          "canal",
+          "channel",
+          "duct",
+          "ducts"
+        ],
+        "rank": 50655
+      },
+      {
+        "gloss": "The name of several evergreen trees. The wood is remarkable for its durability and fragrant odor.",
+        "label": "noun",
+        "lemmas": [
+          "cedar"
+        ],
+        "rank": 55958
+      },
+      {
+        "gloss": "Of or pertaining to cedar.",
+        "label": "adjective",
+        "lemmas": [
+          "cedar"
+        ],
+        "rank": 55959
+      },
+      {
+        "gloss": "any of numerous trees of the family Cupressaceae that resemble cedars",
+        "label": "noun",
+        "lemmas": [
+          "cedar",
+          "cedars"
+        ],
+        "rank": 55960
+      },
+      {
+        "gloss": "durable aromatic wood of any of numerous cedar trees; especially wood of the red cedar often used for cedar chests",
+        "label": "noun",
+        "lemmas": [
+          "cedar",
+          "cedarwood",
+          "cedarwoods"
+        ],
+        "rank": 55961
+      },
+      {
+        "gloss": "any cedar of the genus Cedrus",
+        "label": "noun",
+        "lemmas": [
+          "cedar"
+        ],
+        "rank": 55962
+      },
+      {
+        "gloss": "weedy trailing mat-forming herb with bright yellow flowers cultivated for its edible mildly acid leaves eaten raw or cooked especially in Indian and Greek and Middle Eastern cuisine; cosmopolitan",
+        "label": "noun",
+        "lemmas": [
+          "pussley",
+          "pussleys",
+          "pusslies",
+          "pussly",
+          "verdolaga",
+          "verdolagas"
+        ],
+        "rank": 70148
+      },
+      {
+        "gloss": "too numerous to be counted",
+        "label": "adjective",
+        "lemmas": [
+          "countless",
+          "infinite",
+          "innumerable",
+          "innumerous",
+          "multitudinous",
+          "myriad",
+          "myriads",
+          "numberless",
+          "uncounted",
+          "unnumberable",
+          "unnumbered",
+          "unnumerable"
+        ],
+        "rank": 79194
+      },
+      {
+        "gloss": "easily irritated or annoyed",
+        "label": "adjective",
+        "lemmas": [
+          "cranky",
+          "fractious",
+          "irritable",
+          "nettlesome",
+          "peckish",
+          "peevish",
+          "pettish",
+          "petulant",
+          "scratchy",
+          "techy",
+          "testy",
+          "tetchy"
+        ],
+        "rank": 80504
+      },
+      {
+        "gloss": "A mistress of a family, who is a lady; a woman in authority; especially, a lady.",
+        "label": "noun",
+        "lemmas": [
+          "dame"
+        ],
+        "rank": 86509
+      },
+      {
+        "gloss": "The mistress of a family in common life, or the mistress of a common school; as, a dame's school.",
+        "label": "noun",
+        "lemmas": [
+          "dame"
+        ],
+        "rank": 86510
+      },
+      {
+        "gloss": "A woman in general, esp. an elderly woman.",
+        "label": "noun",
+        "lemmas": [
+          "dame"
+        ],
+        "rank": 86511
+      },
+      {
+        "gloss": "A mother; -- applied to human beings and quadrupeds.",
+        "label": "noun",
+        "lemmas": [
+          "dame"
+        ],
+        "rank": 86512
+      },
+      {
+        "gloss": "a woman of refinement",
+        "label": "noun",
+        "lemmas": [
+          "dame",
+          "gentlewoman",
+          "lady",
+          "maam",
+          "maams",
+          "madam",
+          "madames"
+        ],
+        "rank": 86514
+      },
+      {
+        "gloss": "a Mid-Atlantic state; one of the original 13 colonies, with capital Dover",
+        "label": "noun",
+        "lemmas": [
+          "de",
+          "del",
+          "delaware",
+          "deles",
+          "dels"
+        ],
+        "rank": 87736
+      },
+      {
+        "gloss": "sing by changing register; sing by yodeling",
+        "label": "verb",
+        "lemmas": [
+          "descant",
+          "warble",
+          "yodel"
+        ],
+        "rank": 93018
+      },
+      {
+        "gloss": "a generic name for digital lines that are provided by telephone companies to their local subscribers and that carry data at high speeds",
+        "label": "noun",
+        "lemmas": [
+          "dsl",
+          "dsls"
+        ],
+        "rank": 96081
+      },
+      {
+        "gloss": "someone who closely resembles a famous person (especially an actor)",
+        "label": "noun",
+        "lemmas": [
+          "double",
+          "image"
+        ],
+        "rank": 103123
+      },
+      {
+        "gloss": "Any tube or canal by which a fluid or other substance is conducted or conveyed.",
+        "label": "noun",
+        "lemmas": [
+          "duct"
+        ],
+        "rank": 106193
+      },
+      {
+        "gloss": "One of the vessels of an animal body by which the products of glandular secretion are conveyed to their destination.",
+        "label": "noun",
+        "lemmas": [
+          "duct"
+        ],
+        "rank": 106194
+      },
+      {
+        "gloss": "A large, elongated cell, either round or prismatic, usually found associated with woody fiber.",
+        "label": "noun",
+        "lemmas": [
+          "duct"
+        ],
+        "rank": 106195
+      },
+      {
+        "gloss": "Guidance; direction.",
+        "label": "noun",
+        "lemmas": [
+          "duct"
+        ],
+        "rank": 106196
+      },
+      {
+        "gloss": "a continuous tube formed by a row of elongated cells lacking intervening end walls",
+        "label": "noun",
+        "lemmas": [
+          "duct"
+        ],
+        "rank": 106198
+      },
+      {
+        "gloss": "an enclosed conduit for a fluid",
+        "label": "noun",
+        "lemmas": [
+          "duct"
+        ],
+        "rank": 106199
+      },
+      {
+        "gloss": "Owed, as a debt; that ought to be paid or done to or for another; payable; owing and demandable.",
+        "label": "adjective",
+        "lemmas": [
+          "due"
+        ],
+        "rank": 106249
+      },
+      {
+        "gloss": "Justly claimed as a right or property; proper; suitable; becoming; appropriate; fit.",
+        "label": "adjective",
+        "lemmas": [
+          "due"
+        ],
+        "rank": 106250
+      },
+      {
+        "gloss": "Such as (a thing) ought to be; fulfilling obligation; proper; lawful; regular; appointed; sufficient; exact; as, due process of law; due service; in due time.",
+        "label": "adjective",
+        "lemmas": [
+          "due"
+        ],
+        "rank": 106251
+      },
+      {
+        "gloss": "Appointed or required to arrive at a given time; as, the steamer was due yesterday.",
+        "label": "adjective",
+        "lemmas": [
+          "due"
+        ],
+        "rank": 106252
+      },
+      {
+        "gloss": "Owing; ascribable, as to a cause.",
+        "label": "adjective",
+        "lemmas": [
+          "due"
+        ],
+        "rank": 106253
+      },
+      {
+        "gloss": "Directly; exactly; as, a due east course.",
+        "label": "adverb",
+        "lemmas": [
+          "due"
+        ],
+        "rank": 106254
+      },
+      {
+        "gloss": "That which is owed; debt; that which one contracts to pay, or do, to or for another; that which belongs or may be claimed as a right; whatever custom, law, or morality requires to be done; a fee; a toll.",
+        "label": "noun",
+        "lemmas": [
+          "due"
+        ],
+        "rank": 106255
+      },
+      {
+        "gloss": "Right; just title or claim.",
+        "label": "noun",
+        "lemmas": [
+          "due"
+        ],
+        "rank": 106256
+      },
+      {
+        "gloss": "To endue.",
+        "label": "verb",
+        "lemmas": [
+          "due"
+        ],
+        "rank": 106257
+      },
+      {
+        "gloss": "owed and payable immediately or on demand",
+        "label": "adjective",
+        "lemmas": [
+          "due",
+          "dues"
+        ],
+        "rank": 106258
+      },
+      {
+        "gloss": "scheduled to arrive",
+        "label": "adjective",
+        "lemmas": [
+          "due"
+        ],
+        "rank": 106259
+      },
+      {
+        "gloss": "suitable to or expected in the circumstances",
+        "label": "adjective",
+        "lemmas": [
+          "due"
+        ],
+        "rank": 106260
+      },
+      {
+        "gloss": "that which is deserved or owed",
+        "label": "noun",
+        "lemmas": [
+          "due"
+        ],
+        "rank": 106262
+      },
+      {
+        "gloss": "a payment that is due (e.g., as the price of membership)",
+        "label": "noun",
+        "lemmas": [
+          "due"
+        ],
+        "rank": 106263
+      },
+      {
+        "gloss": "directly or exactly; straight",
+        "label": "adverb",
+        "lemmas": [
+          "due"
+        ],
+        "rank": 106264
+      },
+      {
+        "gloss": "an expert in the science of economics",
+        "label": "noun",
+        "lemmas": [
+          "economist",
+          "economists"
+        ],
+        "rank": 108534
+      },
+      {
+        "gloss": "a representation of a person (especially in the form of sculpture)",
+        "label": "noun",
+        "lemmas": [
+          "effigy",
+          "image",
+          "simulacrum"
+        ],
+        "rank": 109368
+      },
+      {
+        "gloss": "imagine; conceive of; see in one's mind",
+        "label": "verb",
+        "lemmas": [
+          "envision",
+          "fancy",
+          "figure",
+          "image",
+          "picture",
+          "project",
+          "see",
+          "visualise",
+          "visualize"
+        ],
+        "rank": 115065
+      },
+      {
+        "gloss": "See Aeolic.",
+        "label": "adjective",
+        "lemmas": [
+          "eolic"
+        ],
+        "rank": 115129
+      },
+      {
+        "gloss": "Aurora, the goddess of morn.",
+        "label": "noun",
+        "lemmas": [
+          "eos"
+        ],
+        "rank": 115148
+      },
+      {
+        "gloss": "(Greek mythology) the winged goddess of the dawn in ancient mythology; daughter of Hyperion; identified with Roman Aurora",
+        "label": "noun",
+        "lemmas": [
+          "eos"
+        ],
+        "rank": 115149
+      },
+      {
+        "gloss": "a standard or typical example",
+        "label": "noun",
+        "lemmas": [
+          "epitome",
+          "image",
+          "paradigm",
+          "prototype",
+          "prototypes"
+        ],
+        "rank": 115844
+      },
+      {
+        "gloss": "(of persons) taken advantage of",
+        "label": "adjective",
+        "lemmas": [
+          "exploited",
+          "used",
+          "victimised",
+          "victimized"
+        ],
+        "rank": 121053
+      },
+      {
+        "gloss": "language used in a figurative or nonliteral sense",
+        "label": "noun",
+        "lemmas": [
+          "figure",
+          "image",
+          "trope",
+          "tropes"
+        ],
+        "rank": 128628
+      },
+      {
+        "gloss": "complete",
+        "label": "adjective",
+        "lemmas": [
+          "uncut"
+        ],
+        "rank": 138965
+      },
+      {
+        "gloss": "Dirt; mud.",
+        "label": "noun",
+        "lemmas": [
+          "gore"
+        ],
+        "rank": 151225
+      },
+      {
+        "gloss": "Blood; especially, blood that after effusion has become thick or clotted.",
+        "label": "noun",
+        "lemmas": [
+          "gore"
+        ],
+        "rank": 151226
+      },
+      {
+        "gloss": "A wedgeshaped or triangular piece of cloth, canvas, etc., sewed into a garment, sail, etc., to give greater width at a particular part.",
+        "label": "verb",
+        "lemmas": [
+          "gore"
+        ],
+        "rank": 151227
+      },
+      {
+        "gloss": "A small traingular piece of land.",
+        "label": "verb",
+        "lemmas": [
+          "gore"
+        ],
+        "rank": 151228
+      },
+      {
+        "gloss": "One of the abatements. It is made of two curved lines, meeting in an acute angle in the fesse point.",
+        "label": "verb",
+        "lemmas": [
+          "gore"
+        ],
+        "rank": 151229
+      },
+      {
+        "gloss": "To pierce or wound, as with a horn; to penetrate with a pointed instrument, as a spear; to stab.",
+        "label": "verb",
+        "lemmas": [
+          "gore"
+        ],
+        "rank": 151230
+      },
+      {
+        "gloss": "To cut in a traingular form; to piece with a gore; to provide with a gore; as, to gore an apron.",
+        "label": "verb",
+        "lemmas": [
+          "gore"
+        ],
+        "rank": 151231
+      },
+      {
+        "gloss": "coagulated blood from a wound",
+        "label": "noun",
+        "lemmas": [
+          "gore"
+        ],
+        "rank": 151233
+      },
+      {
+        "gloss": "a piece of cloth that is generally triangular or tapering; used in making garments or umbrellas or sails",
+        "label": "noun",
+        "lemmas": [
+          "gore",
+          "panel"
+        ],
+        "rank": 151234
+      },
+      {
+        "gloss": "wound by piercing with a sharp or penetrating object or instrument",
+        "label": "verb",
+        "lemmas": [
+          "gore"
+        ],
+        "rank": 151236
+      },
+      {
+        "gloss": "cut into gores",
+        "label": "verb",
+        "lemmas": [
+          "gore"
+        ],
+        "rank": 151237
+      },
+      {
+        "gloss": "United States architect (born in China in 1917)",
+        "label": "noun",
+        "lemmas": [
+          "pei",
+          "peis"
+        ],
+        "rank": 170654
+      },
+      {
+        "gloss": "a visual representation (of an object or scene or person or abstraction) produced on a surface",
+        "label": "noun",
+        "lemmas": [
+          "icon",
+          "ikon",
+          "ikons",
+          "image",
+          "picture",
+          "picturees",
+          "pictures"
+        ],
+        "rank": 170982
+      },
+      {
+        "gloss": "An imitation, representation, or similitude of any person, thing, or act, sculptured, drawn, painted, or otherwise made perceptible to the sight; a visible presentation; a copy; a likeness; an effigy; a picture; a semblance.",
+        "label": "noun",
+        "lemmas": [
+          "image"
+        ],
+        "rank": 172097
+      },
+      {
+        "gloss": "Hence: The likeness of anything to which worship is paid; an idol.",
+        "label": "noun",
+        "lemmas": [
+          "image"
+        ],
+        "rank": 172098
+      },
+      {
+        "gloss": "Show; appearance; cast.",
+        "label": "noun",
+        "lemmas": [
+          "image"
+        ],
+        "rank": 172099
+      },
+      {
+        "gloss": "A representation of anything to the mind; a picture drawn by the fancy; a conception; an idea.",
+        "label": "noun",
+        "lemmas": [
+          "image"
+        ],
+        "rank": 172100
+      },
+      {
+        "gloss": "A picture, example, or illustration, often taken from sensible objects, and used to illustrate a subject; usually, an extended metaphor.",
+        "label": "noun",
+        "lemmas": [
+          "image"
+        ],
+        "rank": 172101
+      },
+      {
+        "gloss": "The figure or picture of any object formed at the focus of a lens or mirror, by rays of light from the several points of the object symmetrically refracted or reflected to corresponding points in such focus; this may be received on a screen, a photographic plate, or the retina of the eye, and viewed directly by the eye, or with an eyeglass, as in the telescope and microscope; the likeness of an object formed by reflection; as, to see one's image in a mirror.",
+        "label": "noun",
+        "lemmas": [
+          "image"
+        ],
+        "rank": 172102
+      },
+      {
+        "gloss": "To represent or form an image of; as, the still lake imaged the shore; the mirror imaged her figure.",
+        "label": "verb",
+        "lemmas": [
+          "image"
+        ],
+        "rank": 172103
+      },
+      {
+        "gloss": "To represent to the mental vision; to form a likeness of by the fancy or recollection; to imagine.",
+        "label": "verb",
+        "lemmas": [
+          "image"
+        ],
+        "rank": 172104
+      },
+      {
+        "gloss": "an iconic mental representation",
+        "label": "noun",
+        "lemmas": [
+          "image",
+          "images"
+        ],
+        "rank": 172105
+      },
+      {
+        "gloss": "(Jungian psychology) a personal facade that one presents to the world",
+        "label": "noun",
+        "lemmas": [
+          "image",
+          "persona"
+        ],
+        "rank": 172106
+      },
+      {
+        "gloss": "(mathematics) the set of values of the dependent variable for which a function is defined",
+        "label": "noun",
+        "lemmas": [
+          "image",
+          "range"
+        ],
+        "rank": 172111
+      },
+      {
+        "gloss": "the general impression that something (a person or organization or product) presents to the public",
+        "label": "noun",
+        "lemmas": [
+          "image"
+        ],
+        "rank": 172112
+      },
+      {
+        "gloss": "render visible, as by means of MRI",
+        "label": "verb",
+        "lemmas": [
+          "image"
+        ],
+        "rank": 172114
+      },
+      {
+        "gloss": "Alt. of Is-",
+        "label": "",
+        "lemmas": [
+          "iso"
+        ],
+        "rank": 184408
+      },
+      {
+        "gloss": "See Ligan.",
+        "label": "noun",
+        "lemmas": [
+          "lagan"
+        ],
+        "rank": 193196
+      },
+      {
+        "gloss": "goods (or wreckage) on the sea bed that is attached to a buoy so that it can be recovered",
+        "label": "noun",
+        "lemmas": [
+          "lagan",
+          "lagans",
+          "lagend",
+          "lagends",
+          "ligan",
+          "ligans"
+        ],
+        "rank": 193197
+      },
+      {
+        "gloss": "marine worms having a row of tufted gills along each side of the back; often used for fishing bait",
+        "label": "noun",
+        "lemmas": [
+          "lobworm",
+          "lobworms",
+          "lug",
+          "lugworm",
+          "lugworms"
+        ],
+        "rank": 202224
+      },
+      {
+        "gloss": "Roman Emperor notorious for his monstrous vice and fantastic luxury (was said to have started a fire that destroyed much of Rome in 64) but the Roman Empire remained prosperous during his rule (37-68)",
+        "label": "noun",
+        "lemmas": [
+          "nero",
+          "neros"
+        ],
+        "rank": 204740
+      },
+      {
+        "gloss": "The ear, or its lobe.",
+        "label": "noun",
+        "lemmas": [
+          "lug"
+        ],
+        "rank": 204861
+      },
+      {
+        "gloss": "That which projects like an ear, esp. that by which anything is supported, carried, or grasped, or to which a support is fastened; an ear; as, the lugs of a kettle; the lugs of a founder's flask; the lug (handle) of a jug.",
+        "label": "noun",
+        "lemmas": [
+          "lug"
+        ],
+        "rank": 204862
+      },
+      {
+        "gloss": "A projecting piece to which anything, as a rod, is attached, or against which anything, as a wedge or key, bears, or through which a bolt passes, etc.",
+        "label": "noun",
+        "lemmas": [
+          "lug"
+        ],
+        "rank": 204863
+      },
+      {
+        "gloss": "The leather loop or ear by which a shaft is held up.",
+        "label": "noun",
+        "lemmas": [
+          "lug"
+        ],
+        "rank": 204864
+      },
+      {
+        "gloss": "The lugworm.",
+        "label": "noun",
+        "lemmas": [
+          "lug"
+        ],
+        "rank": 204865
+      },
+      {
+        "gloss": "To pull with force; to haul; to drag along; to carry with difficulty, as something heavy or cumbersome.",
+        "label": "verb",
+        "lemmas": [
+          "lug"
+        ],
+        "rank": 204866
+      },
+      {
+        "gloss": "To move slowly and heavily.",
+        "label": "verb",
+        "lemmas": [
+          "lug"
+        ],
+        "rank": 204867
+      },
+      {
+        "gloss": "The act of lugging; as, a hard lug; that which is lugged; as, the pack is a heavy lug.",
+        "label": "noun",
+        "lemmas": [
+          "lug"
+        ],
+        "rank": 204868
+      },
+      {
+        "gloss": "Anything which moves slowly.",
+        "label": "noun",
+        "lemmas": [
+          "lug"
+        ],
+        "rank": 204869
+      },
+      {
+        "gloss": "A rod or pole.",
+        "label": "noun",
+        "lemmas": [
+          "lug"
+        ],
+        "rank": 204870
+      },
+      {
+        "gloss": "A measure of length, being 16/ feet; a rod, pole, or perch.",
+        "label": "noun",
+        "lemmas": [
+          "lug"
+        ],
+        "rank": 204871
+      },
+      {
+        "gloss": "ancient Celtic god",
+        "label": "noun",
+        "lemmas": [
+          "lug",
+          "luges",
+          "lugh",
+          "lughs",
+          "lugs"
+        ],
+        "rank": 204872
+      },
+      {
+        "gloss": "a sail with four corners that is hoisted from a yard that is oblique to the mast",
+        "label": "noun",
+        "lemmas": [
+          "lug",
+          "lugsail",
+          "lugsails"
+        ],
+        "rank": 204873
+      },
+      {
+        "gloss": "a projecting piece that is used to lift or support or turn something",
+        "label": "noun",
+        "lemmas": [
+          "lug"
+        ],
+        "rank": 204874
+      },
+      {
+        "gloss": "carry with difficulty",
+        "label": "verb",
+        "lemmas": [
+          "lug",
+          "tote",
+          "tug"
+        ],
+        "rank": 204876
+      },
+      {
+        "gloss": "imp. of Mote.",
+        "label": "verb",
+        "lemmas": [
+          "moste"
+        ],
+        "rank": 222485
+      },
+      {
+        "gloss": "of Mot",
+        "label": "verb",
+        "lemmas": [
+          "moste"
+        ],
+        "rank": 222486
+      },
+      {
+        "gloss": "A Roman emperor notorius for debauchery and barbarous cruelty; hence, any profligate and cruel ruler or merciless tyrant.",
+        "label": "noun",
+        "lemmas": [
+          "nero"
+        ],
+        "rank": 228666
+      },
+      {
+        "gloss": "not shaped by cutting or trimming",
+        "label": "adjective",
+        "lemmas": [
+          "rough",
+          "uncut"
+        ],
+        "rank": 293772
+      },
+      {
+        "gloss": "previously used or owned by another",
+        "label": "adjective",
+        "lemmas": [
+          "secondhand",
+          "used"
+        ],
+        "rank": 304192
+      },
+      {
+        "gloss": "evil Egyptian god with the head of a beast that has high square ears and a long snout; brother and murderer of Osiris",
+        "label": "noun",
+        "lemmas": [
+          "set",
+          "seth",
+          "sets"
+        ],
+        "rank": 307895
+      },
+      {
+        "gloss": "Fretful; peevish; petulant; easily irritated.",
+        "label": "adjective",
+        "lemmas": [
+          "testy"
+        ],
+        "rank": 347225
+      },
+      {
+        "gloss": "a large cask especially one holding a volume equivalent to 2 butts or 252 gals",
+        "label": "noun",
+        "lemmas": [
+          "tun",
+          "tunes",
+          "tuns"
+        ],
+        "rank": 360000
+      },
+      {
+        "gloss": "Not cut; not separated or divided by cutting or otherwise; -- said especially of books, periodicals, and the like, when the leaves have not been separated by trimming in binding.",
+        "label": "adjective",
+        "lemmas": [
+          "uncut"
+        ],
+        "rank": 363704
+      },
+      {
+        "gloss": "Not ground, or otherwise cut, into a certain shape; as, an uncut diamond.",
+        "label": "adjective",
+        "lemmas": [
+          "uncut"
+        ],
+        "rank": 363705
+      },
+      {
+        "gloss": "not trimmed",
+        "label": "adjective",
+        "lemmas": [
+          "uncut",
+          "untrimmed"
+        ],
+        "rank": 363706
+      },
+      {
+        "gloss": "(used of grass or vegetation) not cut down with a hand implement or machine",
+        "label": "adjective",
+        "lemmas": [
+          "uncut",
+          "unmown"
+        ],
+        "rank": 363707
+      },
+      {
+        "gloss": "(of pages of a book) having adjacent leaves still joined at the fore edge",
+        "label": "adjective",
+        "lemmas": [
+          "uncut"
+        ],
+        "rank": 363709
+      },
+      {
+        "gloss": "not cut",
+        "label": "adjective",
+        "lemmas": [
+          "uncut"
+        ],
+        "rank": 363710
+      },
+      {
+        "gloss": "not injured by cutting",
+        "label": "adjective",
+        "lemmas": [
+          "uncut"
+        ],
+        "rank": 363711
+      },
+      {
+        "gloss": "Not numbered; not counted or estimated; innumerable.",
+        "label": "adjective",
+        "lemmas": [
+          "unnumbered"
+        ],
+        "rank": 366583
+      },
+      {
+        "gloss": "Either one of the Bears. See the Phrases below.",
+        "label": "noun",
+        "lemmas": [
+          "ursa",
+          "ursas"
+        ],
+        "rank": 369279
+      },
+      {
+        "gloss": "of Use",
+        "label": "verb",
+        "lemmas": [
+          "used"
+        ],
+        "rank": 369452
+      },
+      {
+        "gloss": "employed in accomplishing something",
+        "label": "adjective",
+        "lemmas": [
+          "used"
+        ],
+        "rank": 369453
+      },
+      {
+        "gloss": "An extensive tribe of North American Indians of the Shoshone stock, inhabiting Colorado, Utah, New Mexico, Arizona, and adjacent regions. They are subdivided into several subordinate tribes, some of which are among the most degraded of North American Indians.",
+        "label": "noun",
+        "lemmas": [
+          "utes"
+        ],
+        "rank": 369615
+      },
+      {
+        "gloss": "Alt. of Yodle",
+        "label": "verb",
+        "lemmas": [
+          "yodel"
+        ],
+        "rank": 387308
+      },
+      {
+        "gloss": "Alt. of Yodle",
+        "label": "noun",
+        "lemmas": [
+          "yodel"
+        ],
+        "rank": 387309
+      },
+      {
+        "gloss": "a songlike cry in which the voice fluctuates rapidly between the normal voice and falsetto",
+        "label": "noun",
+        "lemmas": [
+          "yodel",
+          "yodels"
+        ],
+        "rank": 387310
+      },
+      {
+        "gloss": "a United States bill worth 100 dollars",
+        "label": "noun",
+        "lemmas": [
+          "cnote",
+          "cnotes"
+        ],
+        "rank": 18446744073709551615
+      }
+    ]
+  }
+}

@@ -1,0 +1,1956 @@
+{
+  "date": "2027-01-11",
+  "seed": 20270113,
+  "puzzle": {
+    "schemaVersion": 1,
+    "id": "seed-20270113",
+    "title": "",
+    "author": "",
+    "rows": 10,
+    "cols": 10,
+    "grid": [
+      "FATWA#HIDE",
+      "EMAIL#ANIS",
+      "MAGNIFICAT",
+      "ENS##IKON#",
+      "####AJUGA#",
+      "#APPUI####",
+      "#ROLL##DAK",
+      "GREENSBORO",
+      "IAMB#KUTCH",
+      "NYSE#IDEAL"
+    ],
+    "rebus": {},
+    "clues": {
+      "across": [
+        {
+          "number": 1,
+          "text": "a ruling on a point of Islamic law that is given by a recognized authority"
+        },
+        {
+          "number": 6,
+          "text": "the dressed skin of an animal (especially a large animal)"
+        },
+        {
+          "number": 10,
+          "text": "(computer science) a system of world-wide electronic communication in which a computer user can compose a message at one terminal that can be regenerated at the recipient's terminal when the recipient logs in"
+        },
+        {
+          "number": 11,
+          "text": "Plural. black tropical American cuckoo"
+        },
+        {
+          "number": 12,
+          "text": "(Luke) the canticle of the Virgin Mary (from Luke 1:46 beginning ‘Magnificat anima mea Dominum’)"
+        },
+        {
+          "number": 14,
+          "text": "Entity, being, or existence; an actually existing being; also, God, as the Being of Beings."
+        },
+        {
+          "number": 15,
+          "text": "a visual representation (of an object or scene or person or abstraction) produced on a surface"
+        },
+        {
+          "number": 16,
+          "text": "bugle"
+        },
+        {
+          "number": 17,
+          "text": "A support or supporter; a stay; a prop."
+        },
+        {
+          "number": 20,
+          "text": "rotary motion of an object around its own axis"
+        },
+        {
+          "number": 21,
+          "text": "East Indian tree bearing a profusion of intense vermilion velvet-textured blooms and yielding a yellow dye"
+        },
+        {
+          "number": 24,
+          "text": "a city of north central North Carolina, the city with the third-largest population in North Carolina"
+        },
+        {
+          "number": 27,
+          "text": "a metrical unit with unstressed-stressed syllables"
+        },
+        {
+          "number": 28,
+          "text": "tannin extract derived from any of several mangrove barks of Pacific areas"
+        },
+        {
+          "number": 29,
+          "text": "a stock exchange in New York, located at 11 Wall Street"
+        },
+        {
+          "number": 30,
+          "text": "conforming to an ultimate standard of perfection or excellence; embodying an ideal"
+        }
+      ],
+      "down": [
+        {
+          "number": 1,
+          "text": "A woman."
+        },
+        {
+          "number": 2,
+          "text": "the Israeli military intelligence which produces comprehensive national intelligence briefings for the prime minister and the cabinet"
+        },
+        {
+          "number": 3,
+          "text": "Plural. a label written or printed on paper, cardboard, or plastic that is attached to something to indicate its owner, nature, price, etc."
+        },
+        {
+          "number": 4,
+          "text": "a victory (as in a race or other competition)"
+        },
+        {
+          "number": 5,
+          "text": "United States prizefighter who won the world heavyweight championship three times (born in 1942)"
+        },
+        {
+          "number": 6,
+          "text": "an epigrammatic Japanese verse form of three short lines"
+        },
+        {
+          "number": 7,
+          "text": "Incognito."
+        },
+        {
+          "number": 8,
+          "text": "English aristocrat who was the first wife of Prince Charles; her death in an automobile accident in Paris produced intense national mourning (1961-1997)"
+        },
+        {
+          "number": 9,
+          "text": "standard time in the 5th time zone west of Greenwich, reckoned at the 75th meridian; used in the eastern United States"
+        },
+        {
+          "number": 13,
+          "text": "an independent state within the British Commonwealth located on the Fiji Islands"
+        },
+        {
+          "number": 16,
+          "text": "An ell. [Obs.] See Aune."
+        },
+        {
+          "number": 17,
+          "text": "an orderly arrangement"
+        },
+        {
+          "number": 18,
+          "text": "Plural. a composition written in metrical feet forming rhythmical lines"
+        },
+        {
+          "number": 19,
+          "text": "a military trainee (as at a military academy)"
+        },
+        {
+          "number": 21,
+          "text": "be foolish or senile due to old age"
+        },
+        {
+          "number": 22,
+          "text": "type genus of the family Arcidae: ark shells and blood clams"
+        },
+        {
+          "number": 23,
+          "text": "a cosmetic preparation used by women in Egypt and Arabia to darken the edges of their eyelids"
+        },
+        {
+          "number": 24,
+          "text": "strong liquor flavored with juniper berries"
+        },
+        {
+          "number": 25,
+          "text": "narrow wood or metal or plastic runners used in pairs for gliding over snow"
+        },
+        {
+          "number": 26,
+          "text": "a partially opened flower"
+        }
+      ]
+    }
+  },
+  "thesaurus": {
+    "senses": [
+      {
+        "gloss": "A suffix used to form the superlative of adjectives and adverbs; as, smoothest; earl(y)iest.",
+        "label": "",
+        "lemmas": [
+          "est"
+        ],
+        "rank": 63
+      },
+      {
+        "gloss": "the Israeli military intelligence which produces comprehensive national intelligence briefings for the prime minister and the cabinet",
+        "label": "noun",
+        "lemmas": [
+          "aman",
+          "amans"
+        ],
+        "rank": 693
+      },
+      {
+        "gloss": "win something through one's efforts",
+        "label": "verb",
+        "lemmas": [
+          "acquire",
+          "gain",
+          "win"
+        ],
+        "rank": 3899
+      },
+      {
+        "gloss": "obtain advantages, such as points, etc.",
+        "label": "verb",
+        "lemmas": [
+          "advance",
+          "gain",
+          "win"
+        ],
+        "rank": 5932
+      },
+      {
+        "gloss": "bugle",
+        "label": "noun",
+        "lemmas": [
+          "ajuga",
+          "ajugas"
+        ],
+        "rank": 8535
+      },
+      {
+        "gloss": "United States prizefighter who won the world heavyweight championship three times (born in 1942)",
+        "label": "noun",
+        "lemmas": [
+          "ali",
+          "alis"
+        ],
+        "rank": 9515
+      },
+      {
+        "gloss": "the fourth caliph of Islam who is considered to be the first caliph by Shiites; he was a cousin and son-in-law of Muhammad; after his assassination Islam was divided into Shiite and Sunnite sects",
+        "label": "noun",
+        "lemmas": [
+          "ali"
+        ],
+        "rank": 9516
+      },
+      {
+        "gloss": "align oneself with a group or a way of thinking",
+        "label": "verb",
+        "lemmas": [
+          "align",
+          "array"
+        ],
+        "rank": 9618
+      },
+      {
+        "gloss": "black tropical American cuckoo",
+        "label": "noun",
+        "lemmas": [
+          "ani",
+          "anis"
+        ],
+        "rank": 14220
+      },
+      {
+        "gloss": "model of excellence or perfection of a kind; one having no equal",
+        "label": "noun",
+        "lemmas": [
+          "apotheosis",
+          "apotheosises",
+          "ideal",
+          "nonesuch",
+          "nonesuches",
+          "nonpareil",
+          "nonsuch",
+          "nonsuches",
+          "paragon",
+          "saint"
+        ],
+        "rank": 17093
+      },
+      {
+        "gloss": "A support or supporter; a stay; a prop.",
+        "label": "noun",
+        "lemmas": [
+          "appui"
+        ],
+        "rank": 17936
+      },
+      {
+        "gloss": "type genus of the family Arcidae: ark shells and blood clams",
+        "label": "noun",
+        "lemmas": [
+          "arca",
+          "arcas"
+        ],
+        "rank": 18532
+      },
+      {
+        "gloss": "Order; a regular and imposing arrangement; disposition in regular lines; hence, order of battle; as, drawn up in battle array.",
+        "label": "noun",
+        "lemmas": [
+          "array"
+        ],
+        "rank": 19993
+      },
+      {
+        "gloss": "The whole body of persons thus placed in order; an orderly collection; hence, a body of soldiers.",
+        "label": "noun",
+        "lemmas": [
+          "array"
+        ],
+        "rank": 19994
+      },
+      {
+        "gloss": "An imposing series of things.",
+        "label": "noun",
+        "lemmas": [
+          "array"
+        ],
+        "rank": 19995
+      },
+      {
+        "gloss": "Dress; garments disposed in order upon the person; rich or beautiful apparel.",
+        "label": "noun",
+        "lemmas": [
+          "array"
+        ],
+        "rank": 19996
+      },
+      {
+        "gloss": "A ranking or setting forth in order, by the proper officer, of a jury as impaneled in a cause.",
+        "label": "noun",
+        "lemmas": [
+          "array"
+        ],
+        "rank": 19997
+      },
+      {
+        "gloss": "The panel itself.",
+        "label": "noun",
+        "lemmas": [
+          "array"
+        ],
+        "rank": 19998
+      },
+      {
+        "gloss": "The whole body of jurors summoned to attend the court.",
+        "label": "noun",
+        "lemmas": [
+          "array"
+        ],
+        "rank": 19999
+      },
+      {
+        "gloss": "To place or dispose in order, as troops for battle; to marshal.",
+        "label": "noun",
+        "lemmas": [
+          "array"
+        ],
+        "rank": 20000
+      },
+      {
+        "gloss": "To deck or dress; to adorn with dress; to cloth to envelop; -- applied esp. to dress of a splendid kind.",
+        "label": "noun",
+        "lemmas": [
+          "array"
+        ],
+        "rank": 20001
+      },
+      {
+        "gloss": "To set in order, as a jury, for the trial of a cause; that is, to call them man by man.",
+        "label": "noun",
+        "lemmas": [
+          "array"
+        ],
+        "rank": 20002
+      },
+      {
+        "gloss": "an orderly arrangement",
+        "label": "noun",
+        "lemmas": [
+          "array",
+          "arrays"
+        ],
+        "rank": 20003
+      },
+      {
+        "gloss": "an impressive display",
+        "label": "noun",
+        "lemmas": [
+          "array"
+        ],
+        "rank": 20004
+      },
+      {
+        "gloss": "especially fine or decorative clothing",
+        "label": "noun",
+        "lemmas": [
+          "array",
+          "raiment",
+          "raiments",
+          "regalia"
+        ],
+        "rank": 20005
+      },
+      {
+        "gloss": "an arrangement of aerials spaced to give desired directional characteristics",
+        "label": "noun",
+        "lemmas": [
+          "array"
+        ],
+        "rank": 20006
+      },
+      {
+        "gloss": "lay out orderly or logically in a line or as if in a line",
+        "label": "verb",
+        "lemmas": [
+          "array",
+          "range"
+        ],
+        "rank": 20007
+      },
+      {
+        "gloss": "An ell. [Obs.] See Aune.",
+        "label": "noun",
+        "lemmas": [
+          "auln"
+        ],
+        "rank": 24161
+      },
+      {
+        "gloss": "rotary motion of an object around its own axis",
+        "label": "noun",
+        "lemmas": [
+          "roll",
+          "rolles",
+          "rolls"
+        ],
+        "rank": 25597
+      },
+      {
+        "gloss": "a roll of currency notes (often taken as the resources of a person or business etc.)",
+        "label": "noun",
+        "lemmas": [
+          "bankroll",
+          "bankrolls",
+          "roll"
+        ],
+        "rank": 28122
+      },
+      {
+        "gloss": "a stock exchange in New York, located at 11 Wall Street",
+        "label": "noun",
+        "lemmas": [
+          "nyse",
+          "nyses"
+        ],
+        "rank": 34781
+      },
+      {
+        "gloss": "make undecipherable or imperceptible by obscuring or concealing",
+        "label": "verb",
+        "lemmas": [
+          "hide",
+          "obliterate",
+          "obscure",
+          "veil"
+        ],
+        "rank": 38373
+      },
+      {
+        "gloss": "the act of rolling something (as the ball in bowling)",
+        "label": "noun",
+        "lemmas": [
+          "bowl",
+          "roll"
+        ],
+        "rank": 41965
+      },
+      {
+        "gloss": "attain success or reach a desired goal",
+        "label": "verb",
+        "lemmas": [
+          "succeed",
+          "win"
+        ],
+        "rank": 44330
+      },
+      {
+        "gloss": "A small protuberance on the stem or branches of a plant, containing the rudiments of future leaves, flowers, or stems; an undeveloped branch or flower.",
+        "label": "noun",
+        "lemmas": [
+          "bud"
+        ],
+        "rank": 45909
+      },
+      {
+        "gloss": "A small protuberance on certain low forms of animals and vegetables which develops into a new organism, either free or attached. See Hydra.",
+        "label": "noun",
+        "lemmas": [
+          "bud"
+        ],
+        "rank": 45910
+      },
+      {
+        "gloss": "To put forth or produce buds, as a plant; to grow, as a bud does, into a flower or shoot.",
+        "label": "verb",
+        "lemmas": [
+          "bud"
+        ],
+        "rank": 45911
+      },
+      {
+        "gloss": "To begin to grow, or to issue from a stock in the manner of a bud, as a horn.",
+        "label": "verb",
+        "lemmas": [
+          "bud"
+        ],
+        "rank": 45912
+      },
+      {
+        "gloss": "To be like a bud in respect to youth and freshness, or growth and promise; as, a budding virgin.",
+        "label": "verb",
+        "lemmas": [
+          "bud"
+        ],
+        "rank": 45913
+      },
+      {
+        "gloss": "To graft, as a plant with another or into another, by inserting a bud from the one into an opening in the bark of the other, in order to raise, upon the budded stock, fruit different from that which it would naturally bear.",
+        "label": "verb",
+        "lemmas": [
+          "bud"
+        ],
+        "rank": 45914
+      },
+      {
+        "gloss": "a partially opened flower",
+        "label": "noun",
+        "lemmas": [
+          "bud",
+          "buds"
+        ],
+        "rank": 45915
+      },
+      {
+        "gloss": "a swelling on a plant stem consisting of overlapping immature leaves or petals",
+        "label": "noun",
+        "lemmas": [
+          "bud"
+        ],
+        "rank": 45916
+      },
+      {
+        "gloss": "develop buds",
+        "label": "verb",
+        "lemmas": [
+          "bud"
+        ],
+        "rank": 45917
+      },
+      {
+        "gloss": "start to grow or develop",
+        "label": "verb",
+        "lemmas": [
+          "bud"
+        ],
+        "rank": 45918
+      },
+      {
+        "gloss": "small rounded bread either plain or sweet",
+        "label": "noun",
+        "lemmas": [
+          "bun",
+          "roll"
+        ],
+        "rank": 46717
+      },
+      {
+        "gloss": "East Indian tree bearing a profusion of intense vermilion velvet-textured blooms and yielding a yellow dye",
+        "label": "noun",
+        "lemmas": [
+          "dak",
+          "daks",
+          "dhak",
+          "dhaks",
+          "palas"
+        ],
+        "rank": 47861
+      },
+      {
+        "gloss": "a military trainee (as at a military academy)",
+        "label": "noun",
+        "lemmas": [
+          "cadet",
+          "cadets",
+          "plebe"
+        ],
+        "rank": 48872
+      },
+      {
+        "gloss": "the act of throwing dice",
+        "label": "noun",
+        "lemmas": [
+          "cast",
+          "roll"
+        ],
+        "rank": 54450
+      },
+      {
+        "gloss": "move about aimlessly or without any destination, often in search of food or employment",
+        "label": "verb",
+        "lemmas": [
+          "cast",
+          "drift",
+          "ramble",
+          "range",
+          "roam",
+          "roams",
+          "roll",
+          "rove",
+          "roves",
+          "stray",
+          "swan",
+          "tramp",
+          "vagabond",
+          "wander"
+        ],
+        "rank": 54458
+      },
+      {
+        "gloss": "a round shape formed by a series of concentric circles (as formed by leaves or flower petals)",
+        "label": "noun",
+        "lemmas": [
+          "coil",
+          "curl",
+          "curlicue",
+          "curlicues",
+          "gyre",
+          "gyres",
+          "ringlet",
+          "ringlets",
+          "roll",
+          "scroll",
+          "scrolls",
+          "whorl",
+          "whorls"
+        ],
+        "rank": 67792
+      },
+      {
+        "gloss": "prevent from being seen or discovered",
+        "label": "verb",
+        "lemmas": [
+          "conceal",
+          "hide"
+        ],
+        "rank": 71645
+      },
+      {
+        "gloss": "a machine that separates the seeds from raw cotton fibers",
+        "label": "noun",
+        "lemmas": [
+          "gin"
+        ],
+        "rank": 78549
+      },
+      {
+        "gloss": "cover as if with a shroud",
+        "label": "verb",
+        "lemmas": [
+          "cover",
+          "enshroud",
+          "hide",
+          "shroud"
+        ],
+        "rank": 79661
+      },
+      {
+        "gloss": "tannin extract derived from any of several mangrove barks of Pacific areas",
+        "label": "noun",
+        "lemmas": [
+          "cutch",
+          "cutches",
+          "kutch"
+        ],
+        "rank": 85119
+      },
+      {
+        "gloss": "Post; mail; also, the mail or postal arrangements; -- spelt also dawk, and dauk.",
+        "label": "noun",
+        "lemmas": [
+          "dak"
+        ],
+        "rank": 86344
+      },
+      {
+        "gloss": "The daughter of Jupiter and Latona; a virgin goddess who presided over hunting, chastity, and marriage; -- identified with the Greek goddess Artemis.",
+        "label": "noun",
+        "lemmas": [
+          "diana"
+        ],
+        "rank": 95060
+      },
+      {
+        "gloss": "English aristocrat who was the first wife of Prince Charles; her death in an automobile accident in Paris produced intense national mourning (1961-1997)",
+        "label": "noun",
+        "lemmas": [
+          "diana",
+          "dianas"
+        ],
+        "rank": 95061
+      },
+      {
+        "gloss": "(Roman mythology) virgin goddess of the hunt and the Moon; counterpart of Greek Artemis",
+        "label": "noun",
+        "lemmas": [
+          "diana"
+        ],
+        "rank": 95062
+      },
+      {
+        "gloss": "A marriage portion. [Obs.] See 1st Dot, n.",
+        "label": "noun",
+        "lemmas": [
+          "dote"
+        ],
+        "rank": 103040
+      },
+      {
+        "gloss": "Natural endowments.",
+        "label": "noun",
+        "lemmas": [
+          "dote"
+        ],
+        "rank": 103041
+      },
+      {
+        "gloss": "To act foolishly.",
+        "label": "verb",
+        "lemmas": [
+          "dote"
+        ],
+        "rank": 103042
+      },
+      {
+        "gloss": "To be weak-minded, silly, or idiotic; to have the intellect impaired, especially by age, so that the mind wanders or wavers; to drivel.",
+        "label": "verb",
+        "lemmas": [
+          "dote"
+        ],
+        "rank": 103043
+      },
+      {
+        "gloss": "To be excessively or foolishly fond; to love to excess; to be weakly affectionate; -- with on or upon; as, the mother dotes on her child.",
+        "label": "verb",
+        "lemmas": [
+          "dote"
+        ],
+        "rank": 103044
+      },
+      {
+        "gloss": "An imbecile; a dotard.",
+        "label": "noun",
+        "lemmas": [
+          "dote"
+        ],
+        "rank": 103045
+      },
+      {
+        "gloss": "be foolish or senile due to old age",
+        "label": "verb",
+        "lemmas": [
+          "dote"
+        ],
+        "rank": 103046
+      },
+      {
+        "gloss": "shower with love; show excessive affection for",
+        "label": "verb",
+        "lemmas": [
+          "dote"
+        ],
+        "rank": 103047
+      },
+      {
+        "gloss": "the sound of a drum (especially a snare drum) beaten rapidly and continuously",
+        "label": "noun",
+        "lemmas": [
+          "paradiddle",
+          "paradiddles",
+          "roll"
+        ],
+        "rank": 105760
+      },
+      {
+        "gloss": "(computer science) a system of world-wide electronic communication in which a computer user can compose a message at one terminal that can be regenerated at the recipient's terminal when the recipient logs in",
+        "label": "noun",
+        "lemmas": [
+          "email",
+          "emails"
+        ],
+        "rank": 107417
+      },
+      {
+        "gloss": "a message sent over the internet via the email system",
+        "label": "noun",
+        "lemmas": [
+          "email"
+        ],
+        "rank": 107418
+      },
+      {
+        "gloss": "an identifier that a person uses as their identity to communicate on the email system",
+        "label": "noun",
+        "lemmas": [
+          "email"
+        ],
+        "rank": 107419
+      },
+      {
+        "gloss": "communicate electronically on the computer",
+        "label": "verb",
+        "lemmas": [
+          "email",
+          "netmail"
+        ],
+        "rank": 107420
+      },
+      {
+        "gloss": "acquire or deserve by one's efforts or actions",
+        "label": "verb",
+        "lemmas": [
+          "earn",
+          "garner",
+          "win"
+        ],
+        "rank": 107644
+      },
+      {
+        "gloss": "standard time in the 5th time zone west of Greenwich, reckoned at the 75th meridian; used in the eastern United States",
+        "label": "noun",
+        "lemmas": [
+          "est",
+          "estes",
+          "ests"
+        ],
+        "rank": 108016
+      },
+      {
+        "gloss": "Entity, being, or existence; an actually existing being; also, God, as the Being of Beings.",
+        "label": "noun",
+        "lemmas": [
+          "ens"
+        ],
+        "rank": 114298
+      },
+      {
+        "gloss": "Something supposed to condense within itself all the virtues and qualities of a substance from which it is extracted; essence.",
+        "label": "noun",
+        "lemmas": [
+          "ens"
+        ],
+        "rank": 114299
+      },
+      {
+        "gloss": "East.",
+        "label": "noun",
+        "lemmas": [
+          "est"
+        ],
+        "rank": 117387
+      },
+      {
+        "gloss": "a ruling on a point of Islamic law that is given by a recognized authority",
+        "label": "noun",
+        "lemmas": [
+          "fatwa",
+          "fatwas"
+        ],
+        "rank": 125993
+      },
+      {
+        "gloss": "the dressed skin of an animal (especially a large animal)",
+        "label": "noun",
+        "lemmas": [
+          "fell",
+          "hide",
+          "hides"
+        ],
+        "rank": 126924
+      },
+      {
+        "gloss": "A woman.",
+        "label": "noun",
+        "lemmas": [
+          "feme",
+          "femes"
+        ],
+        "rank": 127094
+      },
+      {
+        "gloss": "an independent state within the British Commonwealth located on the Fiji Islands",
+        "label": "noun",
+        "lemmas": [
+          "fiji"
+        ],
+        "rank": 128672
+      },
+      {
+        "gloss": "move in a wavy pattern or with a rising and falling motion",
+        "label": "verb",
+        "lemmas": [
+          "flap",
+          "roll",
+          "undulate",
+          "wave"
+        ],
+        "rank": 130948
+      },
+      {
+        "gloss": "Against; near by; towards; as, gin night.",
+        "label": "noun",
+        "lemmas": [
+          "gin"
+        ],
+        "rank": 148154
+      },
+      {
+        "gloss": "If.",
+        "label": "conjunction",
+        "lemmas": [
+          "gin"
+        ],
+        "rank": 148155
+      },
+      {
+        "gloss": "To begin; -- often followed by an infinitive without to; as, gan tell. See Gan.",
+        "label": "verb",
+        "lemmas": [
+          "gin"
+        ],
+        "rank": 148156
+      },
+      {
+        "gloss": "A strong alcoholic liquor, distilled from rye and barley, and flavored with juniper berries; -- also called Hollands and Holland gin, because originally, and still very extensively, manufactured in Holland. Common gin is usually flavored with turpentine.",
+        "label": "noun",
+        "lemmas": [
+          "gin"
+        ],
+        "rank": 148157
+      },
+      {
+        "gloss": "Contrivance; artifice; a trap; a snare.",
+        "label": "noun",
+        "lemmas": [
+          "gin"
+        ],
+        "rank": 148158
+      },
+      {
+        "gloss": "A machine for raising or moving heavy weights, consisting of a tripod formed of poles united at the top, with a windlass, pulleys, ropes, etc.",
+        "label": "noun",
+        "lemmas": [
+          "gin"
+        ],
+        "rank": 148159
+      },
+      {
+        "gloss": "A hoisting drum, usually vertical; a whim.",
+        "label": "noun",
+        "lemmas": [
+          "gin"
+        ],
+        "rank": 148160
+      },
+      {
+        "gloss": "A machine for separating the seeds from cotton; a cotton gin.",
+        "label": "noun",
+        "lemmas": [
+          "gin"
+        ],
+        "rank": 148161
+      },
+      {
+        "gloss": "To catch in a trap.",
+        "label": "verb",
+        "lemmas": [
+          "gin"
+        ],
+        "rank": 148162
+      },
+      {
+        "gloss": "To clear of seeds by a machine; as, to gin cotton.",
+        "label": "verb",
+        "lemmas": [
+          "gin"
+        ],
+        "rank": 148163
+      },
+      {
+        "gloss": "strong liquor flavored with juniper berries",
+        "label": "noun",
+        "lemmas": [
+          "gin",
+          "gins"
+        ],
+        "rank": 148164
+      },
+      {
+        "gloss": "a trap for birds or small mammals; often has a slip noose",
+        "label": "noun",
+        "lemmas": [
+          "gin",
+          "noose",
+          "nooses",
+          "snare"
+        ],
+        "rank": 148165
+      },
+      {
+        "gloss": "a form of rummy in which a player can go out if the cards remaining in their hand total less than 10 points",
+        "label": "noun",
+        "lemmas": [
+          "gin"
+        ],
+        "rank": 148167
+      },
+      {
+        "gloss": "separate the seeds from (cotton) with a cotton gin",
+        "label": "verb",
+        "lemmas": [
+          "gin"
+        ],
+        "rank": 148168
+      },
+      {
+        "gloss": "trap with a snare",
+        "label": "verb",
+        "lemmas": [
+          "gin"
+        ],
+        "rank": 148169
+      },
+      {
+        "gloss": "a city of north central North Carolina, the city with the third-largest population in North Carolina",
+        "label": "noun",
+        "lemmas": [
+          "greensboro"
+        ],
+        "rank": 153544
+      },
+      {
+        "gloss": "an epigrammatic Japanese verse form of three short lines",
+        "label": "noun",
+        "lemmas": [
+          "haiku",
+          "haikus"
+        ],
+        "rank": 156833
+      },
+      {
+        "gloss": "To conceal, or withdraw from sight; to put out of view; to secrete.",
+        "label": "verb",
+        "lemmas": [
+          "hide"
+        ],
+        "rank": 163389
+      },
+      {
+        "gloss": "To withhold from knowledge; to keep secret; to refrain from avowing or confessing.",
+        "label": "verb",
+        "lemmas": [
+          "hide"
+        ],
+        "rank": 163390
+      },
+      {
+        "gloss": "To remove from danger; to shelter.",
+        "label": "verb",
+        "lemmas": [
+          "hide"
+        ],
+        "rank": 163391
+      },
+      {
+        "gloss": "To lie concealed; to keep one's self out of view; to be withdrawn from sight or observation.",
+        "label": "verb",
+        "lemmas": [
+          "hide"
+        ],
+        "rank": 163392
+      },
+      {
+        "gloss": "An abode or dwelling.",
+        "label": "noun",
+        "lemmas": [
+          "hide"
+        ],
+        "rank": 163393
+      },
+      {
+        "gloss": "A measure of land, common in Domesday Book and old English charters, the quantity of which is not well ascertained, but has been differently estimated at 80, 100, and 120 acres.",
+        "label": "noun",
+        "lemmas": [
+          "hide"
+        ],
+        "rank": 163394
+      },
+      {
+        "gloss": "The skin of an animal, either raw or dressed; -- generally applied to the undressed skins of the larger domestic animals, as oxen, horses, etc.",
+        "label": "noun",
+        "lemmas": [
+          "hide"
+        ],
+        "rank": 163395
+      },
+      {
+        "gloss": "The human skin; -- so called in contempt.",
+        "label": "noun",
+        "lemmas": [
+          "hide"
+        ],
+        "rank": 163396
+      },
+      {
+        "gloss": "To flog; to whip.",
+        "label": "verb",
+        "lemmas": [
+          "hide"
+        ],
+        "rank": 163397
+      },
+      {
+        "gloss": "body covering of a living animal",
+        "label": "noun",
+        "lemmas": [
+          "hide",
+          "pelt",
+          "skin"
+        ],
+        "rank": 163399
+      },
+      {
+        "gloss": "be or go into hiding; keep out of sight, as for protection and safety",
+        "label": "verb",
+        "lemmas": [
+          "hide"
+        ],
+        "rank": 163401
+      },
+      {
+        "gloss": "sell something to or obtain something from by energetic and especially underhanded activity",
+        "label": "verb",
+        "lemmas": [
+          "hustle",
+          "pluck",
+          "roll"
+        ],
+        "rank": 169099
+      },
+      {
+        "gloss": "An iambus or iambic.",
+        "label": "noun",
+        "lemmas": [
+          "iamb"
+        ],
+        "rank": 170669
+      },
+      {
+        "gloss": "a metrical unit with unstressed-stressed syllables",
+        "label": "noun",
+        "lemmas": [
+          "iamb",
+          "iambs",
+          "iambus"
+        ],
+        "rank": 170670
+      },
+      {
+        "gloss": "a visual representation (of an object or scene or person or abstraction) produced on a surface",
+        "label": "noun",
+        "lemmas": [
+          "icon",
+          "ikon",
+          "ikons",
+          "image",
+          "picture",
+          "picturees",
+          "pictures"
+        ],
+        "rank": 170982
+      },
+      {
+        "gloss": "a conventional religious painting in oil on a small wooden panel; venerated in the Eastern Church",
+        "label": "noun",
+        "lemmas": [
+          "icon",
+          "ikon"
+        ],
+        "rank": 170983
+      },
+      {
+        "gloss": "Existing in idea or thought; conceptional; intellectual; mental; as, ideal knowledge.",
+        "label": "adjective",
+        "lemmas": [
+          "ideal"
+        ],
+        "rank": 171096
+      },
+      {
+        "gloss": "Reaching an imaginary standard of excellence; fit for a model; faultless; as, ideal beauty.",
+        "label": "adjective",
+        "lemmas": [
+          "ideal"
+        ],
+        "rank": 171097
+      },
+      {
+        "gloss": "Existing in fancy or imagination only; visionary; unreal.",
+        "label": "adjective",
+        "lemmas": [
+          "ideal"
+        ],
+        "rank": 171098
+      },
+      {
+        "gloss": "Teaching the doctrine of idealism; as, the ideal theory or philosophy.",
+        "label": "adjective",
+        "lemmas": [
+          "ideal"
+        ],
+        "rank": 171099
+      },
+      {
+        "gloss": "Imaginary.",
+        "label": "adjective",
+        "lemmas": [
+          "ideal"
+        ],
+        "rank": 171100
+      },
+      {
+        "gloss": "A mental conception regarded as a standard of perfection; a model of excellence, beauty, etc.",
+        "label": "noun",
+        "lemmas": [
+          "ideal"
+        ],
+        "rank": 171101
+      },
+      {
+        "gloss": "conforming to an ultimate standard of perfection or excellence; embodying an ideal",
+        "label": "adjective",
+        "lemmas": [
+          "ideal",
+          "ideals"
+        ],
+        "rank": 171102
+      },
+      {
+        "gloss": "constituting or existing only in the form of an idea or mental image or conception",
+        "label": "adjective",
+        "lemmas": [
+          "ideal"
+        ],
+        "rank": 171103
+      },
+      {
+        "gloss": "of or relating to the philosophical doctrine of the reality of ideas",
+        "label": "adjective",
+        "lemmas": [
+          "ideal",
+          "idealistic"
+        ],
+        "rank": 171104
+      },
+      {
+        "gloss": "the idea of something that is perfect; something that one hopes to attain",
+        "label": "noun",
+        "lemmas": [
+          "ideal"
+        ],
+        "rank": 171105
+      },
+      {
+        "gloss": "Incognito.",
+        "label": "adverb",
+        "lemmas": [
+          "incog"
+        ],
+        "rank": 175226
+      },
+      {
+        "gloss": "A mixture of soot and other ingredients, used by Egyptian and other Eastern women to darken the edges of the eyelids.",
+        "label": "noun",
+        "lemmas": [
+          "kohl"
+        ],
+        "rank": 191828
+      },
+      {
+        "gloss": "a cosmetic preparation used by women in Egypt and Arabia to darken the edges of their eyelids",
+        "label": "noun",
+        "lemmas": [
+          "kohl",
+          "kohls"
+        ],
+        "rank": 191829
+      },
+      {
+        "gloss": "The packet of vellum leaves in which the gold is first beaten into thin sheets.",
+        "label": "noun",
+        "lemmas": [
+          "kutch"
+        ],
+        "rank": 192198
+      },
+      {
+        "gloss": "See Catechu.",
+        "label": "noun",
+        "lemmas": [
+          "kutch"
+        ],
+        "rank": 192199
+      },
+      {
+        "gloss": "The song of the Virgin Mary, Luke i. 46; -- so called because it commences with this word in the Vulgate.",
+        "label": "noun",
+        "lemmas": [
+          "magnificat"
+        ],
+        "rank": 206988
+      },
+      {
+        "gloss": "(Luke) the canticle of the Virgin Mary (from Luke 1:46 beginning ‘Magnificat anima mea Dominum’)",
+        "label": "noun",
+        "lemmas": [
+          "magnificat",
+          "magnificats"
+        ],
+        "rank": 206989
+      },
+      {
+        "gloss": "a deep prolonged sound (as of thunder or large bells)",
+        "label": "noun",
+        "lemmas": [
+          "peal",
+          "peales",
+          "pealing",
+          "peals",
+          "roll",
+          "rolling"
+        ],
+        "rank": 249230
+      },
+      {
+        "gloss": "The common people; the mob.",
+        "label": "noun",
+        "lemmas": [
+          "plebe"
+        ],
+        "rank": 259291
+      },
+      {
+        "gloss": "A member of the lowest class in the military academy at West Point.",
+        "label": "noun",
+        "lemmas": [
+          "plebe"
+        ],
+        "rank": 259292
+      },
+      {
+        "gloss": "a composition written in metrical feet forming rhythmical lines",
+        "label": "noun",
+        "lemmas": [
+          "poem",
+          "poems"
+        ],
+        "rank": 260722
+      },
+      {
+        "gloss": "something won (especially money)",
+        "label": "noun",
+        "lemmas": [
+          "profits",
+          "win",
+          "winnings"
+        ],
+        "rank": 269481
+      },
+      {
+        "gloss": "cause to move by turning over or in a circular manner of as if on an axis",
+        "label": "verb",
+        "lemmas": [
+          "revolve",
+          "roll"
+        ],
+        "rank": 289365
+      },
+      {
+        "gloss": "To cause to revolve by turning over and over; to move by turning on an axis; to impel forward by causing to turn over and over on a supporting surface; as, to roll a wheel, a ball, or a barrel.",
+        "label": "noun",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292543
+      },
+      {
+        "gloss": "To wrap round on itself; to form into a spherical or cylindrical body by causing to turn over and over; as, to roll a sheet of paper; to roll parchment; to roll clay or putty into a ball.",
+        "label": "noun",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292544
+      },
+      {
+        "gloss": "To bind or involve by winding, as in a bandage; to inwrap; -- often with up; as, to roll up a parcel.",
+        "label": "noun",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292545
+      },
+      {
+        "gloss": "To drive or impel forward with an easy motion, as of rolling; as, a river rolls its waters to the ocean.",
+        "label": "noun",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292546
+      },
+      {
+        "gloss": "To utter copiously, esp. with sounding words; to utter with a deep sound; -- often with forth, or out; as, to roll forth some one's praises; to roll out sentences.",
+        "label": "noun",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292547
+      },
+      {
+        "gloss": "To press or level with a roller; to spread or form with a roll, roller, or rollers; as, to roll a field; to roll paste; to roll steel rails, etc.",
+        "label": "noun",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292548
+      },
+      {
+        "gloss": "To move, or cause to be moved, upon, or by means of, rollers or small wheels.",
+        "label": "noun",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292549
+      },
+      {
+        "gloss": "To beat with rapid, continuous strokes, as a drum; to sound a roll upon.",
+        "label": "noun",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292550
+      },
+      {
+        "gloss": "To apply (one line or surface) to another without slipping; to bring all the parts of (one line or surface) into successive contact with another, in suck manner that at every instant the parts that have been in contact are equal.",
+        "label": "noun",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292551
+      },
+      {
+        "gloss": "To turn over in one's mind; to revolve.",
+        "label": "noun",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292552
+      },
+      {
+        "gloss": "To move, as a curved object may, along a surface by rotation without sliding; to revolve upon an axis; to turn over and over; as, a ball or wheel rolls on the earth; a body rolls on an inclined plane.",
+        "label": "verb",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292553
+      },
+      {
+        "gloss": "To move on wheels; as, the carriage rolls along the street.",
+        "label": "verb",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292554
+      },
+      {
+        "gloss": "To be wound or formed into a cylinder or ball; as, the cloth rolls unevenly; the snow rolls well.",
+        "label": "verb",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292555
+      },
+      {
+        "gloss": "To fall or tumble; -- with over; as, a stream rolls over a precipice.",
+        "label": "verb",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292556
+      },
+      {
+        "gloss": "To perform a periodical revolution; to move onward as with a revolution; as, the rolling year; ages roll away.",
+        "label": "verb",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292557
+      },
+      {
+        "gloss": "To turn; to move circularly.",
+        "label": "verb",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292558
+      },
+      {
+        "gloss": "To move, as waves or billows, with alternate swell and depression.",
+        "label": "verb",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292559
+      },
+      {
+        "gloss": "To incline first to one side, then to the other; to rock; as, there is a great difference in ships about rolling; in a general semse, to be tossed about.",
+        "label": "verb",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292560
+      },
+      {
+        "gloss": "To turn over, or from side to side, while lying down; to wallow; as, a horse rolls.",
+        "label": "verb",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292561
+      },
+      {
+        "gloss": "To spread under a roller or rolling-pin; as, the paste rolls well.",
+        "label": "verb",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292562
+      },
+      {
+        "gloss": "To beat a drum with strokes so rapid that they can scarcely be distinguished by the ear.",
+        "label": "verb",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292563
+      },
+      {
+        "gloss": "To make a loud or heavy rumbling noise; as, the thunder rolls.",
+        "label": "verb",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292564
+      },
+      {
+        "gloss": "The act of rolling, or state of being rolled; as, the roll of a ball; the roll of waves.",
+        "label": "verb",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292565
+      },
+      {
+        "gloss": "That which rolls; a roller.",
+        "label": "verb",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292566
+      },
+      {
+        "gloss": "A heavy cylinder used to break clods.",
+        "label": "verb",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292567
+      },
+      {
+        "gloss": "One of a set of revolving cylinders, or rollers, between which metal is pressed, formed, or smoothed, as in a rolling mill; as, to pass rails through the rolls.",
+        "label": "verb",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292568
+      },
+      {
+        "gloss": "That which is rolled up; as, a roll of fat, of wool, paper, cloth, etc.",
+        "label": "verb",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292569
+      },
+      {
+        "gloss": "A document written on a piece of parchment, paper, or other materials which may be rolled up; a scroll.",
+        "label": "verb",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292570
+      },
+      {
+        "gloss": "Hence, an official or public document; a register; a record; also, a catalogue; a list.",
+        "label": "verb",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292571
+      },
+      {
+        "gloss": "A quantity of cloth wound into a cylindrical form; as, a roll of carpeting; a roll of ribbon.",
+        "label": "verb",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292572
+      },
+      {
+        "gloss": "A cylindrical twist of tobacco.",
+        "label": "verb",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292573
+      },
+      {
+        "gloss": "A kind of shortened raised biscuit or bread, often rolled or doubled upon itself.",
+        "label": "verb",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292574
+      },
+      {
+        "gloss": "The oscillating movement of a vessel from side to side, in sea way, as distinguished from the alternate rise and fall of bow and stern called pitching.",
+        "label": "verb",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292575
+      },
+      {
+        "gloss": "A heavy, reverberatory sound; as, the roll of cannon, or of thunder.",
+        "label": "verb",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292576
+      },
+      {
+        "gloss": "The uniform beating of a drum with strokes so rapid as scarcely to be distinguished by the ear.",
+        "label": "verb",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292577
+      },
+      {
+        "gloss": "Part; office; duty; role.",
+        "label": "verb",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292578
+      },
+      {
+        "gloss": "a list of names",
+        "label": "noun",
+        "lemmas": [
+          "roll",
+          "roster",
+          "rosters"
+        ],
+        "rank": 292580
+      },
+      {
+        "gloss": "a long heavy sea wave as it advances towards the shore",
+        "label": "noun",
+        "lemmas": [
+          "roll",
+          "roller"
+        ],
+        "rank": 292581
+      },
+      {
+        "gloss": "photographic film rolled up inside a container to protect it from light",
+        "label": "noun",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292582
+      },
+      {
+        "gloss": "a document that can be rolled up (as for storage)",
+        "label": "noun",
+        "lemmas": [
+          "roll",
+          "scroll"
+        ],
+        "rank": 292588
+      },
+      {
+        "gloss": "anything rolled up in cylindrical form",
+        "label": "noun",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292589
+      },
+      {
+        "gloss": "walking with a swaying gait",
+        "label": "noun",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292591
+      },
+      {
+        "gloss": "a flight maneuver; aircraft rotates about its longitudinal axis without changing direction or losing altitude",
+        "label": "noun",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292592
+      },
+      {
+        "gloss": "move by turning over or rotating",
+        "label": "verb",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292594
+      },
+      {
+        "gloss": "move along on or as if on wheels or a wheeled vehicle",
+        "label": "verb",
+        "lemmas": [
+          "roll",
+          "wheel"
+        ],
+        "rank": 292595
+      },
+      {
+        "gloss": "occur in soft rounded shapes",
+        "label": "verb",
+        "lemmas": [
+          "roll",
+          "undulate"
+        ],
+        "rank": 292596
+      },
+      {
+        "gloss": "flatten or spread with a roller",
+        "label": "verb",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292597
+      },
+      {
+        "gloss": "emit, produce, or utter with a deep prolonged reverberating sound",
+        "label": "verb",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292598
+      },
+      {
+        "gloss": "arrange or coil around",
+        "label": "verb",
+        "lemmas": [
+          "roll",
+          "twine",
+          "wind",
+          "wrap"
+        ],
+        "rank": 292599
+      },
+      {
+        "gloss": "begin operating or running",
+        "label": "verb",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292600
+      },
+      {
+        "gloss": "shape by rolling",
+        "label": "verb",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292601
+      },
+      {
+        "gloss": "execute a roll, in tumbling",
+        "label": "verb",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292602
+      },
+      {
+        "gloss": "move, rock, or sway from side to side",
+        "label": "verb",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292606
+      },
+      {
+        "gloss": "pronounce with a roll, of the phoneme /r/",
+        "label": "verb",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292608
+      },
+      {
+        "gloss": "boil vigorously",
+        "label": "verb",
+        "lemmas": [
+          "roll",
+          "seethe"
+        ],
+        "rank": 292609
+      },
+      {
+        "gloss": "take the shape of a roll or cylinder",
+        "label": "verb",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292610
+      },
+      {
+        "gloss": "show certain properties when being rolled",
+        "label": "verb",
+        "lemmas": [
+          "roll"
+        ],
+        "rank": 292611
+      },
+      {
+        "gloss": "narrow wood or metal or plastic runners used in pairs for gliding over snow",
+        "label": "noun",
+        "lemmas": [
+          "ski",
+          "skis"
+        ],
+        "rank": 315320
+      },
+      {
+        "gloss": "move along on skis",
+        "label": "verb",
+        "lemmas": [
+          "ski"
+        ],
+        "rank": 315321
+      },
+      {
+        "gloss": "a label written or printed on paper, cardboard, or plastic that is attached to something to indicate its owner, nature, price, etc.",
+        "label": "noun",
+        "lemmas": [
+          "tag",
+          "tages",
+          "tags",
+          "ticket"
+        ],
+        "rank": 342405
+      },
+      {
+        "gloss": "To gain by superiority in competition or contest; to obtain by victory over competitors or rivals; as, to win the prize in a gate; to win money; to win a battle, or to win a country.",
+        "label": "adjective",
+        "lemmas": [
+          "win"
+        ],
+        "rank": 382776
+      },
+      {
+        "gloss": "To allure to kindness; to bring to compliance; to gain or obtain, as by solicitation or courtship.",
+        "label": "adjective",
+        "lemmas": [
+          "win"
+        ],
+        "rank": 382777
+      },
+      {
+        "gloss": "To gain over to one's side or party; to obtain the favor, friendship, or support of; to render friendly or approving; as, to win an enemy; to win a jury.",
+        "label": "adjective",
+        "lemmas": [
+          "win"
+        ],
+        "rank": 382778
+      },
+      {
+        "gloss": "To come to by toil or effort; to reach; to overtake.",
+        "label": "adjective",
+        "lemmas": [
+          "win"
+        ],
+        "rank": 382779
+      },
+      {
+        "gloss": "To extract, as ore or coal.",
+        "label": "adjective",
+        "lemmas": [
+          "win"
+        ],
+        "rank": 382780
+      },
+      {
+        "gloss": "To gain the victory; to be successful; to triumph; to prevail.",
+        "label": "verb",
+        "lemmas": [
+          "win"
+        ],
+        "rank": 382781
+      },
+      {
+        "gloss": "a victory (as in a race or other competition)",
+        "label": "noun",
+        "lemmas": [
+          "win",
+          "wines",
+          "wins"
+        ],
+        "rank": 382782
+      },
+      {
+        "gloss": "be the winner in a contest or competition; be victorious",
+        "label": "verb",
+        "lemmas": [
+          "win"
+        ],
+        "rank": 382784
+      }
+    ]
+  }
+}

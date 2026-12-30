@@ -1,0 +1,2148 @@
+{
+  "date": "2027-01-12",
+  "seed": 20270114,
+  "puzzle": {
+    "schemaVersion": 1,
+    "id": "seed-20270114",
+    "title": "",
+    "author": "",
+    "rows": 10,
+    "cols": 10,
+    "grid": [
+      "MANSI#PSAS",
+      "OSMIC#INLA",
+      "JERRYBUILT",
+      "OAS##ESPY#",
+      "####WAVES#",
+      "#AFTER####",
+      "#GIRL##EBS",
+      "SAFETYISLE",
+      "EVEN#EMAIL",
+      "WEST#WOUND"
+    ],
+    "rebus": {},
+    "clues": {
+      "across": [
+        {
+          "number": 1,
+          "text": "a member of a nomadic people of the northern Urals"
+        },
+        {
+          "number": 6,
+          "text": "Plural. a protein manufactured exclusively by the prostate gland; PSA is produced for the ejaculate where it liquifies the semen and allows sperm cells to swim freely; elevated levels of PSA in blood serum are associated with benign prostatic hyperplasia and prostate cancer"
+        },
+        {
+          "number": 10,
+          "text": "Pertaining to, derived from, or containing, osmium; specifically, designating those compounds in which it has a valence higher than in other lower compounds; as, osmic oxide."
+        },
+        {
+          "number": 11,
+          "text": "a radical terrorist group dedicated to the removal of British forces from Northern Ireland and the unification of Ireland"
+        },
+        {
+          "number": 12,
+          "text": "badly or hastily built"
+        },
+        {
+          "number": 14,
+          "text": "an association including most countries in the western hemisphere; created in 1948 to promote military and economic and social and cultural cooperation"
+        },
+        {
+          "number": 15,
+          "text": "catch sight of"
+        },
+        {
+          "number": 16,
+          "text": "Plural. a member of the women's reserve of the United States Navy; originally organized during World War II but now no longer a separate branch"
+        },
+        {
+          "number": 17,
+          "text": "located farther aft"
+        },
+        {
+          "number": 20,
+          "text": "a young female"
+        },
+        {
+          "number": 21,
+          "text": "the compass point that is one point south of due east"
+        },
+        {
+          "number": 24,
+          "text": "a curbed area in a roadway from which traffic is excluded; provides safe area for pedestrians"
+        },
+        {
+          "number": 27,
+          "text": "divisible by two"
+        },
+        {
+          "number": 28,
+          "text": "(computer science) a system of world-wide electronic communication in which a computer user can compose a message at one terminal that can be regenerated at the recipient's terminal when the recipient logs in"
+        },
+        {
+          "number": 29,
+          "text": "the countries of (originally) Europe and (now including) North America and South America"
+        },
+        {
+          "number": 30,
+          "text": "put in a coil"
+        }
+      ],
+      "down": [
+        {
+          "number": 1,
+          "text": "a magic power or magic spell"
+        },
+        {
+          "number": 2,
+          "text": "in the direction of the sea"
+        },
+        {
+          "number": 3,
+          "text": "Plural. resonance of protons to radiation in a magnetic field"
+        },
+        {
+          "number": 4,
+          "text": "a title used before the name of knight or baronet"
+        },
+        {
+          "number": 5,
+          "text": "devoid of warmth and cordiality; expressive of unfriendliness or disdain"
+        },
+        {
+          "number": 6,
+          "text": "Italian pope from 1566 to 1572 who led the reformation of the Roman Catholic Church; he excommunicated Elizabeth I (1504-1572)"
+        },
+        {
+          "number": 7,
+          "text": "Old or New World straight-billed game bird of the sandpiper family; of marshy areas; similar to the woodcocks"
+        },
+        {
+          "number": 8,
+          "text": "Plural. a friendly nation"
+        },
+        {
+          "number": 9,
+          "text": "the seventh and last day of the week; observed as the Sabbath by Jews and some Christians"
+        },
+        {
+          "number": 13,
+          "text": "massive plantigrade carnivorous or omnivorous mammals with long shaggy coats and strong claws"
+        },
+        {
+          "number": 16,
+          "text": "a raised mark on the skin (as produced by the blow of a whip); characteristic of many allergic reactions"
+        },
+        {
+          "number": 17,
+          "text": "tropical American plants with basal rosettes of fibrous sword-shaped leaves and flowers in tall spikes; some cultivated for ornament or for fiber"
+        },
+        {
+          "number": 18,
+          "text": "Plural. a small high-pitched flute similar to a piccolo; has a shrill tone and is used chiefly to accompany drums in a marching band"
+        },
+        {
+          "number": 19,
+          "text": "a river in central England that flows generally northeastward to join with the Ouse River and form the Humber"
+        },
+        {
+          "number": 21,
+          "text": "(Old Testament) the eldest son of Isaac who would have inherited the covenant that God made with Abraham and that Abraham passed on to Isaac; he traded his birthright to his twin brother Jacob for a mess of pottage"
+        },
+        {
+          "number": 22,
+          "text": "To stop; to cease; to desist."
+        },
+        {
+          "number": 23,
+          "text": "Rare; uncommon; unusual."
+        },
+        {
+          "number": 24,
+          "text": "fasten by sewing; do needlework"
+        },
+        {
+          "number": 25,
+          "text": "wood of a yew; especially the durable fine-grained light brown or red wood of the English yew valued for cabinetwork and archery bows"
+        },
+        {
+          "number": 26,
+          "text": "the United Nations agency concerned with international maritime activities"
+        }
+      ]
+    }
+  },
+  "thesaurus": {
+    "senses": [
+      {
+        "gloss": "On the sea; at sea; toward the sea.",
+        "label": "adverb",
+        "lemmas": [
+          "asea"
+        ],
+        "rank": 704
+      },
+      {
+        "gloss": "put up with something or somebody unpleasant",
+        "label": "verb",
+        "lemmas": [
+          "abide",
+          "bear",
+          "brook",
+          "digest",
+          "endure",
+          "stand",
+          "stomach",
+          "suffer",
+          "support",
+          "tolerate"
+        ],
+        "rank": 1206
+      },
+      {
+        "gloss": "take on as one's own the expenses or debts of another person",
+        "label": "verb",
+        "lemmas": [
+          "accept",
+          "assume",
+          "bear"
+        ],
+        "rank": 2595
+      },
+      {
+        "gloss": "behave in a certain manner; show a certain behavior; conduct or comport oneself",
+        "label": "verb",
+        "lemmas": [
+          "acquit",
+          "act",
+          "bear",
+          "behave",
+          "carry",
+          "comport",
+          "conduct",
+          "deport",
+          "do"
+        ],
+        "rank": 3943
+      },
+      {
+        "gloss": "Next; later in time; subsequent; succeeding; as, an after period of life.",
+        "label": "adjective",
+        "lemmas": [
+          "after"
+        ],
+        "rank": 7108
+      },
+      {
+        "gloss": "Hinder; nearer the rear.",
+        "label": "adjective",
+        "lemmas": [
+          "after"
+        ],
+        "rank": 7109
+      },
+      {
+        "gloss": "To ward the stern of the ship; -- applied to any object in the rear part of a vessel; as the after cabin, after hatchway.",
+        "label": "adjective",
+        "lemmas": [
+          "after"
+        ],
+        "rank": 7110
+      },
+      {
+        "gloss": "Behind in place; as, men in line one after another.",
+        "label": "preposition",
+        "lemmas": [
+          "after"
+        ],
+        "rank": 7111
+      },
+      {
+        "gloss": "Below in rank; next to in order.",
+        "label": "preposition",
+        "lemmas": [
+          "after"
+        ],
+        "rank": 7112
+      },
+      {
+        "gloss": "Later in time; subsequent; as, after supper, after three days. It often precedes a clause. Formerly that was interposed between it and the clause.",
+        "label": "preposition",
+        "lemmas": [
+          "after"
+        ],
+        "rank": 7113
+      },
+      {
+        "gloss": "Subsequent to and in consequence of; as, after what you have said, I shall be careful.",
+        "label": "preposition",
+        "lemmas": [
+          "after"
+        ],
+        "rank": 7114
+      },
+      {
+        "gloss": "Subsequent to and notwithstanding; as, after all our advice, you took that course.",
+        "label": "preposition",
+        "lemmas": [
+          "after"
+        ],
+        "rank": 7115
+      },
+      {
+        "gloss": "Moving toward from behind; following, in search of; in pursuit of.",
+        "label": "preposition",
+        "lemmas": [
+          "after"
+        ],
+        "rank": 7116
+      },
+      {
+        "gloss": "Denoting the aim or object; concerning; in relation to; as, to look after workmen; to inquire after a friend; to thirst after righteousness.",
+        "label": "preposition",
+        "lemmas": [
+          "after"
+        ],
+        "rank": 7117
+      },
+      {
+        "gloss": "In imitation of; in conformity with; after the manner of; as, to make a thing after a model; a picture after Rubens; the boy takes after his father.",
+        "label": "preposition",
+        "lemmas": [
+          "after"
+        ],
+        "rank": 7118
+      },
+      {
+        "gloss": "According to; in accordance with; in conformity with the nature of; as, he acted after his kind.",
+        "label": "preposition",
+        "lemmas": [
+          "after"
+        ],
+        "rank": 7119
+      },
+      {
+        "gloss": "According to the direction and influence of; in proportion to; befitting.",
+        "label": "preposition",
+        "lemmas": [
+          "after"
+        ],
+        "rank": 7120
+      },
+      {
+        "gloss": "Subsequently in time or place; behind; afterward; as, he follows after.",
+        "label": "adverb",
+        "lemmas": [
+          "after"
+        ],
+        "rank": 7121
+      },
+      {
+        "gloss": "located farther aft",
+        "label": "adjective",
+        "lemmas": [
+          "after"
+        ],
+        "rank": 7122
+      },
+      {
+        "gloss": "happening at a time subsequent to a reference time",
+        "label": "adverb",
+        "lemmas": [
+          "after",
+          "afterward",
+          "afterwards",
+          "later",
+          "subsequently"
+        ],
+        "rank": 7123
+      },
+      {
+        "gloss": "behind or in the rear",
+        "label": "adverb",
+        "lemmas": [
+          "after"
+        ],
+        "rank": 7124
+      },
+      {
+        "gloss": "A genus of plants (order Amaryllidaceae) of which the chief species is the maguey or century plant (A. Americana), wrongly called Aloe. It is from ten to seventy years, according to climate, in attaining maturity, when it produces a gigantic flower stem, sometimes forty feet in height, and perishes. The fermented juice is the pulque of the Mexicans; distilled, it yields mescal. A strong thread and a tough paper are made from the leaves, and the wood has many uses.",
+        "label": "noun",
+        "lemmas": [
+          "agave"
+        ],
+        "rank": 7312
+      },
+      {
+        "gloss": "tropical American plants with basal rosettes of fibrous sword-shaped leaves and flowers in tall spikes; some cultivated for ornament or for fiber",
+        "label": "noun",
+        "lemmas": [
+          "agave",
+          "agaves"
+        ],
+        "rank": 7313
+      },
+      {
+        "gloss": "a friendly nation",
+        "label": "noun",
+        "lemmas": [
+          "ally",
+          "allyes",
+          "allys"
+        ],
+        "rank": 10468
+      },
+      {
+        "gloss": "extremely cold",
+        "label": "adjective",
+        "lemmas": [
+          "arctic",
+          "frigid",
+          "gelid",
+          "glacial",
+          "icy",
+          "polar"
+        ],
+        "rank": 18883
+      },
+      {
+        "gloss": "in the direction of the sea",
+        "label": "adverb",
+        "lemmas": [
+          "asea",
+          "seaward",
+          "seawards"
+        ],
+        "rank": 21105
+      },
+      {
+        "gloss": "attack in speech or writing",
+        "label": "verb",
+        "lemmas": [
+          "assail",
+          "assault",
+          "attack",
+          "round",
+          "snipe"
+        ],
+        "rank": 21595
+      },
+      {
+        "gloss": "To support or sustain; to hold up.",
+        "label": "verb",
+        "lemmas": [
+          "bear"
+        ],
+        "rank": 30832
+      },
+      {
+        "gloss": "To support and remove or carry; to convey.",
+        "label": "verb",
+        "lemmas": [
+          "bear"
+        ],
+        "rank": 30833
+      },
+      {
+        "gloss": "To conduct; to bring; -- said of persons.",
+        "label": "verb",
+        "lemmas": [
+          "bear"
+        ],
+        "rank": 30834
+      },
+      {
+        "gloss": "To possess and use, as power; to exercise.",
+        "label": "verb",
+        "lemmas": [
+          "bear"
+        ],
+        "rank": 30835
+      },
+      {
+        "gloss": "To sustain; to have on (written or inscribed, or as a mark), as, the tablet bears this inscription.",
+        "label": "verb",
+        "lemmas": [
+          "bear"
+        ],
+        "rank": 30836
+      },
+      {
+        "gloss": "To possess or carry, as a mark of authority or distinction; to wear; as, to bear a sword, badge, or name.",
+        "label": "verb",
+        "lemmas": [
+          "bear"
+        ],
+        "rank": 30837
+      },
+      {
+        "gloss": "To possess mentally; to carry or hold in the mind; to entertain; to harbor",
+        "label": "verb",
+        "lemmas": [
+          "bear"
+        ],
+        "rank": 30838
+      },
+      {
+        "gloss": "To endure; to tolerate; to undergo; to suffer.",
+        "label": "verb",
+        "lemmas": [
+          "bear"
+        ],
+        "rank": 30839
+      },
+      {
+        "gloss": "To gain or win.",
+        "label": "verb",
+        "lemmas": [
+          "bear"
+        ],
+        "rank": 30840
+      },
+      {
+        "gloss": "To sustain, or be answerable for, as blame, expense, responsibility, etc.",
+        "label": "verb",
+        "lemmas": [
+          "bear"
+        ],
+        "rank": 30841
+      },
+      {
+        "gloss": "To render or give; to bring forward.",
+        "label": "verb",
+        "lemmas": [
+          "bear"
+        ],
+        "rank": 30842
+      },
+      {
+        "gloss": "To carry on, or maintain; to have.",
+        "label": "verb",
+        "lemmas": [
+          "bear"
+        ],
+        "rank": 30843
+      },
+      {
+        "gloss": "To admit or be capable of; that is, to suffer or sustain without violence, injury, or change.",
+        "label": "verb",
+        "lemmas": [
+          "bear"
+        ],
+        "rank": 30844
+      },
+      {
+        "gloss": "To manage, wield, or direct.",
+        "label": "verb",
+        "lemmas": [
+          "bear"
+        ],
+        "rank": 30845
+      },
+      {
+        "gloss": "To behave; to conduct.",
+        "label": "verb",
+        "lemmas": [
+          "bear"
+        ],
+        "rank": 30846
+      },
+      {
+        "gloss": "To afford; to be to; to supply with.",
+        "label": "verb",
+        "lemmas": [
+          "bear"
+        ],
+        "rank": 30847
+      },
+      {
+        "gloss": "To bring forth or produce; to yield; as, to bear apples; to bear children; to bear interest.",
+        "label": "verb",
+        "lemmas": [
+          "bear"
+        ],
+        "rank": 30848
+      },
+      {
+        "gloss": "To produce, as fruit; to be fruitful, in opposition to barrenness.",
+        "label": "verb",
+        "lemmas": [
+          "bear"
+        ],
+        "rank": 30849
+      },
+      {
+        "gloss": "To suffer, as in carrying a burden.",
+        "label": "verb",
+        "lemmas": [
+          "bear"
+        ],
+        "rank": 30850
+      },
+      {
+        "gloss": "To endure with patience; to be patient.",
+        "label": "verb",
+        "lemmas": [
+          "bear"
+        ],
+        "rank": 30851
+      },
+      {
+        "gloss": "To press; -- with on or upon, or against.",
+        "label": "verb",
+        "lemmas": [
+          "bear"
+        ],
+        "rank": 30852
+      },
+      {
+        "gloss": "To take effect; to have influence or force; as, to bring matters to bear.",
+        "label": "verb",
+        "lemmas": [
+          "bear"
+        ],
+        "rank": 30853
+      },
+      {
+        "gloss": "To relate or refer; -- with on or upon; as, how does this bear on the question?",
+        "label": "verb",
+        "lemmas": [
+          "bear"
+        ],
+        "rank": 30854
+      },
+      {
+        "gloss": "To have a certain meaning, intent, or effect.",
+        "label": "verb",
+        "lemmas": [
+          "bear"
+        ],
+        "rank": 30855
+      },
+      {
+        "gloss": "To be situated, as to the point of compass, with respect to something else; as, the land bears N. by E.",
+        "label": "verb",
+        "lemmas": [
+          "bear"
+        ],
+        "rank": 30856
+      },
+      {
+        "gloss": "A bier.",
+        "label": "noun",
+        "lemmas": [
+          "bear"
+        ],
+        "rank": 30857
+      },
+      {
+        "gloss": "Any species of the genus Ursus, and of the closely allied genera. Bears are plantigrade Carnivora, but they live largely on fruit and insects.",
+        "label": "noun",
+        "lemmas": [
+          "bear"
+        ],
+        "rank": 30858
+      },
+      {
+        "gloss": "An animal which has some resemblance to a bear in form or habits, but no real affinity; as, the woolly bear; ant bear; water bear; sea bear.",
+        "label": "noun",
+        "lemmas": [
+          "bear"
+        ],
+        "rank": 30859
+      },
+      {
+        "gloss": "One of two constellations in the northern hemisphere, called respectively the Great Bear and the Lesser Bear, or Ursa Major and Ursa Minor.",
+        "label": "noun",
+        "lemmas": [
+          "bear"
+        ],
+        "rank": 30860
+      },
+      {
+        "gloss": "Metaphorically: A brutal, coarse, or morose person.",
+        "label": "noun",
+        "lemmas": [
+          "bear"
+        ],
+        "rank": 30861
+      },
+      {
+        "gloss": "A person who sells stocks or securities for future delivery in expectation of a fall in the market.",
+        "label": "noun",
+        "lemmas": [
+          "bear"
+        ],
+        "rank": 30862
+      },
+      {
+        "gloss": "A portable punching machine.",
+        "label": "noun",
+        "lemmas": [
+          "bear"
+        ],
+        "rank": 30863
+      },
+      {
+        "gloss": "A block covered with coarse matting; -- used to scour the deck.",
+        "label": "noun",
+        "lemmas": [
+          "bear"
+        ],
+        "rank": 30864
+      },
+      {
+        "gloss": "To endeavor to depress the price of, or prices in; as, to bear a railroad stock; to bear the market.",
+        "label": "verb",
+        "lemmas": [
+          "bear"
+        ],
+        "rank": 30865
+      },
+      {
+        "gloss": "Alt. of Bere",
+        "label": "noun",
+        "lemmas": [
+          "bear"
+        ],
+        "rank": 30866
+      },
+      {
+        "gloss": "massive plantigrade carnivorous or omnivorous mammals with long shaggy coats and strong claws",
+        "label": "noun",
+        "lemmas": [
+          "bear",
+          "beares",
+          "bears"
+        ],
+        "rank": 30867
+      },
+      {
+        "gloss": "an investor with a pessimistic market outlook; an investor who expects prices to fall and so sells now in order to buy later at a lower price",
+        "label": "noun",
+        "lemmas": [
+          "bear"
+        ],
+        "rank": 30868
+      },
+      {
+        "gloss": "have",
+        "label": "verb",
+        "lemmas": [
+          "bear"
+        ],
+        "rank": 30869
+      },
+      {
+        "gloss": "maintain (a theory, thoughts, or feelings)",
+        "label": "verb",
+        "lemmas": [
+          "bear",
+          "entertain",
+          "harbor",
+          "harbour",
+          "hold",
+          "nurse"
+        ],
+        "rank": 30870
+      },
+      {
+        "gloss": "cause to be born",
+        "label": "verb",
+        "lemmas": [
+          "bear",
+          "birth",
+          "deliver",
+          "have"
+        ],
+        "rank": 30871
+      },
+      {
+        "gloss": "move while holding up or supporting",
+        "label": "verb",
+        "lemmas": [
+          "bear"
+        ],
+        "rank": 30873
+      },
+      {
+        "gloss": "bring forth",
+        "label": "verb",
+        "lemmas": [
+          "bear"
+        ],
+        "rank": 30874
+      },
+      {
+        "gloss": "contain or hold; have within",
+        "label": "verb",
+        "lemmas": [
+          "bear",
+          "carry",
+          "contain",
+          "hold"
+        ],
+        "rank": 30876
+      },
+      {
+        "gloss": "bring in",
+        "label": "verb",
+        "lemmas": [
+          "bear",
+          "pay",
+          "yield"
+        ],
+        "rank": 30877
+      },
+      {
+        "gloss": "have on one's person",
+        "label": "verb",
+        "lemmas": [
+          "bear",
+          "wear"
+        ],
+        "rank": 30878
+      },
+      {
+        "gloss": "have rightfully; of rights, titles, and offices",
+        "label": "verb",
+        "lemmas": [
+          "bear",
+          "hold"
+        ],
+        "rank": 30879
+      },
+      {
+        "gloss": "support or hold in a certain manner",
+        "label": "verb",
+        "lemmas": [
+          "bear",
+          "carry",
+          "hold"
+        ],
+        "rank": 30880
+      },
+      {
+        "gloss": "be pregnant with",
+        "label": "verb",
+        "lemmas": [
+          "bear",
+          "carry",
+          "expect",
+          "gestate"
+        ],
+        "rank": 30881
+      },
+      {
+        "gloss": "English painter (born in America) who became the second president of the Royal Academy (1738-1820)",
+        "label": "noun",
+        "lemmas": [
+          "west"
+        ],
+        "rank": 33169
+      },
+      {
+        "gloss": "To stop; to cease; to desist.",
+        "label": "verb",
+        "lemmas": [
+          "blin"
+        ],
+        "rank": 37741
+      },
+      {
+        "gloss": "Cessation; end.",
+        "label": "noun",
+        "lemmas": [
+          "blin"
+        ],
+        "rank": 37742
+      },
+      {
+        "gloss": "hurt the feelings of",
+        "label": "verb",
+        "lemmas": [
+          "bruise",
+          "hurt",
+          "injure",
+          "offend",
+          "spite",
+          "wound"
+        ],
+        "rank": 45375
+      },
+      {
+        "gloss": "a radical terrorist group dedicated to the removal of British forces from Northern Ireland and the unification of Ireland",
+        "label": "noun",
+        "lemmas": [
+          "inla",
+          "inlas"
+        ],
+        "rank": 55350
+      },
+      {
+        "gloss": "British writer (born in Ireland) (1892-1983)",
+        "label": "noun",
+        "lemmas": [
+          "west"
+        ],
+        "rank": 62576
+      },
+      {
+        "gloss": "a casualty to military personnel resulting from combat",
+        "label": "noun",
+        "lemmas": [
+          "injury",
+          "wound"
+        ],
+        "rank": 69066
+      },
+      {
+        "gloss": "a female human offspring",
+        "label": "noun",
+        "lemmas": [
+          "daughter",
+          "girl"
+        ],
+        "rank": 87429
+      },
+      {
+        "gloss": "catch sight of",
+        "label": "verb",
+        "lemmas": [
+          "descries",
+          "descry",
+          "espy",
+          "espys",
+          "spot",
+          "spy"
+        ],
+        "rank": 93126
+      },
+      {
+        "gloss": "the cardinal compass point that is at 270 degrees",
+        "label": "noun",
+        "lemmas": [
+          "w",
+          "west",
+          "westward"
+        ],
+        "rank": 106272
+      },
+      {
+        "gloss": "(computer science) a system of world-wide electronic communication in which a computer user can compose a message at one terminal that can be regenerated at the recipient's terminal when the recipient logs in",
+        "label": "noun",
+        "lemmas": [
+          "email",
+          "emails"
+        ],
+        "rank": 107417
+      },
+      {
+        "gloss": "a message sent over the internet via the email system",
+        "label": "noun",
+        "lemmas": [
+          "email"
+        ],
+        "rank": 107418
+      },
+      {
+        "gloss": "an identifier that a person uses as their identity to communicate on the email system",
+        "label": "noun",
+        "lemmas": [
+          "email"
+        ],
+        "rank": 107419
+      },
+      {
+        "gloss": "communicate electronically on the computer",
+        "label": "verb",
+        "lemmas": [
+          "email",
+          "netmail"
+        ],
+        "rank": 107420
+      },
+      {
+        "gloss": "the compass point that is one point south of due east",
+        "label": "noun",
+        "lemmas": [
+          "ebs"
+        ],
+        "rank": 107897
+      },
+      {
+        "gloss": "(Old Testament) the eldest son of Isaac who would have inherited the covenant that God made with Abraham and that Abraham passed on to Isaac; he traded his birthright to his twin brother Jacob for a mess of pottage",
+        "label": "noun",
+        "lemmas": [
+          "esau",
+          "esaus"
+        ],
+        "rank": 116964
+      },
+      {
+        "gloss": "To catch sight of; to perceive with the eyes; to discover, as a distant object partly concealed, or not obvious to notice; to see at a glance; to discern unexpectedly; to spy; as, to espy land; to espy a man in a crowd.",
+        "label": "verb",
+        "lemmas": [
+          "espy"
+        ],
+        "rank": 117293
+      },
+      {
+        "gloss": "To inspect narrowly; to examine and keep watch upon; to watch; to observe.",
+        "label": "verb",
+        "lemmas": [
+          "espy"
+        ],
+        "rank": 117294
+      },
+      {
+        "gloss": "To look or search narrowly; to look about; to watch; to take notice; to spy.",
+        "label": "verb",
+        "lemmas": [
+          "espy"
+        ],
+        "rank": 117295
+      },
+      {
+        "gloss": "A spy; a scout.",
+        "label": "noun",
+        "lemmas": [
+          "espy"
+        ],
+        "rank": 117296
+      },
+      {
+        "gloss": "the latter part of the day (the period of decreasing daylight from late afternoon until nightfall)",
+        "label": "noun",
+        "lemmas": [
+          "eve",
+          "even",
+          "evening",
+          "evenings",
+          "eventide",
+          "eventides"
+        ],
+        "rank": 118744
+      },
+      {
+        "gloss": "Evening. See Eve, n. 1.",
+        "label": "noun",
+        "lemmas": [
+          "even"
+        ],
+        "rank": 118751
+      },
+      {
+        "gloss": "Level, smooth, or equal in surface; not rough; free from irregularities; hence uniform in rate of motion of action; as, even ground; an even speed; an even course of conduct.",
+        "label": "adjective",
+        "lemmas": [
+          "even"
+        ],
+        "rank": 118752
+      },
+      {
+        "gloss": "Equable; not easily ruffed or disturbed; calm; uniformly self-possessed; as, an even temper.",
+        "label": "adjective",
+        "lemmas": [
+          "even"
+        ],
+        "rank": 118753
+      },
+      {
+        "gloss": "Parallel; on a level; reaching the same limit.",
+        "label": "adjective",
+        "lemmas": [
+          "even"
+        ],
+        "rank": 118754
+      },
+      {
+        "gloss": "Balanced; adjusted; fair; equitable; impartial; just to both side; owing nothing on either side; -- said of accounts, bargains, or persons indebted; as, our accounts are even; an even bargain.",
+        "label": "adjective",
+        "lemmas": [
+          "even"
+        ],
+        "rank": 118755
+      },
+      {
+        "gloss": "Without an irregularity, flaw, or blemish; pure.",
+        "label": "adjective",
+        "lemmas": [
+          "even"
+        ],
+        "rank": 118756
+      },
+      {
+        "gloss": "Associate; fellow; of the same condition.",
+        "label": "adjective",
+        "lemmas": [
+          "even"
+        ],
+        "rank": 118757
+      },
+      {
+        "gloss": "Not odd; capable of division by two without a remainder; -- said of numbers; as, 4 and 10 are even numbers.",
+        "label": "adjective",
+        "lemmas": [
+          "even"
+        ],
+        "rank": 118758
+      },
+      {
+        "gloss": "To make even or level; to level; to lay smooth.",
+        "label": "verb",
+        "lemmas": [
+          "even"
+        ],
+        "rank": 118759
+      },
+      {
+        "gloss": "To equal",
+        "label": "verb",
+        "lemmas": [
+          "even"
+        ],
+        "rank": 118760
+      },
+      {
+        "gloss": "To place in an equal state, as to obligation, or in a state in which nothing is due on either side; to balance, as accounts; to make quits.",
+        "label": "verb",
+        "lemmas": [
+          "even"
+        ],
+        "rank": 118761
+      },
+      {
+        "gloss": "To set right; to complete.",
+        "label": "verb",
+        "lemmas": [
+          "even"
+        ],
+        "rank": 118762
+      },
+      {
+        "gloss": "To act up to; to keep pace with.",
+        "label": "verb",
+        "lemmas": [
+          "even"
+        ],
+        "rank": 118763
+      },
+      {
+        "gloss": "To be equal.",
+        "label": "verb",
+        "lemmas": [
+          "even"
+        ],
+        "rank": 118764
+      },
+      {
+        "gloss": "In an equal or precisely similar manner; equally; precisely; just; likewise; as well.",
+        "label": "adjective",
+        "lemmas": [
+          "even"
+        ],
+        "rank": 118765
+      },
+      {
+        "gloss": "Up to, or down to, an unusual measure or level; so much as; fully; quite.",
+        "label": "adjective",
+        "lemmas": [
+          "even"
+        ],
+        "rank": 118766
+      },
+      {
+        "gloss": "As might not be expected; -- serving to introduce what is unexpected or less expected.",
+        "label": "adjective",
+        "lemmas": [
+          "even"
+        ],
+        "rank": 118767
+      },
+      {
+        "gloss": "At the very time; in the very case.",
+        "label": "adjective",
+        "lemmas": [
+          "even"
+        ],
+        "rank": 118768
+      },
+      {
+        "gloss": "divisible by two",
+        "label": "adjective",
+        "lemmas": [
+          "even",
+          "evens"
+        ],
+        "rank": 118769
+      },
+      {
+        "gloss": "equal in degree or extent or amount; or equally matched or balanced",
+        "label": "adjective",
+        "lemmas": [
+          "even"
+        ],
+        "rank": 118770
+      },
+      {
+        "gloss": "being level or straight or regular and without variation as e.g. in shape or texture; or being in the same plane or at the same height as something else (i.e. even with)",
+        "label": "adjective",
+        "lemmas": [
+          "even"
+        ],
+        "rank": 118771
+      },
+      {
+        "gloss": "symmetrically arranged",
+        "label": "adjective",
+        "lemmas": [
+          "even",
+          "regular"
+        ],
+        "rank": 118772
+      },
+      {
+        "gloss": "occurring at fixed intervals",
+        "label": "adjective",
+        "lemmas": [
+          "even",
+          "regular"
+        ],
+        "rank": 118773
+      },
+      {
+        "gloss": "of the score in a contest",
+        "label": "adjective",
+        "lemmas": [
+          "even",
+          "level",
+          "tied"
+        ],
+        "rank": 118774
+      },
+      {
+        "gloss": "used as an intensive especially to indicate something unexpected",
+        "label": "adverb",
+        "lemmas": [
+          "even"
+        ],
+        "rank": 118776
+      },
+      {
+        "gloss": "in spite of; notwithstanding",
+        "label": "adverb",
+        "lemmas": [
+          "even"
+        ],
+        "rank": 118777
+      },
+      {
+        "gloss": "to a greater degree or extent; used with comparisons",
+        "label": "adverb",
+        "lemmas": [
+          "even",
+          "still",
+          "yet"
+        ],
+        "rank": 118778
+      },
+      {
+        "gloss": "to the full extent",
+        "label": "adverb",
+        "lemmas": [
+          "even"
+        ],
+        "rank": 118779
+      },
+      {
+        "gloss": "make level or straight",
+        "label": "verb",
+        "lemmas": [
+          "even",
+          "flush",
+          "level"
+        ],
+        "rank": 118780
+      },
+      {
+        "gloss": "become even or more even",
+        "label": "verb",
+        "lemmas": [
+          "even"
+        ],
+        "rank": 118781
+      },
+      {
+        "gloss": "make even or more even",
+        "label": "verb",
+        "lemmas": [
+          "even"
+        ],
+        "rank": 118782
+      },
+      {
+        "gloss": "a youthful female person",
+        "label": "noun",
+        "lemmas": [
+          "girl"
+        ],
+        "rank": 127075
+      },
+      {
+        "gloss": "a small high-pitched flute similar to a piccolo; has a shrill tone and is used chiefly to accompany drums in a marching band",
+        "label": "noun",
+        "lemmas": [
+          "fife",
+          "fifes"
+        ],
+        "rank": 128426
+      },
+      {
+        "gloss": "a young female",
+        "label": "noun",
+        "lemmas": [
+          "fille",
+          "girl",
+          "girls",
+          "miss",
+          "missies",
+          "missy",
+          "missys"
+        ],
+        "rank": 128883
+      },
+      {
+        "gloss": "beat severely with a whip or rod",
+        "label": "verb",
+        "lemmas": [
+          "flog",
+          "lash",
+          "lather",
+          "slash",
+          "strap",
+          "trounce",
+          "welt",
+          "whip"
+        ],
+        "rank": 132156
+      },
+      {
+        "gloss": "devoid of warmth and cordiality; expressive of unfriendliness or disdain",
+        "label": "adjective",
+        "lemmas": [
+          "frigid",
+          "frosty",
+          "frozen",
+          "glacial",
+          "icy",
+          "wintry"
+        ],
+        "rank": 137823
+      },
+      {
+        "gloss": "A young person of either sex; a child.",
+        "label": "noun",
+        "lemmas": [
+          "girl"
+        ],
+        "rank": 148357
+      },
+      {
+        "gloss": "A female child, from birth to the age of puberty; a young maiden.",
+        "label": "noun",
+        "lemmas": [
+          "girl"
+        ],
+        "rank": 148358
+      },
+      {
+        "gloss": "A female servant; a maidservant.",
+        "label": "noun",
+        "lemmas": [
+          "girl"
+        ],
+        "rank": 148359
+      },
+      {
+        "gloss": "A roebuck two years old.",
+        "label": "noun",
+        "lemmas": [
+          "girl"
+        ],
+        "rank": 148360
+      },
+      {
+        "gloss": "a girl or young woman with whom a man is romantically involved",
+        "label": "noun",
+        "lemmas": [
+          "girl",
+          "girlfriend"
+        ],
+        "rank": 148364
+      },
+      {
+        "gloss": "a friendly informal reference to a grown woman",
+        "label": "noun",
+        "lemmas": [
+          "girl"
+        ],
+        "rank": 148365
+      },
+      {
+        "gloss": "Pertaining to, resembling, or abounding in, ice; cold; frosty.",
+        "label": "adjective",
+        "lemmas": [
+          "icy"
+        ],
+        "rank": 171059
+      },
+      {
+        "gloss": "Characterized by coldness, as of manner, influence, etc.; chilling; frigid; cold.",
+        "label": "adjective",
+        "lemmas": [
+          "icy"
+        ],
+        "rank": 171060
+      },
+      {
+        "gloss": "covered with or containing or consisting of ice",
+        "label": "adjective",
+        "lemmas": [
+          "icy"
+        ],
+        "rank": 171063
+      },
+      {
+        "gloss": "shiny and slick as with a thin coating of ice",
+        "label": "adjective",
+        "lemmas": [
+          "icy"
+        ],
+        "rank": 171064
+      },
+      {
+        "gloss": "the United Nations agency concerned with international maritime activities",
+        "label": "noun",
+        "lemmas": [
+          "imo"
+        ],
+        "rank": 172797
+      },
+      {
+        "gloss": "cause injuries or bodily harm to",
+        "label": "verb",
+        "lemmas": [
+          "injure",
+          "wound"
+        ],
+        "rank": 178917
+      },
+      {
+        "gloss": "Built hastily and of bad materials; as, jerry-built houses.",
+        "label": "adjective",
+        "lemmas": [
+          "jerrybuilt"
+        ],
+        "rank": 186496
+      },
+      {
+        "gloss": "an injury to living tissue (especially an injury involving a cut or break in the skin)",
+        "label": "noun",
+        "lemmas": [
+          "lesion",
+          "wound"
+        ],
+        "rank": 197798
+      },
+      {
+        "gloss": "United States film actress (1892-1980)",
+        "label": "noun",
+        "lemmas": [
+          "west"
+        ],
+        "rank": 206659
+      },
+      {
+        "gloss": "a member of a nomadic people of the northern Urals",
+        "label": "noun",
+        "lemmas": [
+          "mansi",
+          "vogul"
+        ],
+        "rank": 209305
+      },
+      {
+        "gloss": "the Ugric language (related to Hungarian) spoken by the Vogul",
+        "label": "noun",
+        "lemmas": [
+          "mansi",
+          "vogul"
+        ],
+        "rank": 209306
+      },
+      {
+        "gloss": "a magic power or magic spell",
+        "label": "noun",
+        "lemmas": [
+          "mojo",
+          "mojoes",
+          "mojos"
+        ],
+        "rank": 220100
+      },
+      {
+        "gloss": "resonance of protons to radiation in a magnetic field",
+        "label": "noun",
+        "lemmas": [
+          "nmr",
+          "nmrs"
+        ],
+        "rank": 230588
+      },
+      {
+        "gloss": "an association including most countries in the western hemisphere; created in 1948 to promote military and economic and social and cultural cooperation",
+        "label": "noun",
+        "lemmas": [
+          "oas"
+        ],
+        "rank": 233838
+      },
+      {
+        "gloss": "the countries of (originally) Europe and (now including) North America and South America",
+        "label": "noun",
+        "lemmas": [
+          "occident",
+          "occidents",
+          "west",
+          "wests"
+        ],
+        "rank": 234737
+      },
+      {
+        "gloss": "Pertaining to, derived from, or containing, osmium; specifically, designating those compounds in which it has a valence higher than in other lower compounds; as, osmic oxide.",
+        "label": "adjective",
+        "lemmas": [
+          "osmic"
+        ],
+        "rank": 240085
+      },
+      {
+        "gloss": "a protein manufactured exclusively by the prostate gland; PSA is produced for the ejaculate where it liquifies the semen and allows sperm cells to swim freely; elevated levels of PSA in blood serum are associated with benign prostatic hyperplasia and prostate cancer",
+        "label": "noun",
+        "lemmas": [
+          "psa",
+          "psas"
+        ],
+        "rank": 270945
+      },
+      {
+        "gloss": "a river in central England that flows generally northeastward to join with the Ouse River and form the Humber",
+        "label": "noun",
+        "lemmas": [
+          "trent",
+          "trents"
+        ],
+        "rank": 291666
+      },
+      {
+        "gloss": "fasten by sewing; do needlework",
+        "label": "verb",
+        "lemmas": [
+          "sew",
+          "sews",
+          "stitch"
+        ],
+        "rank": 295399
+      },
+      {
+        "gloss": "the seventh and last day of the week; observed as the Sabbath by Jews and some Christians",
+        "label": "noun",
+        "lemmas": [
+          "sabbatum",
+          "sat",
+          "sates",
+          "sats",
+          "saturday",
+          "saturdays"
+        ],
+        "rank": 296106
+      },
+      {
+        "gloss": "imp. of Sit.",
+        "label": "verb",
+        "lemmas": [
+          "sat"
+        ],
+        "rank": 299076
+      },
+      {
+        "gloss": "of Sit",
+        "label": "verb",
+        "lemmas": [
+          "sat"
+        ],
+        "rank": 299077
+      },
+      {
+        "gloss": "of Sit",
+        "label": "verb",
+        "lemmas": [
+          "sat"
+        ],
+        "rank": 299078
+      },
+      {
+        "gloss": "Rare; uncommon; unusual.",
+        "label": "adjective",
+        "lemmas": [
+          "seld"
+        ],
+        "rank": 305133
+      },
+      {
+        "gloss": "Rarely; seldom.",
+        "label": "adverb",
+        "lemmas": [
+          "seld"
+        ],
+        "rank": 305134
+      },
+      {
+        "gloss": "Juice; gravy; a seasoned dish; a delicacy.",
+        "label": "noun",
+        "lemmas": [
+          "sew"
+        ],
+        "rank": 308385
+      },
+      {
+        "gloss": "To follow; to pursue; to sue.",
+        "label": "verb",
+        "lemmas": [
+          "sew"
+        ],
+        "rank": 308386
+      },
+      {
+        "gloss": "To unite or fasten together by stitches, as with a needle and thread.",
+        "label": "verb",
+        "lemmas": [
+          "sew"
+        ],
+        "rank": 308387
+      },
+      {
+        "gloss": "To close or stop by ssewing; -- often with up; as, to sew up a rip.",
+        "label": "verb",
+        "lemmas": [
+          "sew"
+        ],
+        "rank": 308388
+      },
+      {
+        "gloss": "To inclose by sewing; -- sometimes with up; as, to sew money in a bag.",
+        "label": "verb",
+        "lemmas": [
+          "sew"
+        ],
+        "rank": 308389
+      },
+      {
+        "gloss": "To practice sewing; to work with needle and thread.",
+        "label": "verb",
+        "lemmas": [
+          "sew"
+        ],
+        "rank": 308390
+      },
+      {
+        "gloss": "To drain, as a pond, for taking the fish.",
+        "label": "verb",
+        "lemmas": [
+          "sew"
+        ],
+        "rank": 308391
+      },
+      {
+        "gloss": "create (clothes) with cloth",
+        "label": "verb",
+        "lemmas": [
+          "sew",
+          "tailor"
+        ],
+        "rank": 308393
+      },
+      {
+        "gloss": "aim and shoot with great precision",
+        "label": "verb",
+        "lemmas": [
+          "sharpshoot",
+          "snipe"
+        ],
+        "rank": 309512
+      },
+      {
+        "gloss": "A man of social authority and dignity; a lord; a master; a gentleman; -- in this sense usually spelled sire.",
+        "label": "noun",
+        "lemmas": [
+          "sir"
+        ],
+        "rank": 314462
+      },
+      {
+        "gloss": "A title prefixed to the Christian name of a knight or a baronet.",
+        "label": "noun",
+        "lemmas": [
+          "sir"
+        ],
+        "rank": 314463
+      },
+      {
+        "gloss": "An English rendering of the LAtin Dominus, the academical title of a bachelor of arts; -- formerly colloquially, and sometimes contemptuously, applied to the clergy.",
+        "label": "noun",
+        "lemmas": [
+          "sir"
+        ],
+        "rank": 314464
+      },
+      {
+        "gloss": "A respectful title, used in addressing a man, without being prefixed to his name; -- used especially in speaking to elders or superiors; sometimes, also, used in the way of emphatic formality.",
+        "label": "noun",
+        "lemmas": [
+          "sir"
+        ],
+        "rank": 314465
+      },
+      {
+        "gloss": "a title used before the name of knight or baronet",
+        "label": "noun",
+        "lemmas": [
+          "sir",
+          "sires",
+          "sirs"
+        ],
+        "rank": 314466
+      },
+      {
+        "gloss": "term of address for a man",
+        "label": "noun",
+        "lemmas": [
+          "sir"
+        ],
+        "rank": 314467
+      },
+      {
+        "gloss": "Any one of numerous species of limicoline game birds of the family Scolopacidae, having a long, slender, nearly straight beak.",
+        "label": "noun",
+        "lemmas": [
+          "snipe"
+        ],
+        "rank": 318915
+      },
+      {
+        "gloss": "A fool; a blockhead.",
+        "label": "noun",
+        "lemmas": [
+          "snipe"
+        ],
+        "rank": 318916
+      },
+      {
+        "gloss": "Old or New World straight-billed game bird of the sandpiper family; of marshy areas; similar to the woodcocks",
+        "label": "noun",
+        "lemmas": [
+          "snipe"
+        ],
+        "rank": 318917
+      },
+      {
+        "gloss": "a gunshot from a concealed location",
+        "label": "noun",
+        "lemmas": [
+          "snipe"
+        ],
+        "rank": 318918
+      },
+      {
+        "gloss": "hunt or shoot snipe",
+        "label": "verb",
+        "lemmas": [
+          "snipe"
+        ],
+        "rank": 318919
+      },
+      {
+        "gloss": "a city in northern Italy (northwest of Venice) on the River Adige; the site of the Council of Trent",
+        "label": "noun",
+        "lemmas": [
+          "trent",
+          "trento"
+        ],
+        "rank": 356958
+      },
+      {
+        "gloss": "a raised mark on the skin (as produced by the blow of a whip); characteristic of many allergic reactions",
+        "label": "noun",
+        "lemmas": [
+          "wale",
+          "weal",
+          "weals",
+          "welt",
+          "welts",
+          "wheal",
+          "wheals"
+        ],
+        "rank": 376336
+      },
+      {
+        "gloss": "a member of the women's reserve of the United States Navy; originally organized during World War II but now no longer a separate branch",
+        "label": "noun",
+        "lemmas": [
+          "wave",
+          "waves"
+        ],
+        "rank": 378469
+      },
+      {
+        "gloss": "That which, being sewed or otherwise fastened to an edge or border, serves to guard, strengthen, or adorn it",
+        "label": "noun",
+        "lemmas": [
+          "welt"
+        ],
+        "rank": 379850
+      },
+      {
+        "gloss": "A small cord covered with cloth and sewed on a seam or border to strengthen it; an edge of cloth folded on itself, usually over a cord, and sewed down.",
+        "label": "noun",
+        "lemmas": [
+          "welt"
+        ],
+        "rank": 379851
+      },
+      {
+        "gloss": "A hem, border, or fringe.",
+        "label": "noun",
+        "lemmas": [
+          "welt"
+        ],
+        "rank": 379852
+      },
+      {
+        "gloss": "In shoemaking, a narrow strip of leather around a shoe, between the upper leather and sole.",
+        "label": "noun",
+        "lemmas": [
+          "welt"
+        ],
+        "rank": 379853
+      },
+      {
+        "gloss": "In steam boilers and sheet-iron work, a strip riveted upon the edges of plates that form a butt joint.",
+        "label": "noun",
+        "lemmas": [
+          "welt"
+        ],
+        "rank": 379854
+      },
+      {
+        "gloss": "In carpentry, a strip of wood fastened over a flush seam or joint, or an angle, to strengthen it.",
+        "label": "noun",
+        "lemmas": [
+          "welt"
+        ],
+        "rank": 379855
+      },
+      {
+        "gloss": "In machine-made stockings, a strip, or flap, of which the heel is formed.",
+        "label": "noun",
+        "lemmas": [
+          "welt"
+        ],
+        "rank": 379856
+      },
+      {
+        "gloss": "A narrow border, as of an ordinary, but not extending around the ends.",
+        "label": "noun",
+        "lemmas": [
+          "welt"
+        ],
+        "rank": 379857
+      },
+      {
+        "gloss": "To furnish with a welt; to sew or fasten a welt on; as, to welt a boot or a shoe; to welt a sleeve.",
+        "label": "verb",
+        "lemmas": [
+          "welt"
+        ],
+        "rank": 379858
+      },
+      {
+        "gloss": "To wilt.",
+        "label": "verb",
+        "lemmas": [
+          "welt"
+        ],
+        "rank": 379859
+      },
+      {
+        "gloss": "a raised or strengthened seam",
+        "label": "noun",
+        "lemmas": [
+          "welt"
+        ],
+        "rank": 379861
+      },
+      {
+        "gloss": "put a welt on",
+        "label": "verb",
+        "lemmas": [
+          "welt"
+        ],
+        "rank": 379863
+      },
+      {
+        "gloss": "The point in the heavens where the sun is seen to set at the equinox; or, the corresponding point on the earth; that one of the four cardinal points of the compass which is in a direction at right angles to that of north and south, and on the left hand of a person facing north; the point directly opposite to east.",
+        "label": "noun",
+        "lemmas": [
+          "west"
+        ],
+        "rank": 379994
+      },
+      {
+        "gloss": "A country, or region of country, which, with regard to some other country or region, is situated in the direction toward the west.",
+        "label": "noun",
+        "lemmas": [
+          "west"
+        ],
+        "rank": 379995
+      },
+      {
+        "gloss": "The Westen hemisphere, or the New World so called, it having been discovered by sailing westward from Europe; the Occident.",
+        "label": "noun",
+        "lemmas": [
+          "west"
+        ],
+        "rank": 379996
+      },
+      {
+        "gloss": "Formerly, that part of the United States west of the Alleghany mountains; now, commonly, the whole region west of the Mississippi river; esp., that part which is north of the Indian Territory, New Mexico, etc. Usually with the definite article.",
+        "label": "noun",
+        "lemmas": [
+          "west"
+        ],
+        "rank": 379997
+      },
+      {
+        "gloss": "Lying toward the west; situated at the west, or in a western direction from the point of observation or reckoning; proceeding toward the west, or coming from the west; as, a west course is one toward the west; an east and west line; a west wind blows from the west.",
+        "label": "adjective",
+        "lemmas": [
+          "west"
+        ],
+        "rank": 379998
+      },
+      {
+        "gloss": "Westward.",
+        "label": "adverb",
+        "lemmas": [
+          "west"
+        ],
+        "rank": 379999
+      },
+      {
+        "gloss": "To pass to the west; to set, as the sun.",
+        "label": "verb",
+        "lemmas": [
+          "west"
+        ],
+        "rank": 380000
+      },
+      {
+        "gloss": "To turn or move toward the west; to veer from the north or south toward the west.",
+        "label": "verb",
+        "lemmas": [
+          "west"
+        ],
+        "rank": 380001
+      },
+      {
+        "gloss": "the region of the United States lying to the west of the Mississippi River",
+        "label": "noun",
+        "lemmas": [
+          "west"
+        ],
+        "rank": 380003
+      },
+      {
+        "gloss": "situated in or facing or moving toward the west",
+        "label": "adjective",
+        "lemmas": [
+          "west"
+        ],
+        "rank": 380007
+      },
+      {
+        "gloss": "the direction corresponding to the westward cardinal compass point",
+        "label": "noun",
+        "lemmas": [
+          "west"
+        ],
+        "rank": 380009
+      },
+      {
+        "gloss": "a location in the western part of a country, region, or city",
+        "label": "noun",
+        "lemmas": [
+          "west"
+        ],
+        "rank": 380010
+      },
+      {
+        "gloss": "to, toward, or in the west",
+        "label": "adverb",
+        "lemmas": [
+          "west"
+        ],
+        "rank": 380011
+      },
+      {
+        "gloss": "of Wind",
+        "label": "verb",
+        "lemmas": [
+          "wound"
+        ],
+        "rank": 385350
+      },
+      {
+        "gloss": "imp. & p. p. of Wind to twist, and Wind to sound by blowing.",
+        "label": "verb",
+        "lemmas": [
+          "wound"
+        ],
+        "rank": 385351
+      },
+      {
+        "gloss": "A hurt or injury caused by violence; specifically, a breach of the skin and flesh of an animal, or in the substance of any creature or living thing; a cut, stab, rent, or the like.",
+        "label": "noun",
+        "lemmas": [
+          "wound"
+        ],
+        "rank": 385352
+      },
+      {
+        "gloss": "Fig.: An injury, hurt, damage, detriment, or the like, to feeling, faculty, reputation, etc.",
+        "label": "noun",
+        "lemmas": [
+          "wound"
+        ],
+        "rank": 385353
+      },
+      {
+        "gloss": "An injury to the person by which the skin is divided, or its continuity broken; a lesion of the body, involving some solution of continuity.",
+        "label": "noun",
+        "lemmas": [
+          "wound"
+        ],
+        "rank": 385354
+      },
+      {
+        "gloss": "To hurt by violence; to produce a breach, or separation of parts, in, as by a cut, stab, blow, or the like.",
+        "label": "noun",
+        "lemmas": [
+          "wound"
+        ],
+        "rank": 385355
+      },
+      {
+        "gloss": "To hurt the feelings of; to pain by disrespect, ingratitude, or the like; to cause injury to.",
+        "label": "noun",
+        "lemmas": [
+          "wound"
+        ],
+        "rank": 385356
+      },
+      {
+        "gloss": "put in a coil",
+        "label": "adjective",
+        "lemmas": [
+          "wound",
+          "wounds"
+        ],
+        "rank": 385357
+      },
+      {
+        "gloss": "a figurative injury (to your feelings or pride)",
+        "label": "noun",
+        "lemmas": [
+          "wound"
+        ],
+        "rank": 385360
+      },
+      {
+        "gloss": "the act of inflicting a wound",
+        "label": "noun",
+        "lemmas": [
+          "wound",
+          "wounding"
+        ],
+        "rank": 385361
+      },
+      {
+        "gloss": "See Yaw.",
+        "label": "verb",
+        "lemmas": [
+          "yew"
+        ],
+        "rank": 387199
+      },
+      {
+        "gloss": "An evergreen tree (Taxus baccata) of Europe, allied to the pines, but having a peculiar berrylike fruit instead of a cone. It frequently grows in British churchyards.",
+        "label": "noun",
+        "lemmas": [
+          "yew"
+        ],
+        "rank": 387200
+      },
+      {
+        "gloss": "The wood of the yew. It is light red in color, compact, fine-grained, and very elastic. It is preferred to all other kinds of wood for bows and whipstocks, the best for these purposes coming from Spain.",
+        "label": "noun",
+        "lemmas": [
+          "yew"
+        ],
+        "rank": 387201
+      },
+      {
+        "gloss": "A bow for shooting, made of the yew.",
+        "label": "noun",
+        "lemmas": [
+          "yew"
+        ],
+        "rank": 387202
+      },
+      {
+        "gloss": "Of or pertaining to yew trees; made of the wood of a yew tree; as, a yew whipstock.",
+        "label": "adjective",
+        "lemmas": [
+          "yew"
+        ],
+        "rank": 387203
+      },
+      {
+        "gloss": "wood of a yew; especially the durable fine-grained light brown or red wood of the English yew valued for cabinetwork and archery bows",
+        "label": "noun",
+        "lemmas": [
+          "yew",
+          "yews"
+        ],
+        "rank": 387204
+      },
+      {
+        "gloss": "any of numerous evergreen trees or shrubs having red cup-shaped berries and flattened needlelike leaves",
+        "label": "noun",
+        "lemmas": [
+          "yew"
+        ],
+        "rank": 387205
+      }
+    ]
+  }
+}

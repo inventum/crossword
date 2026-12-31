@@ -1,0 +1,1067 @@
+{
+  "date": "2027-01-13",
+  "seed": 20270115,
+  "puzzle": {
+    "schemaVersion": 1,
+    "id": "seed-20270115",
+    "title": "",
+    "author": "",
+    "rows": 10,
+    "cols": 10,
+    "grid": [
+      "ILK###ERIC",
+      "CONCERTINO",
+      "SCARLETCUP",
+      "#ARTICLES#",
+      "####GEESE#",
+      "#UNRIP####",
+      "#BOOBTUBE#",
+      "HOROLOGIST",
+      "HAMMERHEAD",
+      "STAY###RUT"
+    ],
+    "rebus": {},
+    "clues": {
+      "across": [
+        {
+          "number": 1,
+          "text": "a kind of person"
+        },
+        {
+          "number": 4,
+          "text": "A recompense formerly given by a murderer to the relatives of the murdered person."
+        },
+        {
+          "number": 8,
+          "text": "A piece for one or more solo instruments with orchestra; -- more concise than the concerto."
+        },
+        {
+          "number": 12,
+          "text": "a discomycete that is a harbinger of spring; the fruiting body is thin and tough and saucer-shaped (about the size of quarter to a half dollar) with a deep bright red upper surface and a whitish exterior"
+        },
+        {
+          "number": 13,
+          "text": "Plural. nonfictional prose forming an independent part of a publication"
+        },
+        {
+          "number": 14,
+          "text": "pl. of Goose."
+        },
+        {
+          "number": 15,
+          "text": "To rip; to cut open."
+        },
+        {
+          "number": 18,
+          "text": "an electronic device that receives television signals and displays them on a screen"
+        },
+        {
+          "number": 22,
+          "text": "someone who makes or repairs watches"
+        },
+        {
+          "number": 24,
+          "text": "a stupid person; these words are used to express a low opinion of someone's intelligence"
+        },
+        {
+          "number": 25,
+          "text": "continuing or remaining in a place or state"
+        },
+        {
+          "number": 26,
+          "text": "a groove or furrow (especially one in soft earth caused by wheels)"
+        }
+      ],
+      "down": [
+        {
+          "number": 1,
+          "text": "A suffix used in forming the names of certain sciences, systems, etc., as acoustics, mathematics, dynamics, statistics, politics, athletics."
+        },
+        {
+          "number": 2,
+          "text": "of Locus"
+        },
+        {
+          "number": 3,
+          "text": "See Gnar."
+        },
+        {
+          "number": 4,
+          "text": "To earn. [Obs.] See Addle, to earn."
+        },
+        {
+          "number": 5,
+          "text": "Plural. English lyricist who frequently worked with Andrew Lloyd Webber (born in 1944)"
+        },
+        {
+          "number": 6,
+          "text": "(of facilities such as telephones or lavatories) unavailable for use by anyone else or indicating unavailability; (‘engaged’ is a British term for a busy telephone line)"
+        },
+        {
+          "number": 7,
+          "text": "uncomplimentary terms for a policeman"
+        },
+        {
+          "number": 9,
+          "text": "a vacuum tube in which a hot cathode emits a beam of electrons that pass through a high voltage anode and are focused or deflected before hitting a phosphorescent screen"
+        },
+        {
+          "number": 10,
+          "text": "qualified for or allowed or worthy of being chosen"
+        },
+        {
+          "number": 11,
+          "text": "a cellular structure that is postulated to exist in order to mediate between a chemical agent that acts on nervous tissue and the physiological response"
+        },
+        {
+          "number": 15,
+          "text": "military submarine operated by Germany during the First and Second World Wars"
+        },
+        {
+          "number": 16,
+          "text": "a small constellation in the Southern Hemisphere near Lupus and Ara in the Milky Way"
+        },
+        {
+          "number": 17,
+          "text": "(of buildings and rooms) having ample space"
+        },
+        {
+          "number": 19,
+          "text": "An exclamation expressive of disgust, horror, or recoil. Its utterance is usually accompanied by a shudder."
+        },
+        {
+          "number": 20,
+          "text": "a coffin along with its stand"
+        },
+        {
+          "number": 21,
+          "text": "(Old Testament) the eldest son of Isaac who would have inherited the covenant that God made with Abraham and that Abraham passed on to Isaac; he traded his birthright to his twin brother Jacob for a mess of pottage"
+        },
+        {
+          "number": 22,
+          "text": "the United States federal department that administers all federal programs dealing with health and welfare; created in 1979"
+        },
+        {
+          "number": 23,
+          "text": "(astronomy) a measure of time defined by Earth's orbital motion; terrestrial time is mean solar time corrected for the irregularities of the Earth's motions"
+        }
+      ]
+    }
+  },
+  "thesaurus": {
+    "senses": [
+      {
+        "gloss": "A suffix used in forming the names of certain sciences, systems, etc., as acoustics, mathematics, dynamics, statistics, politics, athletics.",
+        "label": "",
+        "lemmas": [
+          "ics"
+        ],
+        "rank": 89
+      },
+      {
+        "gloss": "dwell",
+        "label": "verb",
+        "lemmas": [
+          "abide",
+          "bide",
+          "stay"
+        ],
+        "rank": 1205
+      },
+      {
+        "gloss": "overcome or allay",
+        "label": "verb",
+        "lemmas": [
+          "appease",
+          "quell",
+          "stay"
+        ],
+        "rank": 17276
+      },
+      {
+        "gloss": "take into custody",
+        "label": "verb",
+        "lemmas": [
+          "apprehend",
+          "arrest",
+          "collar",
+          "cop",
+          "nab",
+          "nail"
+        ],
+        "rank": 17708
+      },
+      {
+        "gloss": "the state of inactivity following an interruption",
+        "label": "noun",
+        "lemmas": [
+          "arrest",
+          "check",
+          "halt",
+          "hitch",
+          "stay",
+          "stop",
+          "stoppage",
+          "stoppages"
+        ],
+        "rank": 20039
+      },
+      {
+        "gloss": "nonfictional prose forming an independent part of a publication",
+        "label": "noun",
+        "lemmas": [
+          "article",
+          "articles"
+        ],
+        "rank": 20554
+      },
+      {
+        "gloss": "A handbarrow or portable frame on which a corpse is placed or borne to the grave.",
+        "label": "noun",
+        "lemmas": [
+          "bier"
+        ],
+        "rank": 34693
+      },
+      {
+        "gloss": "A count of forty threads in the warp or chain of woolen cloth.",
+        "label": "noun",
+        "lemmas": [
+          "bier"
+        ],
+        "rank": 34694
+      },
+      {
+        "gloss": "a coffin along with its stand",
+        "label": "noun",
+        "lemmas": [
+          "bier",
+          "biers"
+        ],
+        "rank": 34695
+      },
+      {
+        "gloss": "a stand to support a corpse or a coffin prior to burial",
+        "label": "noun",
+        "lemmas": [
+          "bier"
+        ],
+        "rank": 34696
+      },
+      {
+        "gloss": "a stupid person; these words are used to express a low opinion of someone's intelligence",
+        "label": "noun",
+        "lemmas": [
+          "blockhead",
+          "blockheads",
+          "bonehead",
+          "boneheads",
+          "dumbass",
+          "dumbasses",
+          "dunce",
+          "dunces",
+          "dunderhead",
+          "dunderheads",
+          "fuckhead",
+          "fuckheads",
+          "hammerhead",
+          "hammerheads",
+          "knucklehead",
+          "knuckleheads",
+          "loggerhead",
+          "lunkhead",
+          "lunkheads",
+          "muttonhead",
+          "muttonheads",
+          "numskull",
+          "numskulls",
+          "shithead",
+          "shitheads"
+        ],
+        "rank": 38059
+      },
+      {
+        "gloss": "uncomplimentary terms for a policeman",
+        "label": "noun",
+        "lemmas": [
+          "bull",
+          "cop",
+          "copes",
+          "copper",
+          "fuzz",
+          "pig"
+        ],
+        "rank": 46393
+      },
+      {
+        "gloss": "a vacuum tube in which a hot cathode emits a beam of electrons that pass through a high voltage anode and are focused or deflected before hitting a phosphorescent screen",
+        "label": "noun",
+        "lemmas": [
+          "crt",
+          "crts"
+        ],
+        "rank": 55334
+      },
+      {
+        "gloss": "A piece for one or more solo instruments with orchestra; -- more concise than the concerto.",
+        "label": "noun",
+        "lemmas": [
+          "concertino",
+          "concertinos"
+        ],
+        "rank": 71877
+      },
+      {
+        "gloss": "continue in a place, position, or situation",
+        "label": "verb",
+        "lemmas": [
+          "continue",
+          "remain",
+          "stay"
+        ],
+        "rank": 75164
+      },
+      {
+        "gloss": "The top of a thing; the head; a crest.",
+        "label": "noun",
+        "lemmas": [
+          "cop"
+        ],
+        "rank": 76462
+      },
+      {
+        "gloss": "A conical or conical-ended mass of coiled thread, yarn, or roving, wound upon a spindle, etc.",
+        "label": "noun",
+        "lemmas": [
+          "cop"
+        ],
+        "rank": 76463
+      },
+      {
+        "gloss": "A tube or quill upon which silk is wound.",
+        "label": "noun",
+        "lemmas": [
+          "cop"
+        ],
+        "rank": 76464
+      },
+      {
+        "gloss": "Same as Merlon.",
+        "label": "noun",
+        "lemmas": [
+          "cop"
+        ],
+        "rank": 76465
+      },
+      {
+        "gloss": "A policeman.",
+        "label": "noun",
+        "lemmas": [
+          "cop"
+        ],
+        "rank": 76466
+      },
+      {
+        "gloss": "take by theft",
+        "label": "verb",
+        "lemmas": [
+          "cop",
+          "glom",
+          "hook",
+          "snitch",
+          "thieve"
+        ],
+        "rank": 76468
+      },
+      {
+        "gloss": "stop or halt",
+        "label": "verb",
+        "lemmas": [
+          "delay",
+          "detain",
+          "stay"
+        ],
+        "rank": 90573
+      },
+      {
+        "gloss": "the United States federal department that administers all federal programs dealing with health and welfare; created in 1979",
+        "label": "noun",
+        "lemmas": [
+          "hhs"
+        ],
+        "rank": 92129
+      },
+      {
+        "gloss": "That may be selected; proper or qualified to be chosen; legally qualified to be elected and to hold office.",
+        "label": "adjective",
+        "lemmas": [
+          "eligible"
+        ],
+        "rank": 111000
+      },
+      {
+        "gloss": "Worthy to be chosen or selected; suitable; desirable; as, an eligible situation for a house.",
+        "label": "adjective",
+        "lemmas": [
+          "eligible"
+        ],
+        "rank": 111001
+      },
+      {
+        "gloss": "qualified for or allowed or worthy of being chosen",
+        "label": "adjective",
+        "lemmas": [
+          "eligible"
+        ],
+        "rank": 111002
+      },
+      {
+        "gloss": "(astronomy) a measure of time defined by Earth's orbital motion; terrestrial time is mean solar time corrected for the irregularities of the Earth's motions",
+        "label": "noun",
+        "lemmas": [
+          "tdt",
+          "tt"
+        ],
+        "rank": 115259
+      },
+      {
+        "gloss": "A recompense formerly given by a murderer to the relatives of the murdered person.",
+        "label": "noun",
+        "lemmas": [
+          "eric",
+          "erics"
+        ],
+        "rank": 116506
+      },
+      {
+        "gloss": "(Old Testament) the eldest son of Isaac who would have inherited the covenant that God made with Abraham and that Abraham passed on to Isaac; he traded his birthright to his twin brother Jacob for a mess of pottage",
+        "label": "noun",
+        "lemmas": [
+          "esau",
+          "esaus"
+        ],
+        "rank": 116964
+      },
+      {
+        "gloss": "applies to nonhuman mammals: a state or period of heightened sexual arousal and activity",
+        "label": "noun",
+        "lemmas": [
+          "estrus",
+          "estruses",
+          "heat",
+          "oestrus",
+          "rut"
+        ],
+        "rank": 117597
+      },
+      {
+        "gloss": "To earn. [Obs.] See Addle, to earn.",
+        "label": "verb",
+        "lemmas": [
+          "ettle"
+        ],
+        "rank": 117970
+      },
+      {
+        "gloss": "hollow out in the form of a furrow or groove",
+        "label": "verb",
+        "lemmas": [
+          "furrow",
+          "groove",
+          "rut"
+        ],
+        "rank": 139599
+      },
+      {
+        "gloss": "pl. of Goose.",
+        "label": "noun",
+        "lemmas": [
+          "geese"
+        ],
+        "rank": 142250
+      },
+      {
+        "gloss": "of Goose",
+        "label": "noun",
+        "lemmas": [
+          "geese"
+        ],
+        "rank": 142251
+      },
+      {
+        "gloss": "a settled and monotonous routine that is hard to escape",
+        "label": "noun",
+        "lemmas": [
+          "groove",
+          "rut"
+        ],
+        "rank": 154238
+      },
+      {
+        "gloss": "A shark of the genus Sphyrna or Zygaena, having the eyes set on projections from the sides of the head, which gives it a hammer shape. The Sphyrna zygaena is found in the North Atlantic. Called also hammer fish, and balance fish.",
+        "label": "noun",
+        "lemmas": [
+          "hammerhead"
+        ],
+        "rank": 157630
+      },
+      {
+        "gloss": "A fresh-water fish; the stone-roller.",
+        "label": "noun",
+        "lemmas": [
+          "hammerhead"
+        ],
+        "rank": 157631
+      },
+      {
+        "gloss": "An African fruit bat (Hypsignathus monstrosus); -- so called from its large blunt nozzle.",
+        "label": "noun",
+        "lemmas": [
+          "hammerhead"
+        ],
+        "rank": 157632
+      },
+      {
+        "gloss": "the striking part of a hammer",
+        "label": "noun",
+        "lemmas": [
+          "hammerhead"
+        ],
+        "rank": 157634
+      },
+      {
+        "gloss": "medium-sized live-bearing shark with eyes at either end of a flattened hammer-shaped head; worldwide in warm waters; can be dangerous",
+        "label": "noun",
+        "lemmas": [
+          "hammerhead"
+        ],
+        "rank": 157635
+      },
+      {
+        "gloss": "someone who makes or repairs watches",
+        "label": "noun",
+        "lemmas": [
+          "horologer",
+          "horologers",
+          "horologist",
+          "horologists",
+          "watchmaker",
+          "watchmakers"
+        ],
+        "rank": 166904
+      },
+      {
+        "gloss": "One versed in horology.",
+        "label": "noun",
+        "lemmas": [
+          "horologist"
+        ],
+        "rank": 166910
+      },
+      {
+        "gloss": "Same; each; every.",
+        "label": "adjective",
+        "lemmas": [
+          "ilk"
+        ],
+        "rank": 171724
+      },
+      {
+        "gloss": "a kind of person",
+        "label": "noun",
+        "lemmas": [
+          "ilk",
+          "ilks",
+          "like"
+        ],
+        "rank": 171725
+      },
+      {
+        "gloss": "See Gnar.",
+        "label": "noun",
+        "lemmas": [
+          "knar",
+          "knars"
+        ],
+        "rank": 191257
+      },
+      {
+        "gloss": "hang on during a trial of endurance",
+        "label": "verb",
+        "lemmas": [
+          "outride",
+          "outrides",
+          "stay"
+        ],
+        "rank": 194858
+      },
+      {
+        "gloss": "of Locus",
+        "label": "noun",
+        "lemmas": [
+          "loca",
+          "locas"
+        ],
+        "rank": 202225
+      },
+      {
+        "gloss": "A norm; a principle or rule; a model; a standard.",
+        "label": "noun",
+        "lemmas": [
+          "norma"
+        ],
+        "rank": 231950
+      },
+      {
+        "gloss": "A mason's or a carpenter's square or rule.",
+        "label": "noun",
+        "lemmas": [
+          "norma"
+        ],
+        "rank": 231951
+      },
+      {
+        "gloss": "A templet or gauge.",
+        "label": "noun",
+        "lemmas": [
+          "norma"
+        ],
+        "rank": 231952
+      },
+      {
+        "gloss": "a small constellation in the Southern Hemisphere near Lupus and Ara in the Milky Way",
+        "label": "noun",
+        "lemmas": [
+          "norma",
+          "normas"
+        ],
+        "rank": 231953
+      },
+      {
+        "gloss": "be in a certain place and not leave",
+        "label": "verb",
+        "lemmas": [
+          "persist",
+          "remain",
+          "stay",
+          "stick"
+        ],
+        "rank": 252374
+      },
+      {
+        "gloss": "a cellular structure that is postulated to exist in order to mediate between a chemical agent that acts on nervous tissue and the physiological response",
+        "label": "noun",
+        "lemmas": [
+          "receptor",
+          "receptors"
+        ],
+        "rank": 281176
+      },
+      {
+        "gloss": "an organ having nerve endings (in the skin or viscera or eye or ear or nose or mouth) that respond to stimulation",
+        "label": "noun",
+        "lemmas": [
+          "receptor"
+        ],
+        "rank": 281177
+      },
+      {
+        "gloss": "stay the same; remain in a certain state",
+        "label": "verb",
+        "lemmas": [
+          "remain",
+          "rest",
+          "stay"
+        ],
+        "rank": 285035
+      },
+      {
+        "gloss": "English lyricist who frequently worked with Andrew Lloyd Webber (born in 1944)",
+        "label": "noun",
+        "lemmas": [
+          "rice",
+          "rices"
+        ],
+        "rank": 290161
+      },
+      {
+        "gloss": "an associate who shares a room with you",
+        "label": "noun",
+        "lemmas": [
+          "roomie",
+          "roommate",
+          "roommates",
+          "roomy"
+        ],
+        "rank": 293066
+      },
+      {
+        "gloss": "Having ample room; spacious; large; as, a roomy mansion; a roomy deck.",
+        "label": "adjective",
+        "lemmas": [
+          "roomy"
+        ],
+        "rank": 293081
+      },
+      {
+        "gloss": "(of buildings and rooms) having ample space",
+        "label": "adjective",
+        "lemmas": [
+          "roomies",
+          "roomy",
+          "roomys",
+          "spacious"
+        ],
+        "rank": 293082
+      },
+      {
+        "gloss": "Sexual desire or oestrus of deer, cattle, and various other mammals; heat; also, the period during which the oestrus exists.",
+        "label": "noun",
+        "lemmas": [
+          "rut"
+        ],
+        "rank": 295903
+      },
+      {
+        "gloss": "Roaring, as of waves breaking upon the shore; rote. See Rote.",
+        "label": "noun",
+        "lemmas": [
+          "rut"
+        ],
+        "rank": 295904
+      },
+      {
+        "gloss": "To have a strong sexual impulse at the reproductive period; -- said of deer, cattle, etc.",
+        "label": "verb",
+        "lemmas": [
+          "rut"
+        ],
+        "rank": 295905
+      },
+      {
+        "gloss": "To cover in copulation.",
+        "label": "verb",
+        "lemmas": [
+          "rut"
+        ],
+        "rank": 295906
+      },
+      {
+        "gloss": "A track worn by a wheel or by habitual passage of anything; a groove in which anything runs. Also used figuratively.",
+        "label": "noun",
+        "lemmas": [
+          "rut"
+        ],
+        "rank": 295907
+      },
+      {
+        "gloss": "To make a rut or ruts in; -- chiefly used as a past participle or a participial adj.; as, a rutted road.",
+        "label": "verb",
+        "lemmas": [
+          "rut"
+        ],
+        "rank": 295908
+      },
+      {
+        "gloss": "a groove or furrow (especially one in soft earth caused by wheels)",
+        "label": "noun",
+        "lemmas": [
+          "rut",
+          "ruts"
+        ],
+        "rank": 295909
+      },
+      {
+        "gloss": "be in a state of sexual excitement; of male mammals",
+        "label": "verb",
+        "lemmas": [
+          "rut"
+        ],
+        "rank": 295912
+      },
+      {
+        "gloss": "A large, strong rope, employed to support a mast, by being extended from the head of one mast down to some other, or to some part of the vessel. Those which lead forward are called fore-and-aft stays; those which lead to the vessel's side are called backstays. See Illust. of Ship.",
+        "label": "noun",
+        "lemmas": [
+          "stay"
+        ],
+        "rank": 329090
+      },
+      {
+        "gloss": "To stop from motion or falling; to prop; to fix firmly; to hold up; to support.",
+        "label": "verb",
+        "lemmas": [
+          "stay"
+        ],
+        "rank": 329091
+      },
+      {
+        "gloss": "To support from sinking; to sustain with strength; to satisfy in part or for the time.",
+        "label": "verb",
+        "lemmas": [
+          "stay"
+        ],
+        "rank": 329092
+      },
+      {
+        "gloss": "To bear up under; to endure; to support; to resist successfully.",
+        "label": "verb",
+        "lemmas": [
+          "stay"
+        ],
+        "rank": 329093
+      },
+      {
+        "gloss": "To hold from proceeding; to withhold; to restrain; to stop; to hold.",
+        "label": "verb",
+        "lemmas": [
+          "stay"
+        ],
+        "rank": 329094
+      },
+      {
+        "gloss": "To hinde/; to delay; to detain; to keep back.",
+        "label": "verb",
+        "lemmas": [
+          "stay"
+        ],
+        "rank": 329095
+      },
+      {
+        "gloss": "To remain for the purpose of; to wait for.",
+        "label": "verb",
+        "lemmas": [
+          "stay"
+        ],
+        "rank": 329096
+      },
+      {
+        "gloss": "To cause to cease; to put an end to.",
+        "label": "verb",
+        "lemmas": [
+          "stay"
+        ],
+        "rank": 329097
+      },
+      {
+        "gloss": "To fasten or secure with stays; as, to stay a flat sheet in a steam boiler.",
+        "label": "verb",
+        "lemmas": [
+          "stay"
+        ],
+        "rank": 329098
+      },
+      {
+        "gloss": "To tack, as a vessel, so that the other side of the vessel shall be presented to the wind.",
+        "label": "verb",
+        "lemmas": [
+          "stay"
+        ],
+        "rank": 329099
+      },
+      {
+        "gloss": "To remain; to continue in a place; to abide fixed for a space of time; to stop; to stand still.",
+        "label": "verb",
+        "lemmas": [
+          "stay"
+        ],
+        "rank": 329100
+      },
+      {
+        "gloss": "To continue in a state.",
+        "label": "verb",
+        "lemmas": [
+          "stay"
+        ],
+        "rank": 329101
+      },
+      {
+        "gloss": "To wait; to attend; to forbear to act.",
+        "label": "verb",
+        "lemmas": [
+          "stay"
+        ],
+        "rank": 329102
+      },
+      {
+        "gloss": "To dwell; to tarry; to linger.",
+        "label": "verb",
+        "lemmas": [
+          "stay"
+        ],
+        "rank": 329103
+      },
+      {
+        "gloss": "To rest; to depend; to rely; to stand; to insist.",
+        "label": "verb",
+        "lemmas": [
+          "stay"
+        ],
+        "rank": 329104
+      },
+      {
+        "gloss": "To come to an end; to cease; as, that day the storm stayed.",
+        "label": "verb",
+        "lemmas": [
+          "stay"
+        ],
+        "rank": 329105
+      },
+      {
+        "gloss": "To hold out in a race or other contest; as, a horse stays well.",
+        "label": "verb",
+        "lemmas": [
+          "stay"
+        ],
+        "rank": 329106
+      },
+      {
+        "gloss": "To change tack; as a ship.",
+        "label": "verb",
+        "lemmas": [
+          "stay"
+        ],
+        "rank": 329107
+      },
+      {
+        "gloss": "That which serves as a prop; a support.",
+        "label": "noun",
+        "lemmas": [
+          "stay"
+        ],
+        "rank": 329108
+      },
+      {
+        "gloss": "A corset stiffened with whalebone or other material, worn by women, and rarely by men.",
+        "label": "noun",
+        "lemmas": [
+          "stay"
+        ],
+        "rank": 329109
+      },
+      {
+        "gloss": "Continuance in a place; abode for a space of time; sojourn; as, you make a short stay in this city.",
+        "label": "noun",
+        "lemmas": [
+          "stay"
+        ],
+        "rank": 329110
+      },
+      {
+        "gloss": "Cessation of motion or progression; stand; stop.",
+        "label": "noun",
+        "lemmas": [
+          "stay"
+        ],
+        "rank": 329111
+      },
+      {
+        "gloss": "Hindrance; let; check.",
+        "label": "noun",
+        "lemmas": [
+          "stay"
+        ],
+        "rank": 329112
+      },
+      {
+        "gloss": "Restraint of passion; moderation; caution; steadiness; sobriety.",
+        "label": "noun",
+        "lemmas": [
+          "stay"
+        ],
+        "rank": 329113
+      },
+      {
+        "gloss": "Strictly, a part in tension to hold the parts together, or stiffen them.",
+        "label": "noun",
+        "lemmas": [
+          "stay"
+        ],
+        "rank": 329114
+      },
+      {
+        "gloss": "continuing or remaining in a place or state",
+        "label": "noun",
+        "lemmas": [
+          "stay",
+          "stayes"
+        ],
+        "rank": 329115
+      },
+      {
+        "gloss": "a judicial order forbidding some action until an event occurs or the order is lifted",
+        "label": "noun",
+        "lemmas": [
+          "stay"
+        ],
+        "rank": 329117
+      },
+      {
+        "gloss": "a thin strip of metal or bone that is used to stiffen a garment (e.g. a corset)",
+        "label": "noun",
+        "lemmas": [
+          "stay"
+        ],
+        "rank": 329118
+      },
+      {
+        "gloss": "(nautical) brace consisting of a heavy rope or wire cable used as a support for a mast or spar",
+        "label": "noun",
+        "lemmas": [
+          "stay"
+        ],
+        "rank": 329119
+      },
+      {
+        "gloss": "stop a judicial process",
+        "label": "verb",
+        "lemmas": [
+          "stay"
+        ],
+        "rank": 329126
+      },
+      {
+        "gloss": "fasten with stays",
+        "label": "verb",
+        "lemmas": [
+          "stay"
+        ],
+        "rank": 329127
+      },
+      {
+        "gloss": "An exclamation expressive of disgust, horror, or recoil. Its utterance is usually accompanied by a shudder.",
+        "label": "interjection",
+        "lemmas": [
+          "ugh"
+        ],
+        "rank": 362019
+      },
+      {
+        "gloss": "To rip; to cut open.",
+        "label": "verb",
+        "lemmas": [
+          "unrip"
+        ],
+        "rank": 367241
+      },
+      {
+        "gloss": "an electronic device that receives television signals and displays them on a screen",
+        "label": "noun",
+        "lemmas": [
+          "boobtube",
+          "boobtubes"
+        ],
+        "rank": 18446744073709551615
+      },
+      {
+        "gloss": "military submarine operated by Germany during the First and Second World Wars",
+        "label": "noun",
+        "lemmas": [
+          "uboat",
+          "uboats"
+        ],
+        "rank": 18446744073709551615
+      }
+    ]
+  }
+}

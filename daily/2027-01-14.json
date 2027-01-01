@@ -1,0 +1,1705 @@
+{
+  "date": "2027-01-14",
+  "seed": 20270116,
+  "puzzle": {
+    "schemaVersion": 1,
+    "id": "seed-20270116",
+    "title": "",
+    "author": "",
+    "rows": 10,
+    "cols": 10,
+    "grid": [
+      "#GALEAS###",
+      "HOLOGRAPHY",
+      "OUTFITTING",
+      "TRETS#ENDO",
+      "#DRYER####",
+      "####SALSA#",
+      "AHEM#SOAVE",
+      "PARACHUTES",
+      "THARDESERT",
+      "###ARREST#"
+    ],
+    "rebus": {},
+    "clues": {
+      "across": [
+        {
+          "number": 1,
+          "text": "See Galleass."
+        },
+        {
+          "number": 7,
+          "text": "the branch of optics that deals with the use of coherent light from a laser in order to make a hologram that can then be used to create a three-dimensional image"
+        },
+        {
+          "number": 11,
+          "text": "the act of renovating and fitting out a ship"
+        },
+        {
+          "number": 12,
+          "text": "Plural. 3d pers. sing. pres. of Tread, for treadeth."
+        },
+        {
+          "number": 13,
+          "text": "Alt. of End-"
+        },
+        {
+          "number": 14,
+          "text": "an appliance that removes moisture"
+        },
+        {
+          "number": 16,
+          "text": "spicy sauce of tomatoes and onions and chili peppers to accompany Mexican foods"
+        },
+        {
+          "number": 20,
+          "text": "the utterance of a sound similar to clearing the throat; intended to get attention, express hesitancy, fill a pause, hide embarrassment, warn a friend, etc."
+        },
+        {
+          "number": 24,
+          "text": "dry white Italian wine from Verona"
+        },
+        {
+          "number": 26,
+          "text": "Plural. rescue equipment consisting of a device that fills with air and retards your fall"
+        },
+        {
+          "number": 28,
+          "text": "a desert to the east of the Indus River in northwestern India and southeastern Pakistan"
+        },
+        {
+          "number": 29,
+          "text": "the act of apprehending (especially apprehending a criminal)"
+        }
+      ],
+      "down": [
+        {
+          "number": 1,
+          "text": "bottle made from the dried shell of a bottle gourd"
+        },
+        {
+          "number": 2,
+          "text": "cause to change; make different; cause a transformation"
+        },
+        {
+          "number": 3,
+          "text": "of high moral or intellectual value; elevated in nature or style"
+        },
+        {
+          "number": 4,
+          "text": "Plural. armor plate that protects the chest; the front part of a cuirass"
+        },
+        {
+          "number": 5,
+          "text": "the products of human creativity; works of art collectively"
+        },
+        {
+          "number": 6,
+          "text": "fill to satisfaction"
+        },
+        {
+          "number": 7,
+          "text": "used of physical heat; having a high or higher than desirable temperature or giving off heat or feeling or causing a sensation of heat or burning"
+        },
+        {
+          "number": 8,
+          "text": "a number you choose and use to gain access to various accounts"
+        },
+        {
+          "number": 9,
+          "text": "a diploma given for vocational training that prepares the student for a career in a particular area; good students may progress to a course leading to a degree"
+        },
+        {
+          "number": 10,
+          "text": "Gone."
+        },
+        {
+          "number": 15,
+          "text": "a commercially important fish of the Pacific coast of North America"
+        },
+        {
+          "number": 17,
+          "text": "wingless usually flattened bloodsucking insect parasitic on warm-blooded animals"
+        },
+        {
+          "number": 18,
+          "text": "Plural. the seventh and last day of the week; observed as the Sabbath by Jews and some Christians"
+        },
+        {
+          "number": 19,
+          "text": "prevent the occurrence of; prevent from happening; to protect from or to keep away anything undesirable; to ward off"
+        },
+        {
+          "number": 20,
+          "text": "(usually followed by ‘to’) naturally disposed toward"
+        },
+        {
+          "number": 21,
+          "text": "Same as Ha."
+        },
+        {
+          "number": 22,
+          "text": "(baseball) a measure of a pitcher's effectiveness; calculated as the average number of earned runs allowed by the pitcher for every nine innings pitched"
+        },
+        {
+          "number": 23,
+          "text": "Hindu god of death; opposite of Kama"
+        },
+        {
+          "number": 25,
+          "text": "standard time in the 5th time zone west of Greenwich, reckoned at the 75th meridian; used in the eastern United States"
+        },
+        {
+          "number": 27,
+          "text": "a compact disc on which you can write only once and thereafter is read-only memory"
+        }
+      ]
+    }
+  },
+  "thesaurus": {
+    "senses": [
+      {
+        "gloss": "The termination of many English words; as, coward, reynard, drunkard, mostly from the French, in which language this ending is of German origin, being orig. the same word as English hard. It usually has the sense of one who has to a high or excessive degree the quality expressed by the root; as, braggart, sluggard.",
+        "label": "",
+        "lemmas": [
+          "art"
+        ],
+        "rank": 30
+      },
+      {
+        "gloss": "A suffix used to form the superlative of adjectives and adverbs; as, smoothest; earl(y)iest.",
+        "label": "",
+        "lemmas": [
+          "est"
+        ],
+        "rank": 63
+      },
+      {
+        "gloss": "armor plate that protects the chest; the front part of a cuirass",
+        "label": "noun",
+        "lemmas": [
+          "aegis",
+          "breastplate",
+          "breastplates",
+          "egis",
+          "egises"
+        ],
+        "rank": 6261
+      },
+      {
+        "gloss": "An exclamation to call one's attention; hem.",
+        "label": "interjection",
+        "lemmas": [
+          "ahem"
+        ],
+        "rank": 8043
+      },
+      {
+        "gloss": "the utterance of a sound similar to clearing the throat; intended to get attention, express hesitancy, fill a pause, hide embarrassment, warn a friend, etc.",
+        "label": "noun",
+        "lemmas": [
+          "ahem",
+          "ahems",
+          "hem"
+        ],
+        "rank": 8044
+      },
+      {
+        "gloss": "To make otherwise; to change in some respect, either partially or wholly; to vary; to modify.",
+        "label": "verb",
+        "lemmas": [
+          "alter"
+        ],
+        "rank": 10892
+      },
+      {
+        "gloss": "To agitate; to affect mentally.",
+        "label": "verb",
+        "lemmas": [
+          "alter"
+        ],
+        "rank": 10893
+      },
+      {
+        "gloss": "To geld.",
+        "label": "verb",
+        "lemmas": [
+          "alter"
+        ],
+        "rank": 10894
+      },
+      {
+        "gloss": "To become, in some respects, different; to vary; to change; as, the weather alters almost daily; rocks or minerals alter by exposure.",
+        "label": "verb",
+        "lemmas": [
+          "alter"
+        ],
+        "rank": 10895
+      },
+      {
+        "gloss": "cause to change; make different; cause a transformation",
+        "label": "verb",
+        "lemmas": [
+          "alter",
+          "change",
+          "modify"
+        ],
+        "rank": 10896
+      },
+      {
+        "gloss": "become different in some particular way, without permanently losing one's or its former characteristics or essence",
+        "label": "verb",
+        "lemmas": [
+          "alter",
+          "change",
+          "varies",
+          "vary",
+          "varys"
+        ],
+        "rank": 10897
+      },
+      {
+        "gloss": "make an alteration to",
+        "label": "verb",
+        "lemmas": [
+          "alter"
+        ],
+        "rank": 10898
+      },
+      {
+        "gloss": "insert words into texts, often falsifying it thereby",
+        "label": "verb",
+        "lemmas": [
+          "alter",
+          "falsify",
+          "interpolate"
+        ],
+        "rank": 10899
+      },
+      {
+        "gloss": "remove the ovaries of",
+        "label": "verb",
+        "lemmas": [
+          "alter",
+          "castrate",
+          "neuter",
+          "spay"
+        ],
+        "rank": 10900
+      },
+      {
+        "gloss": "being of striking appropriateness and pertinence",
+        "label": "adjective",
+        "lemmas": [
+          "apposite",
+          "apt",
+          "pertinent"
+        ],
+        "rank": 17632
+      },
+      {
+        "gloss": "take into custody",
+        "label": "verb",
+        "lemmas": [
+          "apprehend",
+          "arrest",
+          "collar",
+          "cop",
+          "nab",
+          "nail"
+        ],
+        "rank": 17708
+      },
+      {
+        "gloss": "the act of apprehending (especially apprehending a criminal)",
+        "label": "noun",
+        "lemmas": [
+          "apprehension",
+          "arrest",
+          "arrests",
+          "catch",
+          "collar",
+          "pinch"
+        ],
+        "rank": 17728
+      },
+      {
+        "gloss": "Fit or fitted; suited; suitable; appropriate.",
+        "label": "adjective",
+        "lemmas": [
+          "apt"
+        ],
+        "rank": 18017
+      },
+      {
+        "gloss": "Having an habitual tendency; habitually liable or likely; -- used of things.",
+        "label": "adjective",
+        "lemmas": [
+          "apt"
+        ],
+        "rank": 18018
+      },
+      {
+        "gloss": "Inclined; disposed customarily; given; ready; -- used of persons.",
+        "label": "adjective",
+        "lemmas": [
+          "apt"
+        ],
+        "rank": 18019
+      },
+      {
+        "gloss": "Ready; especially fitted or qualified (to do something); quick to learn; prompt; expert; as, a pupil apt to learn; an apt scholar.",
+        "label": "adjective",
+        "lemmas": [
+          "apt"
+        ],
+        "rank": 18020
+      },
+      {
+        "gloss": "To fit; to suit; to adapt.",
+        "label": "verb",
+        "lemmas": [
+          "apt"
+        ],
+        "rank": 18021
+      },
+      {
+        "gloss": "(usually followed by ‘to’) naturally disposed toward",
+        "label": "adjective",
+        "lemmas": [
+          "apt",
+          "disposed",
+          "given",
+          "minded",
+          "tending"
+        ],
+        "rank": 18022
+      },
+      {
+        "gloss": "at risk of or subject to experiencing something usually unpleasant",
+        "label": "adjective",
+        "lemmas": [
+          "apt",
+          "liable"
+        ],
+        "rank": 18023
+      },
+      {
+        "gloss": "mentally quick and resourceful",
+        "label": "adjective",
+        "lemmas": [
+          "apt",
+          "clever"
+        ],
+        "rank": 18024
+      },
+      {
+        "gloss": "To stop; to check or hinder the motion or action of; as, to arrest the current of a river; to arrest the senses.",
+        "label": "verb",
+        "lemmas": [
+          "arrest"
+        ],
+        "rank": 20029
+      },
+      {
+        "gloss": "To take, seize, or apprehend by authority of law; as, to arrest one for debt, or for a crime.",
+        "label": "verb",
+        "lemmas": [
+          "arrest"
+        ],
+        "rank": 20030
+      },
+      {
+        "gloss": "To seize on and fix; to hold; to catch; as, to arrest the eyes or attention.",
+        "label": "verb",
+        "lemmas": [
+          "arrest"
+        ],
+        "rank": 20031
+      },
+      {
+        "gloss": "To rest or fasten; to fix; to concentrate.",
+        "label": "verb",
+        "lemmas": [
+          "arrest"
+        ],
+        "rank": 20032
+      },
+      {
+        "gloss": "To tarry; to rest.",
+        "label": "verb",
+        "lemmas": [
+          "arrest"
+        ],
+        "rank": 20033
+      },
+      {
+        "gloss": "The act of stopping, or restraining from further motion, etc.; stoppage; hindrance; restraint; as, an arrest of development.",
+        "label": "verb",
+        "lemmas": [
+          "arrest"
+        ],
+        "rank": 20034
+      },
+      {
+        "gloss": "The taking or apprehending of a person by authority of law; legal restraint; custody. Also, a decree, mandate, or warrant.",
+        "label": "verb",
+        "lemmas": [
+          "arrest"
+        ],
+        "rank": 20035
+      },
+      {
+        "gloss": "Any seizure by power, physical or moral.",
+        "label": "verb",
+        "lemmas": [
+          "arrest"
+        ],
+        "rank": 20036
+      },
+      {
+        "gloss": "A scurfiness of the back part of the hind leg of a horse; -- also named rat-tails.",
+        "label": "verb",
+        "lemmas": [
+          "arrest"
+        ],
+        "rank": 20037
+      },
+      {
+        "gloss": "the state of inactivity following an interruption",
+        "label": "noun",
+        "lemmas": [
+          "arrest",
+          "check",
+          "halt",
+          "hitch",
+          "stay",
+          "stop",
+          "stoppage",
+          "stoppages"
+        ],
+        "rank": 20039
+      },
+      {
+        "gloss": "hold back, as of a danger or an enemy; check the expansion or influence of",
+        "label": "verb",
+        "lemmas": [
+          "arrest",
+          "check",
+          "contain",
+          "stop"
+        ],
+        "rank": 20041
+      },
+      {
+        "gloss": "attract and fix",
+        "label": "verb",
+        "lemmas": [
+          "arrest",
+          "catch",
+          "get"
+        ],
+        "rank": 20042
+      },
+      {
+        "gloss": "cause to come to an abrupt stop",
+        "label": "verb",
+        "lemmas": [
+          "arrest",
+          "halt",
+          "hold"
+        ],
+        "rank": 20043
+      },
+      {
+        "gloss": "The second person singular, indicative mode, present tense, of the substantive verb Be; but formed after the analogy of the plural are, with the ending -t, as in thou shalt, wilt, orig. an ending of the second person sing. pret. Cf. Be. Now used only in solemn or poetical style.",
+        "label": "",
+        "lemmas": [
+          "art"
+        ],
+        "rank": 20224
+      },
+      {
+        "gloss": "The employment of means to accomplish some desired end; the adaptation of things in the natural world to the uses of life; the application of knowledge or power to practical purposes.",
+        "label": "noun",
+        "lemmas": [
+          "art"
+        ],
+        "rank": 20225
+      },
+      {
+        "gloss": "A system of rules serving to facilitate the performance of certain actions; a system of principles and rules for attaining a desired end; method of doing well some special work; -- often contradistinguished from science or speculative principles; as, the art of building or engraving; the art of war; the art of navigation.",
+        "label": "noun",
+        "lemmas": [
+          "art"
+        ],
+        "rank": 20226
+      },
+      {
+        "gloss": "The systematic application of knowledge or skill in effecting a desired result. Also, an occupation or business requiring such knowledge or skill.",
+        "label": "noun",
+        "lemmas": [
+          "art"
+        ],
+        "rank": 20227
+      },
+      {
+        "gloss": "The application of skill to the production of the beautiful by imitation or design, or an occupation in which skill is so employed, as in painting and sculpture; one of the fine arts; as, he prefers art to literature.",
+        "label": "noun",
+        "lemmas": [
+          "art"
+        ],
+        "rank": 20228
+      },
+      {
+        "gloss": "Those branches of learning which are taught in the academical course of colleges; as, master of arts.",
+        "label": "noun",
+        "lemmas": [
+          "art"
+        ],
+        "rank": 20229
+      },
+      {
+        "gloss": "Learning; study; applied knowledge, science, or letters.",
+        "label": "noun",
+        "lemmas": [
+          "art"
+        ],
+        "rank": 20230
+      },
+      {
+        "gloss": "Skill, dexterity, or the power of performing certain actions, acquired by experience, study, or observation; knack; as, a man has the art of managing his business to advantage.",
+        "label": "noun",
+        "lemmas": [
+          "art"
+        ],
+        "rank": 20231
+      },
+      {
+        "gloss": "Skillful plan; device.",
+        "label": "noun",
+        "lemmas": [
+          "art"
+        ],
+        "rank": 20232
+      },
+      {
+        "gloss": "Cunning; artifice; craft.",
+        "label": "noun",
+        "lemmas": [
+          "art"
+        ],
+        "rank": 20233
+      },
+      {
+        "gloss": "The black art; magic.",
+        "label": "noun",
+        "lemmas": [
+          "art"
+        ],
+        "rank": 20234
+      },
+      {
+        "gloss": "the products of human creativity; works of art collectively",
+        "label": "noun",
+        "lemmas": [
+          "art",
+          "artes"
+        ],
+        "rank": 20235
+      },
+      {
+        "gloss": "the creation of beautiful or significant things",
+        "label": "noun",
+        "lemmas": [
+          "art"
+        ],
+        "rank": 20236
+      },
+      {
+        "gloss": "a superior skill that you can learn by study and practice and observation",
+        "label": "noun",
+        "lemmas": [
+          "art",
+          "artistries",
+          "artistry",
+          "prowess",
+          "prowesses"
+        ],
+        "rank": 20237
+      },
+      {
+        "gloss": "photographs or other visual representations in a printed publication",
+        "label": "noun",
+        "lemmas": [
+          "art",
+          "artwork",
+          "artworks",
+          "graphics"
+        ],
+        "rank": 20238
+      },
+      {
+        "gloss": "To turn aside, or away; as, to avert the eyes from an object; to ward off, or prevent, the occurrence or effects of; as, how can the danger be averted? \"To avert his ire.\"",
+        "label": "noun",
+        "lemmas": [
+          "avert"
+        ],
+        "rank": 25165
+      },
+      {
+        "gloss": "To turn away.",
+        "label": "verb",
+        "lemmas": [
+          "avert"
+        ],
+        "rank": 25166
+      },
+      {
+        "gloss": "prevent the occurrence of; prevent from happening; to protect from or to keep away anything undesirable; to ward off",
+        "label": "verb",
+        "lemmas": [
+          "avert",
+          "averts",
+          "avoid",
+          "debar",
+          "deflect",
+          "forefend",
+          "forfend",
+          "obviate"
+        ],
+        "rank": 25167
+      },
+      {
+        "gloss": "turn away or aside",
+        "label": "verb",
+        "lemmas": [
+          "avert"
+        ],
+        "rank": 25168
+      },
+      {
+        "gloss": "wingless insect with mouth parts adapted for biting; mostly parasitic on birds",
+        "label": "noun",
+        "lemmas": [
+          "louse"
+        ],
+        "rank": 35770
+      },
+      {
+        "gloss": "very fast; capable of quick response and great speed",
+        "label": "adjective",
+        "lemmas": [
+          "blistering",
+          "hot"
+        ],
+        "rank": 37909
+      },
+      {
+        "gloss": "a club-shaped wooden object used in bowling; set up in triangular groups of ten as the target",
+        "label": "noun",
+        "lemmas": [
+          "pin"
+        ],
+        "rank": 42005
+      },
+      {
+        "gloss": "bottle made from the dried shell of a bottle gourd",
+        "label": "noun",
+        "lemmas": [
+          "calabash",
+          "gourd",
+          "gourdes",
+          "gourds"
+        ],
+        "rank": 49174
+      },
+      {
+        "gloss": "rescue equipment consisting of a device that fills with air and retards your fall",
+        "label": "noun",
+        "lemmas": [
+          "chute",
+          "chutes",
+          "parachute",
+          "parachutes"
+        ],
+        "rank": 62464
+      },
+      {
+        "gloss": "a person who has a nasty or unethical character undeserving of respect",
+        "label": "noun",
+        "lemmas": [
+          "insect",
+          "louse",
+          "worm"
+        ],
+        "rank": 97285
+      },
+      {
+        "gloss": "hare-like rodent of the Pampas of Argentina",
+        "label": "noun",
+        "lemmas": [
+          "mara"
+        ],
+        "rank": 102217
+      },
+      {
+        "gloss": "an appliance that removes moisture",
+        "label": "noun",
+        "lemmas": [
+          "drier",
+          "dryer",
+          "dryers"
+        ],
+        "rank": 104907
+      },
+      {
+        "gloss": "See Drier.",
+        "label": "noun",
+        "lemmas": [
+          "dryer"
+        ],
+        "rank": 105957
+      },
+      {
+        "gloss": "(baseball) a measure of a pitcher's effectiveness; calculated as the average number of earned runs allowed by the pitcher for every nine innings pitched",
+        "label": "noun",
+        "lemmas": [
+          "era"
+        ],
+        "rank": 107648
+      },
+      {
+        "gloss": "standard time in the 5th time zone west of Greenwich, reckoned at the 75th meridian; used in the eastern United States",
+        "label": "noun",
+        "lemmas": [
+          "est",
+          "estes",
+          "ests"
+        ],
+        "rank": 108016
+      },
+      {
+        "gloss": "of high moral or intellectual value; elevated in nature or style",
+        "label": "adjective",
+        "lemmas": [
+          "elevated",
+          "exalted",
+          "grand",
+          "idealistic",
+          "lofty",
+          "rarefied",
+          "rarified",
+          "sublime"
+        ],
+        "rank": 110889
+      },
+      {
+        "gloss": "of imposing height; especially standing out above others",
+        "label": "adjective",
+        "lemmas": [
+          "eminent",
+          "lofty",
+          "soaring",
+          "towering"
+        ],
+        "rank": 112070
+      },
+      {
+        "gloss": "Alt. of End-",
+        "label": "",
+        "lemmas": [
+          "endo"
+        ],
+        "rank": 113161
+      },
+      {
+        "gloss": "a period marked by distinctive character or reckoned from a fixed point or event",
+        "label": "noun",
+        "lemmas": [
+          "epoch",
+          "epoches",
+          "epochs",
+          "era"
+        ],
+        "rank": 115882
+      },
+      {
+        "gloss": "A fixed point of time, usually an epoch, from which a series of years is reckoned.",
+        "label": "noun",
+        "lemmas": [
+          "era"
+        ],
+        "rank": 116312
+      },
+      {
+        "gloss": "A period of time reckoned from some particular date or epoch; a succession of years dating from some important event; as, the era of Alexander; the era of Christ, or the Christian era (see under Christian).",
+        "label": "noun",
+        "lemmas": [
+          "era"
+        ],
+        "rank": 116313
+      },
+      {
+        "gloss": "A period of time in which a new order of things prevails; a signal stage of history; an epoch.",
+        "label": "noun",
+        "lemmas": [
+          "era"
+        ],
+        "rank": 116314
+      },
+      {
+        "gloss": "a major division of geological time; an era is usually divided into two or more periods",
+        "label": "noun",
+        "lemmas": [
+          "era"
+        ],
+        "rank": 116317
+      },
+      {
+        "gloss": "East.",
+        "label": "noun",
+        "lemmas": [
+          "est"
+        ],
+        "rank": 117387
+      },
+      {
+        "gloss": "when a wrestler's shoulders are forced to the mat",
+        "label": "noun",
+        "lemmas": [
+          "fall",
+          "pin"
+        ],
+        "rank": 123319
+      },
+      {
+        "gloss": "fill to satisfaction",
+        "label": "verb",
+        "lemmas": [
+          "fill",
+          "replete",
+          "sate",
+          "satiate"
+        ],
+        "rank": 128863
+      },
+      {
+        "gloss": "flagpole used to mark the position of the hole on a golf green",
+        "label": "noun",
+        "lemmas": [
+          "flag",
+          "pin"
+        ],
+        "rank": 130636
+      },
+      {
+        "gloss": "See Galleass.",
+        "label": "noun",
+        "lemmas": [
+          "galeas"
+        ],
+        "rank": 140328
+      },
+      {
+        "gloss": "having or displaying great dignity or nobility",
+        "label": "adjective",
+        "lemmas": [
+          "gallant",
+          "lofty",
+          "majestic",
+          "proud"
+        ],
+        "rank": 140431
+      },
+      {
+        "gloss": "A fleshy, three-celled, many-seeded fruit, as the melon, pumpkin, cucumber, etc., of the order Cucurbitaceae; and especially the bottle gourd (Lagenaria vulgaris) which occurs in a great variety of forms, and, when the interior part is removed, serves for bottles, dippers, cups, and other dishes.",
+        "label": "noun",
+        "lemmas": [
+          "gourd"
+        ],
+        "rank": 151519
+      },
+      {
+        "gloss": "A dipper or other vessel made from the shell of a gourd; hence, a drinking vessel; a bottle.",
+        "label": "noun",
+        "lemmas": [
+          "gourd"
+        ],
+        "rank": 151520
+      },
+      {
+        "gloss": "A false die. See Gord.",
+        "label": "noun",
+        "lemmas": [
+          "gourd"
+        ],
+        "rank": 151521
+      },
+      {
+        "gloss": "Alt. of Gourde",
+        "label": "noun",
+        "lemmas": [
+          "gourd"
+        ],
+        "rank": 151522
+      },
+      {
+        "gloss": "any of numerous inedible fruits with hard rinds",
+        "label": "noun",
+        "lemmas": [
+          "gourd"
+        ],
+        "rank": 151524
+      },
+      {
+        "gloss": "any vine of the family Cucurbitaceae that bears fruits with hard rinds",
+        "label": "noun",
+        "lemmas": [
+          "gourd"
+        ],
+        "rank": 151525
+      },
+      {
+        "gloss": "Same as Ha.",
+        "label": "interjection",
+        "lemmas": [
+          "hah"
+        ],
+        "rank": 156820
+      },
+      {
+        "gloss": "a diploma given for vocational training that prepares the student for a career in a particular area; good students may progress to a course leading to a degree",
+        "label": "noun",
+        "lemmas": [
+          "hnd",
+          "hnds"
+        ],
+        "rank": 163811
+      },
+      {
+        "gloss": "the branch of optics that deals with the use of coherent light from a laser in order to make a hologram that can then be used to create a three-dimensional image",
+        "label": "noun",
+        "lemmas": [
+          "holographies",
+          "holography"
+        ],
+        "rank": 165422
+      },
+      {
+        "gloss": "of Hight",
+        "label": "",
+        "lemmas": [
+          "hot"
+        ],
+        "rank": 167356
+      },
+      {
+        "gloss": "imp. & p. p. of Hote.",
+        "label": "verb",
+        "lemmas": [
+          "hot"
+        ],
+        "rank": 167357
+      },
+      {
+        "gloss": "Having much sensible heat; exciting the feeling of warmth in a great degree; very warm; -- opposed to cold, and exceeding warm in degree; as, a hot stove; hot water or air.",
+        "label": "adjective",
+        "lemmas": [
+          "hot"
+        ],
+        "rank": 167358
+      },
+      {
+        "gloss": "Characterized by heat, ardor, or animation; easily excited; firely; vehement; passionate; violent; eager.",
+        "label": "adjective",
+        "lemmas": [
+          "hot"
+        ],
+        "rank": 167359
+      },
+      {
+        "gloss": "Lustful; lewd; lecherous.",
+        "label": "adjective",
+        "lemmas": [
+          "hot"
+        ],
+        "rank": 167360
+      },
+      {
+        "gloss": "Acrid; biting; pungent; as, hot as mustard.",
+        "label": "adjective",
+        "lemmas": [
+          "hot"
+        ],
+        "rank": 167361
+      },
+      {
+        "gloss": "of Hote",
+        "label": "",
+        "lemmas": [
+          "hot"
+        ],
+        "rank": 167362
+      },
+      {
+        "gloss": "used of physical heat; having a high or higher than desirable temperature or giving off heat or feeling or causing a sensation of heat or burning",
+        "label": "adjective",
+        "lemmas": [
+          "hot"
+        ],
+        "rank": 167363
+      },
+      {
+        "gloss": "characterized by violent and forceful activity or movement; very intense",
+        "label": "adjective",
+        "lemmas": [
+          "hot",
+          "raging"
+        ],
+        "rank": 167364
+      },
+      {
+        "gloss": "(extended meanings, especially of psychological heat) marked by intensity or vehemence especially of passion or enthusiasm",
+        "label": "adjective",
+        "lemmas": [
+          "hot"
+        ],
+        "rank": 167365
+      },
+      {
+        "gloss": "(color) bold and intense",
+        "label": "adjective",
+        "lemmas": [
+          "hot"
+        ],
+        "rank": 167366
+      },
+      {
+        "gloss": "sexually excited or exciting",
+        "label": "adjective",
+        "lemmas": [
+          "hot"
+        ],
+        "rank": 167367
+      },
+      {
+        "gloss": "recently stolen or smuggled",
+        "label": "adjective",
+        "lemmas": [
+          "hot"
+        ],
+        "rank": 167368
+      },
+      {
+        "gloss": "wanted by the police",
+        "label": "adjective",
+        "lemmas": [
+          "hot"
+        ],
+        "rank": 167370
+      },
+      {
+        "gloss": "producing a burning sensation on the taste nerves",
+        "label": "adjective",
+        "lemmas": [
+          "hot",
+          "spicy"
+        ],
+        "rank": 167371
+      },
+      {
+        "gloss": "performed or performing with unusually great skill and daring and energy",
+        "label": "adjective",
+        "lemmas": [
+          "hot"
+        ],
+        "rank": 167372
+      },
+      {
+        "gloss": "very popular or successful",
+        "label": "adjective",
+        "lemmas": [
+          "hot"
+        ],
+        "rank": 167373
+      },
+      {
+        "gloss": "very unpleasant or even dangerous",
+        "label": "adjective",
+        "lemmas": [
+          "hot"
+        ],
+        "rank": 167374
+      },
+      {
+        "gloss": "newest or most recent",
+        "label": "adjective",
+        "lemmas": [
+          "hot"
+        ],
+        "rank": 167375
+      },
+      {
+        "gloss": "having or bringing unusually good luck",
+        "label": "adjective",
+        "lemmas": [
+          "hot"
+        ],
+        "rank": 167376
+      },
+      {
+        "gloss": "very good; often used in the negative",
+        "label": "adjective",
+        "lemmas": [
+          "hot"
+        ],
+        "rank": 167377
+      },
+      {
+        "gloss": "made recently",
+        "label": "adjective",
+        "lemmas": [
+          "hot"
+        ],
+        "rank": 167378
+      },
+      {
+        "gloss": "having or showing great eagerness or enthusiasm",
+        "label": "adjective",
+        "lemmas": [
+          "hot"
+        ],
+        "rank": 167379
+      },
+      {
+        "gloss": "of a seeker; very near to the object sought",
+        "label": "adjective",
+        "lemmas": [
+          "hot"
+        ],
+        "rank": 167380
+      },
+      {
+        "gloss": "having or dealing with dangerously high levels of radioactivity",
+        "label": "adjective",
+        "lemmas": [
+          "hot"
+        ],
+        "rank": 167381
+      },
+      {
+        "gloss": "charged or energized with electricity",
+        "label": "adjective",
+        "lemmas": [
+          "hot",
+          "live"
+        ],
+        "rank": 167382
+      },
+      {
+        "gloss": "marked by excited activity",
+        "label": "adjective",
+        "lemmas": [
+          "hot"
+        ],
+        "rank": 167383
+      },
+      {
+        "gloss": "to hold fast or prevent from moving",
+        "label": "verb",
+        "lemmas": [
+          "immobilise",
+          "immobilize",
+          "pin",
+          "trap"
+        ],
+        "rank": 172599
+      },
+      {
+        "gloss": "Lifted high up; having great height; towering; high.",
+        "label": "adjective",
+        "lemmas": [
+          "lofty"
+        ],
+        "rank": 202609
+      },
+      {
+        "gloss": "Fig.: Elevated in character, rank, dignity, spirit, bearing, language, etc.; exalted; noble; stately; characterized by pride; haughty.",
+        "label": "adjective",
+        "lemmas": [
+          "lofty"
+        ],
+        "rank": 202610
+      },
+      {
+        "gloss": "Any one of numerous species of small, wingless, suctorial, parasitic insects belonging to a tribe (Pediculina), now usually regarded as degraded Hemiptera. To this group belong of the lice of man and other mammals; as, the head louse of man (Pediculus capitis), the body louse (P. vestimenti), and the crab louse (Phthirius pubis), and many others. See Crab louse, Dog louse, Cattle louse, etc., under Crab, Dog, etc.",
+        "label": "noun",
+        "lemmas": [
+          "louse"
+        ],
+        "rank": 204096
+      },
+      {
+        "gloss": "Any one of numerous small mandibulate insects, mostly parasitic on birds, and feeding on the feathers. They are known as Mallophaga, or bird lice, though some occur on the hair of mammals. They are usually regarded as degraded Pseudoneuroptera. See Mallophaga.",
+        "label": "noun",
+        "lemmas": [
+          "louse"
+        ],
+        "rank": 204097
+      },
+      {
+        "gloss": "Any one of the numerous species of aphids, or plant lice. See Aphid.",
+        "label": "noun",
+        "lemmas": [
+          "louse"
+        ],
+        "rank": 204098
+      },
+      {
+        "gloss": "Any small crustacean parasitic on fishes. See Branchiura, and Ichthvophthira.",
+        "label": "noun",
+        "lemmas": [
+          "louse"
+        ],
+        "rank": 204099
+      },
+      {
+        "gloss": "To clean from lice.",
+        "label": "verb",
+        "lemmas": [
+          "louse"
+        ],
+        "rank": 204100
+      },
+      {
+        "gloss": "wingless usually flattened bloodsucking insect parasitic on warm-blooded animals",
+        "label": "noun",
+        "lemmas": [
+          "louse",
+          "louses"
+        ],
+        "rank": 204101
+      },
+      {
+        "gloss": "any of several small insects especially aphids that feed by sucking the juices from plants",
+        "label": "noun",
+        "lemmas": [
+          "louse"
+        ],
+        "rank": 204103
+      },
+      {
+        "gloss": "The principal or ruling evil spirit.",
+        "label": "noun",
+        "lemmas": [
+          "mara"
+        ],
+        "rank": 209633
+      },
+      {
+        "gloss": "A female demon who torments people in sleep by crouching on their chests or stomachs, or by causing terrifying visions.",
+        "label": "noun",
+        "lemmas": [
+          "mara"
+        ],
+        "rank": 209634
+      },
+      {
+        "gloss": "The Patagonian cavy (Dolichotis Patagonicus).",
+        "label": "noun",
+        "lemmas": [
+          "mara"
+        ],
+        "rank": 209635
+      },
+      {
+        "gloss": "Hindu god of death; opposite of Kama",
+        "label": "noun",
+        "lemmas": [
+          "mara",
+          "maras"
+        ],
+        "rank": 209636
+      },
+      {
+        "gloss": "a holder attached to the gunwale of a boat that holds the oar in place and acts as a fulcrum for rowing",
+        "label": "noun",
+        "lemmas": [
+          "oarlock",
+          "oarlocks",
+          "peg",
+          "pin",
+          "rowlock",
+          "rowlocks",
+          "thole",
+          "tholepin",
+          "tholepins",
+          "tholes"
+        ],
+        "rank": 233830
+      },
+      {
+        "gloss": "the act of renovating and fitting out a ship",
+        "label": "noun",
+        "lemmas": [
+          "outfitting",
+          "outfittings"
+        ],
+        "rank": 240910
+      },
+      {
+        "gloss": "small markers inserted into a surface to mark scores or define locations etc.",
+        "label": "noun",
+        "lemmas": [
+          "peg",
+          "pin"
+        ],
+        "rank": 249928
+      },
+      {
+        "gloss": "informal terms for the leg",
+        "label": "noun",
+        "lemmas": [
+          "peg",
+          "pin",
+          "stick"
+        ],
+        "rank": 249929
+      },
+      {
+        "gloss": "a number you choose and use to gain access to various accounts",
+        "label": "noun",
+        "lemmas": [
+          "pin",
+          "pines",
+          "pins"
+        ],
+        "rank": 252463
+      },
+      {
+        "gloss": "To peen.",
+        "label": "verb",
+        "lemmas": [
+          "pin"
+        ],
+        "rank": 256425
+      },
+      {
+        "gloss": "To inclose; to confine; to pen; to pound.",
+        "label": "verb",
+        "lemmas": [
+          "pin"
+        ],
+        "rank": 256426
+      },
+      {
+        "gloss": "A piece of wood, metal, etc., generally cylindrical, used for fastening separate articles together, or as a support by which one article may be suspended from another; a peg; a bolt.",
+        "label": "noun",
+        "lemmas": [
+          "pin"
+        ],
+        "rank": 256427
+      },
+      {
+        "gloss": "Especially, a small, pointed and headed piece of brass or other wire (commonly tinned), largely used for fastening clothes, attaching papers, etc.",
+        "label": "noun",
+        "lemmas": [
+          "pin"
+        ],
+        "rank": 256428
+      },
+      {
+        "gloss": "Hence, a thing of small value; a trifle.",
+        "label": "noun",
+        "lemmas": [
+          "pin"
+        ],
+        "rank": 256429
+      },
+      {
+        "gloss": "That which resembles a pin in its form or use",
+        "label": "noun",
+        "lemmas": [
+          "pin"
+        ],
+        "rank": 256430
+      },
+      {
+        "gloss": "A peg in musical instruments, for increasing or relaxing the tension of the strings.",
+        "label": "noun",
+        "lemmas": [
+          "pin"
+        ],
+        "rank": 256431
+      },
+      {
+        "gloss": "A linchpin.",
+        "label": "noun",
+        "lemmas": [
+          "pin"
+        ],
+        "rank": 256432
+      },
+      {
+        "gloss": "A rolling-pin.",
+        "label": "noun",
+        "lemmas": [
+          "pin"
+        ],
+        "rank": 256433
+      },
+      {
+        "gloss": "A clothespin.",
+        "label": "noun",
+        "lemmas": [
+          "pin"
+        ],
+        "rank": 256434
+      },
+      {
+        "gloss": "A short shaft, sometimes forming a bolt, a part of which serves as a journal.",
+        "label": "noun",
+        "lemmas": [
+          "pin"
+        ],
+        "rank": 256435
+      },
+      {
+        "gloss": "The tenon of a dovetail joint.",
+        "label": "noun",
+        "lemmas": [
+          "pin"
+        ],
+        "rank": 256436
+      },
+      {
+        "gloss": "One of a row of pegs in the side of an ancient drinking cup to mark how much each man should drink.",
+        "label": "noun",
+        "lemmas": [
+          "pin"
+        ],
+        "rank": 256437
+      },
+      {
+        "gloss": "The bull's eye, or center, of a target; hence, the center.",
+        "label": "noun",
+        "lemmas": [
+          "pin"
+        ],
+        "rank": 256438
+      },
+      {
+        "gloss": "Mood; humor.",
+        "label": "noun",
+        "lemmas": [
+          "pin"
+        ],
+        "rank": 256439
+      },
+      {
+        "gloss": "Caligo. See Caligo.",
+        "label": "noun",
+        "lemmas": [
+          "pin"
+        ],
+        "rank": 256440
+      },
+      {
+        "gloss": "An ornament, as a brooch or badge, fastened to the clothing by a pin; as, a Masonic pin.",
+        "label": "noun",
+        "lemmas": [
+          "pin"
+        ],
+        "rank": 256441
+      },
+      {
+        "gloss": "The leg; as, to knock one off his pins.",
+        "label": "noun",
+        "lemmas": [
+          "pin"
+        ],
+        "rank": 256442
+      },
+      {
+        "gloss": "To fasten with, or as with, a pin; to join; as, to pin a garment; to pin boards together.",
+        "label": "noun",
+        "lemmas": [
+          "pin"
+        ],
+        "rank": 256443
+      },
+      {
+        "gloss": "a piece of jewelry that is pinned onto the wearer's garment",
+        "label": "noun",
+        "lemmas": [
+          "pin"
+        ],
+        "rank": 256445
+      },
+      {
+        "gloss": "axis consisting of a short shaft that supports something that turns",
+        "label": "noun",
+        "lemmas": [
+          "pin",
+          "pivot"
+        ],
+        "rank": 256449
+      },
+      {
+        "gloss": "cylindrical tumblers consisting of two parts that are held in place by springs; when they are aligned with a key the bolt can be thrown",
+        "label": "noun",
+        "lemmas": [
+          "pin"
+        ],
+        "rank": 256450
+      },
+      {
+        "gloss": "a small slender (often pointed) piece of wood or metal used to support or fasten or attach things",
+        "label": "noun",
+        "lemmas": [
+          "pin"
+        ],
+        "rank": 256452
+      },
+      {
+        "gloss": "attach or fasten with pins",
+        "label": "verb",
+        "lemmas": [
+          "pin"
+        ],
+        "rank": 256456
+      },
+      {
+        "gloss": "pierce with a pin",
+        "label": "verb",
+        "lemmas": [
+          "pin"
+        ],
+        "rank": 256457
+      },
+      {
+        "gloss": "(chess) immobilize a piece",
+        "label": "verb",
+        "lemmas": [
+          "pin"
+        ],
+        "rank": 256458
+      },
+      {
+        "gloss": "A thin slice of bacon.",
+        "label": "noun",
+        "lemmas": [
+          "rasher"
+        ],
+        "rank": 279321
+      },
+      {
+        "gloss": "A California rockfish (Sebastichthys miniatus).",
+        "label": "noun",
+        "lemmas": [
+          "rasher"
+        ],
+        "rank": 279322
+      },
+      {
+        "gloss": "a commercially important fish of the Pacific coast of North America",
+        "label": "noun",
+        "lemmas": [
+          "rasher",
+          "rashers"
+        ],
+        "rank": 279323
+      },
+      {
+        "gloss": "the seventh and last day of the week; observed as the Sabbath by Jews and some Christians",
+        "label": "noun",
+        "lemmas": [
+          "sabbatum",
+          "sat",
+          "sates",
+          "sats",
+          "saturday",
+          "saturdays"
+        ],
+        "rank": 296106
+      },
+      {
+        "gloss": "spicy sauce of tomatoes and onions and chili peppers to accompany Mexican foods",
+        "label": "noun",
+        "lemmas": [
+          "salsa",
+          "salsas"
+        ],
+        "rank": 297578
+      },
+      {
+        "gloss": "To satisfy the desire or appetite of; to satiate; to glut; to surfeit.",
+        "label": "verb",
+        "lemmas": [
+          "sate"
+        ],
+        "rank": 299097
+      },
+      {
+        "gloss": "imp. of Sit.",
+        "label": "verb",
+        "lemmas": [
+          "sate"
+        ],
+        "rank": 299098
+      },
+      {
+        "gloss": "of Sit",
+        "label": "",
+        "lemmas": [
+          "sate"
+        ],
+        "rank": 299099
+      },
+      {
+        "gloss": "Sweet.",
+        "label": "adjective",
+        "lemmas": [
+          "soave"
+        ],
+        "rank": 319461
+      },
+      {
+        "gloss": "dry white Italian wine from Verona",
+        "label": "noun",
+        "lemmas": [
+          "soave",
+          "soaves"
+        ],
+        "rank": 319462
+      },
+      {
+        "gloss": "3d pers. sing. pres. of Tread, for treadeth.",
+        "label": "verb",
+        "lemmas": [
+          "tret",
+          "trets"
+        ],
+        "rank": 357051
+      },
+      {
+        "gloss": "Gone.",
+        "label": "verb",
+        "lemmas": [
+          "ygo"
+        ],
+        "rank": 387221
+      },
+      {
+        "gloss": "a compact disc on which you can write only once and thereafter is read-only memory",
+        "label": "noun",
+        "lemmas": [
+          "cdr",
+          "cdrs"
+        ],
+        "rank": 18446744073709551615
+      }
+    ]
+  }
+}

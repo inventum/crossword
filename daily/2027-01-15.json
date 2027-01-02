@@ -1,0 +1,955 @@
+{
+  "date": "2027-01-15",
+  "seed": 20270117,
+  "puzzle": {
+    "schemaVersion": 1,
+    "id": "seed-20270117",
+    "title": "",
+    "author": "",
+    "rows": 10,
+    "cols": 10,
+    "grid": [
+      "#SOMALI###",
+      "#TROUTLILY",
+      "PRINTMEDIA",
+      "DAEGU#SAMP",
+      "APLOMB####",
+      "####NOCTUA",
+      "OBOE#COONS",
+      "AORTICARCH",
+      "FANATICAL#",
+      "###SEETHE#"
+    ],
+    "rebus": {},
+    "clues": {
+      "across": [
+        {
+          "number": 1,
+          "text": "of or relating to the African republic of Somalia or its people or their language and culture"
+        },
+        {
+          "number": 7,
+          "text": "eastern North American dogtooth having solitary yellow flowers marked with brown or purple and spotted interiors"
+        },
+        {
+          "number": 11,
+          "text": "a medium that disseminates printed matter"
+        },
+        {
+          "number": 12,
+          "text": "a city in southeastern South Korea"
+        },
+        {
+          "number": 13,
+          "text": "An article of food consisting of maize broken or bruised, which is cooked by boiling, and usually eaten with milk; coarse hominy."
+        },
+        {
+          "number": 14,
+          "text": "great coolness and composure under strain"
+        },
+        {
+          "number": 16,
+          "text": "type genus of the Noctuidae: moths whose larvae are cutworms"
+        },
+        {
+          "number": 21,
+          "text": "a slender double-reed instrument; a woodwind with a conical bore and a double-reed mouthpiece"
+        },
+        {
+          "number": 25,
+          "text": "Plural. an eccentric or undignified rustic"
+        },
+        {
+          "number": 26,
+          "text": "the part of the aorta that arches and turns downward"
+        },
+        {
+          "number": 28,
+          "text": "marked by excessive enthusiasm for and intense devotion to a cause or idea"
+        },
+        {
+          "number": 29,
+          "text": "be noisy with activity"
+        }
+      ],
+      "down": [
+        {
+          "number": 1,
+          "text": "an elongated leather strip (or a strip of similar material) for binding things together or holding something in position"
+        },
+        {
+          "number": 2,
+          "text": "a projecting bay window corbeled or cantilevered out from a wall"
+        },
+        {
+          "number": 3,
+          "text": "100 mongo equal 1 tugrik in Mongolia"
+        },
+        {
+          "number": 4,
+          "text": "the season when the leaves fall from the trees"
+        },
+        {
+          "number": 5,
+          "text": "your general store of remembered information"
+        },
+        {
+          "number": 6,
+          "text": "Plural. Ear of corn."
+        },
+        {
+          "number": 8,
+          "text": "an agency of the United Nations affiliated with the World Bank"
+        },
+        {
+          "number": 9,
+          "text": "A limb."
+        },
+        {
+          "number": 10,
+          "text": "informal terms for the mouth"
+        },
+        {
+          "number": 11,
+          "text": "a lightweight consumer electronic device that looks like a hand-held computer but instead performs specific tasks; can serve as a diary or a personal database or a telephone or an alarm clock etc."
+        },
+        {
+          "number": 15,
+          "text": "Italian bowling played on a long narrow dirt court"
+        },
+        {
+          "number": 17,
+          "text": "act together, as of organisms"
+        },
+        {
+          "number": 18,
+          "text": "the whole body of the Jewish sacred writings and tradition including the oral tradition"
+        },
+        {
+          "number": 19,
+          "text": "the brother of your father or mother; the husband of your aunt"
+        },
+        {
+          "number": 20,
+          "text": "the residue that remains when something is burned"
+        },
+        {
+          "number": 21,
+          "text": "an awkward stupid person"
+        },
+        {
+          "number": 22,
+          "text": "a long thin fluffy scarf of feathers or fur"
+        },
+        {
+          "number": 23,
+          "text": "To ornament; to adorn."
+        },
+        {
+          "number": 24,
+          "text": "Plural. a terrorist organization organized in 1959 by student activists who were dissatisfied with the moderate nationalism of the traditional Basque party; want to create an independent homeland in Spain's western Pyrenees"
+        },
+        {
+          "number": 27,
+          "text": "A suffix denoting one of a party, a sympathizer with or adherent of, and the like, and frequently used in ridicule; as, a Millerite; a Benthamite."
+        }
+      ]
+    }
+  },
+  "thesaurus": {
+    "senses": [
+      {
+        "gloss": "A suffix denoting one of a party, a sympathizer with or adherent of, and the like, and frequently used in ridicule; as, a Millerite; a Benthamite.",
+        "label": "",
+        "lemmas": [
+          "ite"
+        ],
+        "rank": 107
+      },
+      {
+        "gloss": "A suffix used in naming minerals; as, chlorite, from its characteristic green color; barite, from its heaviness; graphite, from its use in writing.",
+        "label": "",
+        "lemmas": [
+          "ite"
+        ],
+        "rank": 108
+      },
+      {
+        "gloss": "A suffix used to denote the salts formed from those acids whose names end in -ous; as, sulphite, from sulphurous; nitrite, from nitrous acid, etc.",
+        "label": "",
+        "lemmas": [
+          "ite"
+        ],
+        "rank": 109
+      },
+      {
+        "gloss": "Assurance of manner or of action; self-possession.",
+        "label": "noun",
+        "lemmas": [
+          "aplomb"
+        ],
+        "rank": 16755
+      },
+      {
+        "gloss": "great coolness and composure under strain",
+        "label": "noun",
+        "lemmas": [
+          "aplomb",
+          "aplombs",
+          "assuredness",
+          "assurednesses",
+          "cool",
+          "poise"
+        ],
+        "rank": 16756
+      },
+      {
+        "gloss": "A genus of trees of the Olive family, having opposite pinnate leaves, many of the species furnishing valuable timber, as the European ash (Fraxinus excelsior) and the white ash (F. Americana).",
+        "label": "noun",
+        "lemmas": [
+          "ash"
+        ],
+        "rank": 21119
+      },
+      {
+        "gloss": "The tough, elastic wood of the ash tree.",
+        "label": "noun",
+        "lemmas": [
+          "ash"
+        ],
+        "rank": 21120
+      },
+      {
+        "gloss": "sing. of Ashes.",
+        "label": "noun",
+        "lemmas": [
+          "ash"
+        ],
+        "rank": 21121
+      },
+      {
+        "gloss": "To strew or sprinkle with ashes.",
+        "label": "verb",
+        "lemmas": [
+          "ash"
+        ],
+        "rank": 21122
+      },
+      {
+        "gloss": "the residue that remains when something is burned",
+        "label": "noun",
+        "lemmas": [
+          "ash",
+          "ashs"
+        ],
+        "rank": 21123
+      },
+      {
+        "gloss": "any of various deciduous pinnate-leaved ornamental or timber trees of the genus Fraxinus",
+        "label": "noun",
+        "lemmas": [
+          "ash"
+        ],
+        "rank": 21124
+      },
+      {
+        "gloss": "strong elastic wood of any of various ash trees; used for furniture and tool handles and sporting goods such as baseball bats",
+        "label": "noun",
+        "lemmas": [
+          "ash"
+        ],
+        "rank": 21125
+      },
+      {
+        "gloss": "convert into ashes",
+        "label": "verb",
+        "lemmas": [
+          "ash"
+        ],
+        "rank": 21126
+      },
+      {
+        "gloss": "The third season of the year, or the season between summer and winter, often called \"the fall.\" Astronomically, it begins in the northern temperate zone at the autumnal equinox, about September 23, and ends at the winter solstice, about December 23; but in popular language, autumn, in America, comprises September, October, and November.",
+        "label": "noun",
+        "lemmas": [
+          "autumn"
+        ],
+        "rank": 24910
+      },
+      {
+        "gloss": "The harvest or fruits of autumn.",
+        "label": "noun",
+        "lemmas": [
+          "autumn"
+        ],
+        "rank": 24911
+      },
+      {
+        "gloss": "The time of maturity or decline; latter portion; third stage.",
+        "label": "noun",
+        "lemmas": [
+          "autumn"
+        ],
+        "rank": 24912
+      },
+      {
+        "gloss": "the season when the leaves fall from the trees",
+        "label": "noun",
+        "lemmas": [
+          "autumn",
+          "autumns",
+          "fall"
+        ],
+        "rank": 24913
+      },
+      {
+        "gloss": "a terrorist organization organized in 1959 by student activists who were dissatisfied with the moderate nationalism of the traditional Basque party; want to create an independent homeland in Spain's western Pyrenees",
+        "label": "noun",
+        "lemmas": [
+          "eta",
+          "etas"
+        ],
+        "rank": 29611
+      },
+      {
+        "gloss": "A genus of large American serpents, including the boa constrictor, the emperor boa of Mexico (B. imperator), and the chevalier boa of Peru (B. eques).",
+        "label": "noun",
+        "lemmas": [
+          "boa"
+        ],
+        "rank": 39062
+      },
+      {
+        "gloss": "A long, round fur tippet; -- so called from its resemblance in shape to the boa constrictor.",
+        "label": "noun",
+        "lemmas": [
+          "boa"
+        ],
+        "rank": 39063
+      },
+      {
+        "gloss": "a long thin fluffy scarf of feathers or fur",
+        "label": "noun",
+        "lemmas": [
+          "boa"
+        ],
+        "rank": 39064
+      },
+      {
+        "gloss": "any of several chiefly tropical constrictors with vestigial hind limbs",
+        "label": "noun",
+        "lemmas": [
+          "boa"
+        ],
+        "rank": 39065
+      },
+      {
+        "gloss": "Italian bowling played on a long narrow dirt court",
+        "label": "noun",
+        "lemmas": [
+          "bocce",
+          "bocces",
+          "bocci",
+          "boccie",
+          "boccies",
+          "boccis"
+        ],
+        "rank": 39340
+      },
+      {
+        "gloss": "be in an agitated emotional state",
+        "label": "verb",
+        "lemmas": [
+          "boil",
+          "seethe"
+        ],
+        "rank": 39655
+      },
+      {
+        "gloss": "be noisy with activity",
+        "label": "verb",
+        "lemmas": [
+          "buzz",
+          "hum",
+          "seethe",
+          "seethes"
+        ],
+        "rank": 48190
+      },
+      {
+        "gloss": "informal terms for the mouth",
+        "label": "noun",
+        "lemmas": [
+          "cakehole",
+          "gob",
+          "hole",
+          "maw",
+          "maws",
+          "trap",
+          "yap",
+          "yaps"
+        ],
+        "rank": 49154
+      },
+      {
+        "gloss": "an awkward stupid person",
+        "label": "noun",
+        "lemmas": [
+          "clod",
+          "gawk",
+          "gawks",
+          "goon",
+          "lout",
+          "louts",
+          "lubber",
+          "lubbers",
+          "lummox",
+          "lummoxes",
+          "lump",
+          "oaf",
+          "oafs",
+          "stumblebum"
+        ],
+        "rank": 65488
+      },
+      {
+        "gloss": "To force; to compel; to drive.",
+        "label": "verb",
+        "lemmas": [
+          "coact"
+        ],
+        "rank": 66445
+      },
+      {
+        "gloss": "To act together; to work in concert; to unite.",
+        "label": "verb",
+        "lemmas": [
+          "coact"
+        ],
+        "rank": 66446
+      },
+      {
+        "gloss": "act together, as of organisms",
+        "label": "verb",
+        "lemmas": [
+          "coact"
+        ],
+        "rank": 66447
+      },
+      {
+        "gloss": "an eccentric or undignified rustic",
+        "label": "noun",
+        "lemmas": [
+          "coon",
+          "coons"
+        ],
+        "rank": 76346
+      },
+      {
+        "gloss": "a city in southeastern South Korea",
+        "label": "noun",
+        "lemmas": [
+          "daegu",
+          "taegu",
+          "tegu",
+          "tegus"
+        ],
+        "rank": 86158
+      },
+      {
+        "gloss": "marked by excessive enthusiasm for and intense devotion to a cause or idea",
+        "label": "adjective",
+        "lemmas": [
+          "fanatic",
+          "fanatical",
+          "fanatics",
+          "overzealous",
+          "rabid"
+        ],
+        "rank": 125018
+      },
+      {
+        "gloss": "Characteristic of, or relating to, fanaticism; fanatic.",
+        "label": "adjective",
+        "lemmas": [
+          "fanatical"
+        ],
+        "rank": 125020
+      },
+      {
+        "gloss": "beat severely with a whip or rod",
+        "label": "verb",
+        "lemmas": [
+          "flog",
+          "lash",
+          "lather",
+          "slash",
+          "strap",
+          "trounce",
+          "welt",
+          "whip"
+        ],
+        "rank": 132156
+      },
+      {
+        "gloss": "type genus of the Noctuidae: moths whose larvae are cutworms",
+        "label": "noun",
+        "lemmas": [
+          "noctua"
+        ],
+        "rank": 145395
+      },
+      {
+        "gloss": "a slender double-reed instrument; a woodwind with a conical bore and a double-reed mouthpiece",
+        "label": "noun",
+        "lemmas": [
+          "hautbois",
+          "hautboy",
+          "hautboys",
+          "oboe",
+          "oboes"
+        ],
+        "rank": 159485
+      },
+      {
+        "gloss": "an agency of the United Nations affiliated with the World Bank",
+        "label": "noun",
+        "lemmas": [
+          "ida",
+          "idaes",
+          "idas"
+        ],
+        "rank": 171074
+      },
+      {
+        "gloss": "Ear of corn.",
+        "label": "noun",
+        "lemmas": [
+          "ile",
+          "iles"
+        ],
+        "rank": 171666
+      },
+      {
+        "gloss": "the first of three divisions of the Hebrew Scriptures comprising the first five books of the Hebrew Bible considered as a unit",
+        "label": "noun",
+        "lemmas": [
+          "laws",
+          "pentateuch",
+          "torah"
+        ],
+        "rank": 195705
+      },
+      {
+        "gloss": "A limb.",
+        "label": "noun",
+        "lemmas": [
+          "lim",
+          "limes"
+        ],
+        "rank": 199882
+      },
+      {
+        "gloss": "your general store of remembered information",
+        "label": "noun",
+        "lemmas": [
+          "ltm"
+        ],
+        "rank": 203100
+      },
+      {
+        "gloss": "100 mongo equal 1 tugrik in Mongolia",
+        "label": "noun",
+        "lemmas": [
+          "mongo",
+          "mongoes",
+          "mongos"
+        ],
+        "rank": 220671
+      },
+      {
+        "gloss": "Originally, an elf's child; a changeling left by fairies or goblins; hence, a deformed or foolish child; a simpleton; an idiot.",
+        "label": "noun",
+        "lemmas": [
+          "oaf"
+        ],
+        "rank": 233786
+      },
+      {
+        "gloss": "One of the higher wind instruments in the modern orchestra, yet of great antiquity, having a penetrating pastoral quality of tone, somewhat like the clarinet in form, but more slender, and sounded by means of a double reed; a hautboy.",
+        "label": "noun",
+        "lemmas": [
+          "oboe"
+        ],
+        "rank": 234270
+      },
+      {
+        "gloss": "a lightweight consumer electronic device that looks like a hand-held computer but instead performs specific tasks; can serve as a diary or a personal database or a telephone or an alarm clock etc.",
+        "label": "noun",
+        "lemmas": [
+          "organiser",
+          "organizer",
+          "pda",
+          "pdas"
+        ],
+        "rank": 239224
+      },
+      {
+        "gloss": "A gallery for minstrels.",
+        "label": "noun",
+        "lemmas": [
+          "oriel"
+        ],
+        "rank": 239333
+      },
+      {
+        "gloss": "A small apartment next a hall, where certain persons were accustomed to dine; a sort of recess.",
+        "label": "noun",
+        "lemmas": [
+          "oriel"
+        ],
+        "rank": 239334
+      },
+      {
+        "gloss": "A bay window. See Bay window.",
+        "label": "noun",
+        "lemmas": [
+          "oriel"
+        ],
+        "rank": 239335
+      },
+      {
+        "gloss": "a projecting bay window corbeled or cantilevered out from a wall",
+        "label": "noun",
+        "lemmas": [
+          "oriel",
+          "oriels"
+        ],
+        "rank": 239336
+      },
+      {
+        "gloss": "To ornament; to adorn.",
+        "label": "verb",
+        "lemmas": [
+          "orn"
+        ],
+        "rank": 239550
+      },
+      {
+        "gloss": "boil vigorously",
+        "label": "verb",
+        "lemmas": [
+          "roll",
+          "seethe"
+        ],
+        "rank": 292609
+      },
+      {
+        "gloss": "An article of food consisting of maize broken or bruised, which is cooked by boiling, and usually eaten with milk; coarse hominy.",
+        "label": "noun",
+        "lemmas": [
+          "samp",
+          "samps"
+        ],
+        "rank": 297983
+      },
+      {
+        "gloss": "To decoct or prepare for food in hot liquid; to boil; as, to seethe flesh.",
+        "label": "noun",
+        "lemmas": [
+          "seethe"
+        ],
+        "rank": 304903
+      },
+      {
+        "gloss": "To be a state of ebullition or violent commotion; to be hot; to boil.",
+        "label": "verb",
+        "lemmas": [
+          "seethe"
+        ],
+        "rank": 304904
+      },
+      {
+        "gloss": "foam as if boiling",
+        "label": "verb",
+        "lemmas": [
+          "seethe"
+        ],
+        "rank": 304907
+      },
+      {
+        "gloss": "a band that goes over the shoulder and supports a garment or bag",
+        "label": "noun",
+        "lemmas": [
+          "strap"
+        ],
+        "rank": 311543
+      },
+      {
+        "gloss": "Alt. of Somal",
+        "label": "noun",
+        "lemmas": [
+          "somali"
+        ],
+        "rank": 320798
+      },
+      {
+        "gloss": "of or relating to the African republic of Somalia or its people or their language and culture",
+        "label": "adjective",
+        "lemmas": [
+          "somali",
+          "somalian",
+          "somalis"
+        ],
+        "rank": 320799
+      },
+      {
+        "gloss": "a member of a tall dark (mostly Muslim) people inhabiting Somalia",
+        "label": "noun",
+        "lemmas": [
+          "somali",
+          "somalian"
+        ],
+        "rank": 320800
+      },
+      {
+        "gloss": "the Cushitic language spoken by the Somali",
+        "label": "noun",
+        "lemmas": [
+          "somali"
+        ],
+        "rank": 320801
+      },
+      {
+        "gloss": "A long, narrow, pliable strip of leather, cloth, or the like; specifically, a strip of thick leather used in flogging.",
+        "label": "noun",
+        "lemmas": [
+          "strap"
+        ],
+        "rank": 332403
+      },
+      {
+        "gloss": "Something made of such a strip, or of a part of one, or a combination of two or more for a particular use; as, a boot strap, shawl strap, stirrup strap.",
+        "label": "noun",
+        "lemmas": [
+          "strap"
+        ],
+        "rank": 332404
+      },
+      {
+        "gloss": "A piece of leather, or strip of wood covered with a suitable material, for sharpening a razor; a strop.",
+        "label": "noun",
+        "lemmas": [
+          "strap"
+        ],
+        "rank": 332405
+      },
+      {
+        "gloss": "A narrow strip of anything, as of iron or brass.",
+        "label": "noun",
+        "lemmas": [
+          "strap"
+        ],
+        "rank": 332406
+      },
+      {
+        "gloss": "A band, plate, or loop of metal for clasping and holding timbers or parts of a machine.",
+        "label": "noun",
+        "lemmas": [
+          "strap"
+        ],
+        "rank": 332407
+      },
+      {
+        "gloss": "A piece of rope or metal passing around a block and used for fastening it to anything.",
+        "label": "noun",
+        "lemmas": [
+          "strap"
+        ],
+        "rank": 332408
+      },
+      {
+        "gloss": "The flat part of the corolla in ligulate florets, as those of the white circle in the daisy.",
+        "label": "noun",
+        "lemmas": [
+          "strap"
+        ],
+        "rank": 332409
+      },
+      {
+        "gloss": "The leaf, exclusive of its sheath, in some grasses.",
+        "label": "noun",
+        "lemmas": [
+          "strap"
+        ],
+        "rank": 332410
+      },
+      {
+        "gloss": "A shoulder strap. See under Shoulder.",
+        "label": "noun",
+        "lemmas": [
+          "strap"
+        ],
+        "rank": 332411
+      },
+      {
+        "gloss": "To beat or chastise with a strap.",
+        "label": "verb",
+        "lemmas": [
+          "strap"
+        ],
+        "rank": 332412
+      },
+      {
+        "gloss": "To fasten or bind with a strap.",
+        "label": "verb",
+        "lemmas": [
+          "strap"
+        ],
+        "rank": 332413
+      },
+      {
+        "gloss": "To sharpen by rubbing on a strap, or strop; as, to strap a razor.",
+        "label": "verb",
+        "lemmas": [
+          "strap"
+        ],
+        "rank": 332414
+      },
+      {
+        "gloss": "an elongated leather strip (or a strip of similar material) for binding things together or holding something in position",
+        "label": "noun",
+        "lemmas": [
+          "strap",
+          "straps"
+        ],
+        "rank": 332415
+      },
+      {
+        "gloss": "hanger consisting of a loop of leather suspended from the ceiling of a bus or train; passengers hold onto it",
+        "label": "noun",
+        "lemmas": [
+          "strap"
+        ],
+        "rank": 332416
+      },
+      {
+        "gloss": "whip consisting of a strip of leather used in flogging",
+        "label": "noun",
+        "lemmas": [
+          "strap"
+        ],
+        "rank": 332418
+      },
+      {
+        "gloss": "tie with a strap",
+        "label": "verb",
+        "lemmas": [
+          "strap"
+        ],
+        "rank": 332419
+      },
+      {
+        "gloss": "sharpen with a strap",
+        "label": "verb",
+        "lemmas": [
+          "strap"
+        ],
+        "rank": 332421
+      },
+      {
+        "gloss": "secure (a sprained joint) with a strap",
+        "label": "verb",
+        "lemmas": [
+          "strap"
+        ],
+        "rank": 332422
+      },
+      {
+        "gloss": "the whole body of the Jewish sacred writings and tradition including the oral tradition",
+        "label": "noun",
+        "lemmas": [
+          "torah",
+          "torahs"
+        ],
+        "rank": 353495
+      },
+      {
+        "gloss": "(Judaism) the scroll of parchment on which the first five books of the Hebrew Scripture is written; is used in a synagogue during services",
+        "label": "noun",
+        "lemmas": [
+          "torah"
+        ],
+        "rank": 353497
+      },
+      {
+        "gloss": "The brother of one's father or mother; also applied to an aunt's husband; -- the correlative of aunt in sex, and of nephew and niece in relationship.",
+        "label": "noun",
+        "lemmas": [
+          "uncle"
+        ],
+        "rank": 363282
+      },
+      {
+        "gloss": "A pawnbroker.",
+        "label": "noun",
+        "lemmas": [
+          "uncle"
+        ],
+        "rank": 363283
+      },
+      {
+        "gloss": "the brother of your father or mother; the husband of your aunt",
+        "label": "noun",
+        "lemmas": [
+          "uncle",
+          "uncles"
+        ],
+        "rank": 363284
+      },
+      {
+        "gloss": "a source of help and advice and encouragement",
+        "label": "noun",
+        "lemmas": [
+          "uncle"
+        ],
+        "rank": 363285
+      },
+      {
+        "gloss": "To bark; to yelp.",
+        "label": "verb",
+        "lemmas": [
+          "yap"
+        ],
+        "rank": 386574
+      },
+      {
+        "gloss": "A bark; a yelp.",
+        "label": "noun",
+        "lemmas": [
+          "yap"
+        ],
+        "rank": 386575
+      },
+      {
+        "gloss": "bark in a high-pitched tone",
+        "label": "verb",
+        "lemmas": [
+          "yap",
+          "yelp",
+          "yip"
+        ],
+        "rank": 386577
+      },
+      {
+        "gloss": "the part of the aorta that arches and turns downward",
+        "label": "noun",
+        "lemmas": [
+          "aorticarch",
+          "aorticarches"
+        ],
+        "rank": 18446744073709551615
+      }
+    ]
+  }
+}
